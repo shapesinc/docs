@@ -7,7 +7,7 @@ by shapes.inc's own reply check, without treating an engine label as evidence of
 which check blocked a reply. The initial-message guide links to current
 participation behavior instead of removed auto-reply triggers. Content policy
 and participation behavior are unchanged. See the
-[validation and visual comparison](validation/support-2026-12-01/README.md).
+[validation and visual comparison](https://github.com/shapesinc/docs/blob/main/architecture/validation/support-2026-12-01/README.md).
 
 ## Duplicate browser push migration (November 24, 2026)
 
