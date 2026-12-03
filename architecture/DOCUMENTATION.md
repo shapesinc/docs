@@ -1,5 +1,13 @@
 # Documentation architecture
 
+## Blocked-reply release note (December 2, 2026)
+
+The current week's release explains that blocked replies lead with the reason
+and recovery guidance, without an unexplained count of earlier steps. Sync this
+bullet from the deployed app release without changing its date. Existing guides
+for reply activity and computer recovery already cover the controls; no guide,
+navigation, permission or runtime behavior changes here.
+
 ## Offline chat connection recovery (December 2, 2026)
 
 `connect-your-computer.mdx` distinguishes an offline computer from a chat using
