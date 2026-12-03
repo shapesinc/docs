@@ -1,5 +1,17 @@
 # Documentation architecture
 
+## Offline chat connection recovery (December 2, 2026)
+
+`connect-your-computer.mdx` distinguishes an offline computer from a chat using
+an older connection with the same name. The recovery action uses the current
+verified Mac or PC, or one unambiguous online replacement in a browser. Access
+changes only in the affected chat; sharing and account defaults are separate.
+
+Publish this guide update after the corresponding recovery buttons are deployed.
+The new labels were checked in the candidate UI, not the deployed product.
+Local preview and link-check results belong in the PR handoff. This docs-only
+change adds no runtime work or provider spend ($0/day).
+
 ## Support sources (December 1, 2026)
 
 The safety FAQ distinguishes provider refusal text from the fallback also shown
