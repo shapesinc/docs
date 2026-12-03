@@ -324,3 +324,7 @@ release entry describes browser availability only.
 Generation details. Current shape defaults and chat settings are not receipts
 for earlier replies. The guide asks for the message link and observed problem,
 without promising that intended behavior proves a user's chat is working.
+
+## Windows link navigation (December 2, 2026)
+
+The Windows section in `apps.mdx` distinguishes links clicked inside the app from ordinary HTTPS links opened elsewhere. New and older chat, invite and message links stay in the updated app; links opened outside it continue to use the default browser. The current weekly release keeps its original date and includes the Windows update alongside the earlier Mac link update.
