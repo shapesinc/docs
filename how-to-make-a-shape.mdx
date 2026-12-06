@@ -79,24 +79,26 @@ If you leave the editor before saving, shapes.inc asks **Discard unsaved changes
 
 ## What changed in the editor
 
-The editor is built around the soul. Nothing was lost in the move, and shapes reply the same.
+The editor is built around one idea: what makes a shape itself stays on the shape, and AI settings live on the chat. So the soul, knowledge, voice and profile are in the editor, and the AI Engine, temperature, reasoning and image settings are in each chat's Engine settings, where the people in that chat can see and change them.
+
+Most things moved. A few fine-tuning controls were removed; each row below says why and what to do now.
 
 | Before | Now |
 | --- | --- |
-| **Description** (3,000 characters) plus **Traits**, **Tone**, **Age**, **Birthday**, **Story**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, the sample lines under **Conversation**, and the **Language** preset | One **Soul** document of up to 20,000 characters. On older shapes, the old fields appear as lines at the end of the soul |
+| **Description** (3,000 characters) plus **Traits**, **Tone**, **Age**, **Birthday**, **Story**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, the sample lines under **Conversation**, and the **Language** preset | One **Soul** document of up to 20,000 characters, so a shape's whole character is in one place you can read and edit. On older shapes, the old fields appear as lines at the end of the soul, and the shape replies the same. **Add a section** under the soul starts a line for each of the old fields, and **What makes a good soul** lists short writing tips. A birthday becomes a line in the soul; the automatic birthday greeting stops once you save the soul |
 | **Description** under **Share** | **Bio** under **Profile** |
 | **Page customization** under **Share** | **Advanced** |
-| **AI Engine** section: engine, internal monologue, reasoning effort, temperature, top p, engine preset, and short-term memory | Removed. The AI Engine belongs to the chat, not the shape. Pick it in the chat's engine picker; with no pick, the chat uses the shapes.inc default |
+| **AI Engine** section: engine, internal monologue, reasoning effort, temperature, top p, engine preset, and short-term memory | Moved to the chat. The AI Engine belongs to the chat, not the shape, so everyone in a chat can see which engine is replying and change it there. Pick the engine, reasoning effort and temperature in the chat's Engine settings; with no pick, the chat uses the shapes.inc default. Top P and the per-shape short-term memory length are no longer adjustable: they use the default |
 | **Training** section | **Example chats** in **Soul**. Same feature: pairs of a message and the reply you'd want. Old links to **Training** open **Soul** |
-| **Image Engine** section: image engine and image size | The chat's **Settings** → **Engines** → **Engine settings** → **Images**. They apply to images made for everyone in that chat, and the chat's owner sets them |
+| **Image Engine** section: image engine and image size | Moved to the chat: **Settings** → **Engines** → **Engine settings** → **Images**. They apply to images made for everyone in that chat, and the chat's owner sets them. A size you set on a shape before does not carry over; set it in each chat where you want it |
 | **Image instructions** in the **Image Engine** section | **Image instructions** in **Soul**. They stay on the shape |
 | **Make discoverable in search** under **Share** | **Advanced** → **Privacy**. Shape search works as before |
-| Tags | Not editable in the editor |
-| **Let people edit messages** | Removed. The chat's owner can edit a shape's messages in their chat |
+| Tags | Not editable. There are no browse pages to show them on any more; shape search still works and reads the shape's bio and soul |
+| **Let people edit messages** | Removed. A chat belongs to its owner, so the chat's owner can always edit a shape's messages in their chat |
 | A shape's username couldn't be changed | Edit **Username** in **Profile** |
-| **Recall** sliders in **Knowledge** and **Training**, and memory tuning in **Memory** | Removed. Knowledge entries, example chats, and the memories list stay |
+| **Recall** sliders in **Knowledge** and **Training**, and memory tuning in **Memory** | Removed. These tuned how the engine looked things up, not who the shape is, and shapes.inc now picks what to bring up for each reply. Knowledge entries, example chats, and the memories list stay |
 | **Long-term memory** switch in **Memory** | Removed. Memory belongs to the chat, so every shape remembers. See and delete a shape's memories in **Memory** |
-| Custom **Reset message** and **Sleep message** | Removed |
+| Custom **Reset message** and **Sleep message** | Removed. They were replies to commands, not part of the shape's character. Shapes use the standard messages |
 
 ## Add or remove an owner
 
