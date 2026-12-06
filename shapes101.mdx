@@ -99,7 +99,7 @@ Use **More actions** → **Search messages** to find an earlier detail. The chat
 
 ## Shape settings
 
-Owners edit their shapes under **Settings** → **Your shapes**. Select a shape to open its editor, which has **Profile**, **Knowledge**, **Training**, **Memory**, **AI Engine**, **Image Engine**, **Voice Engine**, **Share**, and **Advanced**. Personality controls are in **Profile**; short-term memory is in **AI Engine**, and long-term memory has its own **Memory** section. Select **Save** to keep your changes.
+Owners edit their shapes under **Settings** → **Your shapes**. Select a shape to open its editor, which has **Profile**, **Soul**, **Knowledge**, **Memory**, **Voice Engine**, and **Advanced**. Who the shape is and how it behaves is in **Soul**; long-term memory has its own **Memory** section. Select **Save** to keep your changes. See [What changed in the editor](/how-to-make-a-shape#what-changed-in-the-editor).
 
 To review what a shape remembers about you or a chat, open **More actions** → **Manage memories** in the chat, or **Settings** → **Memories**. Use [chat instructions](/custominstructions-chats) to explain what your group needs in this conversation.
 
@@ -111,13 +111,15 @@ Give the shape a clear role that considers everyone in the chat. Use its setting
 
 #### Profile
 
-Use **Profile** to introduce the assistant through its name, image, and description. See [editing a shape's profile](/faq/how-do-i-edit-my-shapes-profile) and [profile styling](/css).
+Use **Profile** to introduce the assistant through its name, **Username**, avatar, banner, and **Bio**. See [editing a shape's profile](/faq/how-do-i-edit-my-shapes-profile) and [profile styling](/css).
 
 <span id="stats" />
 
-#### Personality
+<span id="personality" />
 
-Use **Profile** to explain how the shape should behave. Give it a role, the kind of help it should offer, and examples of how to handle uncertainty or disagreement. **Response style** sets the length and format of every reply, with options such as **Human**, **Short creative**, **Long creative**, and **Custom**. See [personality editing](/faq/how-do-i-edit-my-shapes-personality) and [presets](/presets) for focused guidance.
+#### Soul
+
+Use **Soul** to explain how the shape should behave. Give it a role, the kind of help it should offer, and examples of how to handle uncertainty or disagreement. **Response style** sets the length and format of every reply, with options such as **Human**, **Short creative**, **Long creative**, and **Custom**. See [soul editing](/faq/how-do-i-edit-my-shapes-personality) and [presets](/presets) for focused guidance.
 
 #### Knowledge
 
@@ -131,15 +133,17 @@ Knowledge belongs to one shape, and in a shared chat each shape recalls only its
 
 Update this material when circumstances change. Use [memory controls](/memory) to inspect remembered information from conversations.
 
-#### Training
+<span id="training" />
 
-Use **Training** for examples of useful responses. For instance, show how to ask for a missing preference or explain a tradeoff. Examples guide the assistant; they do not force exact wording or guarantee that it will handle every similar situation correctly.
+#### Example chats
+
+Use **Example chats** in **Soul** for examples of useful responses. Each one is a message and the reply you'd want. This used to be the **Training** section. For instance, show how to ask for a missing preference or explain a tradeoff. Examples guide the assistant; they do not force exact wording or guarantee that it will handle every similar situation correctly.
 
 <span id="image-engine" />
 
 #### Images
 
-Use **Image Engine** to choose the shape's image engine, preset, and size. For group work, agree on the audience, style, composition, and required details before asking for an image. Review the result against the brief and check any credit requirement. See [creating images together](/plan-and-build-together#make-documents-images-and-slides-together).
+Ask a shape for an image in the chat. **Image instructions** in **Soul** are added to every picture the shape makes. The image engine and image size are chat settings: the chat's owner sets them in the chat's **Settings** → **Engines** → **Engine settings** → **Images**, and they apply to images made for everyone in that chat. See [Images in a chat](/aienginecheatsheet#images-in-a-chat). For group work, agree on the audience, style, composition, and required details before asking for an image. Review the result against the brief and check any credit requirement. See [creating images together](/plan-and-build-together#make-documents-images-and-slides-together).
 
 <span id="voice-engine" />
 
@@ -151,15 +155,15 @@ Use **Voice Engine** to pick a pre-made voice or use your own, and to set how of
 
 #### Manage
 
-Use the editor's **Advanced** section for owner controls, **Privacy**, **Duplicate**, and **Danger zone**. **Share** controls the description and appearance of the shape's direct page. Public catalogs are gone and aren't coming back, but direct shape links still work. See the focused guides for [visibility](/faq/how-do-i-make-a-shape-private), [the shape's URL](/faq/how-do-i-change-my-shapes-vanity-url), and [deleting a shape](/faq/how-do-i-delete-a-shape).
+Use the editor's **Advanced** section for owner controls, **Privacy**, **Duplicate**, and **Danger zone**. **Privacy** has **Make discoverable in search**, which hides the shape from shape search when it's off. **Page customization**, also in **Advanced**, styles the shape's direct page, and **Bio** in **Profile** is its description. Public catalogs are gone and aren't coming back, but direct shape links still work. See the focused guides for [visibility](/faq/how-do-i-make-a-shape-private), [changing the shape's username](/faq/how-do-i-change-my-shapes-vanity-url), and [deleting a shape](/faq/how-do-i-delete-a-shape).
 
 ### AI Engine
 
-Use **AI Engine** in the shape editor to set its **AI Engine**. There is no separate fallback setting: if the engine can't reply, every shape recovers on the same free engine (see [the engine guide](/aienginecheatsheet#fallback-engine)). **Reasoning effort** appears when the shape's engine supports reasoning and **Show internal monologue** is on, and it lists only the levels that engine supports. The engine built by shapes.inc appears as **Formless**. Choose based on the work the group needs, required capabilities, and available [credits](/credits). Higher reasoning effort can take longer and use more credits. These controls do not restore the [former thinking panel](/faq/where-did-the-thinking-panel-go). See [the engine guide](/aienginecheatsheet) and [presets](/presets) for more detail.
+The AI Engine belongs to the chat, not the shape. The shape editor has no **AI Engine** section. Pick the engine in the chat's engine picker: the composer's **+** menu → **Engine**, or the chat's **Settings** → **Engines**. A chat with no pick uses the shapes.inc default. If the engine can't reply, the reply recovers on a free engine (see [the engine guide](/aienginecheatsheet#fallback-engine)). The engine built by shapes.inc appears as **Formless**. Choose based on the work the group needs, required capabilities, and available [credits](/credits). See [the engine guide](/aienginecheatsheet) and [presets](/presets) for more detail.
 
 #### Advanced engine parameters
 
-Available controls vary by engine. Change one setting at a time and compare responses to the same brief. Keep a copy of settings that work well so you can return to them.
+**Reasoning effort** and **Temperature** are in the chat's **Settings** → **Engines** → **Engine settings**, and the levels vary by engine. Higher reasoning effort can take longer and use more credits. Change one setting at a time and compare responses to the same brief. These controls do not restore the [former thinking panel](/faq/where-did-the-thinking-panel-go).
 
 #### Timezone
 
@@ -167,15 +171,17 @@ Shapes no longer have their own **Timezone** or **Knows the current date** setti
 
 #### Short-term memory (STM)
 
-The editor's **AI Engine** section includes **Short-term memory**. The separate **Memory** section holds long-term memory and its recall settings. Recent messages provide context for a response, subject to the engine's [context window](/contextwindows). If an older constraint is missing, restate the current brief instead of assuming every previous message is still available.
+Short-term memory is no longer a shape setting. The separate **Memory** section holds the shape's memories. Recent messages provide context for a response, subject to the engine's [context window](/contextwindows). If an older constraint is missing, restate the current brief instead of assuming every previous message is still available.
 
 #### Long-term memory
 
 Use [memory controls](/memory) to inspect and correct saved information. Memory retains useful context, but it can be incomplete or out of date. Keep important decisions visible in the chat as well.
 
-#### Training settings
+<span id="training-settings" />
 
-When adjusting training material, prefer a small set of accurate examples that demonstrate the behavior you want. Remove examples that conflict with the shape's current role.
+#### Example chats settings
+
+When adjusting example chats, prefer a small set of accurate examples that demonstrate the behavior you want. Remove examples that conflict with the shape's current role.
 
 #### Knowledge settings
 

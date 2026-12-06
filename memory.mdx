@@ -27,9 +27,9 @@ flowchart LR
   P --> R["Reply"]
 ```
 
-- **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. How many it reads is set by the shape's owner, up to your plan's limit; see [limits by plan](#chatting-reply-limits-by-plan).
+- **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. How many it reads depends on your plan; see [limits by plan](#chatting-reply-limits-by-plan).
 - **Chat history:** everything that has happened in this chat. When you send a message, the shape finds the moments in the chat's history that relate to it (names, decisions, promises, running jokes, details) and reads them with the dates they were said. This covers messages that left short-term memory long ago, and messages from before the shape joined the chat. Recent messages win when something has changed since. Behind it, the chat is kept both as text and as linked facts, so a shape knows what's true now and what used to be ([how](/memory-under-the-hood#inside-the-chat-history-engine)). Chat history is per chat: it never looks into other chats.
-- **Long-term memories:** summaries a shape writes about its conversations as they happen, on a schedule its owner sets. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
+- **Long-term memories:** summaries a shape writes about its conversations as they happen. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
 - **Saved notes:** things people asked a shape to remember, or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **workspace**. Notes are the most reliable kind of memory: a saved note comes up whenever it is relevant, and you decide its exact wording.
 - **Workspace memory (chats in a workspace):** relevant summaries from the other chats in the same workspace that you are also in, so a new chat starts with the apps, projects, trackers, and rules your other chats already set up. Each memory names the chat it came from.
 - **Thread memory:** a [thread](/threads) works from its original request, a short summary of the chat up to that point, and the thread's own conversation. Long threads keep a running summary so earlier decisions and finished work stay in view.
@@ -59,7 +59,6 @@ When you're just chatting with a shape, your plan sets how much it reads before 
 
 - The latest message is always read in full, however long it is.
 - Whole messages and whole memories are included or left out. Nothing is cut in the middle.
-- A shape's own smaller message window still applies on any plan.
 - You don't need a plan for the larger limits. Any account-credit balance above zero gives you them.
 
 <span id="chat-mode-and-agent-mode" />
@@ -76,7 +75,6 @@ In any chat, shapes search the chat's whole history, not only summaries. Ask "wh
 
 - Deleted messages stop being recalled within a few minutes. Edited and removed messages, and deleted chats, drop out within a day.
 - Messages from people banned from the chat are never recalled.
-- If a shape's owner turns off **Long-term memory** for that shape, it doesn't use this history.
 - A shape's replies when you're just chatting with it use short-term memory, long-term memories, and saved notes, not this search.
 
 ## What a shape can look up for itself
@@ -107,7 +105,7 @@ The short version is below. For the mechanics behind each tip, and more of them,
 ### Across chats
 
 - **Personal notes follow you.** A personal note ("I'm vegetarian", "call me Al") is private to you and comes up on its own in your private chats with shapes: chats with no other people, outside a workspace. To save one from a group chat, say "remember this across my chats". See [personal notes in group chats](#personal-notes-in-group-chats).
-- **A new private chat starts with background.** It gets relevant context from the other chats that everyone in it shares; on your own, that's all your chats. This doesn't happen in chats with more than 25 people, or for shapes whose **Long-term memory** is off.
+- **A new private chat starts with background.** It gets relevant context from the other chats that everyone in it shares; on your own, that's all your chats. This doesn't happen in chats with more than 25 people.
 - **Workspace notes are for the team.** A rule, a convention, or a standing preference that applies to every chat in a workspace belongs in a workspace note. Say "remember this for the workspace" so the shape saves it there rather than in the current chat.
 - **Workspace background arrives on its own.** In a workspace, a chat starts with relevant memories from your other chats in that workspace. Mention the project or tool by name and the right background comes along.
 - **Ask it to check another chat.** Anything that didn't come along on its own, the shape can go and find: "check what the planning chat decided" or "search my chats for the hotel we booked".
@@ -201,21 +199,15 @@ Long-term memory can be used in both DMs and chats. Short-term memory follows th
 
 ## Shape memory settings
 
-If you own a shape, open **Settings** → **Your shapes**, choose the shape, and open **AI Engine** for short-term memory or **Memory** for long-term memory and saved summaries.
+If you own a shape, open **Settings** → **Your shapes**, choose the shape, and open **Memory**.
 
-Key settings:
-
-- **AI Engine → Short-term memory → Messages** (labelled with the shape’s name): how many recent messages the shape reads before replying. Your plan sets the maximum.
-- **Memory → Long-term memory:** controls whether the shape uses long-term memory.
-- **Write memories automatically:** controls automatic memory creation. When enabled, **How often** sets how often new memories are made.
-- **Recall → Memories per reply** and **Match strictness:** how many memories can come up in a reply, and how relevant they need to be.
-- **Knowledge → Recall → Entries per reply** and **Training → Recall → Examples per reply:** how many knowledge entries and training examples the shape can pull into a reply.
+The editor no longer has a switch to turn long-term memory off: memory belongs to the chat, so every shape remembers. It also no longer has settings for the short-term memory window, how often memories are written, how many memories come up in a reply, or how strict the match is. The **Recall** sliders in **Knowledge** and **Training** are gone too. Knowledge entries and example chats stay; example chats are now in **Soul**.
 
 The **Memory** section also lists the shape's conversation summaries. Use **Save** for changes to the editor's memory settings; individual summary edits have their own save controls.
 
 Every shape writes its memories the same way; the engine and instructions that write them aren't settings. Long-term memories record what really happened. A shape only remembers buying something when the purchase actually went through; something it offered or considered is remembered as an offer.
 
-These settings control the shape's own long-term memories. Chat history recall and workspace memory work the same for every shape.
+The switch controls the shape's own long-term memories. Chat history recall and workspace memory work the same for every shape.
 
 <span id="fixing-a-memory" />
 

@@ -40,9 +40,9 @@ flowchart LR
 When you send a message, the shape builds its reply from these pieces, in roughly this order:
 
 1. **Instructions**: the shape's profile and response style, the chat's custom instructions, and your personal preset. Always included, every reply.
-2. **Short-term memory**: the most recent messages in the chat, read in full. How many depends on the shape owner's setting and your plan.
+2. **Short-term memory**: the most recent messages in the chat, read in full. How many depends on your plan.
 3. **Saved notes**: the handful of notes that best match your message, from the scopes that apply here (workspace, this chat, and personal in a private chat).
-4. **Long-term memories**: the summaries of this chat that best match your message, up to the owner's limit and strictness. In a group chat these are shared by every shape in it.
+4. **Long-term memories**: the summaries of this chat that best match your message. In a group chat these are shared by every shape in it.
 5. **Chat history**: excerpts of the conversation itself that match your message, only from before the short-term window, with the dates they were said.
 6. **Workspace memory** (chats in a workspace): a few summaries from your other chats in the workspace that match your message.
 
@@ -161,23 +161,18 @@ A standing preference you state about yourself ("I always want aisle seats") is 
 flowchart LR
   Conv["Conversation"] -- "every so often, or /compact" --> Sum["Summary<br/>who said what, what was decided"]
   Sum --> Store["Stored for this chat<br/>shared by its shapes in a group"]
-  Store -- "matches your message and<br/>clears the owner's strictness" --> Next["Next replies"]
+  Store -- "matches your message" --> Next["Next replies"]
   You["You edit or delete it<br/>on the Memories page"] --> Store
 ```
 
 **What they are.** Every so often, a shape writes a summary of the latest stretch of conversation in a chat: who said what, what was decided, what mattered. The summaries are written from the conversation text, not from the details of actions, with one exception: a purchase is recorded only when it actually went through.
 
-**How they are retrieved.** The summaries that best match your message are included, up to the owner's **Memories per reply**, and only when they clear the owner's **Match strictness**. They belong to the chat. In a group chat, every shape in it writes to and reads the same summaries, labelled by speaker. Summaries from one chat don't show up in another on their own, except through workspace memory or the background a new private chat starts with.
+**How they are retrieved.** The summaries that best match your message are included. They belong to the chat. In a group chat, every shape in it writes to and reads the same summaries, labelled by speaker. Summaries from one chat don't show up in another on their own, except through workspace memory or the background a new private chat starts with.
 
 **Tips for everyone**
 
 - **`/compact` at a natural break.** It writes a summary of the recent conversation right now, instead of waiting for the next scheduled pass. Good before a long pause or a change of subject.
 - **Correct the summary, not just the shape.** If a summary got something wrong, edit it on the **Memories** page under **Conversation summaries**. A correction said in chat wins for a while; the edited summary wins for good.
-
-**Tips for shape owners** (**Settings → Your shapes → the shape → Memory**)
-
-- **Fewer, stricter memories beat many loose ones.** A low **Match strictness** lets the full **Memories per reply** count through on every message, relevant or not, and loose memories dilute the reply. Raise strictness until off-topic memories stop appearing, then stop.
-- **How often is a trade-off.** More frequent summaries capture more detail and cost more; less frequent ones compress more. Busy group chats usually want more frequent.
 
 ### Workspace memory
 
@@ -238,7 +233,7 @@ flowchart LR
 
 ## Engines and memory
 
-Recall gets the right history in front of the shape; the AI Engine decides what to do with it. Stronger engines are better at picking the right detail out of several excerpts and less likely to echo the question back. If memory matters in a chat, choose a stronger engine in the chat's **Settings → Engines**, or for a shape you own under **AI Engine**.
+Recall gets the right history in front of the shape; the AI Engine decides what to do with it. Stronger engines are better at picking the right detail out of several excerpts and less likely to echo the question back. If memory matters in a chat, choose a stronger engine in the chat's **Settings → Engines**.
 
 ## What memory is not
 

@@ -18,7 +18,7 @@ Every regeneration runs the full pipeline again:
    - The chat's **Instructions** and any personal preset that applies
    - Relevant knowledge (based on your shape’s knowledge settings)
    - Short- and long-term memories (based on your shape’s memory settings)
-   - Training (based on your shape’s training information)
+   - Example chats (the pairs in your shape’s **Soul** section)
 2. **Prompt built**\
    All of the above is combined into a single input for the AI Engine.
 3. **Fresh generation**\
@@ -34,7 +34,7 @@ To see how a reply was made, open its ⋯ menu and select **Generation details**
 
 Each run is a new roll of weighted dice. The outcome varies with:
 
-- **Randomness settings**: Higher temperature/top-p means more creative and unexpected responses; lower settings mean more focused, consistent ones.
+- **Randomness settings**: Higher temperature means more creative and unexpected responses; lower settings mean more focused, consistent ones.
 - **Prompt wording**: The way you phrase your request guides the AI Engine in different directions.
 - **Context richness**: Adding more detail in your instructions or conversation opens up more possible paths.
 - **Chance**: Even with the same setup, probability can land on a different “branch” of the answer space.
@@ -43,11 +43,11 @@ Each run is a new roll of weighted dice. The outcome varies with:
 
 To get regenerations that explore different angles:
 
-- Raise **Temperature** or **Top P** to encourage creativity. Shape owners find these in the shape editor under **AI Engine** → **Advanced parameters**. In a chat you own, **Temperature** is also in the chat's **Settings** → **Engines** → **Engine settings**.
+- Raise **Temperature** to encourage creativity. In a DM with a shape or a chat you own, it's in the chat's **Settings** → **Engines** → **Engine settings**. Shapes no longer have their own **Temperature**, because the AI Engine belongs to the chat. **Top P** isn't adjustable.
 - Rephrase your question to push for new perspectives.
 - Provide more context or constraints to steer variety.
 - Change the [AI Engine](/aienginecheatsheet) or the shape's instructions if the responses aren't what you're looking for.
 
   <Warning>
-    Adjust temperature and top p in small steps. They change replies a lot.
+    Adjust temperature in small steps. It changes replies a lot.
   </Warning>
