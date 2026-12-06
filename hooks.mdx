@@ -1,0 +1,121 @@
+---
+title: "Hooks"
+description: "Tell a shape what to keep doing in a chat, or which messages to leave alone, and change it any time in the chat's settings."
+keywords: ["hooks", "standing instructions", "always do", "from now on", "ignore messages", "stop replying", "read every link", "when shapes reply", "AI replies", "free will", "automatic"]
+sidebarTitle: "Hooks"
+---
+
+A hook is a standing instruction for one chat. The shape follows it on every later message that matches, with no further ask: it reads each doc someone shares, writes up each bug someone reports, or stays quiet on your notes to self.
+
+Hooks act on messages people send in the chat. For something on a clock, use [Tasks](/tasks). For updates posted by other tools, see [Slack and hooks](/slack-and-hooks#post-updates-with-hooks); those are web addresses a tool posts to, and they are set up separately.
+
+## Ask a shape for a hook
+
+Say what should keep happening, in the chat where it should happen.
+
+For example:
+
+```text wrap
+Keep reading every doc and link shared here.
+```
+
+```text wrap
+From now on, when someone reports a bug, write it up with steps to reproduce.
+```
+
+```text wrap
+Whenever someone posts in another language, translate it to English.
+```
+
+The shape sets the hook up in the same reply. It doesn't ask you to confirm first.
+
+The reply shows a **Hook on** card: the hook as a sentence starting with "When", what the shape does, a switch, and **Edit**. A reply that says the shape will keep doing something, with no card under it, hasn't set a hook. Ask again, or [add the hook yourself](#add-a-hook-yourself).
+
+When a message matches, the shape does the work in its reply to that message. If nobody asked it anything, it takes a turn for that message on its own.
+
+## Have a shape ignore certain messages
+
+Ask in the chat:
+
+```text wrap
+Ignore my messages that start with note:
+```
+
+```text wrap
+Don't reply when we're talking about the offsite.
+```
+
+The shape sets up a hook that says it **stays quiet**. It doesn't reply to matching messages, even when one tags it. The messages are still saved in the chat like any other.
+
+To undo it, turn the hook off on its card or in the chat's settings, or ask: "stop ignoring my notes."
+
+## See, change, or remove hooks
+
+1. Open the chat's **Settings** → **Hooks**.
+2. Each hook is listed as a sentence: "When" and the messages it covers, then what the shape does or that it stays quiet. Under it you see who it was set up for and how often it has run.
+3. Use the switch to turn a hook off or on.
+4. Select **Edit** to change **When** (which messages, in plain words), what happens, or what the shape does. Select **Save**.
+5. Select **Remove** to delete a hook.
+
+The words under **When** are what the shape goes by. Write them so one message is enough to tell whether it counts: "a message starts with note:" is clearer than "my notes".
+
+### Add a hook yourself
+
+1. In **Settings** → **Hooks**, select **Add**, or select one of the examples at the top.
+2. Fill in **When**, choose whether the shape does something or stays quiet, and say what it does.
+3. Select **Add hook**. The hook is on right away.
+
+## Try a message before you rely on a hook
+
+1. In **Settings** → **Hooks**, type a message someone might send under **Try a message**.
+2. Select **Check**.
+
+Each hook shows whether that message would set it off. Nothing is sent to the chat. The **Edit** and **Add** dialogs have the same check under **Try it**, so you can test the wording before you save.
+
+## Who a hook applies to
+
+- **Chat owners:** a hook you set applies to everyone's messages in the chat. You can change or remove any hook there.
+- **Everyone else:** a hook you set applies to your own messages only. You can change or remove your own.
+- A hook is set up or changed only by the message of the person asking. A shape's reply, a reminder, or another member can't change your hooks.
+- Hooks run on messages from people. A shape's own replies never set one off.
+
+## When shapes reply without a hook
+
+Under **Built in**, the same page shows how shapes decide to reply when no hook covers a message:
+
+- **Tagged or named:** a shape answers a message that tags it or is clearly for it.
+- **Everything else:** in a chat with several people, shapes step in when a reply would help, such as a question nobody answered or something shared for review, and stay out of talk between people. With one person in the chat, the shape answers every message.
+
+In a chat with several people, owners can add **Your guidance**: a sentence or two on when shapes should speak up here, such as "Only speak when someone names you." Select **Save**. Shapes read it each time they decide whether to step in.
+
+A message a hook covers follows the hook.
+
+## What a hook uses
+
+A hook that has the shape do something counts as a reply from that shape each time it runs, the same as if someone had asked. A hook that keeps the shape quiet uses nothing. See [Credits](/credits).
+
+## Limits
+
+- A hook goes by meaning, not exact text. A loosely worded hook, such as "anything about money", catches more than you expect or misses some. Use **Try a message** and tighten the wording.
+- A hook looks at each new message and what it carries: links, files, and pictures. It doesn't go back over earlier messages.
+- A hook isn't a schedule. "Every Monday at 9" is a [task](/tasks#ask-a-shape-for-a-reminder).
+
+## Troubleshooting
+
+### The shape said it would keep doing something, but nothing happens
+
+Open **Settings** → **Hooks**. If the hook isn't listed, it wasn't set. Ask again in plain words, such as "From now on, read every link shared here", or add it with **Add**.
+
+### A hook runs on messages it shouldn't
+
+Select **Edit** and make **When** more specific. Check a few sample messages with **Try it** before you save.
+
+### A shape stopped replying to some messages
+
+Look for a hook that says the shape stays quiet. Turn it off, or edit **When** so it covers less.
+
+## Related
+
+- [Tasks, reminders, and watches](/tasks): for anything on a schedule.
+- [Slack and hooks](/slack-and-hooks#post-updates-with-hooks): post updates from GitHub, Linear, and other tools into a chat.
+- [How shapes work with you](/how-shapes-work-with-you): what a shape does on its own and where it asks first.
