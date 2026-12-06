@@ -1,11 +1,11 @@
 ---
-title: "Write a shape's personality and instructions"
+title: "Write a shape's soul and instructions"
 sidebarTitle: "Write a shape"
 description: "Describe how a shape behaves, show its voice with examples, and put each instruction where it belongs."
-keywords: ["shape personality", "shape instructions", "Description", "Response style", "Training", "Knowledge", "group chat behavior"]
+keywords: ["shape soul", "Soul", "shape personality", "shape instructions", "Description", "Response style", "Training", "Knowledge", "group chat behavior"]
 ---
 
-A shape follows what you write closely and literally. A short, specific description of how it behaves works better than a long list of rules.
+A shape follows what you write closely and literally. A short, specific soul that describes how the shape behaves works better than a long list of rules.
 
 ## Where each instruction lives
 
@@ -13,21 +13,21 @@ Owners write a shape's own instructions in the shape editor: **Settings** → **
 
 | You want to | Write it in |
 | --- | --- |
-| Say who the shape is and how it behaves | **Profile** → **Description** |
-| Set the length and format of replies | **Profile** → **Response style** |
-| Add tone, traits, story, likes, and dislikes | **Profile** → **Personality** |
-| Add goals and sample lines the shape reads every time | **Profile** → **Conversation** |
+| Say who the shape is and how it behaves, including tone, story, likes, goals, and sample lines | **Soul** |
+| Set the length and format of replies | **Soul** → **Response style** |
 | Give the shape facts to draw on | **Knowledge** |
 | Show how it answers a kind of message | **Training** |
 | Set how every shape replies to you | **Settings** → **Personalization** → **Your preset** |
 | Give every shape in one chat the group's goal | The chat's **Settings** → **AI settings** → **Instructions** |
 | Keep a fact that comes up in conversation | [Memory](/memory): say "Remember that Sam is vegetarian." |
 
-These all add together and nothing overrides anything else, so contradictions between them confuse the shape. If **Description** asks for two sentences and **Response style** asks for long replies, the shape gets both.
+These all add together and nothing overrides anything else, so contradictions between them confuse the shape. If the soul asks for two sentences and **Response style** asks for long replies, the shape gets both.
 
-## Write the personality
+<span id="write-the-personality" />
 
-The shape reads **Description** before every reply. Put the personality there first, and use the other fields for detail.
+## Write the soul
+
+The soul is one document. The shape reads it before every reply. It replaces the old **Description** and the separate **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, and **Example chats** fields. On an older shape, those appear as lines at the end of its soul, and the shape replies the same.
 
 - **Open with one role sentence.** Say what the shape does and for whom: "`{shape}` plans trips with a group of friends."
 - **Add 6 to 10 concrete directives** about tone and working style. Each one describes something the shape does.
@@ -35,15 +35,17 @@ The shape reads **Description** before every reply. Put the personality there fi
 - **Say what to do.** "Replies in two to four sentences" works better than "don't write long messages".
 - **Give the reason for a rule.** "Keep replies short, because long messages bury the plan in a busy chat" lets the shape apply the rule sensibly in cases you didn't list.
 - **Put the most important voice traits first.** Every chat carries a shortened reminder of the shape's voice, built from **Tone** and then **Traits** and cut to 240 characters.
-- **Keep one instruction in one place.** Reply length belongs in **Response style** or in **Description**, not both.
+- **Keep one instruction in one place.** Reply length belongs in **Response style** or in the soul, not both.
 
-Stay well inside the limits. **Description** holds 3,000 characters, each **Personality** and **Conversation** field holds 3,000, and **Custom** response style **Instructions** hold 8,000. The improved example below uses about 1,100 characters.
+Stay well inside the limits. The soul holds 20,000 characters, and **Custom** response style **Instructions** hold 8,000. The improved example below uses about 1,100 characters.
 
-**Response style** sets the length and format of every reply. New shapes start on **Short creative**, which writes a line of speech plus a couple of actions. For a shape that helps a group plan or study, choose **Human**, **Balanced**, or **Intelligence**, or choose **Custom** and write your own **Instructions**. **AI Engine** → **Engine preset** edits the same text, so changing one changes the other.
+**Response style** sets the length and format of every reply. New shapes start on **Short creative**, which writes a line of speech plus a couple of actions. For a shape that helps a group plan or study, choose **Human**, **Balanced**, or **Intelligence**, or choose **Custom** and write your own **Instructions**.
 
-## Rewrite a weak personality
+<span id="rewrite-a-weak-personality" />
 
-This personality lists adjectives and shouts rules:
+## Rewrite a weak soul
+
+This soul lists adjectives and shouts rules:
 
 ```text wrap
 Juno is friendly, smart, funny, helpful, organized and creative. ALWAYS be helpful. NEVER be boring. NEVER write long messages. CRITICAL: do NOT forget anyone's budget. Juno MUST answer every message.
@@ -72,9 +74,9 @@ Why the second one works:
 
 ## Show the voice with examples
 
-Examples steer tone more reliably than description. The editor has two places for them, and the shape reads them differently.
+Examples steer tone more reliably than description. There are two places for them, and the shape reads them differently.
 
-- **Profile** → **Conversation** → **Example chats** is included in every reply. Use it for two or three short lines that set the voice.
+- Sample lines in the soul are included in every reply. Use two or three short lines that set the voice.
 - **Training** holds pairs: **When someone says…** and what the shape replies. Each side holds 8,000 characters. The shape reads only the pairs closest to the latest message.
 
 Write a few varied pairs for the situations that matter most. One pair for the trip-planning shape:
@@ -89,9 +91,8 @@ When someone says: where should we eat saturday
 - **Write self-contained entries.** Each entry is matched by itself, so name the subject in the entry: "The cabin in Tahoe sleeps six and has no wifi", not "It sleeps six".
 - **Keep one topic per entry.** A focused entry matches the right question.
 - **Add only what the shape needs for its role.** A shape loads at most 100 **Knowledge** entries.
-- **Recall** sets how many come up: **Entries per reply** and **Examples per reply** both start at 30.
 
-The personality is always read in full. When an engine runs short of room, recent messages are trimmed, and **Knowledge**, **Training**, and long-term memories are left out of that reply if they don't fit.
+The soul is always read in full. When an engine runs short of room, recent messages are trimmed, and **Knowledge**, **Training**, and long-term memories are left out of that reply if they don't fit.
 
 ## Write for a group
 
@@ -113,11 +114,11 @@ Two placeholders work, and they must be lowercase:
 - `{shape}` becomes the shape's **Name**.
 - `{user}` becomes the name of the person the shape is replying to. In a group it changes from reply to reply.
 
-They are replaced everywhere the shape reads instructions: every **Profile** field, **Knowledge**, **Training**, chat instructions, and **Your preset**. In **Your preset**, `{user}` always means you. There are no placeholders for the date, the time, or the chat's name. See [Variables](/variables).
+They are replaced everywhere the shape reads instructions: the soul, **Response style**, **First message**, **Knowledge**, **Training**, chat instructions, and **Your preset**. In the soul, the editor highlights both placeholders, and buttons above the text insert them. In **Your preset**, `{user}` always means you. There are no placeholders for the date, the time, or the chat's name. See [Variables](/variables).
 
 ## Set the first message
 
-**Profile** → **Greeting** → **First message** is posted word for word, with variables filled in. No engine rewrites it. The shape posts it when a chat is created, when the shape is added to a chat, when someone opens a DM with it, and after a reset.
+**Soul** → **First message** is posted word for word, with variables filled in. No engine rewrites it. The shape posts it when a chat is created, when the shape is added to a chat, when someone opens a DM with it, and after a reset.
 
 The first message then counts as something the shape said, so it sets the voice for the replies that follow. Write it in the voice you described, and keep it short. It holds 3,000 characters. Leave it empty and the shape opens each chat its own way. See [Set an initial message](/initialmessages).
 
@@ -125,13 +126,13 @@ The first message then counts as something the shape said, so it sets the voice 
 
 ## How a shape reads it in a chat
 
-Everything you write applies in every chat. **Description**, every **Personality** and **Conversation** field, **Response style**, **Knowledge**, **Training**, memory, and **Language** are always read.
+Everything you write applies in every chat. The soul, **Response style**, **Knowledge**, **Training**, and memory are always read.
 
 | Setting | In a chat |
 | --- | --- |
 | What the engine reads | shapes.inc's own working instructions for agents come first, then your shape's text and the chat's |
 | **Tone** | The shape's usual tone, plus the 240-character voice reminder |
-| **AI Engine** | The chat's engine or the shapes.inc default. A chatting reply can use the shape's own engine |
+| **AI Engine** | The engine picked in the chat's engine picker, or the shapes.inc default when none is picked. A shape has no engine of its own |
 | **Temperature** | 0.7, unless the chat sets one |
 | Date and time | The current date and time, always |
 
@@ -143,8 +144,8 @@ When someone is just chatting with the shape, it replies in its own voice, witho
 - **Blanket "never" lists.** "Never" is read as absolute. Say what to do, or "ask before" doing it.
 - **Repeating a rule.** Saying it three times adds weight you can't control. Say it once, with its reason.
 - **Adjective piles.** "Witty, warm, sarcastic" leaves the behavior to chance. Describe what the shape does.
-- **Very long personalities.** More text means more contradictions and less attention on each line. Cut anything that isn't changing a reply.
-- **Tuning Temperature to fix a voice.** Leave **Advanced parameters** at their defaults and change the wording.
+- **Very long souls.** The soul holds 20,000 characters, but more text means more contradictions and less attention on each line. Cut anything that isn't changing a reply.
+- **Tuning Temperature to fix a voice.** Shapes no longer have their own **Temperature**, because the AI Engine and its settings belong to the chat. Change the wording.
 
 ## Test and adjust
 

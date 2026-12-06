@@ -1,11 +1,11 @@
 ---
 title: "Make a shape"
-description: "Create a shape with a role, personality, and knowledge for your group, then edit it in Settings → Your shapes."
-keywords: ["make a shape", "create a shape", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality"]
+description: "Create a shape with a soul, knowledge, and a voice for your group, then edit it in Settings → Your shapes."
+keywords: ["make a shape", "create a shape", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio"]
 sidebarTitle: "Build a shape"
 ---
 
-A shape you create has its own name, role, personality, and knowledge, and you edit it in **Settings** → **Your shapes**. Creating one is optional; you can start with [New chat](/create-a-chat).
+A shape is its soul, knowledge, voice, and profile. You create one and edit it in **Settings** → **Your shapes**. Creating one is optional; you can start with [New chat](/create-a-chat).
 
 Give your shape a clear job: help a study group learn, compare options for a household decision, or contribute to a team project. Describe whose preferences it considers and what useful work looks like.
 
@@ -21,18 +21,18 @@ This opens **Create a shape**. There's currently no limit on how many shapes you
 
 ## Describe the shape
 
-Type the shape's **Personality**: who it is and how it should respond. This is the only thing you have to fill in. Use it to state the shape's role in the group: what it helps with, whose preferences it weighs, and how it presents tradeoffs. A single line is enough to start.
+Type the shape's **Soul**: who it is and how it should respond. Use it to state the shape's role in the group: what it helps with, whose preferences it weighs, and how it presents tradeoffs. A single line is enough to start. Then give the shape a **Name**.
 
-**Name** and the picture next to it are optional. Leave the name blank and the shape gets one that fits the personality. Skip the picture and one is made for it; it shows up in the chat a few seconds after you create the shape.
+The picture is optional. Skip it and one is made for the shape; it shows up in the chat a few seconds after you create the shape.
 
 <span id="2-add-details-optional" />
 
 ## Add details (optional)
 
-Open **Advanced** for optional fields such as **Response style**, **Initial message**, **Personality traits**, **Tone**, **Story**, **Likes**, and **Dislikes**. Anything you leave blank is written for the shape from its personality when you create it, and nothing you typed is rewritten. You can change all of it later in the editor.
+**Response style** and **First message** are optional. You can change both later in the editor's **Soul** section.
 
 - **Response style** sets the length and format of replies. It starts on **Default**, where the shape answers in its own voice. Built-in styles include **Human**, **Short creative**, **Long creative**, **Intelligent**, **Balanced**, and **Unrestricted**, or write your own.
-- **Initial message** is the greeting the shape sends to someone new. See [Setting an initial message](/initialmessages).
+- **First message** is the greeting the shape sends to someone new. See [Setting an initial message](/initialmessages).
 
 <span id="3-add-images-and-create" />
 
@@ -55,25 +55,39 @@ The editor has these sections:
 
 | Section | What you set |
 | --- | --- |
-| **Profile** | Avatar and banner; **Basics** for name and description; **Response style**, **Greeting**, **Personality**, **Conversation**, and **Custom messages** |
-| **AI Engine** | **AI Engine**, supported reasoning controls, and **Short-term memory** |
-| **Memory** | Long-term memory, automatic summaries, recall, and saved conversation memories |
+| **Profile** | Name, avatar, banner, and **Bio**, the public description on the shape's page (up to 1,000 characters) |
+| **Soul** | The shape's soul: one document of up to 20,000 characters that says who the shape is and how it behaves. Also **Response style** and **First message** |
 | **Knowledge** | Reference material for the shape's role |
 | **Training** | Example exchanges that show how the shape should reply |
+| **Memory** | Long-term memory on or off, and the shape's saved memories |
 | **Voice Engine** | How the shape sounds. See [Give your shape a voice](/how-to-give-your-shape-a-voice) |
-| **Image Engine** | **Image Engine**, **Image instructions**, and **Image size** |
-| **Share** | Shared-page **Description**, **View public page**, **Make discoverable in search**, and optional **Page customization** |
-| **Advanced** | Owners, **Privacy**, **Duplicate**, and **Danger zone** |
+| **Advanced** | **Page customization** (custom HTML and CSS), owners, **Privacy**, **Duplicate**, and **Danger zone** |
 
 Settings to know:
 
-- **Response style** (in **Profile**) sets the length and format of every reply: **Human** (short, casual texts), **Short creative**, **Long creative**, **Intelligence**, **Balanced**, **Unrestricted**, or **Custom**. Choose **Custom** to edit **Instructions**. Built-in instruction text is hidden while that style is selected; existing saved presets are preserved.
-- The **Share** section edits the description on the shape's direct page. **Make discoverable in search** is on by default; turn it off to keep the shape out of search, including searches shapes run in chats. Public catalogs and tag discovery are gone and aren't coming back.
-- **Reasoning effort** (in **AI Engine**) appears when the shape's engine supports reasoning and **Show internal monologue** is on. It lists only the levels that engine supports, such as **Default**, **Low**, **Medium**, or **High**. Higher effort can take longer and use more credits. These controls do not restore the [former thinking panel](/faq/where-did-the-thinking-panel-go).
+- **Soul** holds everything about who the shape is. `{user}` and `{shape}` are highlighted as you type, and buttons above the text insert them. See [Write a shape](/write-a-shape).
+- **Response style** (in **Soul**) sets the length and format of every reply: **Human** (short, casual texts), **Short creative**, **Long creative**, **Intelligence**, **Balanced**, **Unrestricted**, or **Custom**. Choose **Custom** to edit **Instructions**. Built-in instruction text is hidden while that style is selected; existing saved presets are preserved.
+- **Bio** (in **Profile**) is the description on the shape's direct page. Shapes aren't listed or searchable publicly. People open a shape by its link or handle.
+- The editor has no **AI Engine** section. The AI Engine belongs to the chat, not the shape. Pick it in the chat's engine picker; a chat with no pick uses the shapes.inc default. See [Switch engines in a chat](/aienginecheatsheet#switch-engines-in-a-chat).
 - There's no **Timezone** or **Knows the current date** setting. In chats, shapes use your own time.
 - Profile images and uploaded voice samples save as soon as their upload succeeds. Other draft changes collect in a bar with **Reset** and **Save**.
 
 If you leave the editor before saving, shapes.inc asks **Discard unsaved changes?** Choose **Keep editing** to go back. If you navigate away or reload, your edits are kept for that browser session and come back the next time you open the shape, with a **Restored your unsaved changes** notice.
+
+## What changed in the editor
+
+The editor is built around the soul. Nothing was lost in the move, and shapes reply the same.
+
+| Before | Now |
+| --- | --- |
+| **Description** (3,000 characters) plus **Traits**, **Tone**, **Age**, **Birthday**, **Story**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, **Example chats**, and the **Language** preset | One **Soul** document of up to 20,000 characters. On older shapes, the old fields appear as lines at the end of the soul |
+| **Description** under **Share** | **Bio** under **Profile** |
+| **Page customization** under **Share** | **Advanced** |
+| **AI Engine** section: engine, internal monologue, reasoning effort, temperature, top p, engine preset, and short-term memory | Removed. The AI Engine belongs to the chat, not the shape. Pick it in the chat's engine picker; with no pick, the chat uses the shapes.inc default |
+| **Image Engine** section | Removed. Engines are no longer a shape setting |
+| Tags and **Make discoverable in search** | Removed. Shapes aren't listed or searchable publicly. People open a shape by its link or handle |
+| **Recall** sliders in **Knowledge** and **Training**, and memory tuning in **Memory** | Removed. Knowledge entries, training examples, the long-term memory switch, and the memories list stay |
+| Custom **Reset message** and **Sleep message** | Removed |
 
 ## Add or remove an owner
 
