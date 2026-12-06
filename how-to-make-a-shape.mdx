@@ -55,10 +55,9 @@ The editor has these sections:
 
 | Section | What you set |
 | --- | --- |
-| **Profile** | Name, avatar, banner, and **Bio**, the public description on the shape's page (up to 1,000 characters) |
-| **Soul** | The shape's soul: one document of up to 20,000 characters that says who the shape is and how it behaves. Also **Response style** and **First message** |
+| **Profile** | Name, **Username**, avatar, banner, and **Bio**, the public description on the shape's page (up to 1,000 characters) |
+| **Soul** | The shape's soul: one document of up to 20,000 characters that says who the shape is and how it behaves. Then **Response style**, **First message**, **Image instructions**, and **Example chats** |
 | **Knowledge** | Reference material for the shape's role |
-| **Training** | Example exchanges that show how the shape should reply |
 | **Memory** | Long-term memory on or off, and the shape's saved memories |
 | **Voice Engine** | How the shape sounds. See [Give your shape a voice](/how-to-give-your-shape-a-voice) |
 | **Advanced** | **Page customization** (custom HTML and CSS), owners, **Privacy**, **Duplicate**, and **Danger zone** |
@@ -67,8 +66,12 @@ Settings to know:
 
 - **Soul** holds everything about who the shape is. `{user}` and `{shape}` are highlighted as you type, and buttons above the text insert them. See [Write a shape](/write-a-shape).
 - **Response style** (in **Soul**) sets the length and format of every reply: **Human** (short, casual texts), **Short creative**, **Long creative**, **Intelligence**, **Balanced**, **Unrestricted**, or **Custom**. Choose **Custom** to edit **Instructions**. Built-in instruction text is hidden while that style is selected; existing saved presets are preserved.
-- **Bio** (in **Profile**) is the description on the shape's direct page. Shapes aren't listed or searchable publicly. People open a shape by its link or handle.
-- The editor has no **AI Engine** section. The AI Engine belongs to the chat, not the shape. Pick it in the chat's engine picker; a chat with no pick uses the shapes.inc default. See [Switch engines in a chat](/aienginecheatsheet#switch-engines-in-a-chat).
+- **Image instructions** (in **Soul**) are added to every picture the shape makes.
+- **Example chats** (in **Soul**) are pairs of a message and the reply you'd want. They used to be the **Training** section, and old links to **Training** open **Soul**.
+- **Bio** (in **Profile**) is the description on the shape's direct page. There are no public browse, featured, or explore pages. People find a shape by asking a shape to search, by its link, or by its @username.
+- **Username** (in **Profile**) is the shape's @username and the last part of its link. See [Change a shape's username](/faq/how-do-i-edit-my-shapes-profile#change-a-shapes-username).
+- **Make discoverable in search** (in **Advanced** → **Privacy**) decides whether shapes can find this shape when someone asks them to search. Turn it off to hide the shape from shape search. Its direct link keeps working.
+- The editor has no **AI Engine** or **Image Engine** section. What makes a shape a shape stays on the shape; AI settings live on the chat. Pick the AI Engine in the chat's engine picker; a chat with no pick uses the shapes.inc default. The image engine and image size are in the chat's **Settings** → **Engines** → **Engine settings** → **Images**. See [Switch engines in a chat](/aienginecheatsheet#switch-engines-in-a-chat).
 - There's no **Timezone** or **Knows the current date** setting. In chats, shapes use your own time.
 - Profile images and uploaded voice samples save as soon as their upload succeeds. Other draft changes collect in a bar with **Reset** and **Save**.
 
@@ -80,13 +83,18 @@ The editor is built around the soul. Nothing was lost in the move, and shapes re
 
 | Before | Now |
 | --- | --- |
-| **Description** (3,000 characters) plus **Traits**, **Tone**, **Age**, **Birthday**, **Story**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, **Example chats**, and the **Language** preset | One **Soul** document of up to 20,000 characters. On older shapes, the old fields appear as lines at the end of the soul |
+| **Description** (3,000 characters) plus **Traits**, **Tone**, **Age**, **Birthday**, **Story**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, the sample lines under **Conversation**, and the **Language** preset | One **Soul** document of up to 20,000 characters. On older shapes, the old fields appear as lines at the end of the soul |
 | **Description** under **Share** | **Bio** under **Profile** |
 | **Page customization** under **Share** | **Advanced** |
 | **AI Engine** section: engine, internal monologue, reasoning effort, temperature, top p, engine preset, and short-term memory | Removed. The AI Engine belongs to the chat, not the shape. Pick it in the chat's engine picker; with no pick, the chat uses the shapes.inc default |
-| **Image Engine** section | Removed. Engines are no longer a shape setting |
-| Tags and **Make discoverable in search** | Removed. Shapes aren't listed or searchable publicly. People open a shape by its link or handle |
-| **Recall** sliders in **Knowledge** and **Training**, and memory tuning in **Memory** | Removed. Knowledge entries, training examples, the long-term memory switch, and the memories list stay |
+| **Training** section | **Example chats** in **Soul**. Same feature: pairs of a message and the reply you'd want. Old links to **Training** open **Soul** |
+| **Image Engine** section: image engine and image size | The chat's **Settings** → **Engines** → **Engine settings** → **Images**. They apply to images made for everyone in that chat, and the chat's owner sets them |
+| **Image instructions** in the **Image Engine** section | **Image instructions** in **Soul**. They stay on the shape |
+| **Make discoverable in search** under **Share** | **Advanced** → **Privacy**. Shape search works as before |
+| Tags | Not editable in the editor |
+| **Let people edit messages** | Removed. The chat's owner can edit a shape's messages in their chat |
+| A shape's username couldn't be changed | Edit **Username** in **Profile** |
+| **Recall** sliders in **Knowledge** and **Training**, and memory tuning in **Memory** | Removed. Knowledge entries, example chats, the long-term memory switch, and the memories list stay |
 | Custom **Reset message** and **Sleep message** | Removed |
 
 ## Add or remove an owner

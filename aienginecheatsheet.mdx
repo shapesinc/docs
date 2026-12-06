@@ -18,21 +18,31 @@ In a DM with a shape, or in a chat you own, change the engine the chat uses in a
 **Engines** opens **Choose an AI engine**, with two tabs:
 
 - **Choose engine:** find an engine for the task (see [Find the right engine](#find-the-right-engine)), pick **shapes.inc default** to clear the pick, and star the engines you use most to keep them in **Favorites**. Ask a shape to add an engine to your favorites, and it adds it without replacing the rest of your list.
-- **Engine settings:** set **Reasoning effort** to **Default**, **Off**, **Low**, **Medium**, or **High**. It applies to everyone in the chat, and only the levels the selected engine supports are available. Higher effort can take longer and use more credits. **Temperature** is here too.
+- **Engine settings:** set **Reasoning effort** to **Default**, **Off**, **Low**, **Medium**, or **High**. It applies to everyone in the chat, and only the levels the selected engine supports are available. Higher effort can take longer and use more credits. **Temperature**, the **Images** group, and **Shared chat instructions** are here too. See [Images in a chat](#images-in-a-chat) and [Custom chat instructions](/custominstructions-chats).
 
 The engine built by shapes.inc is shown as **Formless**. Chats can also pick **Formless v2.1**; see [Engines in chats](#engines-in-agent-chats).
 
 Shapes don't have their own AI Engine. The AI Engine belongs to the chat, not the shape. The shape editor has no **AI Engine** section, and a shape's old engine, **Reasoning effort**, and **Show internal monologue** settings are gone. Pick the engine in the chat; with no pick, the chat uses the shapes.inc default.
 
+### Images in a chat
+
+The **Images** group in **Engine settings** sets how shapes make images in that chat. The settings apply to images made for everyone in the chat, and the chat's owner sets them.
+
+- **Image Engine:** **shapes.inc default** uses Nano Banana Pro when you have credits and Nano Banana otherwise. **Nano Banana** never spends credits on images.
+- **Image size:** **Square**, **Square HD**, **Portrait 4:3**, **Portrait 16:9**, **Landscape 4:3**, **Landscape 16:9**, or the default.
+- **Always use this size:** on, every image in the chat uses the size you picked.
+
+A shape's **Image instructions** stay on the shape, in the shape editor's **Soul** section. They are added to every picture that shape makes.
+
 <span id="fallback-engine" />
 
-Shapes no longer have their own **Fallback engine** setting. When a shape's engine can't reply, for example because its premium engine can't be paid for or the provider fails, the reply comes from the same free engine for every shape. Free engines don't use credits, and **Generation details** shows why the engine switched. A premium engine for the chat that can't be paid for switches to Formless v2.1 instead; see [Engines in chats](#engines-in-agent-chats).
+Shapes no longer have their own **Fallback engine** setting. When the engine can't reply, for example because a premium engine can't be paid for or the provider fails, the reply comes from the same free engine for every shape. Free engines don't use credits, and **Generation details** shows why the engine switched. A premium engine for the chat that can't be paid for switches to Formless v2.1 instead; see [Engines in chats](#engines-in-agent-chats).
 
 The current chat interface no longer displays the old thinking panel. **Reasoning effort** changes generation effort; it does not make thinking text visible. See [Where did the thinking panel go?](/faq/where-did-the-thinking-panel-go)
 
 To see which engine wrote a reply, open the ⋯ menu on the shape's message and select **Generation details**. It shows the engine, why it was picked, how long the reply took, and the credits it used.
 
-When reporting a bad reply, check **Generation details** on that specific message. The shape's current default and the chat's current engine setting may differ from the engine that wrote it. Include the message link and describe what went wrong; changing an engine setting later does not tell you which engine produced an earlier reply.
+When reporting a bad reply, check **Generation details** on that specific message. The chat's current engine setting may differ from the engine that wrote it. Include the message link and describe what went wrong; changing an engine setting later does not tell you which engine produced an earlier reply.
 
 ## Find the right engine
 
