@@ -1,7 +1,7 @@
 ---
 title: "Move to shapes.inc from another app"
-description: "Bring a character card or an OpenClaw or Meta Muse agent into shapes.inc as a shape, with steps for the app you're coming from."
-keywords: ["import", "migrate", "move to shapes.inc", "switch to shapes.inc", "character card", "SillyTavern", "Chub", "RisuAI", "Agnai", "Janitor AI", "Character.AI", "Backyard AI", "OpenClaw", "Meta Muse", "SOUL.md", "IDENTITY.md", "USER.md", "MEMORY.md", "CHARX", "lorebook", "chara_card_v2", "chara_card_v3"]
+description: "Bring a character card or an agent's persona files into shapes.inc as a shape, with steps for each kind of file."
+keywords: ["import", "migrate", "move to shapes.inc", "switch to shapes.inc", "character card", "persona files", "soul file", "SOUL.md", "IDENTITY.md", "USER.md", "MEMORY.md", "CHARX", "lorebook", "chara_card_v2", "chara_card_v3"]
 sidebarTitle: "Move from another app"
 ---
 
@@ -11,61 +11,40 @@ Available on every plan. Importing is one-way: shapes.inc reads these files and 
 
 ## What you can bring
 
-| Coming from | What to export | How it arrives |
+| You have | What to export | How it arrives |
 | --- | --- | --- |
-| SillyTavern, Chub, RisuAI, Agnai, or any app that saves character cards | A character card: PNG, JSON, or CHARX (versions 1 to 3) | [Import the file](#import-the-file) |
-| OpenClaw | The agent's `SOUL.md` and `IDENTITY.md`, plus `USER.md` and `MEMORY.md` if you want them | [Import the file](#import-the-file) |
-| Meta Muse | The text of **Soul**, **Identity**, and **Memory**, saved as files | [Import the file](#import-the-file) |
-| Janitor AI, Character.AI, Backyard AI | Nothing to export | [Copy it by hand](#copy-it-by-hand) |
+| A character in an app that saves character cards | A character card: PNG, JSON, or CHARX (versions 1 to 3) | [Import the file](#import-the-file) |
+| An agent that keeps its persona in Markdown files | Its `SOUL.md` and `IDENTITY.md`, plus `USER.md` and `MEMORY.md` if you want them | [Import the file](#import-the-file) |
+| An agent whose app shows its soul, identity, and memory as text | That text, saved as files | [Import the file](#import-the-file) |
+| A character in an app with no export | Nothing to export | [Copy it by hand](#copy-it-by-hand) |
 
-Steps inside other apps were checked in December 2026. Their menus can change.
+Character cards and persona files are open formats from the broader AI community, so many apps write them. Menus differ from app to app.
 
 ## Export from the other app
 
-### SillyTavern
+### A character card
 
 1. Open the character you want to move.
-2. Select the **Export and Download** icon in its panel.
-3. Choose **PNG** or **JSON**.
+2. Find the app's export or download option.
+3. Choose **PNG**, **JSON**, or **CHARX**. When the app asks for a card version, pick version 2 or 3.
 
-The card includes the example dialogue and the alternate greetings. A lorebook comes along only when it's the one bound to the card with the globe **Character Lore** button; other World Info files aren't in the card.
+The card includes the example dialogue and the alternate greetings. **CHARX** keeps the picture and the lorebook in one file. In some apps a lorebook comes along only when it's attached to that character, so attach it before you export.
 
-### Chub
+### An agent's persona files
 
-1. Open the character's page on Chub.
-2. Hover **Download**.
-3. Choose **PNG** or **JSON**.
-
-### RisuAI
-
-1. Open the character's settings sidebar and select **Export Character**.
-2. Set **Type** to **Character Card V3**.
-3. Set **Format** to **CHARX**, **PNG**, or **JSON**, then select **Export**.
-
-**CHARX** keeps the picture and the lorebook in one file.
-
-### Agnai
-
-1. Open the character and select **Download Character**.
-2. Set **File type** to **Image Card** or **JSON**, and **Output Format** to **Tavern**.
-3. Select **Download**.
-
-### OpenClaw
-
-An OpenClaw agent keeps who it is in Markdown files in its workspace folder, `~/.openclaw/workspace` by default. You can also open them in OpenClaw's Control UI under **Settings** → **Agents** → **Files**.
+An agent of this kind keeps who it is in Markdown files in its workspace folder.
 
 1. Open the workspace folder.
 2. Pick `SOUL.md` and `IDENTITY.md`. Add `USER.md` and `MEMORY.md` to bring what the agent knows about you, and the picture file if `IDENTITY.md` names one under **Avatar**.
 
-A zip of the workspace folder works too. Only those files and pictures are read; the `memory/` folder of daily notes is skipped.
+A zip of the workspace folder works too. Only those files and pictures are read; a `memory/` folder of daily notes is skipped.
 
-### Meta Muse
+### An agent that shows its files as text
 
-Muse shows the same kind of files in its app: **Soul**, **Identity**, and **Memory**.
+Some apps show the same parts on screen: **Soul**, **Identity**, and **Memory**.
 
-1. In Muse, open the assistant icon, then **Identity**.
-2. Open **Soul**, copy the text, and save it on your device as `Soul.md`.
-3. Do the same for **Identity** (through **Edit**) as `Identity.md`, and for **Memory** as `Memory.md` if you want your memories to come with you.
+1. Open the agent's **Soul**, copy the text, and save it on your device as `Soul.md`.
+2. Do the same for **Identity** as `Identity.md`, and for **Memory** as `Memory.md` if you want your memories to come with you.
 
 A plain text file works: `Soul.txt` is read the same way as `Soul.md`.
 
@@ -120,9 +99,9 @@ Some apps don't export a file. Open what you made there and paste each part into
 
 Replace `{{char}}` with `{shape}` and `{{user}}` with `{user}` as you paste.
 
-- **Janitor AI** has no export. Copy **Character Name**, **Personality**, **Scenario**, and **Initial Message** from its edit form. Example dialogue sits inside **Personality**.
-- **Character.AI** exports your account data, not one character. Copy **Name**, **Description**, **Greeting**, and **Character Definition** from its edit screen.
-- **Backyard AI** saves its own `.byaf` files, which aren't character cards. Copy the persona, first message, and examples.
+- **The app's edit form has the parts.** Copy the name, the personality or definition, the scenario, and the first message from it. Example dialogue sometimes sits inside the personality field.
+- **An account data export isn't a character card.** When an app only exports your whole account, copy the character's fields from its edit screen.
+- **An app's own file format isn't a character card either.** When the file isn't PNG, JSON, or CHARX, copy the persona, first message, and examples.
 
 ## Limits
 
@@ -144,9 +123,9 @@ The PNG is a plain image. Some apps and image editors strip the card when they r
 
 An agent import needs the agent itself. `USER.md` and `MEMORY.md` come along with it, not alone. To add memories without importing an agent, open **Settings** → **Memories**.
 
-### The lorebook didn't come with a SillyTavern card
+### The lorebook didn't come with the card
 
-Bind the lorebook to the card with the globe **Character Lore** button in SillyTavern, then export again.
+Some apps put a lorebook in the card only when it's attached to that character. Attach it in the app you exported from, then export again.
 
 ### The shape replies differently than it did before
 
