@@ -29,19 +29,19 @@ These all add together and nothing overrides anything else, so contradictions be
 
 ## Write the soul
 
-The soul is one document. The shape reads it before every reply. It replaces the old **Description** and the separate **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance**, and **Conversation goals** fields, and the sample lines under **Conversation**. On an older shape, those appear as lines at the end of its soul, and the shape replies the same.
+The soul is one document. The shape reads it before every reply. It replaces the old **Description** and the separate **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance**, and **Conversation goals** fields, and the sample lines under **Conversation**. On an older shape, those appear as lines at the end of its soul. They are still the shape's fields, so the shape replies the same: editing a line changes that field, and deleting the line clears it.
 
-The editor still tells you what a soul should cover. Under the soul, **Add a section** starts a line for **Traits**, **Tone**, **Age**, **History**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, **Birthday** or **Language**, and ticks each one the soul already has. Examples go in **Example chats**; see [Show the voice with examples](#show-the-voice-with-examples). **What makes a good soul** opens a short list of tips, and it is open when the soul is empty. The editor also marks `{user}` and `{shape}` where they appear, with buttons to insert them, and shows the soul's size.
+The editor still tells you what a soul should cover. Under the soul, **Add a section** starts a line for **Traits**, **Tone**, **Age**, **Likes**, **Dislikes**, **History**, **Conversation goals**, **Appearance**, **Birthday** or **Language**, and ticks each one the soul already has. When you save, the line becomes that field, and the soul shows the lines in the order the shape reads them. Examples go in **Example chats**; see [Show the voice with examples](#show-the-voice-with-examples). **What makes a good soul** opens a short list of tips, and it is open when the soul is empty. The editor also marks `{user}` and `{shape}` where they appear, with buttons to insert them, and shows the soul's size.
 
-Three of those lines work the way the old **Language**, **Birthday** and **Appearance** fields did, when they sit with the other section lines at the end of the soul:
+Three of those lines do what the old **Language**, **Birthday** and **Appearance** fields did:
 
-- `language: always reply in French` makes the shape reply in that language. It works for the languages the old **Language** list had, such as French, Spanish, German, Japanese, Korean, Hindi or Arabic. Change the language on the line to change it; remove the line to go back to the language of the chat. Any other wording after `language:` is read as plain text.
-- `birthday: March 5` (the month in English, then the day) works like the old **Birthday** field: on that day the shape is told it is its birthday and can mention it. On other days the line is not part of what the shape reads. To have a shape know its birthday all year, say it in a sentence of the soul as well.
-- `appearance:` and the text under it, up to the next section line or the end of the soul, is given to the shape as what it looks like. Write other text above the section lines: a paragraph added after an appearance section at the very end of the soul is read as more appearance.
+- `language: always reply in French` makes the shape reply in that language. It works for the languages the old **Language** list had, such as French, Spanish, German, Japanese, Korean, Hindi or Arabic. Change the language on the line to change it; delete the line to go back to the language of the chat. Other wording after `language:` stays in the soul as plain text.
+- `birthday: March 5` (the month in English, then the day) works like the old **Birthday** field: on that day the shape is told it is its birthday and can mention it. On other days it is not told. To have a shape know its birthday all year, say it in a sentence of the soul as well.
+- `appearance:` and the lines under it, up to the next section line, are what the shape looks like.
 
-**Add a section** writes each of these the right way. Section lines are lowercase and start at the beginning of a line. On an older shape that was never given separate fields, a line you typed yourself in the old **Description** stays plain text.
+**Add a section** writes each of these the right way. A section line is lowercase and starts at the beginning of a line, below the rest of the soul. A line like `age: 16` that you type in the middle of the soul stays plain text, and text you type right under an age, birthday or language line moves up into the soul when you save.
 
-Most souls work best at 500 to 1,500 tokens. The bar under the soul's name marks that range. Under it, the editor says when a soul is very short, and when it is long enough that extra detail starts to blur who the shape is. Keep what changes how the shape talks and acts. The limit is still 20,000 characters.
+Most souls work best at 500 to 1,500 tokens. The bar under the soul's name marks that range. Under it, the editor says when a soul is very short, and when it is long enough that extra detail starts to blur who the shape is. Keep what changes how the shape talks and acts. The limit is 64,000 characters, so a long soul you already wrote fits whole.
 
 - **Open with one role sentence.** Say what the shape does and for whom: "`{shape}` plans trips with a group of friends."
 - **Add 6 to 10 concrete directives** about tone and working style. Each one describes something the shape does.
@@ -51,7 +51,7 @@ Most souls work best at 500 to 1,500 tokens. The bar under the soul's name marks
 - **Put the most important voice traits first**, so they are the first thing anyone editing the soul reads.
 - **Keep one instruction in one place.** Reply length belongs in **Response style** or in the soul, not both.
 
-Stay well inside the limits. The soul holds 20,000 characters, and **Custom** response style **Instructions** hold 8,000. The improved example below uses about 1,100 characters.
+Stay well inside the limits. The soul holds 64,000 characters, and **Custom** response style **Instructions** hold 8,000. The improved example below uses about 1,100 characters.
 
 **Response style** sets the length and format of every reply. A shape made on **Create a shape** starts with no response style unless you pick one there, so it answers in its own voice. The editor shows that as **Custom** with empty **Instructions**. To fix the length and format, choose a built-in style such as **Human**, **Balanced**, or **Intelligence**, or write your own **Instructions** under **Custom**. A shape made another way, such as by asking in a chat, can start on a built-in style, so check which one is selected.
 
@@ -135,13 +135,13 @@ People who write AI personas lean on examples more than on description, and thei
 - **Cover different moments.** A question it answers, a request it pushes back on, and a time it stays brief teach more than three of the same.
 - **Save replies you'd want again.** On a reply in a chat, open the **⋯** menu and select **Add to training**. It opens the reply with the message it answered. Edit either side, then select **Save** to add the pair to the shape's **Example chats**. Only the shape's owners see this option.
 
-**Knowledge** works the same way. The shape doesn't read all of it on every reply. It pulls the passages that best match the recent conversation. When a shape's knowledge is short, it reads all of it. Each entry's **When to use** changes that for one entry: **Always** puts it in every reply, and **When mentioned** brings it up when a recent message says a word you list. See [Make a shape](/how-to-make-a-shape#edit-your-shape).
+**Knowledge** works the same way. The shape doesn't read all of it on every reply. It pulls the passages that best match the recent conversation, along with passages about who the shape is: its personality, relationships, likes, and habits. When a shape's knowledge is short, it reads all of it. Each entry's **When to use** changes that for one entry: **Always** puts it in every reply, and **When mentioned** brings it up when a recent message says a word you list. See [Make a shape](/how-to-make-a-shape#edit-your-shape).
 
 - **Write self-contained entries.** Each entry is matched by itself, so name the subject in the entry: "The cabin in Tahoe sleeps six and has no wifi", not "It sleeps six".
 - **Keep one topic per entry.** A focused entry matches the right question.
-- **Add only what the shape needs for its role.** Each reply gets only the best-matching passages from **Knowledge**, within a size limit.
+- **Add only what the shape needs for its role.** Each reply gets the passages that match from **Knowledge**, not all of it.
 
-The soul is always read in full. When an engine runs short of room, recent messages are trimmed, and **Knowledge**, **Example chats**, and long-term memories are left out of that reply if they don't fit.
+The soul is always read in full. When an engine runs short of room, recent messages are trimmed, the least relevant **Knowledge** passages are left out first, and **Example chats** and long-term memories are left out of that reply if they don't fit. **Used in recent replies**, at the bottom of **Knowledge**, shows when passages were left out.
 
 ## Write for a group
 
@@ -223,7 +223,7 @@ When someone is just chatting with the shape, it replies in its own voice, witho
 - **Blanket "never" lists.** "Never" is read as absolute. Say what to do, or "ask before" doing it.
 - **Repeating a rule.** Saying it three times adds weight you can't control. Say it once, with its reason.
 - **Adjective piles.** "Witty, warm, sarcastic" leaves the behavior to chance. Describe what the shape does.
-- **Very long souls.** The soul holds 20,000 characters, but more text means more contradictions and less attention on each line. Cut anything that isn't changing a reply.
+- **Very long souls.** The soul holds 64,000 characters, but more text means more contradictions and less attention on each line. Cut anything that isn't changing a reply.
 - **Tuning Temperature to fix a voice.** Shapes no longer have their own **Temperature**, because the AI Engine and its settings belong to the chat. Change the wording.
 - **Bracket and list formats.** W++ (`[Juno("organized" + "dry")]`) and JSON spend space on symbols without saying how the shape behaves. Write sentences.
 - **Treating the limit as a target.** Experienced persona writers keep the always-read part under about 1,500 tokens. The editor shows the soul's size in tokens under the text.
