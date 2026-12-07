@@ -8,7 +8,7 @@ description: "See what affects how many Shape Credits a premium reply uses, and 
   <Tab title="Credit usage chart">
     Premium replies use credits at different rates. The rate depends on the engine and on how much context is sent with each message.
 
-    The biggest factor is your chosen premium engine, or the engine selected by the shape creator. Premium engine replies are charged at twice the engine's provider cost, and providers charge different amounts, so some credits stretch farther than others.
+    The biggest factor is the chat's AI Engine. The engine belongs to the chat, not the shape. See [Switch engines in a chat](/aienginecheatsheet#switch-engines-in-a-chat). Premium engine replies are charged at twice the engine's provider cost, and providers charge different amounts, so some credits stretch farther than others.
 
     To see what a reply used, open the ⋯ menu on the shape's message and select **Generation details**. It shows the engine, why it was picked, and the credits used.
 
@@ -21,7 +21,7 @@ description: "See what affects how many Shape Credits a premium reply uses, and 
   <Tab title="Tips on credit usage">
     ## Understanding credit usage
 
-    Each time your shape replies, the AI engine reads all the context sent with the message: your messages, the shape’s settings, and any memories or instructions you’ve enabled.\
+    Each time your shape replies, the AI engine reads all the context sent with the message: your messages, the shape's soul, its memories, and the chat's instructions.\
     More context means more _tokens_, and more tokens means more credits.
 
     ### What counts toward input tokens
@@ -32,7 +32,7 @@ description: "See what affects how many Shape Credits a premium reply uses, and 
     | Input source                   | What it is                                                                                          | Token impact                                                                                                                   |
     | :----------------------------- | :-------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------- |
     | **Your Message**               | What you just type or say each time you chat.                                                       | **Low** – Short messages barely cost anything; long paragraphs increase cost slightly.                                      |
-    | **Training Samples**           | Example chats you’ve added in the shape editor's **Soul** section, under **Example chats**. | **Low** – Only a few examples are pulled at once, so cost stays small.                     |
+    | **Example chats**              | Pairs you’ve added in the shape editor's **Soul** section, under **Example chats**. | **Low** – A short set is read whole on every reply, so keep it short.                     |
     | **Knowledge**                  | The shape’s knowledge entries, in the shape editor's **Knowledge** section.        | **Low** – Only some entries load per message. Each one adds input length.                   |
     | **Long-Term Memory**           | Saved memories from past sessions. See and edit them in the shape editor's **Memory** section.                | **Low** – Only some memories are pulled each time.                                         |
     | **Shape Soul** | The shape’s **Soul** in the shape editor.            | **Medium** – A short soul is fine, but a long, detailed one adds up.                                                |
@@ -49,7 +49,7 @@ description: "See what affects how many Shape Credits a premium reply uses, and 
     | :--------------------- | :------------------------------------------------------- | :------------------------------------------------------------------------------ |
     | **Engine Choice**      | Different AI Engines have different prices per token.    | Cheaper engines = longer chats for less.                                     |
     | **Long-term memory**   | Adds saved memories to each message.                     | Every shape remembers. Delete memories you don't need in the shape editor's **Memory** section. |
-    | **Knowledge Settings** | Enables use of stored data or uploaded text.             | Turn off if not needed for casual chats. Utilize the Engine's built in data. |
+    | **Knowledge** | Entries set to **Always** are added to every reply. | Keep **Always** entries short, and delete entries the shape doesn't need. See [Make a shape](/how-to-make-a-shape#edit-your-shape). |
     | **Reasoning effort**   | Higher effort can take longer and use more credits.      | Use **Default** or **Low** unless the task needs careful thinking.           |
     | **Instructions & Profile** | Chat Instructions, shape instructions, your preset and Profile | Keep all of these inputs concise.          |
 
@@ -61,8 +61,8 @@ description: "See what affects how many Shape Credits a premium reply uses, and 
     | :----------------------------------------------- | :------------------------------------------------- | :-------------- |
     | “Casual chat with a short prompt”                | You send short messages, low memory, no knowledge. | Very low.       |
     | “Storytelling with detailed shape personality”   | Long custom prompt + long shape responses.         | Moderate.       |
-    | “Research shape with knowledge docs + training”  | Pulls from multiple sources + high memory.         | High.           |
-    | “High-end engine with high short-term memory ON” | Expensive engine + large input context each turn.  | Very high.      |
+    | “Research shape with knowledge and example chats” | Pulls from several sources on each reply.         | High.           |
+    | “High-end engine in a long chat” | Expensive engine + many recent messages re-read each turn.  | Very high.      |
 
     ### Tips to stretch your credits
 

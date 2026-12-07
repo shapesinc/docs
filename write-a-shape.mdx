@@ -127,7 +127,7 @@ People who write AI personas lean on examples more than on description, and thei
 - **Cover different moments.** A question it answers, a request it pushes back on, and a time it stays brief teach more than three of the same.
 - **Save replies you'd want again.** On a reply in a chat, open the **⋯** menu and select **Add to training**. It opens the reply with the message it answered. Edit either side, then select **Save** to add the pair to the shape's **Example chats**. Only the shape's owners see this option.
 
-**Knowledge** works the same way. The shape doesn't read all of it on every reply. It pulls the passages that best match the recent conversation. When a shape's knowledge is short, it reads all of it.
+**Knowledge** works the same way. The shape doesn't read all of it on every reply. It pulls the passages that best match the recent conversation. When a shape's knowledge is short, it reads all of it. Each entry's **When to use** changes that for one entry: **Always** puts it in every reply, and **When mentioned** brings it up when a recent message says a word you list. See [Make a shape](/how-to-make-a-shape#edit-your-shape).
 
 - **Write self-contained entries.** Each entry is matched by itself, so name the subject in the entry: "The cabin in Tahoe sleeps six and has no wifi", not "It sleeps six".
 - **Keep one topic per entry.** A focused entry matches the right question.
@@ -169,7 +169,9 @@ The first message then counts as something the shape said, so it sets the voice 
 
 ## Bring a soul from another app
 
-shapes.inc has no import button. Copy the text of each part from wherever you wrote it into the place below. Character cards and persona files use similar parts under different names.
+To bring a character card or an agent's soul files, select **Import a character card or soul files** under **Create a shape**, or drop the file on the page. The form fills in for you to review. See [Import a character card](/how-to-make-a-shape#import-a-character-card) and [Move to shapes.inc from another app](/move-from-another-app).
+
+When you only have the text, or the shape already exists, copy each part into the place below. Character cards and persona files use similar parts under different names.
 
 | You have | Put it in |
 | --- | --- |
@@ -178,16 +180,16 @@ shapes.inc has no import button. Copy the text of each part from wherever you wr
 | First message or greeting | **Soul** → **First message**. A shape has one, so pick your favorite of any alternate greetings |
 | Example dialogue, often in blocks that start with `<START>` | **Example chats**, one pair per exchange |
 | System prompt or post-history instructions | **Response style** → **Custom**, keeping only what sets length and format |
-| Lorebook or world info entries | **Knowledge**, one entry per lorebook entry |
+| Lorebook or world info entries | **Knowledge**, one entry per lorebook entry. Set each entry's **When to use**: **Always** for an always-on entry, **When mentioned** for one with keywords |
 | Creator's notes, tagline, or bio | **Bio** |
 | Name, avatar, and a one-line vibe | **Name**, the picture, and the first line of the soul |
 | Your own persona or user profile | **Settings** → **Personalization** → **Profiles** → **About you** |
-| Saved memories or a memory file | Say each fact in a chat with the shape: "Remember that the cabin has no wifi." |
+| Saved memories or a memory file | Import the memory file with the agent's other files and each fact is saved to your own memories. By hand, add them under **Settings** → **Memories** → **Personal**. See [Move to shapes.inc from another app](/move-from-another-app#import-the-file) |
 
 Then clean it up:
 
 - **Change the placeholders.** `{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. Other macros, such as `{{random}}`, aren't filled in. Remove them.
-- **Leave out lorebook keywords.** **Knowledge** finds an entry by what the entry says, not by trigger words. Name the subject inside the entry.
+- **Keep lorebook keywords.** Set the entry's **When to use** to **When mentioned** and list the keywords, or to **Always** for an entry every reply needs. An import does this for you. See [Make a shape](/how-to-make-a-shape#edit-your-shape).
 - **Rewrite bracket lists as sentences.** See [Habits to drop](#habits-to-drop).
 - **Move what describes you out of the soul.** Lines about `{user}`'s looks, history, or feelings belong in your profile's **About you**, so each person in a chat is described by their own profile.
 
@@ -200,7 +202,7 @@ Everything you write applies in every chat. The soul, **Response style**, **Know
 | Setting | In a chat |
 | --- | --- |
 | What the engine reads | shapes.inc's own working instructions for agents come first, then your shape's text and the chat's |
-| **Tone** | The shape's usual tone, plus the 240-character voice reminder |
+| Tone | The shape's usual tone, plus the 240-character voice reminder |
 | **AI Engine** | The engine picked in the chat's engine picker, or the shapes.inc default when none is picked. A shape has no engine of its own |
 | **Temperature** | 0.7, unless the chat sets one |
 | Date and time | The current date and time, always |
