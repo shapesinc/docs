@@ -14,7 +14,7 @@ Owners edit all three in the shape editor: **Settings** → **Your shapes**, the
 Each pair is a message and the reply you'd want. The shape matches the voice, length, and layout of its examples, so write each reply the way you want the shape to sound.
 
 - Each side holds 8,000 characters.
-- The shape reads only the pairs closest to the latest message, so write pairs for different situations instead of many pairs for one.
+- A short set of example chats is read whole on every reply. A long set gives each reply the pairs closest to the latest message, so write pairs for different situations instead of many pairs for one.
 - Keep the message short. The reply is what the shape learns from.
 
 Each template below shows both sides of one pair. Under **New example**, paste the text after "When someone says:" into **When someone says…**, paste the text after "`{shape}` replies:" into the reply field under it, and select **Add example**.
@@ -175,7 +175,7 @@ Change: the story and who goes next. The shape adds a few sentences and never de
 
 ### Turn example dialogue from another app into pairs
 
-Character cards often keep examples as one block of dialogue, split by `<START>`. Each exchange becomes one pair. Change `{{user}}` to `{user}` and `{{char}}` to `{shape}`.
+When you have the card as a file, import it and its example messages become **Example chats** for you. See [Import a character card](/how-to-make-a-shape#import-a-character-card). To convert a block by hand: character cards often keep examples as one block of dialogue, split by `<START>`. Each exchange becomes one pair. Change `{{user}}` to `{user}` and `{{char}}` to `{shape}`.
 
 A block like this:
 
@@ -407,7 +407,7 @@ Change: the detail and when it should come up. Anything that affects every reply
 
 ### Turn a lorebook entry into a knowledge entry
 
-Lorebooks in other apps load an entry when a trigger word appears. **Knowledge** finds an entry by what it says, so the trigger words aren't needed. Drop the keys and name the subject in the text.
+Lorebooks in other apps load an entry when a trigger word appears. On shapes.inc, set the entry's **When to use** to **When mentioned** and list the same words, and it comes up when a recent message says one. Use **Always** for an entry every reply needs. Importing the card does this for you; see [Import a character card](/how-to-make-a-shape#import-a-character-card). Naming the subject in the text still helps an entry left on **Auto**.
 
 A lorebook entry like this:
 
@@ -422,7 +422,7 @@ Becomes:
 The harbor in [town], with its docks and pier, is run by the Dockworkers' Guild. It's busiest at dawn, and people avoid it after dark.
 ```
 
-Paste the result into **Knowledge**, one lorebook entry per knowledge entry.
+Paste the result into **Knowledge**, one lorebook entry per knowledge entry. To keep the trigger words, set **When to use** to **When mentioned** and list them.
 
 ## First messages
 
