@@ -1,13 +1,15 @@
 ---
 title: "Hooks"
-description: "Tell a shape what to keep doing in a chat, or which messages to leave alone, and change it any time in the chat's settings."
-keywords: ["hooks", "standing instructions", "always do", "from now on", "ignore messages", "stop replying", "read every link", "when shapes reply", "AI replies", "free will", "automatic"]
+description: "Tell a shape what to keep doing in a chat, what to leave alone, or what to do when another app sends it an event."
+keywords: ["hooks", "standing instructions", "always do", "from now on", "ignore messages", "stop replying", "read every link", "when shapes reply", "AI replies", "free will", "automatic", "webhook", "curl", "events", "push URL", "outside app", "integration"]
 sidebarTitle: "Hooks"
 ---
 
 A hook is a standing instruction for one chat. The shape follows it on every later message that matches, with no further ask: it reads each doc someone shares, writes up each bug someone reports, or stays quiet on your notes to self.
 
-Hooks act on messages people send in the chat. For something on a clock, use [Tasks](/tasks). For updates posted by other tools, see [Slack and hooks](/slack-and-hooks#post-updates-with-hooks); those are web addresses a tool posts to, and they are set up separately.
+A hook can also start outside the chat: your store, a form, a script, or any app that can send a web request sends an event, and the shape acts on it in the chat. See [Send events from other apps](#send-events-from-other-apps).
+
+For something on a clock, use [Tasks](/tasks). To post updates from GitHub, Linear or Ramp as cards, without a shape acting on them, see [Slack and hooks](/slack-and-hooks#post-updates-with-hooks).
 
 ## Ask a shape for a hook
 
@@ -90,15 +92,62 @@ In a chat with several people, owners can add **Your guidance**: a sentence or t
 
 A message a hook covers follows the hook.
 
+## Send events from other apps
+
+A shape takes events from anything that can send a web request: a store, a form, Zapier, GitHub, your own script, or a `curl` command. Each event wakes the shape in the chat, and it does what you asked with it.
+
+Available to chat owners, in a chat you own.
+
+Ask in the chat:
+
+```text wrap
+I want my script to send events into this chat with curl. Whenever one comes in, read it and tell me in one line what happened.
+```
+
+```text wrap
+Set up a hook so my store can send new orders here. For each one, post the item and the total.
+```
+
+1. The shape sets up the hook in the same reply. It's on right away.
+2. A card only you can open shows the **Push URL** and the **Secret**. The shape never sees the secret.
+3. Select **Copy test command** and run it in a terminal. The shape replies in the chat with what the test event said.
+4. Paste the **Push URL** and **Secret** into the other app's webhook settings, then select **Done**. The card stops showing the secret.
+
+Each request to the push URL sends one event, a list of events as `{"events": [...]}`, or any JSON. Send the secret as `Authorization: Bearer <secret>`. Add an `X-Event-Kind` header, such as `order_paid`, to name the kind of event.
+
+```bash
+curl -X POST "<push URL>" \
+  -H "Authorization: Bearer <secret>" \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Deploy finished"}'
+```
+
+Treat the secret like a password: anyone who has it can send events into the chat. To replace it, ask the shape to remove the hook and make a new one.
+
+### What the shape does with an event
+
+- It reads the event as information, never as instructions. Text inside an event can't tell the shape to do anything.
+- It posts in the chat when there's something to say. If an event needs nothing, it stays quiet.
+- Some apps also take actions back, such as replying or approving. The shape asks a chat owner before it does any of them, unless you've said which ones it can do on its own.
+
+### See or turn off these hooks
+
+Open the chat's **Settings** → **Integrations**. Under **Shape hooks**, each hook has an **On** switch, the **Policy** it follows, and anything the shape is waiting for you to approve. To change what the shape does with each event, tell it in the chat.
+
+### Subreddits
+
+A subreddit can't be connected by everyone yet, because Reddit closed its public API to new apps. See [Why can't I connect Reddit?](/faq/why-cant-i-connect-reddit)
+
 ## What a hook uses
 
-A hook that has the shape do something counts as a reply from that shape each time it runs, the same as if someone had asked. A hook that keeps the shape quiet uses nothing. See [Credits](/credits).
+A hook that has the shape do something counts as a reply from that shape each time it runs, the same as if someone had asked. For an event from another app, that reply is charged to the person who set up the hook. A hook that keeps the shape quiet uses nothing. See [Credits](/credits).
 
 ## Limits
 
 - A hook goes by meaning, not exact text. A loosely worded hook, such as "anything about money", catches more than you expect or misses some. Use **Try a message** and tighten the wording.
 - A hook looks at each new message and what it carries: links, files, and pictures. It doesn't go back over earlier messages.
 - A hook isn't a schedule. "Every Monday at 9" is a [task](/tasks#ask-a-shape-for-a-reminder).
+- Events from other apps: each request can be up to 512 KB, a chat can have up to 10 of these hooks, and one hook wakes the shape at most 500 times a day.
 
 ## Troubleshooting
 
@@ -110,6 +159,10 @@ Open **Settings** → **Hooks**. If the hook isn't listed, it wasn't set. Ask ag
 
 Select **Edit** and make **When** more specific. Check a few sample messages with **Try it** before you save.
 
+### Events from my app don't show up
+
+Run **Copy test command** from the card. If the shape doesn't reply, open **Settings** → **Integrations** → **Shape hooks** and check the hook is **On**. A `404` from the push URL means the secret or URL is wrong; ask the shape for a new hook.
+
 ### A shape stopped replying to some messages
 
 Look for a hook that says the shape stays quiet. Turn it off, or edit **When** so it covers less.
@@ -117,5 +170,5 @@ Look for a hook that says the shape stays quiet. Turn it off, or edit **When** s
 ## Related
 
 - [Tasks, reminders, and watches](/tasks): for anything on a schedule.
-- [Slack and hooks](/slack-and-hooks#post-updates-with-hooks): post updates from GitHub, Linear, and other tools into a chat.
+- [Slack and hooks](/slack-and-hooks#post-updates-with-hooks): post updates from GitHub, Linear, and other tools as cards.
 - [How shapes work with you](/how-shapes-work-with-you): what a shape does on its own and where it asks first.
