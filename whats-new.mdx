@@ -11,13 +11,39 @@ Each release ends with the guides that explain it. For what moved or was retired
 
 <Update label="December 6, 2026">
 
-## Shapes control your TV
+## A Shape is its soul, and Shapes control your TV
+
+### Moved
+
+- **AI settings live in the chat.** A Shape no longer has its own AI Engine, temperature or reasoning setting: the chat decides, under the chat's **Settings** → **Engines** → **Engine settings**. A Shape is who it is, and each chat decides how it runs, so everyone in a chat gets the same engine, and the chat's owner picks it. Shapes that had their own engine now reply on the chat's engine, or the shapes.inc default. Top P is no longer adjustable.
+- A Shape's **Image Engine** and image size are chat settings too, in the new **Images** group of the chat's **Engine settings**: **shapes.inc default** (Nano Banana Pro when you have credits, Nano Banana otherwise) or **Nano Banana**, which never spends credits on images, plus an image size and **Always use this size**. The chat's owner sets them. A Shape's **Image instructions** stay with the Shape, in **Soul**.
+- **Training** is now **Example chats**, inside **Soul**: a message and the reply you'd want still show a Shape how to talk. Links to Training open Soul.
+- In the Shape editor, **Bio** is under **Profile**, and **Make discoverable in search** and **Page customization** are under **Advanced**.
 
 ### Added
+- **A Shape's soul.** Who a Shape is (personality, story, how it talks, anything it should know about itself) is now one document of up to 20,000 characters, in the Shape editor's **Soul** section. `{user}` and `{shape}` are highlighted where they appear, with buttons to insert them. **Add a section** starts a line for traits, tone, story, likes, dislikes, appearance, conversation goals or example lines, and **What makes a good soul** has short writing tips. Older Shapes keep everything: their Traits, Tone, Story and the other fields appear as lines in the soul, and they reply the same. Quick create asks for a soul and a name.
+- **Change a Shape's username** under **Profile**, with a live check that it's available. Links to the old username keep working, and the old username stays with that Shape. A Shape can change it once every 24 hours; Shapes made inside a chat keep theirs.
 
 - **Control your TV.** Ask a Shape to put a movie or show on your Android TV or Google TV, like "switch off the PlayStation and put The Grinch on Netflix". It pairs once with a code the TV shows, leaves the console, finds the title and plays it. Needs a Mac set up under **Connect your computer**, on the same network as the TV; not available from Windows yet.
 
-Guides: [Control your TV](/connect-your-computer#control-your-tv)
+### Changed
+
+- The Shape editor's **Memory** section no longer has a **Long-term memory** switch. Memory belongs to the chat and the people in it, so every Shape remembers; Shapes that had it off start remembering again. See and delete a Shape's memories under **Memory**.
+- **Let people edit messages** is gone from the Shape editor, since a chat's owner can always edit a Shape's messages in their chat.
+- The sliders for how many knowledge entries, examples and memories come up in a reply, and how strictly they match, are gone. They tuned lookups rather than who a Shape is; shapes.inc now picks what to bring up for each reply.
+- Custom **Reset message** and **Sleep message** are gone. They were replies to commands, not part of who a Shape is.
+- A Shape's birthday is a line in its soul now; the automatic birthday greeting stops once you save the soul.
+- Tags can't be edited any more, and engine pages no longer show a **Top Shapes** card, because shapes.inc doesn't list or rank public Shapes. Asking a Shape to find other Shapes works as before.
+
+### Removed
+
+- The **adult** tag on profiles is gone, and the adults-only chat no longer takes new members. shapes.inc stopped asking for an age range in October and no longer keeps one on accounts, so there is nothing to check a new member against. People already in that chat stay in it.
+
+### Improved
+
+- Shapes bring up the right part of their **Knowledge** more often, especially when there's a lot of it.
+
+Guides: [Write a Shape's soul](/write-a-shape#write-the-soul), [What changed in the editor](/how-to-make-a-shape#what-changed-in-the-editor), [Images in a chat](/aienginecheatsheet#images-in-a-chat), [Change a Shape's username](/faq/how-do-i-edit-my-shapes-profile#change-a-shapes-username), [Control your TV](/connect-your-computer#control-your-tv)
 
 </Update>
 
