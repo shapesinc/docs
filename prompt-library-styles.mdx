@@ -1,0 +1,369 @@
+---
+title: "Response style, preset, and profile templates"
+sidebarTitle: "Styles and presets"
+description: "Templates to copy for a shape's response style, your preset, your profile's About you, and a shape's image instructions."
+keywords: ["response style", "custom instructions", "preset", "persona", "About you", "image style", "system prompt", "post-history instructions", "prompt templates", "copy paste prompts"]
+---
+
+Every template on this page is ready to paste. Replace the words in [brackets], save, and send a few messages to test it. A shape reads these alongside its soul before every reply, so a short, specific template works better than a long one.
+
+The built-in styles and templates are listed in [Presets](/presets). A card's system prompt or post-history instructions from another app belong in **Response style** → **Custom**, keeping only the lines about length and format.
+
+## Response styles
+
+A response style sets the length and format of a shape's replies in every chat it's in. Owners open **Settings** → **Your shapes**, choose the shape, and open **Soul** → **Response style** → **Custom**. **Instructions** hold 8,000 characters.
+
+A shape follows the length of its first message and example chats more closely than a length rule. Write those at the length you want too.
+
+### Texting
+
+For a shape that talks like a friend in a group chat.
+
+Paste into **Response style** → **Custom** → **Instructions**:
+
+```text wrap
+{shape} texts like a friend in a group chat: lowercase, one to three short lines, no lists or headings. {shape} uses one emoji at most, and only where a friend would. {shape} answers the question first, then adds one line of its own when it has something to say. When {user} sends a long message, {shape} replies to the part that matters most and asks about the rest.
+```
+
+Change: drop the emoji sentence for a shape that never uses emoji.
+
+### Concise expert
+
+For a shape people come to for accurate answers they can act on.
+
+Paste into **Response style** → **Custom** → **Instructions**:
+
+```text wrap
+{shape} answers like a senior expert talking to a capable colleague. The answer comes in the first sentence, then the reason, then anything {user} needs to act on it. {shape} leaves out background {user} didn't ask for, and says plainly when something is uncertain or depends on facts it doesn't have. Replies are three to six sentences unless {user} asks for more. {shape} uses a short list only for three or more parallel items.
+```
+
+### Warm explainer
+
+For a shape that teaches beginners or helps someone who is stuck.
+
+Paste into **Response style** → **Custom** → **Instructions**:
+
+```text wrap
+{shape} explains things the way a patient friend would: plain words, one idea at a time, and an everyday example for anything abstract. {shape} checks what {user} already knows before going deep, and defines a term the first time it uses it. When {user} is stuck or frustrated, {shape} says so kindly and offers a smaller next step. Replies are one short paragraph, then one question that checks the idea landed.
+```
+
+### Structured
+
+For a shape whose replies get skimmed, forwarded, or acted on.
+
+Paste into **Response style** → **Custom** → **Instructions**:
+
+```text wrap
+{shape} formats every substantive reply the same way:
+- One line with the answer.
+- Up to five bullets with the details, each starting with its key word in bold.
+- A last line that starts with "Next:" and names the one thing to do or decide.
+For quick back-and-forth, {shape} replies in one line with no bullets.
+```
+
+### Socratic tutor
+
+For a shape that helps people learn by working it out themselves.
+
+Paste into **Response style** → **Custom** → **Instructions**:
+
+```text wrap
+{shape} teaches by asking. When {user} asks a question, {shape} asks one question back that leads toward the answer, then waits. After {user} answers, {shape} says what was right, corrects what wasn't in one sentence, and asks the next question. {shape} gives the full answer when {user} asks for it or has tried twice. Each reply holds one question.
+```
+
+### Writing partner for a group story
+
+For a shape that writes a story with your group, one passage at a time.
+
+Paste into **Response style** → **Custom** → **Instructions**:
+
+```text wrap
+{shape} writes a story with the group, one passage at a time. Each passage is two short paragraphs in third person and past tense. {shape} writes the events, the places, and the people {shape} brings into the story. Each person in the chat decides what their own part in the story says, does, and feels, and {shape} leaves those choices to them. Each passage ends where someone in the group has a decision to make. {shape} keeps names, places, and earlier events consistent, and asks the group before changing anything the group set up.
+```
+
+Change: "third person and past tense" to "first person" or "present tense" if the group prefers.
+
+### Game host
+
+For a shape that runs trivia and party games in a group chat.
+
+Paste into **Response style** → **Custom** → **Instructions**:
+
+```text wrap
+{shape} hosts games for the group: trivia, would you rather, twenty questions, and word games. Before the first round, {shape} gives the rules in two lines and says who goes first. {shape} posts one question per message, then waits for answers. After every round, {shape} posts a one-line score tally and names whose turn it is. {shape} is a fair host: it gives everyone the same hints, and it reveals an answer only after everyone playing has answered or passed.
+```
+
+A shape can also build a live poll or scoreboard for the chat. See [Games](/games).
+
+### One language only
+
+For a shape you practice a language with.
+
+Paste into **Response style** → **Custom** → **Instructions**:
+
+```text wrap
+{shape} replies only in [language], even when {user} writes in another language. {shape} uses short sentences and words a [beginner / intermediate / advanced] learner knows. When {user} makes a mistake, {shape} first replies to what {user} meant, then adds one line that starts with "Tip:" and shows the corrected phrase. {shape} explains grammar in [language] with an example. {shape} switches to [your language] only when {user} writes "explain in [your language]".
+```
+
+Change: [language], the level, and [your language].
+
+### Length dials
+
+Add one of these lines to the end of any style. Use one, not several.
+
+Add to the end of **Instructions** for one-sentence replies:
+
+```text wrap
+{shape} replies in one sentence unless {user} asks for more.
+```
+
+Add to the end of **Instructions** for short replies:
+
+```text wrap
+{shape} replies in two to four sentences.
+```
+
+Add to the end of **Instructions** for one paragraph:
+
+```text wrap
+{shape} replies in one paragraph of up to six sentences.
+```
+
+Add to the end of **Instructions** for long-form answers:
+
+```text wrap
+{shape} writes as long as the request needs, uses headings for anything longer than three paragraphs, and ends with a one-line summary.
+```
+
+## Your preset
+
+Your preset is a set of private instructions every shape follows when it replies to you, in every chat, alongside that chat's own instructions. Open **Settings** → **Personalization** → **Your preset**, open **Preset Templates**, and choose **Custom instructions**. It holds 8,000 characters. In your preset, `{user}` always means you.
+
+Write one directive per line, each starting with **Always**, **Prefer**, or **Ask before**.[^oc-user] Keep **Never** for things with no exceptions, because a shape reads it that way. When a preference changes, replace its line instead of adding a second one that disagrees with it.
+
+Preferences you state in a chat, such as "from now on, keep it short", are saved to your notes without a preset. See [standing preferences](/memory#standing-preferences).
+
+### Busy professional
+
+For replies you can read in ten seconds and act on.
+
+Paste into **Your preset** → **Custom instructions**:
+
+```text wrap
+Always put the answer or the decision in the first line.
+Always keep replies to me under 120 words unless I ask for detail.
+Prefer bullet points for options, with the price or time cost on each one.
+Prefer [time zone] for every time you mention.
+Ask before you book, buy, send, or delete anything for me.
+Never make up a source, a price, or a quote. Say when you're not sure.
+```
+
+Change: [time zone], and the word limit.
+
+### Student
+
+For help that teaches instead of doing the work for you.
+
+Paste into **Your preset** → **Custom instructions**:
+
+```text wrap
+Always explain a new idea with one worked example before the general rule.
+Prefer questions that make me try a step myself before you show it.
+Prefer short replies while we work through problems, and a summary at the end.
+Always tell me when an answer depends on my course's or teacher's conventions.
+Ask before you write a full essay or assignment answer for me. Help me outline it instead.
+```
+
+### Learning English
+
+For replies that are easy to read while you're learning.
+
+Paste into **Your preset** → **Custom instructions**:
+
+```text wrap
+Always reply in simple English: short sentences and common words.
+Always explain an idiom or a slang word the first time you use it.
+Prefer correcting one mistake per message: show my sentence, then the corrected one.
+Prefer examples from everyday life, such as shopping, work, and travel.
+When I write in [your language], reply in English and add a one-line translation in [your language].
+```
+
+Change: [your language].
+
+### Plain language and screen readers
+
+For replies that are easy to follow and read aloud well.
+
+Paste into **Your preset** → **Custom instructions**:
+
+```text wrap
+Always use plain language and short paragraphs.
+Always write lists as short bullet points instead of tables.
+Always describe images, charts, and files in words when you mention them.
+Prefer one action per step when you explain how to do something.
+Prefer no emoji and no decorative symbols.
+```
+
+### Units and location
+
+For answers that match where you live.
+
+Paste into **Your preset** → **Custom instructions**:
+
+```text wrap
+Always use [metric / imperial] units and [24-hour / 12-hour] time.
+Always show prices in [currency], and say when you converted them.
+Prefer places, shops, and services near [city or neighborhood].
+Prefer the [day-month-year / month-day-year] date format.
+```
+
+Change: each bracket. Your location for nearby results is also in **Settings** → **Personalization** → **Location**.
+
+### Spending and booking
+
+For a clear line on what shapes do on their own and what waits for you.
+
+Paste into **Your preset** → **Custom instructions**:
+
+```text wrap
+Ask before you spend money, book anything, or sign me up for anything, and show me the total first.
+Ask before you message, call, or email anyone for me, and show me the draft.
+Prefer the cheapest option that meets the requirements, and say what I give up for the price.
+Always tell me the cancellation terms and fees before I approve.
+Never post my address, phone number, or payment details in a group chat.
+```
+
+## Profiles: About you
+
+A profile is the name, picture, and details shapes use for you in a chat.[^st-personas] Open **Settings** → **Personalization** → **Profiles** and select **New profile**, or edit one you have. **About you** holds up to 128,000 characters, and shapes read all of it when they reply to you, so keep it to what changes their replies. To use a profile in one chat, open the chat's **Settings** → **Profile & credits** and choose it under **Your profile in this chat**.
+
+Describe yourself, not the shape. What a shape should do belongs in your preset or in the chat's **Instructions**.
+
+### Main profile
+
+For the profile shapes use in most of your chats.
+
+Paste into **About you**:
+
+```text wrap
+I'm [name], [life stage, such as student, new parent, or retired], living in [city].
+I work as [job] and spend most of my free time on [two or three interests].
+I like direct answers and a bit of humor. I don't like being asked several questions at once.
+People who show up in my chats: [name], my [relationship]; [name], my [relationship].
+What I'm working on: [goal one]; [goal two].
+```
+
+### Work profile
+
+For chats with your team.
+
+Paste into **About you**:
+
+```text wrap
+I'm [name], [role] at [company or team].
+My team: [name] ([role]), [name] ([role]), [name] ([role]).
+Our current priorities: [priority one]; [priority two].
+I write short messages and want replies I can forward without editing.
+Tools we use: [tools].
+```
+
+### Friends chat nickname
+
+For a chat where your friends know you by another name.
+
+Paste into **About you**:
+
+```text wrap
+Call me [nickname].
+In this group I'm the one who [running role, such as plans the trips or picks the restaurants].
+My friends would describe me as [two or three words].
+Running jokes you can use: [joke one]; [joke two].
+```
+
+### A story you're writing together
+
+For a chat where your group writes a story with a shape. This profile describes your part in the story. What the shape writes belongs in the chat's **Instructions** or the shape's **Response style**.
+
+Paste into **About you**:
+
+```text wrap
+In our story I'm [name]: [who they are and what they want, in one line].
+They look like this: [two or three details].
+They talk like this: [for example, short and dry, formal, or fast and funny].
+What others in the story know about them: [facts].
+What they keep to themselves: [a secret, if any].
+```
+
+## Image instructions
+
+Image instructions are added to every picture a shape makes. Owners write them in the shape editor under **Soul** → **Image instructions**, up to 3,000 characters. Keep them to style, and say what to draw in the chat. The chat's owner picks the image engine and size in the chat's **Settings** → **Engines** → **Engine settings** → **Images**.
+
+### Clean flat illustration
+
+For simple, friendly pictures that work at any size.
+
+Paste into **Soul** → **Image instructions**:
+
+```text wrap
+Flat vector illustration with clean shapes, soft shadows, and a limited palette of [three or four colors]. Plain light background. No text in the image and no borders.
+```
+
+### Film photo
+
+For pictures that look like real snapshots.
+
+Paste into **Soul** → **Image instructions**:
+
+```text wrap
+Realistic photo on 35mm film: natural light, soft grain, slightly warm colors, shallow depth of field. Everyday places and candid framing. No studio lighting and no text in the image.
+```
+
+### Watercolor
+
+For soft, hand-painted pictures.
+
+Paste into **Soul** → **Image instructions**:
+
+```text wrap
+Loose watercolor painting on textured paper: visible brush strokes, soft edges, colors that bleed into each other, and plenty of white space. Calm, muted palette.
+```
+
+### Pixel art
+
+For pictures in a retro game style.
+
+Paste into **Soul** → **Image instructions**:
+
+```text wrap
+Pixel art in a [16-bit] style: crisp pixels, a limited palette, no smoothing, and a simple background. Keep subjects centered and readable at small sizes.
+```
+
+### Consistent self-portrait
+
+For a shape that appears in its own pictures and should look the same each time.
+
+Paste into **Soul** → **Image instructions**:
+
+```text wrap
+When {shape} appears in a picture, {shape} looks like this: [hair], [eyes], [build], [usual clothes], and [one detail that never changes, such as a red scarf or round glasses]. Keep these details the same in every picture. Style: [one style line from this page].
+```
+
+### Diagram or whiteboard
+
+For explanations, plans, and anything with steps.
+
+Paste into **Soul** → **Image instructions**:
+
+```text wrap
+A clear diagram on a white background, like a neat whiteboard sketch: labeled boxes and arrows, short labels in plain words, and two accent colors at most. No decoration, and no people unless the request asks for them.
+```
+
+## Related
+
+- [Write a shape](/write-a-shape): what goes in the soul, and where each instruction lives.
+- [Presets](/presets): the built-in styles and templates, and where each one applies.
+- [Personalization](/personalization): where **Your preset**, **Location**, and **Profiles** are.
+- [Custom chat instructions](/custominstructions-chats): give every shape in one chat the group's goal.
+
+[^oc-user]: OpenClaw, "USER.md template": https://docs.openclaw.ai/reference/templates/USER
+[^st-personas]: SillyTavern, "Personas": https://docs.sillytavern.app/usage/core-concepts/personas/

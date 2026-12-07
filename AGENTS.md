@@ -127,6 +127,7 @@ Use the sections a page needs, in this order, with these names. Don't add an emp
 
 - `october-2026-update.mdx` is the one page for the move from chat and entertainment to shapes that do work: why it changed, what stayed, where things moved, what was retired. A "this is gone" note on another page is one sentence with a link there.
 - Prompting has two guides: `ask-a-shape-for-work.mdx` for requests and `write-a-shape.mdx` for owners. Add to those instead of starting another prompting page.
+- Copy-paste templates live in the **Prompt library** (`prompt-library*.mdx`): souls, example chats and knowledge, styles and presets, chat instructions, and in-chat prompts. The two guides explain why; the library holds the templates. Every template is written for shapes.inc, never copied from another community. Sources go in GFM footnotes at the end of the page, and all the information stays on our page.
 - The Welcome page is a task chooser: one-sentence definition, three ways to start, requests to copy, then topics. At most six cards in a grid, each titled with what the reader wants to do.
 - Card grids use `<Columns cols={n}>`. Hub pages prefer a short list of links with reasons over cards.
 - FAQ answers open with the answer in the first sentence and end with one plain line pointing to Help Me. No closing `<Tip>`, no "Back to FAQ" link; the breadcrumb does that.

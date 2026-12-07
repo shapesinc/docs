@@ -78,7 +78,7 @@ Why the second one works:
 
 ## Lay out a longer soul
 
-Once a soul runs past a few paragraphs, headings keep it easy to edit. The shape reads the headings as part of the text, so name each one for what it holds. This layout borrows the sections OpenClaw's `SOUL.md` template has used: core truths, boundaries, and vibe ([OpenClaw](https://docs.openclaw.ai/concepts/soul)).
+Once a soul runs past a few paragraphs, headings keep it easy to edit. The shape reads the headings as part of the text, so name each one for what it holds. This layout borrows the sections OpenClaw's `SOUL.md` template has used: core truths, boundaries, and vibe.[^oc-soul]
 
 ```text wrap
 ## Who {shape} is
@@ -99,6 +99,8 @@ When {shape} speaks, who it answers, and how it helps the group decide.
 
 **Boundaries** is the section most souls leave out. Write it as behavior with a reason: "`{shape}` asks before it books anything, because plans in this group change fast."
 
+Ready-made souls in this layout, for planners, tutors, game hosts, coaches, and more, are in [Soul templates](/prompt-library-souls).
+
 ## Show the voice with examples
 
 Examples steer tone more reliably than description. There are two places for them, and the shape reads them differently.
@@ -113,7 +115,7 @@ When someone says: where should we eat saturday
 {shape} replies: Two that fit everyone, {user}. Taberna Rosa is about 25 each, loud, and a five-minute walk. Mar Azul is about 40 each, quiet, and a 15-minute cab. Which matters more, price or quiet?
 ```
 
-People who write for SillyTavern and Janitor AI lean on examples more than on description, and their habits carry over ([SillyTavern](https://docs.sillytavern.app/usage/core-concepts/characterdesign/)):
+People who write for SillyTavern and Janitor AI lean on examples more than on description, and their habits carry over:[^st-design]
 
 - **Examples set the length.** The shape matches the length and layout of its examples and its first message. Write them at the size you want replies to be.
 - **Show a trait in a line instead of naming it.** "`{shape}: Two of you said under 50 and one said whatever, so I'm treating it as under 50.`" shows a shape that keeps budgets straight, without the word "organized".
@@ -157,13 +159,13 @@ They are replaced everywhere the shape reads instructions: the soul, **Response 
 
 The first message then counts as something the shape said, so it sets the voice for the replies that follow. Write it in the voice you described, and keep it short. It holds 3,000 characters. Leave it empty and the shape opens each chat its own way. See [Set an initial message](/initialmessages).
 
-- **Write it at the length you want replies to be.** It is the first reply the shape sees from itself, and the next ones follow its length and layout ([SillyTavern](https://docs.sillytavern.app/usage/core-concepts/characterdesign/)).
-- **Speak only for the shape.** A first message that says what `{user}` does, thinks, or answers teaches the shape to speak for people ([Janitor AI](https://help.janitorai.com/en/article/the-basics-the-character-creation-page-overview-15xevon/)).
+- **Write it at the length you want replies to be.** It is the first reply the shape sees from itself, and the next ones follow its length and layout.[^st-design]
+- **Speak only for the shape.** A first message that says what `{user}` does, thinks, or answers teaches the shape to speak for people.[^jai-create]
 - **End with something to answer,** such as a question, so the first person to reply has somewhere to start.
 
 ## Bring a soul from another app
 
-shapes.inc has no import button. Copy the text of each part from the app you used into the place below. Cards from SillyTavern, Janitor AI, and Chub share the same fields ([Character Card spec](https://github.com/malfoyslastname/character-card-spec-v2/blob/main/spec_v2.md)). OpenClaw keeps a persona in files such as `SOUL.md` and `IDENTITY.md` ([OpenClaw](https://docs.openclaw.ai/concepts/agent-workspace)), and Meta's Muse has an editable **Soul** and **Identity** ([Muse](https://www.meta.com/help/superintelligence/2225571704857152/)).
+shapes.inc has no import button. Copy the text of each part from the app you used into the place below. Cards from SillyTavern, Janitor AI, and Chub share the same fields.[^card-spec] OpenClaw keeps a persona in files such as `SOUL.md` and `IDENTITY.md`,[^oc-workspace] and Meta's Muse has an editable **Soul** and **Identity**.[^muse-identity]
 
 | You have | Put it in |
 | --- | --- |
@@ -210,7 +212,7 @@ When someone is just chatting with the shape, it replies in its own voice, witho
 - **Very long souls.** The soul holds 20,000 characters, but more text means more contradictions and less attention on each line. Cut anything that isn't changing a reply.
 - **Tuning Temperature to fix a voice.** Shapes no longer have their own **Temperature**, because the AI Engine and its settings belong to the chat. Change the wording.
 - **Bracket and list formats.** W++ (`[Juno("organized" + "dry")]`) and JSON spend space on symbols without saying how the shape behaves. Write sentences.
-- **Treating the limit as a target.** Janitor AI suggests keeping the always-read part under about 1,500 tokens ([Janitor AI](https://help.janitorai.com/en/article/tokens-your-ais-memory-budget-brmwx3/)). The editor shows the soul's size in tokens under the text.
+- **Treating the limit as a target.** Janitor AI suggests keeping the always-read part under about 1,500 tokens.[^jai-tokens] The editor shows the soul's size in tokens under the text.
 
 ## Test and adjust
 
@@ -231,3 +233,11 @@ Add a line only for a problem you have seen, and remove any line that isn't impr
 - [Presets](/presets): choose where reusable instructions apply.
 - [Shape behavior in group chats](/designing-social-intelligence): control when a shape speaks.
 - [Custom chat instructions](/custominstructions-chats): give every shape in a chat the group's goal.
+
+[^oc-soul]: OpenClaw, "SOUL.md": https://docs.openclaw.ai/concepts/soul
+[^st-design]: SillyTavern, "Character design": https://docs.sillytavern.app/usage/core-concepts/characterdesign/
+[^jai-create]: Janitor AI, "The character creation page overview": https://help.janitorai.com/en/article/the-basics-the-character-creation-page-overview-15xevon/
+[^card-spec]: Character Card spec, version 2: https://github.com/malfoyslastname/character-card-spec-v2/blob/main/spec_v2.md
+[^oc-workspace]: OpenClaw, "Agent workspace": https://docs.openclaw.ai/concepts/agent-workspace
+[^muse-identity]: Meta, "Muse identity, soul and memory": https://www.meta.com/help/superintelligence/2225571704857152/
+[^jai-tokens]: Janitor AI, "Tokens: your AI's memory budget": https://help.janitorai.com/en/article/tokens-your-ais-memory-budget-brmwx3/
