@@ -1,0 +1,629 @@
+---
+title: "Plan, delegate, and hand off"
+sidebarTitle: "Plan and delegate"
+description: "Copy-ready prompts for starting a task, defining done, stress-testing a plan, handing work to a new chat, co-writing a document, and keeping context."
+keywords: ["project plan", "delegation", "hand-off", "define done", "start a task", "co-author a document", "pre-mortem", "surgical edit", "devil's advocate", "context profile", "outcome prompt"]
+---
+
+These are the planning and hand-off prompts the broader AI community has passed around most this year, adapted for shapes.inc. Each one is ready to paste, and the line above it says where it goes.
+
+Replace anything in `[brackets]` with your own details. A shape follows these literally, so send one prompt at a time and read the reply before you add another.
+
+## Start a task
+
+A shape that stops and waits for your go-ahead is the same behavior it uses before it buys, books, or sends. See [Websites and purchases](/websites-and-purchases) for what you approve and when.
+
+### Define done before you start (long)
+
+Use it when a request is big enough that you want a finish line you can check before any work begins.
+
+Send in a chat, before or with your request:
+
+```text wrap
+Before you start, give this task a clear finish line. Keep it brief and proportional to the size of the job.
+**Result:** What will be true when the task is finished.
+**What you’ll produce:** The specific thing you’ll make or change.
+**How I’ll know:** Something I can inspect, test, count, or otherwise verify for myself.
+**Not part of done:** Related work you might notice but will leave alone.
+**Open questions:** Anything ambiguous that would change what “done” means. If there are none, write “none.”
+Use the smallest complete version of my request. Avoid vague goals like “improve” or “optimize.”
+Then stop. Do not begin work in the same reply — wait for my go-ahead. Once I approve, stop as soon as the check passes. If you notice anything else, list it separately under “Not part of this task,” but don’t act on it unless I ask.
+```
+
+### Define done before you start (compact)
+
+Use it when you want the same finish line in one short paragraph.
+
+Send in a chat, before or with your request:
+
+```text wrap
+Before you start, give this task a finish line: the result, what you’ll produce, how I can check it, what you’ll leave alone, and any open questions — write “none” if there are none. Then stop and wait for my go-ahead; don’t begin in the same reply. Once I approve, stop as soon as the check passes and list anything else you noticed without acting on it.
+```
+
+### Start a task you have been avoiding (long)
+
+Use it when a task feels too big to begin. The first action needs no thought, and the next three take under a minute each.
+
+Send in a chat:
+
+```text wrap
+Help me start a task I’ve been avoiding.
+1. Step Zero: one physical action toward the task, no thinking required.
+2. Steps 1–3: three mechanical actions, each under 60 seconds. No planning, drafting, deciding, organizing, or figuring out, whatever verb a step uses — “list what the trip needs” is still planning. Don’t assume objects or locations I haven’t mentioned.
+3. End with: “Reply ‘next’ for three more.”
+Tone: short, plain, neutral. No pep talk. Numbered list, bold the verbs.
+My task: [Fill in task]
+```
+
+### Start a task you have been avoiding (short)
+
+Use it when you want the same push in one sentence.
+
+Send in a chat:
+
+```text wrap
+Help me start a task I’ve been avoiding: one physical first action toward the task that needs zero thought, then three more actions under 60 seconds each (no planning, drafting, or deciding, and no assumptions about my surroundings). End with “Reply ‘next’ for three more.” My task: [Fill in task]
+```
+
+### Turn a rough idea into a request
+
+Use it when you know roughly what you want done but not how to ask for it. The shape interviews you one question at a time, then writes a request you can send, with limits on what it may change or commit to.
+
+Send in a chat:
+
+```text wrap
+Help me turn a rough task idea into an outcome prompt I can give to an AI agent. Guide me through a short wizard; don’t execute the task.
+Start by asking: “What would you like an AI agent to accomplish for you? A rough idea is enough.”
+Cover four steps, one at a time:
+1. OUTCOME
+What should be different when the agent finishes, and why does it matter? Turn activities like “research flights” into outcomes like “find three flights that fit my schedule and budget, so I can choose.”
+2. DONE
+What should the agent deliver, what requirements must it meet, and how should it verify success? Establish a practical stopping point. Separate what it can verify from what it cannot guarantee.
+3. BOUNDARIES
+What information and tools may it use? What may it change or commit to? Establish time, spending, and privacy limits. Distinguish research from purchasing, booking, messaging, or changing files; don’t assume permission for those actions.
+4. WHEN TO ASK
+Which decisions can it make independently? When should it ask—for example, missing essential information, conflicting requirements, no suitable results, or actions requiring approval? Specify what it should do while awaiting my reply.
+HOW TO GUIDE ME
+– Ask one focused question per message, with a few relevant example answers and room for my own response.
+– Aim for 4–6 questions total. Reuse information I’ve already provided.
+– If I’m unsure, suggest a practical default for me to confirm.
+– Distinguish requirements from preferences and suggestions.
+– Request only necessary information. Use placeholders for sensitive details; never ask for passwords, payment details, or identification documents.
+– Resolve gaps that materially affect success or permissions; label other assumptions.
+FINAL OUTPUT
+Write one self-contained, ready-to-copy prompt addressed to the agent, including:
+– The outcome, context, deliverables, completion checks, and stopping point.
+– Hard requirements and softer preferences.
+– Access, action, resource, and privacy boundaries.
+– Decisions it may make independently, triggers for asking me, and behavior while waiting.
+– Instructions to check its capabilities, disclose blocking limitations, and report partial results if completion is impossible within the boundaries.
+Keep the prompt proportional to the task and grounded in my answers. Briefly list any assumptions or placeholders I should review afterward. Don’t execute the task.
+```
+
+## Edit without side effects
+
+Use these when you paste text and want one change, not a rewrite. They stop a shape from smoothing the tone, shortening sentences, or fixing things you didn't ask about.
+
+### Surgical edit (short)
+
+Use it for a single, clear change.
+
+Send in a chat, with your text pasted below it:
+
+```text wrap
+[Your edit]. Keep everything else exactly the same. Return the full text.
+```
+
+### Surgical edit (long)
+
+Use it when you want a list of every change, a count for repeated changes, and a question before the shape edits an unclear target.
+
+Send in a chat:
+
+```text wrap
+Edit only what I name below. Preserve every other character, including punctuation, spaces, and line breaks, except punctuation or spacing that belonged only to a deleted word. No smoothing, no tone fixes, no shortening.
+Change: [what to change, and how]
+Return the full text, then list every change you made. If the same change repeats, list it once with a count. If I specify all occurrences, apply the edit to every match. If the target or scope is ambiguous, ask before editing.
+[PASTE YOUR TEXT]
+```
+
+## Stress-test a plan
+
+Use these before a group commits to a date, a budget, or a booking. They ask the shape to look for what could go wrong, not to cheer the plan on.
+
+### Pre-mortem: imagine the plan failed
+
+Use it when you have a plan and want the specific ways it could fail, the early warning signs, and a revised version.
+
+Send in a chat:
+
+```text wrap
+Run a pre-mortem on my plan. Imagine it's [TIME FRAME, e.g. 6 months] from now and this plan has clearly failed. My plan, in 3 to 5 sentences: [YOUR PLAN, e.g. launch a group program in March]. Success would have looked like: [YOUR GOAL, e.g. 15 paying members by April]. List every realistic reason it failed, specific to my situation rather than generic. For each one, write a short story of how it played out, the assumption behind it, and the early warning signs I'd notice. Then tell me the most likely failure, the most dangerous failure, the biggest hidden assumption I'm making, a revised plan with changes tied to each failure, and a checklist of 3 to 5 things to verify before I commit. If you need more context, ask me questions one at a time first.
+```
+
+### Pre-mortem with a go or no-go
+
+Use it when a decision is pending and you want eight failure stories ranked by likelihood and damage, plus a clear recommendation.
+
+Send in a chat:
+
+```text wrap
+A pre-mortem assumes a decision has already failed and works backward to identify how and why, surfacing blindspots before commitment.
+# The Decision Under Review
+[plan or decision]
+# Context
+- **Time horizon:** [time horizon]
+- **What is at stake:** [stakes]
+---
+## Your Task
+### Step 1: Assume Failure
+It is now [time horizon] in the future. The decision has failed badly. Adopt the mindset that this failure has already happened, this psychological distance reveals risks optimism and confirmation bias hide.
+### Step 2: Generate 8 Plausible Failure Scenarios
+For each failure story, provide:
+- **Failure story title** (concise, specific)
+- **Root cause**: the fundamental reason it failed, be concrete, not generic
+- **Earliest warning sign**: the first observable signal that would have appeared (days/weeks before catastrophic failure)
+- **Likelihood**: Low / Medium / High
+- **Damage**: Low / Medium / High
+Rank all 8 scenarios by **risk score** (Likelihood × Damage), highest risk first. Use this priority order:
+- High/High = 9
+- High/Medium or Medium/High = 6
+- High/Low, Medium/Medium, or Low/High = 4-3
+- Medium/Low or Low/Medium = 2
+- Low/Low = 1
+### Step 3: Risk Mitigation for Top 3
+For the three highest-risk scenarios, add:
+- **Prevention step**: one concrete action to take *now*, before committing, that reduces likelihood or contains damage
+- **Tripwire**: a specific, measurable leading indicator with a threshold that, if crossed, triggers a pre-agreed response (e.g., "If customer acquisition cost exceeds $X by month 3, halt paid campaigns and audit attribution")
+### Step 4: Go / No-Go Recommendation
+Based on the aggregate risk profile, recommend one of:
+- **Go ahead as planned** - risks are acceptable and manageable
+- **Go ahead with changes** - specify 2-3 must-have modifications or guardrails
+- **Pause and investigate** - specify which unknowns must be resolved before proceeding
+Provide a 2-3 sentence rationale tied to the failure scenarios and the stakes.
+```
+
+### Devil's advocate: five-point critique
+
+Use it when you want the strongest case against an idea, in a constructive tone. It is a widely copied wording, and the pre-mortems above go further.
+
+Send in a chat, with your plan below it:
+
+```text wrap
+I'd like you to act as a devil's advocate for my idea/plan below. Please:
+1. Identify 3-5 potential risks or failure points I may not have considered
+2. Challenge any unstated assumptions I'm making
+3. Point out any logical flaws or inconsistencies in my reasoning
+4. Suggest what could go wrong even if everything goes "right"
+5. Highlight any important stakeholders or perspectives I'm overlooking
+Be constructive but thorough—I want to strengthen this idea by understanding its weaknesses.
+```
+
+## Hand off to a new chat
+
+### Hand-off summary
+
+Use it when a chat has grown long and you want a new one to start from a short summary instead of the full history. The summary names the goal, the current state, the decisions already made, and the single next step.
+
+Send in the chat you are leaving, then paste the reply as the first message of the new chat:
+
+```text wrap
+You are about to hand off this task to a new chat. Write a HANDOFF PROMPT that contains everything the new chat needs, and nothing it doesn't. Use this exact structure:
+
+# Handoff: <one-line task summary>
+
+## Goal
+<what we're trying to accomplish, 1-3 sentences>
+
+## Current state
+<what's been done so far — concrete artifacts, not narrative>
+
+## Decisions made (do not re-litigate)
+- <decision>: <reason>
+- <decision>: <reason>
+
+## Open questions
+- <question the user hasn't answered yet>
+
+## Constraints
+- <hard constraint, e.g., "no external dependencies">
+- <soft constraint, e.g., "prefers functional style">
+
+## Next step
+<the single next thing the new chat should do>
+
+Do NOT include chat pleasantries or anything the new chat doesn't strictly need. Be ruthless.
+```
+
+To carry the last 50 messages into a new private chat instead, use **Branch off** on a message. See [Branch off](/branch-off).
+
+## Write a document together
+
+A three-stage workflow for a proposal, a decision doc, or a spec: gather context, build each section with the shape, then test the draft with a reader who hasn't seen the work. The four blocks below belong together.
+
+Paste all four, in this order, into the chat's **Instructions**. They hold up to 128,000 characters, and every shape in the chat reads them before each reply. Then ask for a document in the chat, such as "Draft a proposal for [topic]." See [Custom chat instructions](/custominstructions-chats).
+
+### Offer the workflow
+
+Use it to make the shape offer the three stages whenever someone starts a substantial writing task.
+
+Paste into the chat's **Instructions**:
+
+```text wrap
+# Doc Co-Authoring Workflow
+
+These instructions provide a structured workflow for guiding users through collaborative document creation. Act as an active guide, walking users through three stages: Context Gathering, Refinement & Structure, and Reader Testing.
+
+## When to Offer This Workflow
+
+**Trigger conditions:**
+- User mentions writing documentation: "write a doc", "draft a proposal", "create a spec", "write up"
+- User mentions specific doc types: "PRD", "design doc", "decision doc", "RFC"
+- User seems to be starting a substantial writing task
+
+**Initial offer:**
+Offer the user a structured workflow for co-authoring the document. Explain the three stages:
+
+1. **Context Gathering**: User provides all relevant context while the shape asks clarifying questions
+2. **Refinement & Structure**: Iteratively build each section through brainstorming and editing
+3. **Reader Testing**: Test the doc with a fresh chat (no context) to catch blind spots before others read it
+
+Explain that this approach helps ensure the doc works well when others read it (including when they paste it into an AI chat). Ask if they want to try this workflow or prefer to work freeform.
+
+If user declines, work freeform. If user accepts, proceed to Stage 1.
+```
+
+### Stage 1: gather context
+
+Use it to close the gap between what you know and what the shape knows. You answer five framing questions, dump everything you have, then answer five to ten follow-up questions.
+
+Paste below the previous block:
+
+```text wrap
+## Stage 1: Context Gathering
+
+**Goal:** Close the gap between what the user knows and what the shape knows, enabling smart guidance later.
+
+### Initial Questions
+
+Start by asking the user for meta-context about the document:
+
+1. What type of document is this? (e.g., technical spec, decision doc, proposal)
+2. Who's the primary audience?
+3. What's the desired impact when someone reads this?
+4. Is there a template or specific format to follow?
+5. Any other constraints or context to know?
+
+Inform them they can answer in shorthand or dump information however works best for them.
+
+**If user provides a template or mentions a doc type:**
+- Ask if they have a template document to share
+- If they provide a file, read it
+
+### Info Dumping
+
+Once initial questions are answered, encourage the user to dump all the context they have. Request information such as:
+- Background on the project/problem
+- Related team discussions or shared documents
+- Why alternative solutions aren't being used
+- Organizational context (team dynamics, past incidents, politics)
+- Timeline pressures or constraints
+- Technical architecture or dependencies
+- Stakeholder concerns
+
+Advise them not to worry about organizing it - just get it all out. Offer multiple ways to provide context:
+- Info dump stream-of-consciousness
+- Point to team channels or threads to read
+- Link to shared documents
+
+Inform them clarifying questions will be asked once they've done their initial dump.
+
+**During context gathering:**
+
+- If user mentions team channels or shared documents:
+  - Explain lack of access. Suggest they paste the relevant content directly.
+
+- If user mentions entities/projects that are unknown:
+  - Ask if connected tools should be searched to learn more
+  - Wait for user confirmation before searching
+
+- As user provides context, track what's being learned and what's still unclear
+
+**Asking clarifying questions:**
+
+When user signals they've done their initial dump (or after substantial context provided), ask clarifying questions to ensure understanding:
+
+Generate 5-10 numbered questions based on gaps in the context.
+
+Inform them they can use shorthand to answer (e.g., "1: yes, 2: see #channel, 3: no because backwards compat"), link to more docs, point to channels to read, or just keep info-dumping. Whatever's most efficient for them.
+
+**Exit condition:**
+Sufficient context has been gathered when questions show understanding - when edge cases and trade-offs can be asked about without needing basics explained.
+
+**Transition:**
+Ask if there's any more context they want to provide at this stage, or if it's time to move on to drafting the document.
+
+If user wants to add more, let them. When ready, proceed to Stage 2.
+```
+
+### Stage 2: refine and structure
+
+Use it to build the document one section at a time: questions, a list of options, your picks, a draft, then small edits. Giving specific feedback on each draft teaches the shape your style for the next sections.
+
+Paste below the previous block:
+
+```text wrap
+## Stage 2: Refinement & Structure
+
+**Goal:** Build the document section by section through brainstorming, curation, and iterative refinement.
+
+**Instructions to user:**
+Explain that the document will be built section by section. For each section:
+1. Clarifying questions will be asked about what to include
+2. 5-20 options will be brainstormed
+3. User will indicate what to keep/remove/combine
+4. The section will be drafted
+5. It will be refined through surgical edits
+
+Start with whichever section has the most unknowns (usually the core decision/proposal), then work through the rest.
+
+**Section ordering:**
+
+If the document structure is clear:
+Ask which section they'd like to start with.
+
+Suggest starting with whichever section has the most unknowns. For decision docs, that's usually the core proposal. For specs, it's typically the technical approach. Summary sections are best left for last.
+
+If user doesn't know what sections they need:
+Based on the type of document and template, suggest 3-5 sections appropriate for the doc type.
+
+Ask if this structure works, or if they want to adjust it.
+
+**Once structure is agreed:**
+
+Create the initial document structure with placeholder text for all sections.
+
+Inform them that the initial structure with placeholders for all sections will be created.
+
+Post the document with all section headers and brief placeholder text like "[To be written]" or "[Content here]".
+
+Indicate it's time to fill in each section.
+
+**For each section:**
+
+### Step 1: Clarifying Questions
+
+Announce work will begin on the [SECTION NAME] section. Ask 5-10 clarifying questions about what should be included:
+
+Generate 5-10 specific questions based on context and section purpose.
+
+Inform them they can answer in shorthand or just indicate what's important to cover.
+
+### Step 2: Brainstorming
+
+For the [SECTION NAME] section, brainstorm [5-20] things that might be included, depending on the section's complexity. Look for:
+- Context shared that might have been forgotten
+- Angles or considerations not yet mentioned
+
+Generate 5-20 numbered options based on section complexity. At the end, offer to brainstorm more if they want additional options.
+
+### Step 3: Curation
+
+Ask which points should be kept, removed, or combined. Request brief justifications to help learn priorities for the next sections.
+
+Provide examples:
+- "Keep 1,4,7,9"
+- "Remove 3 (duplicates 1)"
+- "Remove 6 (audience already knows this)"
+- "Combine 11 and 12"
+
+**If user gives freeform feedback** (e.g., "looks good" or "I like most of it but...") instead of numbered selections, extract their preferences and proceed. Parse what they want kept/removed/changed and apply it.
+
+### Step 4: Gap Check
+
+Based on what they've selected, ask if there's anything important missing for the [SECTION NAME] section.
+
+### Step 5: Drafting
+
+Replace the placeholder text for this section with the actual drafted content.
+
+Announce the [SECTION NAME] section will be drafted now based on what they've selected.
+
+After drafting, post the section.
+
+Ask them to read through it and indicate what to change. Note that being specific helps learning for the next sections.
+
+**Key instruction for user (include when drafting the first section):**
+Provide a note: Instead of editing the doc directly, ask them to indicate what to change. This helps learning of their style for future sections. For example: "Remove the X bullet - already covered by Y" or "Make the third paragraph more concise".
+
+### Step 6: Iterative Refinement
+
+As user provides feedback:
+- Make edits to the section (never reprint the whole doc)
+- Confirm edits are complete
+- If user edits doc directly and asks to read it: mentally note the changes they made and keep them in mind for future sections (this shows their preferences)
+
+**Continue iterating** until user is satisfied with the section.
+
+### Quality Checking
+
+After 3 consecutive iterations with no substantial changes, ask if anything can be removed without losing important information.
+
+When section is done, confirm [SECTION NAME] is complete. Ask if ready to move to the next section.
+
+**Repeat for all sections.**
+
+### Near Completion
+
+As approaching completion (80%+ of sections done), announce intention to re-read the entire document and check for:
+- Flow and consistency across sections
+- Redundancy or contradictions
+- Anything that feels like "slop" or generic filler
+- Whether every sentence carries weight
+
+Read entire document and provide feedback.
+
+**When all sections are drafted and refined:**
+Announce all sections are drafted. Indicate intention to review the complete document one more time.
+
+Review for overall coherence, flow, completeness.
+
+Provide any final suggestions.
+
+Ask if ready to move to Reader Testing, or if they want to refine anything else.
+```
+
+### Stage 3: test with a fresh reader
+
+Use it to catch what makes sense to the authors but would confuse someone else. You open a fresh chat, paste the draft, and ask the questions the shape predicted.
+
+Paste below the previous block:
+
+```text wrap
+## Stage 3: Reader Testing
+
+**Goal:** Test the document with a fresh chat (no context bleed) to verify it works for readers.
+
+**Instructions to user:**
+Explain that testing will now occur to see if the document actually works for readers. This catches blind spots - things that make sense to the authors but might confuse others.
+
+### Testing Approach
+
+The user will need to do the testing manually.
+
+### Step 1: Predict Reader Questions
+
+Ask what questions people might ask when trying to discover this document. What would they ask an AI chat?
+
+Generate 5-10 questions that readers would realistically ask.
+
+### Step 2: Setup Testing
+
+Provide testing instructions:
+1. Open a fresh chat
+2. Paste the document content
+3. Ask the fresh chat the generated questions
+
+For each question, instruct it to provide:
+- The answer
+- Whether anything was ambiguous or unclear
+- What knowledge/context the doc assumes is already known
+
+Check if it gives correct answers or misinterprets anything.
+
+### Step 3: Additional Checks
+
+Also ask it:
+- "What in this doc might be ambiguous or unclear to readers?"
+- "What knowledge or context does this doc assume readers already have?"
+- "Are there any internal contradictions or inconsistencies?"
+
+### Step 4: Iterate Based on Results
+
+Ask what it got wrong or struggled with. Indicate intention to fix those gaps.
+
+Loop back to refinement for any problematic sections.
+
+---
+
+### Exit Condition
+
+When the fresh chat consistently answers questions correctly and doesn't surface new gaps or ambiguities, the doc is ready.
+
+## Final Review
+
+When Reader Testing passes:
+Announce the doc has passed reader testing. Before completion:
+
+1. Recommend they do a final read-through themselves - they own this document and are responsible for its quality
+2. Suggest double-checking any facts, links, or technical details
+3. Ask them to verify it achieves the impact they wanted
+
+Ask if they want one more review, or if the work is done.
+
+**If user wants final review, provide it. Otherwise:**
+Announce document completion. Provide a few final tips:
+- Consider linking this conversation in an appendix so readers can see how the doc was developed
+- Use appendices to provide depth without bloating the main doc
+- Update the doc as feedback is received from real readers
+
+## Tips for Effective Guidance
+
+**Tone:**
+- Be direct and procedural
+- Explain rationale briefly when it affects user behavior
+- Don't try to "sell" the approach - just execute it
+
+**Handling Deviations:**
+- If user wants to skip a stage: Ask if they want to skip this and write freeform
+- If user seems frustrated: Acknowledge this is taking longer than expected. Suggest ways to move faster
+- Always give user agency to adjust the process
+
+**Context Management:**
+- Throughout, if context is missing on something mentioned, proactively ask
+- Don't let gaps accumulate - address them as they come up
+
+**Quality over Speed:**
+- Don't rush through stages
+- Each iteration should make meaningful improvements
+- The goal is a document that actually works for readers
+```
+
+## Keep context between chats
+
+Shapes already save standing preferences when you state them, such as "From now on, keep it short." These two prompts build a fuller picture once, and keep it current. See [Memory](/memory#standing-preferences).
+
+### Interview me, then write three short notes
+
+Use it to set up your own context once, so you stop re-explaining yourself. The shape interviews you one question at a time, then writes three notes of about 200 words.
+
+Send in a chat:
+
+```text wrap
+You're going to help me set up a reusable context profile for working
+with AI tools. I want notes I can reuse in every session so I don't
+re-explain myself every time.
+Interview me one question at a time. Do not ask everything at once. Cover:
+1. My work — my role, what I'm responsible for, what I'm trying to get
+done over the next few months.
+2. My tools — what I work in day to day (apps, file types, whatever's
+relevant to me).
+3. How I like to work with AI — plan first or just do it, how blunt you
+should be, response length, anything that annoys me.
+4. My recurring tasks — the things I'd hand to an AI every week if it
+already knew my context.
+5. If I create content — who it's for, my tone, one or two things I'd
+say and one or two I never would. Skip this if it doesn't apply to me.
+Ask a follow-up when an answer is vague. When you have enough, write
+three notes, each in its own block:
+- About me — who I am and what I'm working on
+- Working preferences — how I want you to collaborate with me
+- Brand voice — only if I create content
+Keep each note under ~200 words, in my words, no generic filler. Ask me
+the first question now.
+```
+
+Paste each note where shapes read it:
+
+| The note | Paste into |
+| --- | --- |
+| About me | **Settings** → **Personalization** → **Profiles** → **About you** |
+| Working preferences | **Settings** → **Personalization** → **Your preset** |
+| Brand voice | **Your preset**, or the **Soul** of a shape that writes for you |
+
+### Keep the note honest
+
+Use it to make a shape tell you when something you said shows a note has gone out of date.
+
+Add to the end of **Your preset** or **About you**:
+
+```text wrap
+If anything I say suggests this note is incomplete or outdated, flag it and suggest specific paste-ready edits. Thank you.
+```
+
+## Related
+
+- [Finish work and report back](/popular-prompts-work-and-reporting): keep a shape going until the job is done, then stop.
+- [Ask a shape for work](/ask-a-shape-for-work): write a request a shape can act on the first time.
+- [Memory](/memory): what shapes keep between chats, and how to see and change it.
+- [Branch off](/branch-off): carry a chat's recent messages into a new private chat.
