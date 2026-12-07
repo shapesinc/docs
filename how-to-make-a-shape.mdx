@@ -30,12 +30,15 @@ The card fills the form for you to review before you create the shape:
 | Description, personality and scenario | The **Soul**, under short headings |
 | System prompt and post-history instructions | A custom **Response style** |
 | First message | **First message** |
-| Example messages | **Example chats** |
+| Other greetings | You pick which greeting is the **First message**. The rest are kept in **Knowledge** as one entry named **Other greetings**. |
+| Example messages | **Example chats**, one per exchange |
 | Lorebook entries that are turned on | **Knowledge** entries. Always-on entries stay always on, and entries with keywords come up when someone mentions one. |
 
 `{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. The card's own words are kept as written; a soul, greeting or response style longer than its limit stays whole, and **Create** waits until you shorten it.
 
-A shape has one greeting, so the card's other greetings aren't carried over, and neither are creator notes or tags. A note above the form lists what was left out. Remove the import with its **×** to start over.
+A note above the form lists what will be added, what changed on the way in, and what was left out (creator notes and tags). When the soul is over its limit, the note can move the scenario or the overflow into **Knowledge**. Remove the import with its **×** to start over.
+
+To bring a lorebook or a card into a shape you already have, see [Import into a shape you already have](/move-from-another-app#import-into-a-shape-you-already-have).
 
 ### Import an agent's soul files
 
@@ -100,7 +103,7 @@ Settings to know:
 - **Soul** holds everything about who the shape is. `{user}` and `{shape}` are highlighted as you type, and buttons above the text insert them. See [Write a shape](/write-a-shape).
 - **Response style** (in **Soul**) sets the length and format of every reply: **Human** (short, casual texts), **Short creative**, **Long creative**, **Intelligence**, **Balanced**, **Unrestricted**, or **Custom**. Choose **Custom** to edit **Instructions**. Built-in instruction text is hidden while that style is selected; existing saved presets are preserved.
 - **Image instructions** (in **Soul**) are added to every picture the shape makes.
-- **Knowledge** entries each have a **When to use**: **Auto** (looked up when a chat needs it), **Always** (in every reply), or **When mentioned** (when a recent message says one of the words or phrases you list, in any language). Always entries share a fixed amount of room in each reply, oldest first, so keep them short. Entries you added before this are **Auto**. **Used in recent replies**, at the bottom of **Knowledge**, shows which entries the shape's latest replies used and how.
+- **Knowledge** entries each have a **When to use**: **Auto** (looked up when a chat needs it), **Always** (in every reply), or **When mentioned** (when a recent message says one of the words or phrases you list, in any language). Always entries share 6,000 characters in each reply, oldest first, so keep them short. **Import lorebook** adds entries from a lorebook file or from the lorebook inside a character card, and shows what it will add before it does; see [What a lorebook becomes](/move-from-another-app#what-a-lorebook-becomes). Entries you added before this are **Auto**. **Used in recent replies**, at the bottom of **Knowledge**, shows which entries the shape's latest replies used and how.
 - **Example chats** (in **Soul**) are pairs of a message and the reply you'd want. They used to be the **Training** section, and old links to **Training** open **Soul**.
 - **Bio** (in **Profile**) is the description on the shape's direct page. There are no public browse, featured, or explore pages. People find a shape by asking a shape to search, by its link, or by its @username.
 - **Username** (in **Profile**) is the shape's @username and the last part of its link. See [Change a shape's username](/faq/how-do-i-edit-my-shapes-profile#change-a-shapes-username).
