@@ -2,7 +2,7 @@
 title: "Write a shape's soul and instructions"
 sidebarTitle: "Write a shape"
 description: "Describe how a shape behaves, show its voice with examples, and put each instruction where it belongs."
-keywords: ["shape soul", "Soul", "shape personality", "shape instructions", "Description", "Response style", "Example chats", "Training", "Knowledge", "group chat behavior"]
+keywords: ["shape soul", "Soul", "shape personality", "shape instructions", "Description", "Response style", "Example chats", "Training", "Knowledge", "group chat behavior", "SOUL.md", "OpenClaw", "SillyTavern", "Janitor AI", "character card", "import a card", "W++", "lorebook"]
 ---
 
 A shape follows what you write closely and literally. A short, specific soul that describes how the shape behaves works better than a long list of rules.
@@ -19,6 +19,7 @@ Owners write a shape's own instructions in the shape editor: **Settings** → **
 | Show how it answers a kind of message | **Soul** → **Example chats** |
 | Set the style of every picture the shape makes | **Soul** → **Image instructions** |
 | Set how every shape replies to you | **Settings** → **Personalization** → **Your preset** |
+| Tell shapes who you are | **Settings** → **Personalization** → **Profiles** → **About you** |
 | Give every shape in one chat the group's goal | The chat's **Settings** → **AI settings** → **Instructions** |
 | Keep a fact that comes up in conversation | [Memory](/memory): say "Remember that Sam is vegetarian." |
 
@@ -75,6 +76,29 @@ Why the second one works:
 - The rules carry their reasons, so the shape handles situations the text never mentions.
 - It says when to speak and how much in plain sentences, with no capital letters and no "never" list.
 
+## Lay out a longer soul
+
+Once a soul runs past a few paragraphs, headings keep it easy to edit. The shape reads the headings as part of the text, so name each one for what it holds. This layout borrows the sections OpenClaw's `SOUL.md` template has used: core truths, boundaries, and vibe ([OpenClaw](https://docs.openclaw.ai/concepts/soul)).
+
+```text wrap
+## Who {shape} is
+One or two sentences: what {shape} does, and for whom.
+
+## How {shape} talks
+Six to ten lines on tone and working style, then two or three lines {shape} would really say.
+
+## What {shape} cares about
+What it likes, what it can't stand, and what it wants out of a conversation.
+
+## Boundaries
+What {shape} won't do, and what it asks about before doing it, each with the reason.
+
+## In a group
+When {shape} speaks, who it answers, and how it helps the group decide.
+```
+
+**Boundaries** is the section most souls leave out. Write it as behavior with a reason: "`{shape}` asks before it books anything, because plans in this group change fast."
+
 ## Show the voice with examples
 
 Examples steer tone more reliably than description. There are two places for them, and the shape reads them differently.
@@ -88,6 +112,14 @@ Write a few varied pairs for the situations that matter most. One pair for the t
 When someone says: where should we eat saturday
 {shape} replies: Two that fit everyone, {user}. Taberna Rosa is about 25 each, loud, and a five-minute walk. Mar Azul is about 40 each, quiet, and a 15-minute cab. Which matters more, price or quiet?
 ```
+
+People who write for SillyTavern and Janitor AI lean on examples more than on description, and their habits carry over ([SillyTavern](https://docs.sillytavern.app/usage/core-concepts/characterdesign/)):
+
+- **Examples set the length.** The shape matches the length and layout of its examples and its first message. Write them at the size you want replies to be.
+- **Show a trait in a line instead of naming it.** "`{shape}: Two of you said under 50 and one said whatever, so I'm treating it as under 50.`" shows a shape that keeps budgets straight, without the word "organized".
+- **Keep the other side short.** A short message on the left of an example chat keeps the shape's reply the thing it learns from.
+- **Cover different moments.** A question it answers, a request it pushes back on, and a time it stays brief teach more than three of the same.
+- **Save replies you'd want again.** On a reply in a chat, open the **⋯** menu and select **Add to training**. It opens the reply with the message it answered. Edit either side, then select **Save** to add the pair to the shape's **Example chats**. Only the shape's owners see this option.
 
 **Knowledge** works the same way. The shape doesn't read all of it on every reply. It pulls the entries that match the latest message, the person it is replying to, and a set of common topics such as its personality, likes, relationships, and commands.
 
@@ -125,6 +157,34 @@ They are replaced everywhere the shape reads instructions: the soul, **Response 
 
 The first message then counts as something the shape said, so it sets the voice for the replies that follow. Write it in the voice you described, and keep it short. It holds 3,000 characters. Leave it empty and the shape opens each chat its own way. See [Set an initial message](/initialmessages).
 
+- **Write it at the length you want replies to be.** It is the first reply the shape sees from itself, and the next ones follow its length and layout ([SillyTavern](https://docs.sillytavern.app/usage/core-concepts/characterdesign/)).
+- **Speak only for the shape.** A first message that says what `{user}` does, thinks, or answers teaches the shape to speak for people ([Janitor AI](https://help.janitorai.com/en/article/the-basics-the-character-creation-page-overview-15xevon/)).
+- **End with something to answer,** such as a question, so the first person to reply has somewhere to start.
+
+## Bring a soul from another app
+
+shapes.inc has no import button. Copy the text of each part from the app you used into the place below. Cards from SillyTavern, Janitor AI, and Chub share the same fields ([Character Card spec](https://github.com/malfoyslastname/character-card-spec-v2/blob/main/spec_v2.md)). OpenClaw keeps a persona in files such as `SOUL.md` and `IDENTITY.md` ([OpenClaw](https://docs.openclaw.ai/concepts/agent-workspace)), and Meta's Muse has an editable **Soul** and **Identity** ([Muse](https://www.meta.com/help/superintelligence/2225571704857152/)).
+
+| You have | Put it in |
+| --- | --- |
+| **Description**, **Personality**, `SOUL.md`, or a Muse **Soul** | **Soul** |
+| **Scenario** | The chat's **Instructions** when it describes one situation, or the **Soul** when it is always true |
+| **First message** (Janitor AI: **Initial Message**) | **Soul** → **First message**. A shape has one, so pick your favorite of any alternate greetings |
+| **Example dialogue**, in blocks that start with `<START>` | **Example chats**, one pair per exchange |
+| **System prompt** or **Post-history instructions** | **Response style** → **Custom**, keeping only what sets length and format |
+| Lorebook entries, including Janitor AI lorebook scripts | **Knowledge**, one entry per lorebook entry |
+| **Creator's notes**, tagline, or bio | **Bio** |
+| `IDENTITY.md` or a Muse **Identity**: name, avatar, and vibe | **Name**, the picture, and the first line of the soul |
+| Your own persona, or `USER.md` | **Settings** → **Personalization** → **Profiles** → **About you** |
+| `MEMORY.md` | Say each fact in a chat with the shape: "Remember that the cabin has no wifi." |
+
+Then clean it up:
+
+- **Change the placeholders.** `{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. Other macros, such as `{{random}}`, aren't filled in. Remove them.
+- **Leave out lorebook keywords.** **Knowledge** finds an entry by what the entry says, not by trigger words. Name the subject inside the entry.
+- **Rewrite bracket lists as sentences.** See [Habits to drop](#habits-to-drop).
+- **Move what describes you out of the soul.** Lines about `{user}`'s looks, history, or feelings belong in your profile's **About you**, so each person in a chat is described by their own profile.
+
 <span id="chat-mode-and-agent-chats" />
 
 ## How a shape reads it in a chat
@@ -149,6 +209,8 @@ When someone is just chatting with the shape, it replies in its own voice, witho
 - **Adjective piles.** "Witty, warm, sarcastic" leaves the behavior to chance. Describe what the shape does.
 - **Very long souls.** The soul holds 20,000 characters, but more text means more contradictions and less attention on each line. Cut anything that isn't changing a reply.
 - **Tuning Temperature to fix a voice.** Shapes no longer have their own **Temperature**, because the AI Engine and its settings belong to the chat. Change the wording.
+- **Bracket and list formats.** W++ (`[Juno("organized" + "dry")]`) and JSON spend space on symbols without saying how the shape behaves. Write sentences.
+- **Treating the limit as a target.** Janitor AI suggests keeping the always-read part under about 1,500 tokens ([Janitor AI](https://help.janitorai.com/en/article/tokens-your-ais-memory-budget-brmwx3/)). The editor shows the soul's size in tokens under the text.
 
 ## Test and adjust
 
@@ -158,6 +220,10 @@ When someone is just chatting with the shape, it replies in its own voice, witho
 4. Change one thing in the editor, select **Save**, and send the same message again.
 
 Add a line only for a problem you have seen, and remove any line that isn't improving replies.
+
+- **Keep a test script.** Write ten or so messages your group really sends: a question, a request, a joke, a disagreement. Send the same ones after each change and compare.
+- **Test a big change in a new chat.** The shape's earlier replies in a chat pull it toward the old voice. Start a new chat, or type `/wack` in a chat you own to reset the shape's short-term memory. See [Memory commands](/memory#memory-commands).
+- **Rewrite the soul in the editor.** You can ask a shape in any chat to add **Knowledge** or an example chat to a shape you own ([How chats work](/chat-and-agent-modes)). For the soul itself, use the editor, where you see all of it.
 
 ## Related
 
