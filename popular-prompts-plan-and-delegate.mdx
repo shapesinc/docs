@@ -5,13 +5,13 @@ description: "Copy-ready prompts for starting a task, defining done, stress-test
 keywords: ["project plan", "delegation", "hand-off", "define done", "start a task", "co-author a document", "pre-mortem", "surgical edit", "devil's advocate", "context profile", "outcome prompt"]
 ---
 
-These are the planning and hand-off prompts the broader AI community has passed around most this year, adapted for shapes.inc. Each one is ready to paste, and the line above it says where it goes.
+These are planning and hand-off prompts from the broader AI community, adapted for shapes.inc. Each one is ready to paste, and the line above it says where it goes.
 
 Replace anything in `[brackets]` with your own details. A shape follows these literally, so send one prompt at a time and read the reply before you add another.
 
 ## Start a task
 
-A shape that stops and waits for your go-ahead is the same behavior it uses before it buys, books, or sends. See [Websites and purchases](/websites-and-purchases) for what you approve and when.
+These prompts make a shape stop and wait for your go-ahead before it starts. That is separate from approvals: a shape asks before it pays, books, or deletes, whatever a prompt says. See [Websites and purchases](/websites-and-purchases) for what you approve and when.
 
 ### Define done before you start (long)
 
@@ -208,7 +208,7 @@ Use it when a chat has grown long and you want a new one to start from a short s
 Send in the chat you are leaving, then paste the reply as the first message of the new chat:
 
 ```text wrap
-You are about to hand off this task to a new chat. Write a HANDOFF PROMPT that contains everything the new chat needs, and nothing it doesn't. Use this exact structure:
+You are about to hand off this task to a new chat. Write a hand-off prompt that contains everything the new chat needs, and nothing it doesn't. Use this exact structure:
 
 # Handoff: <one-line task summary>
 
@@ -226,22 +226,22 @@ You are about to hand off this task to a new chat. Write a HANDOFF PROMPT that c
 - <question the user hasn't answered yet>
 
 ## Constraints
-- <hard constraint, e.g., "no external dependencies">
-- <soft constraint, e.g., "prefers functional style">
+- <hard constraint, e.g., "total under 1,200">
+- <soft constraint, e.g., "prefers direct flights">
 
 ## Next step
 <the single next thing the new chat should do>
 
-Do NOT include chat pleasantries or anything the new chat doesn't strictly need. Be ruthless.
+Do not include chat pleasantries or anything the new chat doesn't strictly need. Be ruthless.
 ```
 
-To carry the last 50 messages into a new private chat instead, use **Branch off** on a message. See [Branch off](/branch-off).
+A shape can also start the new chat for you and carry the task over. See [Hand off work to another chat](/tasks#hand-off-work-to-another-chat). In a group chat, **Branch off** on a message copies up to the last 50 messages into a new private chat. See [Branch off](/branch-off).
 
 ## Write a document together
 
-A three-stage workflow for a proposal, a decision doc, or a spec: gather context, build each section with the shape, then test the draft with a reader who hasn't seen the work. The four blocks below belong together.
+A three-stage workflow for a proposal, a decision doc, or a spec: gather context, build each section with the shape, then test the draft on a reader who hasn't seen the work. The four blocks below belong together.
 
-Paste all four, in this order, into the chat's **Instructions**. They hold up to 128,000 characters, and every shape in the chat reads them before each reply. Then ask for a document in the chat, such as "Draft a proposal for [topic]." See [Custom chat instructions](/custominstructions-chats).
+Paste all four, in this order, into the chat's **Instructions**, below anything already there. Together they are about 12,000 characters. The **Instructions** hold up to 128,000, and every shape in the chat reads them before each reply. Then ask for a document in the chat, such as "Draft a proposal for [topic]." See [Custom chat instructions](/custominstructions-chats).
 
 ### Offer the workflow
 
@@ -266,7 +266,7 @@ Offer the user a structured workflow for co-authoring the document. Explain the 
 
 1. **Context Gathering**: User provides all relevant context while the shape asks clarifying questions
 2. **Refinement & Structure**: Iteratively build each section through brainstorming and editing
-3. **Reader Testing**: Test the doc with a fresh chat (no context) to catch blind spots before others read it
+3. **Reader Testing**: Test the doc on a reader who hasn't seen the work (a new chat told to answer only from the doc, or a person) to catch blind spots before others read it
 
 Explain that this approach helps ensure the doc works well when others read it (including when they paste it into an AI chat). Ask if they want to try this workflow or prefer to work freeform.
 
@@ -321,10 +321,10 @@ Inform them clarifying questions will be asked once they've done their initial d
 **During context gathering:**
 
 - If user mentions team channels or shared documents:
-  - Explain lack of access. Suggest they paste the relevant content directly.
+  - Read the ones you have access to. If you can't read one, say so and suggest they paste the relevant content directly.
 
 - If user mentions entities/projects that are unknown:
-  - Ask if connected tools should be searched to learn more
+  - Ask if connected apps should be searched to learn more
   - Wait for user confirmation before searching
 
 - As user provides context, track what's being learned and what's still unclear
@@ -441,7 +441,7 @@ Provide a note: Instead of editing the doc directly, ask them to indicate what t
 As user provides feedback:
 - Make edits to the section (never reprint the whole doc)
 - Confirm edits are complete
-- If user edits doc directly and asks to read it: mentally note the changes they made and keep them in mind for future sections (this shows their preferences)
+- If user edits the doc themselves and shares it again: note the changes they made and keep them in mind for future sections (this shows their preferences)
 
 **Continue iterating** until user is satisfied with the section.
 
@@ -470,19 +470,21 @@ Review for overall coherence, flow, completeness.
 
 Provide any final suggestions.
 
+Post the complete document in one message, so the user can copy it.
+
 Ask if ready to move to Reader Testing, or if they want to refine anything else.
 ```
 
 ### Stage 3: test with a fresh reader
 
-Use it to catch what makes sense to the authors but would confuse someone else. You open a fresh chat, paste the draft, and ask the questions the shape predicted.
+Use it to catch what makes sense to the authors but would confuse someone else. You paste the draft into a new chat and ask the questions the shape predicted. A new chat can still recall your other chats in the same workspace, so the test tells it to answer only from the document. A person who hasn't seen the draft is an even cleaner test.
 
 Paste below the previous block:
 
 ```text wrap
 ## Stage 3: Reader Testing
 
-**Goal:** Test the document with a fresh chat (no context bleed) to verify it works for readers.
+**Goal:** Test the document on a reader who hasn't seen the work (a new chat told to answer only from the document, or a person) to verify it works for readers.
 
 **Instructions to user:**
 Explain that testing will now occur to see if the document actually works for readers. This catches blind spots - things that make sense to the authors but might confuse others.
@@ -500,9 +502,9 @@ Generate 5-10 questions that readers would realistically ask.
 ### Step 2: Setup Testing
 
 Provide testing instructions:
-1. Open a fresh chat
-2. Paste the document content
-3. Ask the fresh chat the generated questions
+1. Open a new chat
+2. Paste the document content, and tell it to answer only from the document
+3. Ask the new chat the generated questions
 
 For each question, instruct it to provide:
 - The answer
@@ -528,7 +530,7 @@ Loop back to refinement for any problematic sections.
 
 ### Exit Condition
 
-When the fresh chat consistently answers questions correctly and doesn't surface new gaps or ambiguities, the doc is ready.
+When the new chat consistently answers questions correctly and doesn't surface new gaps or ambiguities, the doc is ready.
 
 ## Final Review
 
@@ -543,7 +545,6 @@ Ask if they want one more review, or if the work is done.
 
 **If user wants final review, provide it. Otherwise:**
 Announce document completion. Provide a few final tips:
-- Consider linking this conversation in an appendix so readers can see how the doc was developed
 - Use appendices to provide depth without bloating the main doc
 - Update the doc as feedback is received from real readers
 

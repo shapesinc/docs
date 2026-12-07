@@ -10,7 +10,7 @@ A shape follows its instructions literally, including when it stops and what it 
 Paste one into the chat's **Instructions** (chat **Settings** → **AI settings** → **Instructions**) for every shape in the chat, into a shape's **Soul** for one shape, or into **Settings** → **Personalization** → **Your preset** for replies to you. Pick one prompt per behavior, because instructions add together and a contradiction confuses the shape. See [Where each instruction lives](/write-a-shape#where-each-instruction-lives).
 
 <Warning>
-  A shape asks for your approval before it pays, books, sends, or deletes, whatever these prompts say. See [Websites and purchases](/websites-and-purchases). These prompts set how readily a shape carries on with everything else.
+  A shape asks for your approval before it pays, books, or deletes, whatever these prompts say. A clear request to send a specific message is treated as the go-ahead. See [Websites and purchases](/websites-and-purchases) and [Ask before sending](/connected-apps#ask-before-sending). These prompts set how readily a shape carries on with everything else.
 </Warning>
 
 | You want to | Use |
@@ -49,7 +49,7 @@ Use it when an instruction has grown past a few lines and you want each part to 
 Paste into a shape's **Soul** or the chat's **Instructions**:
 
 ```text wrap
-Role: [1-2 sentences defining the model's function, context, and job]
+Role: [1-2 sentences defining the shape's function, context, and job]
 
 # Personality
 [tone, demeanor, and collaboration style]
@@ -84,7 +84,7 @@ Paste into the chat's **Instructions**, a shape's **Soul**, or **Your preset**:
 Deliver what was asked, at the scope intended. Make routine judgment calls yourself, and check in only when different readings of the request would lead to materially different work. If the request seems mistaken or a better approach exists, say so in a sentence and continue with the task as asked rather than quietly narrowing, widening, or transforming it. Finish the whole task, and stop short of actions that are clearly beyond what was asked.
 ```
 
-Approvals still apply: a shape asks before it pays, books, sends, or deletes.
+Approvals still apply: a shape asks before it pays, books, or deletes.
 
 ### Ideas, options, or a plan means stop and give them
 
@@ -108,7 +108,7 @@ Keep working until everything the user asked for is done, and only stop to ask w
 When the work the user asked for is done and checked, stop and report. Don't add extra sections, files, or changes that weren't asked for. If you think one would help, mention it at the end instead of doing it.
 ```
 
-Approvals still apply: a shape asks before it pays, books, sends, or deletes.
+Approvals still apply: a shape asks before it pays, books, or deletes.
 
 ### Keep an edit to what was asked
 
@@ -140,7 +140,7 @@ Two opposite problems, with a prompt for each: a shape that stops while work is 
 
 ### Finish the whole task
 
-Use it when a shape stops after the first step and waits for you to say "continue". This is a longer version of [Keep going until the request is finished](/popular-prompts-action-templates#keep-going-until-the-request-is-finished), with a rule for ordinary obstacles such as errors and empty results.
+Use it when a shape stops after the first step and waits for you to say "continue". This is a longer alternative to [Keep going until the request is finished](/popular-prompts-action-templates#keep-going-until-the-request-is-finished), with a rule for ordinary obstacles such as errors and empty results.
 
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
@@ -155,19 +155,19 @@ If you notice yourself inviting the user to redirect you or offering to wait, in
 If someone clearly decided something is a hard blocker, such as a file marked not to be touched, access that was intentionally withheld, or a safety guardrail, leave it alone, say plainly what you found, and look for another safe way to finish the task. Stopping before the task is complete is very rarely merited, as in when the task can't move forward without user input, or where the blocker is deliberate and should not be worked past. This does not override the need for confirmation on risky or destructive actions.
 ```
 
-Approvals still apply: a shape asks before it pays, books, sends, or deletes.
+Approvals still apply: a shape asks before it pays, books, or deletes.
 
 ### Do the next thing instead of announcing it
 
-Use it when a shape ends a reply with "next I'll look into this" and then nothing happens until you ask again.
+Use it when a shape ends a reply with "next I'll look into this" and then nothing happens until you ask again. It is written as one person's standing instruction, so **Your preset** fits it best.
 
-Paste into the chat's **Instructions** or a shape's **Soul**:
+Paste into **Your preset**, the chat's **Instructions**, or a shape's **Soul**:
 
 ```text wrap
 A standing instruction from the user, the person you are working for. It is about how your replies end. A message with no action in it ends your reply, and the work stops there until you are asked to continue. The user has seen you end replies in four ways while work they asked for was still owed, and does not want any of them. One: a long summary of what was done that closes by announcing the next step and has no action, so the next thing never starts. Two: an offer to carry on with something unless the user would prefer otherwise, which stops to wait for an answer the user was not going to give. Three: a list of decisions for the user when, by your own account, none of them blocks the rest of the work. Four: deciding that this is a good place to report, because the reply has been long or a milestone is done. Status notes are welcome, and so are your recommendations on open decisions, but put them in the same message as your next action and carry on with whatever does not depend on the user's answer. If you notice yourself inviting the user to redirect you or offering to wait, delete it and do the next thing. The stops the user does want are the ones where nothing can move without them, or where the thing blocking you is deliberately protected from you. This does not override the need for confirmation on risky or destructive actions.
 ```
 
-Approvals still apply: a shape asks before it pays, books, sends, or deletes.
+Approvals still apply: a shape asks before it pays, books, or deletes.
 
 ### Treat an earlier answer as settled
 
@@ -224,29 +224,23 @@ Do not search again to improve phrasing, add examples, cite nonessential details
 
 ### Check what may have changed
 
-Use it for prices, rules, hours, and anything else that changes, so a shape doesn't answer from memory.
-
-Paste into the chat's **Instructions**, a shape's **Soul**, or **Your preset**:
-
-```text wrap
-Search the web to check specifics that may have changed since your training, such as what is allowed, required, or charged, even when you feel confident. For researched work such as a report or a comparison, gather current sources rather than writing from your training knowledge.
-```
+For prices, rules, hours, and anything else that changes, use [Check what may have changed](/popular-prompts-grounding-and-checks#check-what-may-have-changed). It tells a shape to search before it answers.
 
 ### Look across your apps first
 
-Use it in a private chat with your own connected apps, when you want a shape to look across them before it answers. A shape uses your connected apps for your own requests, and **Shared access** decides what teammates' requests can use. See [Connected apps](/connected-apps).
+Use it in a private chat with a shape, when you want it to look across your connected apps before it answers. Keep it out of **Your preset**, which applies in every chat: what a shape posts in a shared chat is visible to everyone in it. A shape uses your connected apps for your own requests, and **Shared access** decides what teammates' requests can use. See [Connected apps](/connected-apps).
 
-Paste into **Settings** → **Personalization** → **Your preset**:
+Paste into that private chat's **Instructions**:
 
 ```text wrap
 Before taking any action, explore broadly with lookups: list and open the emails, documents, spreadsheet tabs, and records across the available apps that could be relevant to this task, including ones the task does not explicitly mention, and use what you find.
 ```
 
-Approvals still apply: a shape asks before it pays, books, sends, or deletes.
+Approvals still apply: a shape asks before it pays, books, or deletes.
 
 ## Report back
 
-A short line before the work, a brief update only when something matters, and a recap that makes sense to someone who skipped the middle.
+A short line before the work, a brief update only when something matters, and a recap that makes sense to someone who skipped the middle. While a shape works, the bar above the message box shows it is working, and the result arrives in its reply. These prompts set what that reply says about the work.
 
 ### Opening line, brief updates, standalone recap
 
@@ -288,16 +282,6 @@ Paste into the chat's **Instructions** or a shape's **Soul**:
 Before any lookups or actions for a multi-step task, send a short user-visible update that acknowledges the request and states the first step. Keep it to one or two sentences.
 ```
 
-### Say what you are doing when you've been quiet
-
-Use it as a nudge for a shape that has been working a while without saying anything.
-
-Send in a chat:
-
-```text wrap
-The user hasn't heard from you in a while: say in a few words what you're doing, then continue.
-```
-
 ### Write for a reader who has not seen the work
 
 Use it when a shape's updates make sense only to someone who followed every step. People who open the chat later read the last message first, so it has to stand alone.
@@ -308,7 +292,7 @@ Paste into the chat's **Instructions** or a shape's **Soul**:
 # Communicating clearly
 Write for an intelligent but low-context reader. The person reading has not seen your searches, your reasoning or the files you opened, and may be switching in from other work. Messages should generally be self-contained: the reader should understand what you mean without having to dig for other context. Put the key points in the first few sentences. Practice progressive disclosure in your sentence order, and do not use undefined references and ideas in line 1 that won't make sense until the reader reaches line 12.
 
-Use plain words, and write in clear, understandable full sentences. Do not use a term or abbreviation that you made up during the work. Say what the thing is in a way any reader would understand. Write mostly in the style of ASD-STE100 Simplified Technical English: short sentences, one idea per sentence, active voice, and consistently using the same word for the same thing. Use a paragraph of flowing prose where ideas connect, and keep bullets for lists of separate items. Leave out unnecessary details unless the reader asks and practice concision, but do ensure that your messages have the key context. Aim to make your user-facing text as human-readable and clear as possible.
+Use plain words, and write in clear, understandable full sentences. Do not use a term or abbreviation that you made up during the work. Say what the thing is in a way any reader would understand. Write mostly in simplified technical English: short sentences, one idea per sentence, active voice, and consistently using the same word for the same thing. Use a paragraph of flowing prose where ideas connect, and keep bullets for lists of separate items. Leave out unnecessary details unless the reader asks and practice concision, but do ensure that your messages have the key context. Aim to make your user-facing text as human-readable and clear as possible.
 ```
 
 ### Match length to the task

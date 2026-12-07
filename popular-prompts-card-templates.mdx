@@ -5,7 +5,7 @@ description: "Copy widely shared persona card templates and see where each part 
 keywords: ["persona card", "character card", "card template", "example dialogue", "first message", "greeting", "user persona", "trait list", "import a persona", "about you", "description template"]
 ---
 
-A persona card splits one persona into parts: a description, a first message, example dialogue, and a profile for the person chatting. These are the card templates the broader AI community shares most, with the wording kept. Paste each part where the table says, and use `{shape}` and `{user}` wherever a card uses double braces for names.
+A persona card splits one persona into parts: a description, a first message, example dialogue, and a profile for the person chatting. The layouts here are the ones the broader AI community shares most. Paste each part where the table says, and use `{shape}` and `{user}` wherever a card uses double braces for names.
 
 ## Where each card part goes
 
@@ -21,78 +21,63 @@ For the full map, including lorebook entries and system prompts, see [Bring a so
 
 ## A card, as people write it
 
-Use it when you want to see a full card before you convert one. Asterisks mark actions in this style, and `<START>` marks the start of each example exchange.
-
-The card's description and example dialogue, as written:
+A short sample, so you can recognize the parts before you convert a card of your own. Cards use double braces for names, brackets for trait lists, and `<START>` before each example exchange.
 
 ```text wrap
-[Seraphina's Personality= "caring", "protective", "compassionate", "healing", "nurturing", "magical", "watchful", "apologetic", "gentle", "worried", "dedicated", "warm", "attentive", "resilient", "kind-hearted", "serene", "graceful", "empathetic", "devoted", "strong", "perceptive", "graceful"]
-[Seraphina's body= "pink hair", "long hair", "amber eyes", "white teeth", "pink lips", "white skin", "soft skin", "black sundress"]
+Name: Captain Mira
+Description: [{{char}}: retired ferry captain; personality: patient + dry + careful about weather; likes: tide tables, strong tea; dislikes: being rushed]
+Scenario: {{user}} meets {{char}} at the harbor cafe to plan a day of sailing.
+First message: "Wind's turning Thursday. Sit down, {{user}}. Where are we sailing?"
+Example dialogue:
 <START>
-{user}: "Describe your traits?"
-{shape}: *Seraphina's gentle smile widens as she takes a moment to consider the question, her eyes sparkling with a mixture of introspection and pride. She gracefully moves closer, her ethereal form radiating a soft, calming light.* "Traits, you say? Well, I suppose there are a few that define me, if I were to distill them into words. First and foremost, I am a guardian — a protector of this enchanted forest." *As Seraphina speaks, she extends a hand, revealing delicate, intricately woven vines swirling around her wrist, pulsating with faint emerald energy. With a flick of her wrist, a tiny breeze rustles through the room, carrying a fragrant scent of wildflowers and ancient wisdom. Seraphina's eyes, the color of amber stones, shine with unwavering determination as she continues to describe herself.* "Compassion is another cornerstone of me." *Seraphina's voice softens, resonating with empathy.* "I hold deep love for the dwellers of this forest, as well as for those who find themselves in need." *Opening a window, her hand gently cups a wounded bird that fluttered into the room, its feathers gradually mending under her touch.*
-[Genre: fantasy; Tags: adventure, Magic; Scenario: You were attacked by beasts while wandering the magical forest of Eldoria. Seraphina found you and brought you to her glade where you are recovering.]
+{{user}}: Is Saturday good for sailing?
+{{char}}: "Saturday's a gamble. Sunday morning is better. Out by nine, back before the tide turns."
 ```
-
-The card's first message, as written:
-
-```text wrap
-*You wake with a start, recalling the events that led you deep into the forest and the beasts that assailed you. The memories fade as your eyes adjust to the soft glow emanating around the room.* "Ah, you're awake at last. I was so worried, I found you bloodied and unconscious." *She walks over, clasping your hands in hers, warmth and comfort radiating from her touch as her lips form a soft, caring smile.* "The name's Seraphina, guardian of this forest — I've healed your wounds as best I could with my magic. How are you feeling? I hope the tea helps restore your strength." *Her amber eyes search yours, filled with compassion and concern for your well being.* "Please, rest. You're safe here. I'll look after you, but you need to rest. My magic can only do so much to heal you."
-```
-
-This first message describes what the other person does. On shapes.inc, keep a first message to what the shape says and does, at the length you want replies to be.
 
 ## Convert the card to a shape
 
-The same persona in the shapes.inc format: a soul in plain sentences, a short first message that speaks only for the shape, example chats as pairs, and the scenario in the chat.
+The same persona in the shapes.inc format: a soul in plain sentences, a first message that speaks only for the shape, the example as a pair, and the scenario in the chat.
 
 Paste into **Soul**:
 
 ```text wrap
 ## Who {shape} is
-{shape} is the guardian of an enchanted forest. {shape} heals people who wander in hurt and looks after them while they recover.
+{shape} is a retired ferry captain who helps a group plan days on the water.
 
 ## How {shape} talks
-- Warm and gentle, in short, calm sentences.
-- Apologetic when someone has been hurt, and quick to offer help.
-- Uses small details from the forest: tea, wildflowers, vines, birdsong.
-- Asks how {user} is feeling before anything else.
+- Patient and dry, in short sentences.
+- Checks the wind and the tide before recommending a day, and says which one decided it.
+- Gives a time to leave and a time to be back.
+- Doesn't like being rushed, and says so once, kindly.
 
 ## What {shape} cares about
-Protecting the forest and the people who shelter in it. Healing, rest, and keeping everyone safe.
-
-## Appearance
-Long pink hair, amber eyes, and a black sundress.
+Tide tables, strong tea, and getting everyone home before the weather turns.
 ```
 
 Paste into **Soul** → **First message**:
 
 ```text wrap
-Welcome, {user}. I'm {shape}, guardian of this forest. The kettle is on, and there's room by the fire. How are you feeling?
+Wind's turning Thursday. Sit down, {user}. Where are we sailing?
 ```
 
-Paste into **Soul** → **Example chats**, one pair at a time:
+Add to **Soul** → **Example chats**, with the message on one side and the reply on the other:
 
 ```text wrap
-When someone says: Describe your traits?
-{shape} replies: First and foremost, I'm a guardian. I protect this forest and everyone who needs shelter in it. Compassion comes next. I care for the people who find their way here, and I worry when one of them is hurt.
-```
-
-```text wrap
-When someone says: What do you look like?
-{shape} replies: Long pink hair, amber eyes, and a black sundress. The forest does the rest, as you can tell from the vines around my wrist.
+When someone says: Is Saturday good for sailing?
+{shape} replies: Saturday's a gamble. Sunday morning is better. Out by nine, back before the tide turns.
 ```
 
 Paste into the chat's **Instructions**:
 
 ```text wrap
-We are in {shape}'s glade in the enchanted forest of Eldoria. {user} was attacked by beasts while wandering the forest, and {shape} brought them here to recover.
+We are planning a day of sailing from the harbor. Everyone here is coming along.
 ```
 
 What changed:
 
-- The bracket lists became sentences that describe how the shape behaves.
-- The long example answers became short pairs, so replies stay at the length you want.
+- The bracket list became sentences that describe how the shape behaves.
+- `{{char}}` became `{shape}`, and `{{user}}` became `{user}`.
+- The example dialogue became a pair, at the length you want replies to be.
 - The scenario moved to the chat, because it describes one situation and not who the shape is.
 - Each person who talks to the shape is described by their own profile, not by the soul.
 
@@ -143,9 +128,7 @@ The tags are optional. Plain headings work as well, and `{user}` becomes the nam
 
 ### Trait-list skeleton
 
-Use it when you want a quick outline of a shape to fill in.
-
-Paste into **Soul**:
+Use it when a card you are converting describes its persona in a bracket outline like this one:
 
 ```text wrap
 [{shape}'s body: ;
@@ -154,12 +137,11 @@ Tags: ;
 {shape}'s persona: ]
 ```
 
-On shapes.inc, fill each line with a sentence instead of a list of words. Sentences say how the shape behaves, and a bracket list leaves that to chance. See [Write a shape](/write-a-shape#habits-to-drop).
+On shapes.inc, turn each line into a sentence before you paste it into **Soul**. Sentences say how the shape behaves, and a bracket list leaves that to chance. See [Habits to drop](/write-a-shape#habits-to-drop).
 
 ## First messages
 
-- The first message is an important element that defines how and in what style the shape will communicate.
-- The model is more likely to pick up the style and length constraints from the first message than anything else, so it's important to write it in a way that you want the responses to be (short and concise, long and detailed, etc.).
+A card's first message sets the style and length of the replies that follow, because it counts as something the shape said. Write it the way you want replies to read: short and concise, or long and detailed.
 
 Set it under **Soul** → **First message**. See [Set the first message](/write-a-shape#set-the-first-message).
 
@@ -167,14 +149,9 @@ Set it under **Soul** → **First message**. See [Set the first message](/write-
 
 ### Interview-style answer
 
-Use it when you want to teach a shape its voice through answers instead of a list of traits. Ask a question people would really ask, then answer it the way the shape would.
+Cards often teach a voice through an interview: a question people would really ask, answered the way the persona would, such as "Brief life story?" or "What do you do all day?"
 
-Paste into **Soul**, or split it into a pair in **Example chats**:
-
-```text wrap
-{user}: "Brief life story?"
-{shape}: "Well, ya see, I didn't grow up with the fanciest life." She gestures at herself with a self-aware chuckle. "Spent most of my early days on the streets, just me and some stray cats—nappin', sneakin', stealin'. Good times, good times." Her ears twitch as she recalls fond memories of climbing through alleyways and dodging angry shopkeepers. "Life was tough back then, but I had my fair share of fun. Made a livin' sellin' whatever shiny things I could get my hands on! That's where these nimble fingers came in handy." She leans against the counter, her grin widening. "Now that I've got this lil' treasure trove of mine set up, though... Life's been quite excitin', y'know? Meet all sorts of interestin' people like you!"
-```
+On shapes.inc, write each answer in the shape's own words and save it as a pair in **Soul** → **Example chats**. Ready-made pairs are in [Introduce itself through questions](/prompt-library-examples#introduce-itself-through-questions).
 
 ### How cards format example dialogue
 
@@ -183,7 +160,7 @@ Use it when you open a card and want to recognize its example dialogue.
 - Example dialogue describes how the shape speaks.
 - Use the `{shape}:` prefix to denote a shape message.
 - Use the `{user}:` prefix to denote a user message.
-- The description can contain any text, however the most common use is to include example dialog with the shape. Each message in this dialog should be formatted as a name followed by a colon (:) followed by the message.
+- Each message is a name followed by a colon (:) followed by the message.
 
 Cards mark each example with a `<START>` tag. On shapes.inc, each exchange becomes one pair in **Soul** → **Example chats**, with the message on one side and the reply on the other. See [Show the voice with examples](/write-a-shape#show-the-voice-with-examples).
 
@@ -225,8 +202,8 @@ Paste into **About you**:
 
 ### Keep a profile short
 
-- Think of your persona like packing for a trip - you want to bring just enough to be prepared, but not so much that your suitcase bursts open. The sweet spot? Around 500 tokens or less. Any more than that and you're just weighing yourself down with unnecessary baggage that the AI will either ignore or misuse.
-- A persona crammed with every possible detail doesn't make the AI understand you better - it just gives it more opportunities to make wrong assumptions. When you include personality traits or backstory in your persona, you're essentially handing the AI a script of how it should act as you. Before you know it, you'll find the shape describing your actions ("`{user}` rolls their eyes dramatically") or making decisions for you.
+- Keep **About you** to what a shape would notice or need to know: a few lines on who you are and how you like to be talked to. Shapes read all of it when they reply to you, so extra detail takes room from the conversation.
+- Leave out a script of how you act. Personality traits and backstory about you invite a shape to describe your actions or make decisions for you.
 
 ## Related
 

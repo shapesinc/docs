@@ -43,7 +43,7 @@ The editor still tells you what a soul should cover. Under the soul, **Add a sec
 
 Stay well inside the limits. The soul holds 20,000 characters, and **Custom** response style **Instructions** hold 8,000. The improved example below uses about 1,100 characters.
 
-**Response style** sets the length and format of every reply. New shapes start on **Default**, where the shape answers in its own voice. To fix the length and format, choose **Human**, **Balanced**, **Intelligence**, or another built-in style, or choose **Custom** and write your own **Instructions**.
+**Response style** sets the length and format of every reply. A shape made on **Create a shape** starts with no response style unless you pick one there, so it answers in its own voice. The editor shows that as **Custom** with empty **Instructions**. To fix the length and format, choose a built-in style such as **Human**, **Balanced**, or **Intelligence**, or write your own **Instructions** under **Custom**. A shape made another way, such as by asking in a chat, can start on a built-in style, so check which one is selected.
 
 <span id="rewrite-a-weak-personality" />
 
@@ -123,7 +123,7 @@ People who write AI personas lean on examples more than on description, and thei
 - **Cover different moments.** A question it answers, a request it pushes back on, and a time it stays brief teach more than three of the same.
 - **Save replies you'd want again.** On a reply in a chat, open the **⋯** menu and select **Add to training**. It opens the reply with the message it answered. Edit either side, then select **Save** to add the pair to the shape's **Example chats**. Only the shape's owners see this option.
 
-**Knowledge** works the same way. The shape doesn't read all of it on every reply. It pulls the entries that match the latest message, the person it is replying to, and a set of common topics such as its personality, likes, relationships, and commands.
+**Knowledge** works the same way. The shape doesn't read all of it on every reply. It pulls the passages that best match the recent conversation. When a shape's knowledge is short, it reads all of it.
 
 - **Write self-contained entries.** Each entry is matched by itself, so name the subject in the entry: "The cabin in Tahoe sleeps six and has no wifi", not "It sleeps six".
 - **Keep one topic per entry.** A focused entry matches the right question.
@@ -159,7 +159,7 @@ They are replaced everywhere the shape reads instructions: the soul, **Response 
 
 The first message then counts as something the shape said, so it sets the voice for the replies that follow. Write it in the voice you described, and keep it short. It holds 3,000 characters. Leave it empty and the shape opens each chat its own way. See [Set an initial message](/initialmessages).
 
-- **Write it at the length you want replies to be.** It is the first reply the shape sees from itself, and the next ones follow its length and layout.
+- **Write it at the length you want replies to be.** It is the first reply the shape sees from itself, and the next ones tend to follow its length and layout.
 - **Speak only for the shape.** A first message that says what `{user}` does, thinks, or answers teaches the shape to speak for people.
 - **End with something to answer,** such as a question, so the first person to reply has somewhere to start.
 
@@ -216,16 +216,16 @@ When someone is just chatting with the shape, it replies in its own voice, witho
 
 ## Test and adjust
 
-1. Add the shape to a chat and send the messages your group sends most.
-2. When a reply is off, select **Regenerate** in the reply's ⋯ menu to see whether it was a one-off. Credits come from whoever regenerates.
-3. Open **Generation details** in the same menu to see which engine wrote the reply.
-4. Change one thing in the editor, select **Save**, and send the same message again.
+1. In the editor, select **Try** and send the messages your group sends most. The practice chat uses the shape as you've edited it, including changes you haven't saved. See [Try your shape while you edit](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit).
+2. Under a reply, **What it read** shows what the shape used, such as its soul, example chats, and knowledge.
+3. Change one thing, select **Start over**, and send the same message again.
+4. Select **Save**, then add the shape to a chat with your group. When a reply there is off, select **Regenerate** in the reply's ⋯ menu to see whether it was a one-off. Credits come from whoever regenerates. **Generation details** in the same menu shows which engine wrote the reply.
 
 Add a line only for a problem you have seen, and remove any line that isn't improving replies.
 
 - **Keep a test script.** Write ten or so messages your group really sends: a question, a request, a joke, a disagreement. Send the same ones after each change and compare.
-- **Test a big change in a new chat.** The shape's earlier replies in a chat pull it toward the old voice. Start a new chat, or type `/wack` in a chat you own to reset the shape's short-term memory. See [Memory commands](/memory#memory-commands).
-- **Rewrite the soul in the editor.** You can ask a shape in any chat to add **Knowledge** or an example chat to a shape you own ([How chats work](/chat-and-agent-modes)). For the soul itself, use the editor, where you see all of it.
+- **Test a big change from a clean start.** In a chat, the shape's earlier replies pull it toward the old voice. Use **Start over** in the editor's practice chat, start a new chat, or type `/wack` in a chat you own to reset the shape's short-term memory. See [Memory commands](/memory#memory-commands).
+- **Ask for the change in your own words.** In the editor, the **Help** tab takes a request such as "make him gruffer" or "write 3 example chats" and shows the suggestion with **Accept** and **Discard**. Nothing changes until you accept it. From a chat, you can also ask a shape to add **Knowledge** or an example chat to a shape you own ([How chats work](/chat-and-agent-modes)).
 
 ## Related
 

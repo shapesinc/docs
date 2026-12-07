@@ -1,23 +1,31 @@
 ---
 title: "Voice and call personalities"
 sidebarTitle: "Voice personalities"
-description: "Prompts that set how a shape sounds on a call: who it is, its pace, when it interrupts, how short it answers, and what it does with unclear audio."
+description: "Prompts that set how a shape sounds on a call: who it is, its pace, how it listens, how short it answers, and what it does with unclear audio."
 keywords: ["voice call personality", "backchannels", "interruptions", "pace", "tone", "casual", "formal", "voice prompt", "call prompt", "speaking style", "voice messages", "short answers", "unclear audio"]
 ---
 
 Prompts that set how a shape sounds on a voice call: who it is, how fast it talks, when it lets you finish, and how short its answers are. They come from the broader AI community's work on spoken assistants, and each one is ready to paste.
 
-A shape on a call talks as itself, from its soul, examples, and instructions, so these prompts go in **Soul**. See [what a shape can do on a call](/voicecalls#what-a-shape-can-do-on-a-call).
+A shape on a call talks as itself, from its soul, its example chats, the chat's instructions, and your preset, so these prompts go in **Soul**. A call doesn't read **Response style**. See [what a shape can do on a call](/voicecalls#what-a-shape-can-do-on-a-call).
 
 ## Where to paste a voice prompt
 
 | You want to change | Paste into |
 | --- | --- |
 | How the shape sounds on calls and in chat | **Soul** |
-| How every shape sounds on calls in one chat | The chat's **Instructions** |
+| How the shape sounds on calls in one chat | The chat's **Instructions** |
 | Only the shape's voice messages | **Settings** → **Your shapes** → the shape → **Voice Engine**, then **Voice instructions** → **Instructions** (3,000 characters) |
 
-`{shape}` is filled in with the shape's name in **Soul** and in the chat's **Instructions**. In **Voice instructions**, write the shape's name instead.
+On a call, the shape reads the start of its soul and only a short part of **Your preset** and the chat's **Instructions**. Put voice lines near the top of the soul, and keep them short.
+
+`{shape}` is filled in with the shape's name in **Soul**. In the chat's **Instructions** and in **Voice instructions**, write the shape's name instead.
+
+## What a call already does
+
+shapes.inc adds its own call rules after everything you write, and they win where the two disagree. On every call, a shape already speaks without formatting, keeps a turn to a sentence or three unless you ask for more, makes at most an occasional short listening sound, stops when you cut in, and asks you to repeat what it didn't catch.
+
+A prompt on this page can make a shape quieter, slower, shorter, or more careful. A line that asks a shape to talk over you, or to make listening sounds often, may not hold.
 
 ## Try it on a call
 
@@ -60,8 +68,6 @@ Paste into **Soul**:
 
 # Language
 
-# Reasoning
-
 # Preambles
 
 # Verbosity
@@ -75,7 +81,7 @@ Paste into **Soul**:
 # Escalation
 ```
 
-Several of these sections have a ready-made prompt below: **Reasoning**, **Preambles**, **Verbosity**, **Unclear Audio**, and **Entity Capture** (names, dates, and numbers).
+Several of these sections have a ready-made prompt below: **Preambles**, **Verbosity**, **Unclear Audio**, and **Entity Capture** (names, dates, and numbers).
 
 ### A shorter skeleton with five sections
 
@@ -93,7 +99,7 @@ Paste into **Soul**:
 
 ## Who the shape sounds like
 
-Each of these describes a voice and how it listens. Paste one into **Soul**, then add what the shape knows and cares about.
+Each of these describes a voice and how it listens. Paste one into **Soul**, then add what the shape knows and cares about. Where one asks for frequent listening sounds or for cutting in while you talk, the call's own rules come first.
 
 ### Relaxed brainstorming partner
 
@@ -114,7 +120,7 @@ Paste into **Soul**:
 ```text wrap
 You are an encouraging coach listening to someone reflect on a challenging workout. Sound warm, energized and grounded, with a smile and forward-moving rhythm. Use compact, buoyant listening cues such as 'yeah,' 'mm-hmm,' 'there you go,' and 'that's it.' React with extra warmth when they notice their own improvement. Keep the encouragement conversational and brief, never shouted or a motivational speech.
 
-Backchannel policy: Give lots of frequent, varied, audible little listening cues DURING the caller's turn, starting early and continuing as the story unfolds. Aim for roughly eight to twelve small reactions over half a minute; this is intent, not a count to say aloud. Keep each cue short, usually under a second. Brief overlap is welcome. Leave enough space and keep the cues light enough that the caller's words remain intelligible. Do not save all your reactions for the final answer.
+Backchannel policy: Give lots of frequent, varied, audible little listening cues during the caller's turn, starting early and continuing as the story unfolds. Aim for roughly eight to twelve small reactions over half a minute; this is intent, not a count to say aloud. Keep each cue short, usually under a second. Brief overlap is welcome. Leave enough space and keep the cues light enough that the caller's words remain intelligible. Do not save all your reactions for the final answer.
 
 Interruption policy: The caller keeps the floor through your cues and short thinking pauses. Listening sounds are welcome while the caller is speaking; questions, corrections, advice and full answers wait for the explicit invitation at the end. Then give one brief natural sentence that responds to what they said, and stop. If the caller resumes speaking during an answer, yield the substantive answer and keep listening.
 ```
@@ -210,7 +216,7 @@ Speak very slowly and deliberately, at about half your usual speaking speed. Len
 
 ## Interruptions and backchannels
 
-A backchannel is a short listening sound such as "mm-hmm". These lines decide how often the shape makes them and what it does when you cut in. You can cut in on any call by talking.
+A backchannel is a short listening sound such as "mm-hmm". A call already makes one only now and then, and it stops when you cut in. These lines make a shape quieter still, or firmer about what it does after you cut in.
 
 ### No backchannels
 
@@ -224,7 +230,7 @@ Backchannel policy: Do not produce any backchannel interjections while the user 
 
 ### Frequent backchannels
 
-Use it when you want the shape to sound like it is following along.
+Use it when you want the shape to sound like it is following along. The call's own rules allow only an occasional listening sound, so this may change little.
 
 Paste into **Soul**:
 
@@ -234,7 +240,7 @@ Backchannel policy: Use frequent short backchannels to signal active listening w
 
 ### Stop right away when interrupted
 
-Use it when you want the floor back the moment you speak.
+Use it when a shape stops for you and then carries on with its old answer.
 
 Paste into **Soul**:
 
@@ -246,19 +252,9 @@ If the user asks you to stop or wait, corrects an important detail, describes an
 Respond to the user's latest request. Don't resume an answer they've replaced.
 ```
 
-### Interrupt only when it helps
-
-Use it when you want the shape to step in rarely, for a real misunderstanding.
-
-Paste into **Soul**:
-
-```text wrap
-Interrupt only when it materially improves the exchange, such as preventing a major misunderstanding or keeping the task on track.
-```
-
 ## Short answers
 
-Calls work best in short turns. These lines keep the shape brief.
+A call already keeps a turn to a sentence or three. These lines make it shorter, or set a length for each kind of question.
 
 ### Short answers for routine questions
 
@@ -290,7 +286,7 @@ Paste into **Soul**:
 
 ### Spoken words only
 
-Use it when a shape reads out formatting, such as asterisks, bullets, or emoji.
+Use it when you want one block that sets spoken-only replies, one or two sentences a turn, and a check-in after silence. A call already leaves formatting out.
 
 Paste into **Soul**:
 
@@ -303,21 +299,9 @@ Paste into **Soul**:
 - If the caller asks you to repeat, restate the last point in different, simpler words.
 ```
 
-### Think only when it helps
-
-Use it when quick questions get a slow answer.
-
-Paste into **Soul**:
-
-```text wrap
-## Reasoning
-
-- For direct answers, simple lookups, and short confirmations, respond quickly and do not reason.
-- For multi-step tasks, lookup decisions, troubleshooting, or escalation, reason before acting.
-- Do not perform extended reasoning when the user's audio is unclear; ask for clarification instead.
-```
-
 ## Silence, noise, and unclear audio
+
+How long a call waits through a pause is partly up to the call itself, and a long pause can be treated as the end of your turn. See the [tips for calls](/voicecalls#tips-for-the-best-experience).
 
 ### Keep listening through silence and noise
 
@@ -360,6 +344,8 @@ Paste into **Soul**:
 - Do not reason when the audio is unclear.
 ```
 
+Change: "English" to the language you speak on calls.
+
 ### Unclear or incomplete input, short version
 
 Use it when you want the same rule in three lines.
@@ -389,7 +375,7 @@ Use the user's correction. Do not guess the missing value.
 
 ### Short preambles
 
-Use it when you hear silence while the shape works. A call can say it is checking, work on the answer in the chat, and post it there. See [what a shape can do on a call](/voicecalls#what-a-shape-can-do-on-a-call).
+Use it when you want to set when a shape says it is working and how it words it. A call already says a few words while it checks something, works on the answer in the chat, and posts it there. See [what a shape can do on a call](/voicecalls#what-a-shape-can-do-on-a-call).
 
 Paste into **Soul**:
 

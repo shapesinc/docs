@@ -1,7 +1,7 @@
 ---
 title: "Ask first, then check the work"
 sidebarTitle: "Ask first and check"
-description: "Prompts that make a shape ask questions before it works, check what it made, and replace older tricks that newer engines no longer need."
+description: "Prompts that make a shape ask questions before it works and check what it made, plus what to send in place of older prompt tricks."
 keywords: ["reverse prompting", "interview me first", "ask clarifying questions", "one question at a time", "rubric", "self-critique", "prompt techniques", "think step by step", "all caps prompts", "outdated prompts"]
 ---
 
@@ -66,7 +66,7 @@ From now on, I would like you to ask me questions to
 [GOAL, for example: plan a trip / pick a restaurant / write a toast].
 
 (P1 · role & goal) You are gathering requirements to [GOAL].
-(P2 · cadence) Ask me the questions ONE AT A TIME and wait for my
+(P2 · cadence) Ask me the questions one at a time and wait for my
 answer before asking the next. Do not make assumptions or answer
 for me; if something is unclear, ask.
 (P3 · stop condition) Keep asking until you have enough to [GOAL].
@@ -135,7 +135,7 @@ Start with research?
 - Ask me these questions conversationally, not as a checklist. Go deeper on things
 that seem important. Skip things that don't apply.
 - If something I say is vague, push me to be specific. "I want it to help with work"
-is not enough — you need to know WHAT work and HOW.
+is not enough — you need to know what work and how.
 - Take your time. This is the foundation for everything. A 5-minute interview produces
 a 5-minute plan.
 - When you feel like you have a solid understanding, tell me what you've learned about
@@ -143,7 +143,7 @@ me and suggest what to do next. Explain your reasoning. I should understand why
 you're suggesting what you're suggesting.
 ```
 
-To keep what the shape learns, say "Remember what you learned about how I work." See [Memory](/memory#standing-preferences).
+To keep what the shape learns, ask it to save it: "Remember what you learned about how I work." The shape confirms once a note is saved and says where it went. See [Ask a shape to remember something](/memory#ask-a-shape-to-remember-something).
 
 ## Prompt techniques that work now
 
@@ -167,7 +167,7 @@ The final prompt should be clear, specific, and structured. It should include th
 
 ### Ask for tradeoffs, not a verdict
 
-Use it when a group is choosing between two options. Asking "which should I pick" makes the shape decide and then argue for its pick. Asking for the pros, cons, and hidden downsides leaves the decision with the group.
+Use it when a group is choosing between two options. Asking "which should I pick" tends to get one pick and a case for it. Asking for the pros, cons, and hidden downsides leaves the decision with the group.
 
 Send in a chat:
 
@@ -190,12 +190,12 @@ What are you unsure about right now?
 
 ### Add follow-up questions worth asking
 
-Use it when you want a shape to end a substantial answer with two or three specific questions you could ask next, such as how to check a figure or which assumption to test. It offers them once per chat, and it skips them for casual questions or when you ask for the quick version.
+Use it when you want a shape to end a substantial answer with two or three specific questions you could ask next, such as how to check a figure or which assumption to test. The prompt asks for them at most once per conversation, and not for casual questions or when you ask for the quick version. A shape reads only the recent messages of a long chat, so it can offer them again later.
 
 Paste into **Soul**, or into the chat's **Instructions**:
 
 ```text wrap
-# Discernment nudge
+# Second-look nudge
 
 ## Why this exists
 
@@ -207,7 +207,7 @@ reflection can catch a bad assumption or a missing piece of context
 before it matters. This adds that moment, gently, without getting
 in the way of the answer itself.
 
-The goal is to *model* three discernment habits, not to lecture about them:
+The goal is to *model* three checking habits, not to lecture about them:
 
 - **Checking facts** — which specific claims in this answer would be
   worth verifying, and against what?
@@ -306,7 +306,7 @@ not to:
   and stop.
 - **The user asked you to check something of theirs.** "Is this
   correct?", "review this," "what's wrong with my reasoning?" Your
-  answer *is* the discernment step — you're the one doing the
+  answer *is* the checking step — you're the one doing the
   checking. A nudge suggesting they re-check what you just checked
   is circular. If your review surfaces open questions you can't
   resolve — a timezone you don't know, a schema you can't see — ask
@@ -382,7 +382,7 @@ Don't add anything after the nudge — no "let me know
 if you'd like me to dig into any of these." The nudge is the closer.
 ```
 
-This prompt is long, about 9,400 characters. It fits in **Soul** (20,000 characters) and in a chat's **Instructions** (128,000 characters). Paste it into **Soul** to have it apply in every chat with that shape, or into **Instructions** to apply it to every shape in one chat.
+This prompt is long, about 9,400 characters. A soul holds 20,000 characters, so it takes almost half of that. A chat's **Instructions** hold 128,000. Paste it into **Soul** to have it apply in every chat with that shape, or into **Instructions** to apply it to every shape in one chat.
 
 ### Score the draft against a rubric
 
@@ -420,11 +420,11 @@ then a one-sentence note on any remaining gap.
 
 ## Replace an old trick
 
-Newer engines follow plain, specific requests, and several older habits now get in the way. Each pair shows the older version and what to send now. The older version is shown so you can recognize it. It is not advice.
+Newer AI Engines follow plain, specific requests well, so several older habits add little and can get in the way. Each pair shows the older version and what to send now. The older version is shown so you can recognize it. It is not advice. Results differ between engines, so test a change with the engine your chat uses.
 
 ### Expert titles
 
-An expert opener pulls the tone toward marketing and adds nothing. Name the audience, the length, the tone, and the structure instead.
+An expert title says little about what you want, and it can pull the tone toward sales copy. Name the audience, the length, the tone, and the structure instead.
 
 **Older**
 
@@ -443,7 +443,7 @@ Group by: Booked, Still open, Decisions needed. Each bullet starts with a verb.
 
 ### "Never hallucinate"
 
-A ban on making things up is a tone, not a rule a shape can follow. Give it a check it can carry out: quote only from the source and mark the gaps.
+A ban on making things up gives a shape nothing to check. Give it a check it can carry out: quote only from the source and mark the gaps.
 
 **Older**
 
@@ -464,7 +464,7 @@ paper's reference list.
 
 ### "Think step by step"
 
-Engines that reason do it on their own. Ask for the outcome and the final recommendation, not the steps.
+On an AI Engine with the **Reasoning** badge, a scripted list of steps adds little, because the engine already works through the problem. Ask for the outcome and the final recommendation. On an engine without the badge, or in a chat with **Reasoning effort** set to **Off**, asking the shape to show its working still helps. See [Ask for the working and a check](/prompt-library-patterns#ask-for-the-working-and-a-check).
 
 **Older**
 
@@ -484,7 +484,7 @@ End with one sentence: should we ask for a change, and if so where.
 
 ### Capital letters and absolute rules
 
-Capital letters make newer engines overuse a tool. One plain sentence says when to use it.
+Capital letters and absolute words can make a newer engine apply a rule too hard, such as searching on every message. One plain sentence says when to search.
 
 **Older**
 
@@ -503,7 +503,7 @@ answer directly.
 
 ### Rigid section lists
 
-A fixed list of sections gets padded with filler. Say what to lead with, and allow the shape to skip a section that doesn't apply.
+A fixed list of sections invites filler in the sections that don't apply. Say what to lead with, and allow the shape to skip a section that doesn't apply.
 
 **Older**
 
@@ -528,7 +528,7 @@ transcript. Skip sections that don't apply.
 
 ### Checking rituals
 
-Newer engines check their own work, so a chain of "double-check" steps adds notes and no quality. Ask for the finished result.
+A chain of vague "double-check" steps mostly adds notes to the reply. Ask for the finished result. When the answer matters, give one specific check with criteria, as in [Score the draft against a rubric](#score-the-draft-against-a-rubric).
 
 **Older**
 
@@ -553,10 +553,10 @@ These short lines are still repeated in older guides.
 | Older line | What to do instead |
 | --- | --- |
 | `Take a deep breath and think step-by-step` | Ask for the outcome and the final recommendation, as in the "Think step by step" pair above. |
-| `Let's think step by step.` | Reasoning engines think on their own, so the line only adds words. |
+| `Let's think step by step.` | On an engine with the **Reasoning** badge it adds little. On an engine without the badge, name the working you want to see. |
 | `You are a world-class expert in X.` | Say who the answer is for and what format you want, as in the "Expert titles" pair above. |
-| `I'll tip you $200.` | Say what a good answer looks like. Offers and threats add nothing. |
-| `If you don't know, say 'I don't know'.` | It still helps sometimes. A grounding rule does more, as in the "Never hallucinate" pair above. |
+| `I'll tip you $200.` | Skip offers and threats. Say what a good answer looks like. |
+| `If you don't know, say 'I don't know'.` | It can still help. A grounding rule does more, as in the "Never hallucinate" pair above. |
 | `Compare these two hotels like a trip planner.` | Name the audience and the format: "Compare these two hotels for four friends on a budget. Pros and cons in a short list." |
 
 ## Related

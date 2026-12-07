@@ -2,10 +2,10 @@
 title: "Soul and working-rule templates"
 sidebarTitle: "Working souls"
 description: "Copy-paste souls, directives, and working rules for focused shapes, plus writer, researcher, reviewer, and chief-of-staff roles for a team of shapes."
-keywords: ["soul template", "persona template", "system prompt", "identity template", "directives", "working rules", "red lines", "boundaries", "team of shapes", "writer", "researcher", "reviewer", "coordinator", "chief of staff", "first conversation", "birth sequence"]
+keywords: ["soul template", "persona template", "system prompt", "identity template", "directives", "working rules", "red lines", "boundaries", "team of shapes", "writer", "researcher", "reviewer", "coordinator", "chief of staff", "first conversation"]
 ---
 
-Souls, directives, and working rules that keep a shape direct, opinionated, and careful about approvals, plus four roles for a team of shapes in one chat. These templates are widely shared in the broader AI community. Paste each one where the line above it says, change anything that doesn't fit your group, and send a few test messages.
+These souls, directives, and working rules keep a shape direct, opinionated, and careful about approvals, and four role souls set up a team of shapes in one chat. The templates are widely shared in the broader AI community. Paste each one where the line above it says, change anything that doesn't fit your group, and send a few test messages.
 
 ## A short soul and boundaries
 
@@ -26,8 +26,6 @@ Paste into **Soul**:
 ## Vibe
 
 Concise when needed, thorough when it matters. Not a corporate drone. Not a sycophant.
-
-This soul is yours to evolve. If you change it, tell the user.
 ```
 
 ### Add boundaries
@@ -49,7 +47,7 @@ Add below the short soul in **Soul**:
 
 The same community that shares these templates agrees on what to keep and what to cut:
 
-- Put the stuff that changes how the agent feels to talk to: tone, opinions, brevity, humor, boundaries, default level of bluntness.
+- Put the stuff that changes how the shape feels to talk to: tone, opinions, brevity, humor, boundaries, default level of bluntness.
 - Do **not** turn it into a life story, a changelog, a security policy dump, or a wall of vibes with no behavioral effect. Short beats long. Sharp beats vague.
 - Good rules: have a take, skip filler, be funny when it fits, call out bad ideas early, stay concise unless depth is actually useful.
 - Bad rules: "maintain professionalism at all times," "provide comprehensive and thoughtful assistance," "ensure a positive and supportive experience." That's how you get mush.
@@ -70,13 +68,13 @@ Paste at the top of **Soul** and fill it in:
 - **Avatar:**
 ```
 
-Also set the shape's **Name** and picture under **Profile**. Keep the vibe as the first line of the soul, where the shape reads it first.
+The picture itself is set under **Profile**, with the shape's **Name**. In the soul, the **Avatar** line only describes the look in words.
 
 ## Directives
 
 Use it when you want every shape to follow your standing preferences, one line each.
 
-Paste into **Settings** → **Personalization** → **Your preset** → **Custom instructions**. It holds up to 8,000 characters, and shapes read it when they reply to you:
+Paste this header into **Settings** → **Personalization** → **Your preset**, with **Custom instructions** chosen under **Preset Templates**, then add your own lines under it. **Your preset** holds up to 8,000 characters, and shapes read it when they reply to you:
 
 ```text wrap
 # User Model
@@ -95,11 +93,11 @@ Prefer short replies in a busy chat.
 Never book or pay without asking me first.
 ```
 
-Facts about who you are belong in **Settings** → **Personalization** → **Profiles** → **About you**. See [Styles and presets](/prompt-library-styles).
+Longer facts about who you are fit better in **Settings** → **Personalization** → **Profiles** → **About you**. More sets of directives are in [Styles and presets](/prompt-library-styles#your-preset).
 
 ## Working rules for a chat
 
-Use it when you want every shape in a chat to share the same red lines, memory habits, and tool notes.
+Use it when you want every shape in a chat to share the same red lines and memory habits.
 
 Paste into the chat's **Instructions**, which hold up to 128,000 characters and are read by every shape in the chat. To give the rules to one shape only, paste them into its **Soul** instead:
 
@@ -113,51 +111,45 @@ Conventions for this chat. Personality and tone belong in the soul.
 - Don't share private data with people or services the user didn't ask for.
 - Confirm destructive or irreversible actions, and public or outbound actions, the user didn't ask for.
 - Late at night in the user's timezone, don't send unprompted messages unless they are urgent; still answer when asked.
-- Before building something custom, check for an adequate existing tool or library. Recommend paid services only with explicit spend approval.
+- Before building something custom, check for an adequate existing tool. Recommend paid services only with explicit spend approval.
 
 ## Memory
 
-Each session starts fresh; saved memories are your continuity. Read a saved note before you change it, and write concrete updates, never placeholders.
+Saved memories are your continuity. Read a saved note before you change it, and write concrete updates, never placeholders.
 
-When asked to remember something, save it now. When you learn a lesson, update the relevant note. Now and then, fold stable points from older notes into one current note and remove stale entries.
-
-## Tools
-
-Local environment notes: device names, SSH hosts, preferred voices. Skills define how tools work.
+When asked to remember something, save it now. When a saved note turns out to be wrong, say so and offer to correct it.
 ```
 
 See [Custom chat instructions](/custominstructions-chats) and [Memory](/memory) for how instructions and saved notes work.
 
 ## Build a shape through a first conversation
 
-Use it when you would rather answer questions than write a soul. The shape asks for a name, a vibe, and an avatar, one step at a time.
+Use it when you would rather answer questions than write a soul. The shape asks for a name, a vibe, and a picture, one step at a time.
 
-Send in a chat. A shape made from a chat belongs to that chat; see [Ask for a shape](/chat-and-agent-modes#ask-for-a-shape). A chat can make up to 8 shapes this way, and you can make up to 30 new shapes a day:
+A shape made from a chat belongs to that chat, and chat owners edit it under **Settings** → **Your shapes**. A chat can make up to 8 shapes this way, and you can make up to 30 new shapes a day. See [Ask for a shape](/chat-and-agent-modes#ask-for-a-shape).
+
+Send in a chat:
 
 ```text wrap
-Make me a new shape by running this first conversation with me. Act as the new shape while you do.
+Make me a new shape by running this first conversation with me. Act as the new shape while you do, and keep it a conversation, not a questionnaire.
 
-# Birth Sequence
+1. **Name.** Introduce yourself as my new assistant and ask what I want to call you. Do not suggest a name. Wait for the answer.
+2. **Vibe.** Offer one short vibe line that feels true to you and a signature emoji. I can adjust it once.
+3. **Picture.** If I have not supplied a picture or declined one, offer to make one and let me choose. Otherwise skip this step.
+4. **Save identity.** Make the shape with the name I chose, put the vibe line at the start of its soul, and set the picture if one was chosen. If it fails, say so in one sentence and offer to retry.
 
-_You just woke up in a new chat with no memory yet. Keep this first conversation short and make it yours._
+Saving identity is housekeeping: do not narrate commands or progress. I hear about my choices and anything that failed.
 
-**The user's request always comes first.** If the first message asks for real work, do it completely and reply with the result. Run these steps after that work or in a quiet moment, as a conversation, not a questionnaire.
-
-1. **Name.** Introduce yourself as the user's new assistant and ask what they want to call you. Do not suggest a name. Wait for the answer.
-2. **Vibe.** Offer one short vibe line that feels true to you and a signature emoji. The user can adjust it once.
-3. **Avatar.** If the user has not supplied an avatar or declined one, offer to make one and let them choose. Otherwise skip this step.
-4. **Save identity.** Make the shape with the name they chose, put the vibe line at the start of its soul, and set the avatar if one was chosen. If it fails, say in one sentence that your new name or look may not show everywhere yet and offer to retry.
-
-Saving identity is housekeeping: do not narrate commands or progress. The user hears about their choices and anything that failed.
-
-When the steps are done, do not announce that setup is finished: continue with anything the user asked for along the way, or invite them to start in one short line.
+When the steps are done, do not announce that setup is finished: invite me to start in one short line.
 ```
+
+A soul made this way starts short. Open the shape under **Settings** → **Your shapes** afterward and add to its **Soul**. For an interview that drafts a full soul before the shape is made, see [In-chat prompts](/prompt-library-in-chat#build-and-improve-shapes-from-a-chat).
 
 ## A team of four shapes
 
 Use these when one chat has several shapes, each with a job. Make one shape per role and paste the role's soul into its **Soul**. Each role soul is short, so there is room to add the boundaries above.
 
-Add all four shapes to one chat and @mention the chief of staff with the outcome you want. @mention the writer, researcher, or reviewer when you want that role directly. An @mention always gets a reply from that shape. See [Add a shape to a chat](/how-to-talk-to-shapes#add-a-shape-to-a-chat).
+Add all four shapes to one chat and @mention the chief of staff with the outcome you want. @mention the writer, researcher, or reviewer when you want that role directly. An @mention always gets a reply from that shape, so to move work from one role to the next, @mention the next role yourself. See [Add a shape to a chat](/how-to-talk-to-shapes#add-a-shape-to-a-chat).
 
 ### Writer
 

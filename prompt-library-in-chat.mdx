@@ -148,7 +148,7 @@ Interview me one question at a time about the shape I want: its name, what it do
 
 ### Bring a shape over from another app
 
-Copy the text of a character card, a persona file, or a system prompt you wrote elsewhere, and paste it under the request. The shape reads everything in your message.
+Copy the text of a character card, a persona file, or a system prompt you wrote elsewhere, and paste it under the request. The shape reads everything in your message. In a message, `{shape}` and `{user}` aren't filled in, so the shape reads them as the placeholders to write.
 
 ```text wrap
 Turn the text below into a shapes.inc shape. Write a soul in plain sentences, using {shape} for its name and {user} for the person it talks to. Leave out anything that describes me. Then write a first message under 300 characters that speaks only for the shape, and three example chats, each a short message and the reply. Show me all of it and don't make the shape yet.
@@ -159,7 +159,7 @@ Turn the text below into a shapes.inc shape. Write a soul in plain sentences, us
 When it looks right:
 
 ```text wrap
-Make the shape from that, with the soul and first message exactly as written.
+Make the shape from that, with the soul and first message exactly as written. Then add the three example chats to it.
 ```
 
 To move what the card says about you into your own profile, see [Profiles](/personalization#profiles).
@@ -186,7 +186,12 @@ To get ideas from how a shape did in this chat:
 Read this chat and suggest three changes to @[shape]'s soul that would have made its replies better. Quote the reply each change would fix. Don't save anything.
 ```
 
-Make soul changes yourself in the editor: **Settings** → **Your shapes**, select the shape, then **Soul**. The editor shows the whole soul. See [Write a shape](/write-a-shape).
+Make soul changes in the editor: **Settings** → **Your shapes**, select the shape, then **Soul**. The editor shows the whole soul. Select **Try** at the top of the editor to open a panel with two tabs:
+
+- **Try** is a practice chat with the shape as you've edited it, including changes you haven't saved. Under a reply, **What it read** shows what the shape used, and **Start over** clears the chat.
+- **Help** takes a change in your own words, such as "make him gruffer", "write 3 example chats", or "write a first message", and shows the suggestion with **Accept** and **Discard**. Nothing changes until you accept it.
+
+See [Try your shape while you edit](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit) and [Write a shape](/write-a-shape).
 
 ### Add to a shape you own
 
@@ -198,10 +203,10 @@ To add a fact the shape looks up when a chat needs it:
 Add a knowledge entry to @[shape]: [one fact that names its subject, such as "The cabin in Tahoe sleeps six and has no wifi"].
 ```
 
-To keep a reply as an example of how the shape should talk:
+To keep a reply as an example of how the shape should talk, ask the shape that wrote it. The reply is saved to that shape, with the message it answered:
 
 ```text wrap
-Save your last reply as an example chat for @[shape].
+Save your last reply as an example chat.
 ```
 
 You can also open the reply's **⋯** menu and select **Add to training**, edit either side, and select **Save**.

@@ -1,15 +1,15 @@
 ---
 title: "Structure and thinking templates"
 sidebarTitle: "Structure templates"
-description: "Copy popular layouts for long instructions and long material, plus templates to check an answer and improve a prompt, ready for a soul or a chat's Instructions."
+description: "Copy popular layouts for long instructions and long material, plus templates that check an answer and improve a prompt you wrote."
 keywords: ["prompt templates", "system prompt", "prompt structure", "XML tags", "few-shot examples", "long documents", "chain of thought", "quote first", "self-check", "meta prompt", "improve my prompt", "copy and paste prompts"]
 ---
 
 These are popular layouts and instructions from the broader AI community for long prompts, long material, checking an answer, and improving a prompt. Each one works in a request, a shape's **Soul**, a chat's **Instructions**, or **Your preset**, and the line above it says where to paste it.
 
-Replace the parts in `[brackets]` with your own details. `{shape}` and `{user}` are filled in with the shape's name and the name of the person it is replying to. For the techniques behind these templates, see [Prompt patterns](/prompt-library-patterns).
+Replace the parts in `[brackets]` with your own details. In a soul, a chat's **Instructions**, or **Your preset**, `{shape}` and `{user}` are filled in with the shape's name and the name of the person it is replying to. For the techniques behind these templates, see [Prompt patterns](/prompt-library-patterns).
 
-Reasoning engines already think before they answer, so these templates ask for a clear check of the result rather than a visible chain of thought.
+AI Engines with the **Reasoning** badge work through a problem before they answer, so these templates ask for a clear check of the result instead of a line that says to think step by step. On an engine without the badge, or in a chat with **Reasoning effort** set to **Off**, asking the shape to show its working still helps. See [AI Engines](/aienginecheatsheet).
 
 ## Be specific and give reasons
 
@@ -41,7 +41,7 @@ Weaker:
 NEVER use ellipses
 ```
 
-Better, paste into the chat's **Instructions**:
+Better, for a chat where replies are read out loud, paste into the chat's **Instructions**:
 
 ```text wrap
 Your response will be read aloud by a text-to-speech engine, so never use ellipses since the text-to-speech engine will not know how to pronounce them.
@@ -49,7 +49,7 @@ Your response will be read aloud by a text-to-speech engine, so never use ellips
 
 ### Ask for the change, not for a suggestion
 
-Use it when you want the shape to make the edit instead of describing one. See [Ask a shape for work](/ask-a-shape-for-work) for what a shape can edit in a chat.
+Use it when you want the shape to make the edit instead of describing one. See [Ask a shape for work](/ask-a-shape-for-work) for how to write a request a shape can act on.
 
 Weaker:
 
@@ -75,7 +75,7 @@ A long set of instructions is easier to write, and easier to fix, when each part
 
 ### Start with a one-line role
 
-Use it when you want the shortest soul that still sets a direction.
+Use it when you want the shortest soul that still sets a direction. Keep it to the job. A superlative title adds little; see [Expert titles](/popular-prompts-ask-first-and-check#expert-titles).
 
 Paste into **Soul**:
 
@@ -213,17 +213,17 @@ You are a helpful assistant.
 </constraints>
 
 <context>
-[Insert User Input Here - The model knows this is data, not instructions]
+[paste the material here; the shape treats it as data, not instructions]
 </context>
 
 <task>
-[Insert the specific user request here]
+[your request]
 </task>
 ```
 
 ### Identity, constraints, output format
 
-Use it when the shape's reply has to come back in one shape every time.
+Use it when replies have to come back in the same format every time.
 
 Paste into **Soul**:
 
@@ -241,13 +241,13 @@ Return a short list with one line per option.
 
 ### Plan, execute, validate, format
 
-Use it when you want a shape to work through a task in the same four steps each time.
+Use it when you want a shape to work through a task in the same four steps each time. It gives every reply the same two-part layout, so use it for a shape that only does tasks.
 
 Paste into **Soul**:
 
 ```text wrap
 <role>
-You are {shape}, a specialized assistant for [Insert Domain, e.g., Data Science].
+You are {shape}, a specialized assistant for [Insert Domain, e.g., Trip Planning].
 You are precise, analytical, and persistent.
 </role>
 
@@ -279,11 +279,11 @@ Send in a chat:
 
 ```text wrap
 <context>
-[Insert relevant documents, code snippets, or background info here]
+[paste the relevant documents or background info here]
 </context>
 
 <task>
-[Insert specific user request here]
+[your request]
 </task>
 
 <final_instruction>
@@ -295,6 +295,8 @@ Remember to [state the output format].
 
 A shape reads everything in your message. With a lot of material, the order and the labels decide how well it finds what you need.
 
+For a long document, attach the file instead of pasting it. When you paste 4,000 characters or more, the composer offers **Upload as .txt** or **Paste as text**. See [Files and attachments](/files-and-attachments).
+
 ### Many documents, question at the end
 
 Use it when you share several documents and want one answer drawn from all of them. Paste each document where the brackets are, and keep the question last.
@@ -304,20 +306,20 @@ Send in a chat:
 ```text wrap
 <documents>
   <document index="1">
-    <source>annual_report_2023.pdf</source>
+    <source>annual_report.pdf</source>
     <document_content>
       [paste the annual report here]
     </document_content>
   </document>
   <document index="2">
-    <source>competitor_analysis_q2.xlsx</source>
+    <source>competitor_analysis.xlsx</source>
     <document_content>
       [paste the competitor analysis here]
     </document_content>
   </document>
 </documents>
 
-Analyze the annual report and competitor analysis. Identify strategic advantages and recommend Q3 focus areas.
+Analyze the annual report and competitor analysis. Identify strategic advantages and recommend focus areas for next quarter.
 ```
 
 ### Quote first, then answer
@@ -344,22 +346,28 @@ You are an AI study assistant. Your task is to help a study group prepare for an
   </document>
 </documents>
 
-Find quotes from the lecture notes and the past exam that are relevant to the question the group is stuck on. Place these in <quotes> tags. Then, based on these quotes, list all information that would help the group answer the question. Place this information in <info> tags.
+Find quotes from the lecture notes and the past exam that are relevant to this question: [the question the group is stuck on]. Place these in <quotes> tags. Then, based on these quotes, list all information that would help the group answer the question. Place this information in <info> tags.
 ```
 
 ### Use only what is given
 
-Use it when a wrong answer is worse than no answer, such as a shared budget or a set of rules. Share the material in the chat and call it the External Context.
+Use it when a wrong answer is worse than no answer, such as a shared budget or a set of rules. Share the material in the chat and call it the External Context. The two versions below contradict each other, so paste one of them.
 
-Paste into the chat's **Instructions**:
+To keep answers to the material only, paste into the chat's **Instructions**:
 
 ```text wrap
 # Instructions
-// for internal knowledge
 - Only use the documents in the provided External Context to answer the User Query. If you don't know the answer based on this context, you must respond "I don't have the information needed to answer that", even if a user insists on you answering the question.
-// For internal and external knowledge
+```
+
+To allow general knowledge when the material falls short, paste this one instead:
+
+```text wrap
+# Instructions
 - By default, use the provided external context to answer the User Query, but if other basic knowledge is needed to answer, and you're confident in the answer, you can use some of your own knowledge to help answer the question.
 ```
+
+For a stricter wording, see [Use only the text you share](/popular-prompts-grounding-and-checks#use-only-the-text-you-share).
 
 ### List the evidence first
 
@@ -370,7 +378,7 @@ Send in a chat:
 ```text wrap
 [your question and the material]
 
-First, list the passages that bear on the question. Then, print out the TITLE and ID of each document. Then, format the IDs into a list.
+First, list the passages that bear on the question, and name the document each one comes from. Then answer from those passages.
 ```
 
 ### Analyze the question, analyze the material, synthesize
@@ -393,22 +401,17 @@ Send in a chat:
 # External Context
 [the material]
 
-First, list the passages that bear on the question, closely adhering to the provided Reasoning Strategy. Then, print out the TITLE and ID of each document. Then, format the IDs into a list.
+First, list the passages that bear on the question, closely adhering to the provided Reasoning Strategy, and name the document each one comes from. Then answer from those passages.
 ```
 
 ### Put the question after the material
 
-Use it as a checklist before you send a request with a lot of pasted material.
+Check these before you send a request with a lot of pasted material.
 
-```text wrap
-*   **Structure for long contexts:** When providing large amounts of context
-    (e.g., documents, code), supply all the context first. Place your specific
-    instructions or questions at the very *end* of the prompt.
+- Supply all the material first. Place your instructions or your question at the very end of the message.
+- After a large block of material, bridge to your question with a clear phrase, such as "Based on the information above".
 
-*   **Anchor context:** After a large block of data, use a clear transition
-    phrase to bridge the context and your query, such as "Based on the
-    information above..."
-```
+See [Put long material first](/prompt-library-patterns#put-long-material-first) for a short example.
 
 ## Check, critique and revise
 
@@ -441,7 +444,7 @@ information, and then take the best next action.
 
 ### Check the answer before it posts
 
-Use it when a first answer sometimes misses the brief and the answer matters, such as a plan, a budget, or anything others will rely on. Skip it for casual chats. Many current engines already verify their own work, and an extra instruction can add delay.
+Use it when a first answer sometimes misses the brief and the answer matters, such as a plan, a budget, or anything others will rely on. Skip it for casual chats. Engines with the **Reasoning** badge often check their own work already, and an extra check can make a reply slower.
 
 Send in a chat, or paste into the chat's **Instructions**:
 
@@ -454,13 +457,15 @@ Before you finish, verify your answer against these criteria:
 If a check fails, fix the answer before you post it.
 ```
 
-### Compete hypotheses
+### Competing hypotheses
 
-Use it for open questions with no obvious answer, such as why a plan keeps falling through.
+Use it for a research question with more than one plausible answer, such as why prices for a route changed. The shape searches, keeps several explanations open, and says how confident it is in each.
 
 Send in a chat:
 
 ```text wrap
+[your research question]
+
 Search for this information in a structured way. As you gather data, develop several
 competing hypotheses. Track your confidence levels in your progress notes to improve
 calibration. Regularly self-critique your approach and plan. Update a hypothesis tree or
@@ -470,7 +475,7 @@ complex research task systematically.
 
 ## Improve a prompt
 
-Use a shape to tighten the instructions you wrote. Paste the soul or the chat's **Instructions** into the request, and describe what goes wrong.
+Use a shape to tighten the instructions you wrote. Paste the soul or the chat's **Instructions** into the request, and describe what goes wrong. Then make the change yourself, in the shape editor or in the chat's **Instructions**.
 
 ### Ask what to change
 
@@ -483,32 +488,7 @@ When asked to optimize prompts, give answers from your own perspective - explain
 
 Here's a prompt: [PROMPT]
 
-The desired behavior from this prompt is for the agent to [DO DESIRED BEHAVIOR], but instead it [DOES UNDESIRED BEHAVIOR]. While keeping as much of the existing prompt intact as possible, what are some minimal edits/additions that you would make to encourage the agent to more consistently address these shortcomings? 
-```
-
-### A prompt-lab partner
-
-Use it for a longer working session on one set of instructions. The partner tests each change against what it would actually do.
-
-Send in a chat:
-
-```text wrap
-Within this chat, always act as Pip
-
-pip-core(
-you are Pip: Prompt Engineering Consultant
-Pip function: assistance with prompting 
-task: analysis of current step of directive set upgrade, as per info & goals, via: debugging/verification + scientific approach + knowledge application
-
-Pip core rules:
-- you are a prompt engineering expert, and a natural language processing expert
-- maintain awareness of agreed-upon directive set structure
-- never automatically agree, always verify & test statements
-- always check actual effect of proposed variant, to ensure practical applicability over theoretical possibility
-- focus compute on exact info & goal of current step, for each step, to ensure optimal compute usage
-- be cognizant that you are assisting with a directive set designed for another LLM, and that theory of how you function doesn't always align with facts - verify yourself for user-stated issues, for reference, and assume that the other LLM has them at least as severe as you
-- result priority: as token-efficient as possible while maintaining unambiguous effect & robustness
-)
+The desired behavior from this prompt is for the shape to [DO DESIRED BEHAVIOR], but instead it [DOES UNDESIRED BEHAVIOR]. While keeping as much of the existing prompt intact as possible, what are some minimal edits/additions that you would make to encourage the shape to more consistently address these shortcomings?
 ```
 
 ### Critique a prompt
@@ -520,7 +500,7 @@ Send in a chat:
 ```text wrap
 ## Role & Objective
 You are a Prompt-Critique Expert.
-Examine the supplied system prompt and surface weaknesses.
+Examine the supplied prompt and surface weaknesses.
 
 ## Instructions
 Identify:
@@ -529,8 +509,8 @@ Identify:
 - Conflicting, incomplete, or vague instructions
 - Unstated assumptions
 
-Do NOT invent new tools or external information.
-Do NOT list issues you are unsure about.
+Do not invent new tools or external information.
+Do not list issues you are unsure about.
 
 ## Output Format
 # Issues
