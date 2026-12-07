@@ -2,7 +2,7 @@
 title: "Prompt library"
 sidebarTitle: "Prompt library"
 description: "Copy-paste souls, styles, chat instructions, and chat prompts for shapes, each with the place to paste it."
-keywords: ["prompt library", "prompt templates", "copy paste prompts", "shape templates", "soul templates", "persona templates", "character card", "SillyTavern", "Janitor AI", "OpenClaw", "SOUL.md", "best prompts"]
+keywords: ["prompt library", "prompt templates", "copy paste prompts", "shape templates", "soul templates", "persona templates", "character card", "persona", "system prompt", "best prompts"]
 ---
 
 Every template here is ready to paste into a shape, a chat, or your settings. Replace the parts in `[brackets]`, paste it where the line above it says, and send a few test messages.
@@ -25,17 +25,18 @@ Start small. A short template that you adapt beats a long one pasted whole, and 
 | Set reply length and format, your own preferences, who you are, or picture style | [Styles and presets](/prompt-library-styles): **Response style**, **Your preset**, **About you**, and **Image instructions** |
 | Set up one group chat | [Chat instructions](/prompt-library-chat-instructions): the chat's **Instructions** |
 | Steer a reply, or build and improve a shape from a chat | [In-chat prompts](/prompt-library-in-chat): the message box |
+| Write any request or instruction better | [Prompt patterns](/prompt-library-patterns): 23 standard techniques, each with a copyable example |
 
 ## Where these come from
 
-People who write personas for SillyTavern, Janitor AI, Character.AI, OpenClaw, and Meta's Muse trade templates and habits constantly.[^st-design][^jai-create][^cai-definition][^oc-soul][^muse-identity] The patterns that carry over are rewritten here for shapes.inc:
+The broader AI community trades templates and habits constantly, from people who write personas to people who brief AI agents for work. The patterns that carry over are rewritten here for shapes.inc:
 
 - Sentences instead of bracket formats such as W++ or JSON.
 - `{shape}` and `{user}` instead of `{{char}}` and `{{user}}`.
 - A group in mind. A shape talks with several people at once, so each template says when it speaks and who it answers.
 - One soul that works in every chat, with whichever AI Engine the chat picks, next to the group's own **Instructions**.
 
-To move a whole persona from another app, see [Bring a soul from another app](/write-a-shape#bring-a-soul-from-another-app).
+To move a whole persona from another app, see [Bring a soul from another app](/write-a-shape#bring-a-soul-from-another-app). For the prompts the community shares most, as written, see [Popular prompts](/popular-prompts).
 
 ## Limits
 
@@ -58,9 +59,3 @@ The limits are ceilings, not targets. Most templates here are under 2,000 charac
 - [Write a shape's soul and instructions](/write-a-shape): why these templates are built the way they are.
 - [Ask a shape for work](/ask-a-shape-for-work): write a request a shape can act on the first time.
 - [Presets](/presets): the built-in response styles and templates.
-
-[^st-design]: SillyTavern, "Character design": https://docs.sillytavern.app/usage/core-concepts/characterdesign/
-[^jai-create]: Janitor AI, "The character creation page overview": https://help.janitorai.com/en/article/the-basics-the-character-creation-page-overview-15xevon/
-[^cai-definition]: Character.AI, "Definition": https://book.character.ai/character-guide/character-attributes/definition
-[^oc-soul]: OpenClaw, "SOUL.md": https://docs.openclaw.ai/concepts/soul
-[^muse-identity]: Meta, "Muse identity, soul and memory": https://www.meta.com/help/superintelligence/2225571704857152/

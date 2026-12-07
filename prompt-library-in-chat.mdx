@@ -2,14 +2,14 @@
 title: "Prompts to send in a chat"
 sidebarTitle: "In-chat prompts"
 description: "Messages to copy into a chat to steer a shape's replies, save what matters, run group moments, and build or improve shapes."
-keywords: ["prompts to copy", "copy and paste prompts", "steer replies", "shorter replies", "stop speaking for me", "recap", "remember", "make a shape", "convert a character card", "SOUL.md", "test a shape"]
+keywords: ["prompts to copy", "copy and paste prompts", "steer replies", "shorter replies", "stop speaking for me", "recap", "remember", "make a shape", "convert a character card", "import a persona", "test a shape"]
 ---
 
 Send these as written, or change the words in brackets. Each one works in any chat with a shape. Where a prompt needs you to own the chat or the shape, the line above it says so.
 
 ## Steer replies
 
-A shape reads a note about its replies like any other message, with no brackets or codes needed.[^muse-personality] The change holds while the note is among the recent messages it reads. To keep it for good, see [Make it stick](#make-it-stick).
+A shape reads a note about its replies like any other message, with no brackets or codes needed. The change holds while the note is among the recent messages it reads. To keep it for good, see [Make it stick](#make-it-stick).
 
 For shorter replies:
 
@@ -140,7 +140,7 @@ To make a shape in one message:
 Make a shape that [does what] for [whom]. It talks [how], and it cares about [what].
 ```
 
-To build one through questions, the way OpenClaw sets up a new agent with a short interview:[^oc-bootstrapping]
+To build one through a short interview, one question at a time:
 
 ```text wrap
 Interview me one question at a time about the shape I want: its name, what it does, how it talks, what it cares about, and what it won't do. After my last answer, show me the soul you'd write and wait for my OK before you make the shape.
@@ -148,7 +148,7 @@ Interview me one question at a time about the shape I want: its name, what it do
 
 ### Bring a shape over from another app
 
-Copy the text of a character card from SillyTavern, Janitor AI, or Chub, or a `SOUL.md` file, and paste it under the request. The shape reads everything in your message.
+Copy the text of a character card, a persona file, or a system prompt you wrote elsewhere, and paste it under the request. The shape reads everything in your message.
 
 ```text wrap
 Turn the text below into a shapes.inc shape. Write a soul in plain sentences, using {shape} for its name and {user} for the person it talks to. Leave out anything that describes me. Then write a first message under 300 characters that speaks only for the shape, and three example chats, each a short message and the reply. Show me all of it and don't make the shape yet.
@@ -212,6 +212,3 @@ You can also open the reply's **⋯** menu and select **Add to training**, edit 
 - [Write a shape](/write-a-shape): write the soul, examples, and first message in the editor.
 - [Memory](/memory): what shapes keep, and how to see and change it.
 - [Ask a shape for work](/ask-a-shape-for-work): write a request a shape can act on the first time.
-
-[^muse-personality]: Meta Help Center, "How to customize Muse's personality and memories": https://www.meta.com/help/superintelligence/995796179982326/
-[^oc-bootstrapping]: OpenClaw docs, "Agent bootstrapping": https://docs.openclaw.ai/start/bootstrapping

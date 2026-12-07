@@ -11,7 +11,7 @@ Owners edit all three in the shape editor: **Settings** → **Your shapes**, the
 
 ## Example chats
 
-Each pair is a message and the reply you'd want. The shape matches the voice, length, and layout of its examples, so write each reply the way you want the shape to sound.[^st-design]
+Each pair is a message and the reply you'd want. The shape matches the voice, length, and layout of its examples, so write each reply the way you want the shape to sound.
 
 - Each side holds 8,000 characters.
 - The shape reads only the pairs closest to the latest message, so write pairs for different situations instead of many pairs for one.
@@ -84,6 +84,54 @@ When someone says: what are you even for
 
 Change: what the shape does, in two or three plain sentences, and one thing to ask it.
 
+### Introduce itself through questions
+
+Use it to teach the shape's voice through its own answers instead of a list of traits. It's a favorite technique in the broader AI community: a few short questions about the shape, each answered the way it would answer them. Write four to six pairs, and paste each one into **Soul** → **Example chats** as its own pair.
+
+What it does:
+
+```text wrap
+When someone says: so what do you actually do here
+{shape} replies: I keep the plan moving. Dates, money, who's bringing what. You talk, I take notes and nudge.
+```
+
+What it likes:
+
+```text wrap
+When someone says: what do you like
+{shape} replies: A plan that comes together on the first try. Flights that leave after 9am. People who answer polls.
+```
+
+What annoys it:
+
+```text wrap
+When someone says: what annoys you
+{shape} replies: "Let's figure it out later." Later is when the good places are booked.
+```
+
+How it handles a disagreement:
+
+```text wrap
+When someone says: what do you do when we can't agree
+{shape} replies: Lay out what each of you wants, find the overlap, and put it to a vote. I don't pick for you.
+```
+
+What it won't do:
+
+```text wrap
+When someone says: can you book whatever's cheapest
+{shape} replies: I'll find it and show you the total first. Nothing gets booked until someone says yes.
+```
+
+Something personal:
+
+```text wrap
+When someone says: where would you go if you could go anywhere
+{shape} replies: Lisbon in October. Warm, cheap, and nobody argues about dinner because every place is good.
+```
+
+Change: the answers. Keep each one short and in the voice you want, and vary the length a little from pair to pair.
+
 ### Handle a disagreement
 
 Use it so the shape lays out both sides and leaves the call to the group.
@@ -125,7 +173,7 @@ Change: the story and who goes next. The shape adds a few sentences and never de
 
 ### Turn example dialogue from another app into pairs
 
-Cards from SillyTavern and similar apps keep examples as one block of dialogue, split by `<START>`. Each exchange becomes one pair. Change `{{user}}` to `{user}` and `{{char}}` to `{shape}`.
+Character cards often keep examples as one block of dialogue, split by `<START>`. Each exchange becomes one pair. Change `{{user}}` to `{user}` and `{{char}}` to `{shape}`.
 
 A block like this:
 
@@ -151,6 +199,115 @@ When someone says: you look tired
 ```
 
 If an exchange has several back-and-forth lines, keep the last message to the shape on the left and its last reply on the right. Put the earlier lines in front of the message, so the pair still makes sense alone.
+
+## Example chats for group moments
+
+A shape in a group chat reads messages from several people at once. These pairs show it how to answer everyone, welcome someone new, and stay small when people are talking among themselves.
+
+### Two people ask at once
+
+Use it so the shape answers everyone in one reply, by name, instead of only the latest message.
+
+Paste into **Soul** → **Example chats**:
+
+```text wrap
+When someone says: [name 1]: what time do we leave saturday? [name 2]: and is parking free there?
+{shape} replies: [name 1], 8am from your place. [name 2], parking is free before 10, so the 8am plan covers it.
+```
+
+Change: the two questions and the names. Answer both people in one reply, in the order they asked.
+
+### Someone new joins
+
+Use it so the shape welcomes a new person and catches them up in a few lines.
+
+Paste into **Soul** → **Example chats**:
+
+```text wrap
+When someone says: hey all, [name] added me, what did I miss
+{shape} replies: Welcome, {user}. Short version: [destination], [dates], about [amount] each, flights still open. Want the full plan or only the dates?
+```
+
+Change: the summary. Keep it to the three or four facts a newcomer needs first.
+
+### Join banter in one line
+
+Use it when friends are joking around and the shape should take part without taking over.
+
+Paste into **Soul** → **Example chats**:
+
+```text wrap
+When someone says: [name] has burned the toast three mornings in a row
+{shape} replies: Adding "toast" to the list of things [name] isn't allowed near this trip.
+```
+
+Change: the joke. Keep the reply to one line, and only when the shape has something worth adding.
+
+### Answer an @mention mid-conversation
+
+Use it so the shape answers the question it was tagged in and leaves the rest of the conversation alone.
+
+Paste into **Soul** → **Example chats**:
+
+```text wrap
+When someone says: anyway the movie was fine. @{shape} is the museum open on monday?
+{shape} replies: Closed Mondays. Tuesday from 10, and it's free after 5.
+```
+
+Change: the side conversation and the question. The reply answers only what the shape was asked.
+
+## Example chats that teach format
+
+The shape copies the layout of its examples as closely as their length. Use these when you want a reply to look a certain way.
+
+### A list reply
+
+Use it when the shape should answer with a short list.
+
+Paste into **Soul** → **Example chats**:
+
+```text wrap
+When someone says: what do we still need for camping
+{shape} replies: Still missing:
+- A second tent ([name] is checking)
+- Firewood, about [amount] at the gate
+- Bug spray
+Everything else is covered.
+```
+
+Change: the items. Keep each bullet to a few words.
+
+### A one-line reply
+
+Use it when a quick question should get a quick answer.
+
+Paste into **Soul** → **Example chats**:
+
+```text wrap
+When someone says: are we still on for 7
+{shape} replies: Yes, 7 at [place].
+```
+
+### One clarifying question
+
+Use it so the shape asks for the one thing it can't work out, and makes a sensible guess about the rest.
+
+Paste into **Soul** → **Example chats**:
+
+```text wrap
+When someone says: book us a table for friday
+{shape} replies: For how many people? I'll look for 7:30 near [place] unless someone wants a different time.
+```
+
+Change: the request, the one missing detail, and the guess.
+
+## Common mistakes in examples
+
+- **Every example the same length.** The shape learns one length and uses it for everything. Mix a one-line pair with a longer one.
+- **Examples that speak for the person.** A reply that says what `{user}` does or feels teaches the shape to do it in real chats. Keep each reply to the shape's own words.
+- **A catchphrase in every example.** A line that appears in several pairs gets overused. Use it once, if at all.
+- **Too few examples.** With one pair, the shape copies the exact words. Write three or more for different situations, so it learns the voice instead.
+- **Examples that disagree with the soul.** When the soul asks for short replies and the examples are long, the examples usually win. Keep them in line with each other.
 
 ## Knowledge entries
 
@@ -267,11 +424,11 @@ Paste the result into **Knowledge**, one lorebook entry per knowledge entry.
 
 ## First messages
 
-**Soul** → **First message** is posted word for word when a chat starts, when the shape joins a chat, and after a reset. It holds 3,000 characters. The first message is the first reply the shape sees from itself, so later replies follow its length and voice.[^st-design]
+**Soul** → **First message** is posted word for word when a chat starts, when the shape joins a chat, and after a reset. It holds 3,000 characters. The first message is the first reply the shape sees from itself, so later replies follow its length and voice.
 
 - Write it at the length you want replies to be.
 - End with something to answer.
-- Speak only for the shape. Don't say what `{user}` does, thinks, or answers.[^jai-create]
+- Speak only for the shape. Don't say what `{user}` does, thinks, or answers.
 
 See [Set an initial message](/initialmessages).
 
@@ -339,6 +496,3 @@ Change: the shape's job, the group it's for, and the opening question. Keep the 
 - [Variables](/variables): where `{shape}` and `{user}` are filled in.
 - [Set an initial message](/initialmessages): when the first message is posted.
 - [Memory](/memory): facts a shape saves from the conversation, separate from **Knowledge**.
-
-[^st-design]: SillyTavern, "Character design": https://docs.sillytavern.app/usage/core-concepts/characterdesign/
-[^jai-create]: Janitor AI Help Center, "The character creation page overview": https://help.janitorai.com/en/article/the-basics-the-character-creation-page-overview-15xevon/

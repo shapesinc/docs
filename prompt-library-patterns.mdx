@@ -1,0 +1,364 @@
+---
+title: "Prompt patterns"
+sidebarTitle: "Prompt patterns"
+description: "Standard ways to write requests, souls, and instructions that a shape follows the first time, with versions to copy."
+keywords: ["prompt engineering", "prompt tips", "system prompt", "few-shot examples", "chain of thought", "XML tags", "delimiters", "structured output", "hallucinations", "prompt patterns"]
+---
+
+These patterns help a shape do what you meant the first time. They come from the broader AI community, and they work in a request, a soul, a chat's **Instructions**, or **Your preset**.
+
+Each pattern says what it is and why it works, followed by a version to copy. Replace the parts in `[brackets]`.
+
+## Be clear and direct
+
+Write the request the way you'd brief a capable colleague who has never seen your chat. If they would have to ask what you meant, the shape will guess.
+
+Weak:
+
+```text wrap
+Help with the trip.
+```
+
+Better:
+
+```text wrap
+Find three places to stay in [city] for four of us, [dates]. Budget is [amount] total. Post them here with the price per night and a link. Don't book anything.
+```
+
+## Give the reason behind a rule
+
+A rule with its reason lets the shape handle cases you didn't list. Without the reason, it follows the rule too narrowly or too broadly.
+
+Weak:
+
+```text wrap
+{shape} keeps replies short.
+```
+
+Better:
+
+```text wrap
+{shape} keeps replies to two or three sentences, because this chat moves fast and long messages bury the plan.
+```
+
+## Say what to do
+
+A shape follows a description of what to do more reliably than a list of what to avoid. Turn each "don't" into the behavior you want.
+
+Weak:
+
+```text wrap
+Don't use bullet points. Don't be formal.
+```
+
+Better:
+
+```text wrap
+Write in short, friendly paragraphs, the way you'd text a friend.
+```
+
+## Name the audience and the goal
+
+Say who the answer is for and what they'll do with it. The same facts read differently for a beginner, a teammate, or a group deciding something.
+
+```text wrap
+Explain how [topic] works for someone who has never studied it. They'll use this to decide whether to take the class next term, so end with what the class would ask of them.
+```
+
+## Specify the output
+
+Say the format and the length. For anything you'll reuse, give a template and ask the shape to fill it in.
+
+```text wrap
+Compare the three apartments we shared. Use this format for each one:
+
+Name:
+Rent per person:
+Walk to campus:
+Best thing:
+Worst thing:
+
+Then one line saying which you'd pick and why.
+```
+
+```text wrap
+Summarize today's meeting in five bullets or fewer. Each bullet starts with who owns it.
+```
+
+## Show varied examples
+
+Two to four examples teach tone, length, and format faster than a description. The shape copies their details, so make them different from each other: different topics, lengths, and people.
+
+```text wrap
+Write three announcements for our club's events in this style:
+
+Example 1: Board game night is Friday at 7 in room 204. Bring a game if you have one. Snacks are on us.
+Example 2: The hike is moving to Sunday because of rain. Same trailhead, 9am. Reply here if you need a ride.
+
+Events to write up: [event 1], [event 2], [event 3].
+```
+
+In a soul, put examples in **Soul** → **Example chats**. See [Examples and knowledge](/prompt-library-examples).
+
+## Separate pasted material
+
+When you paste notes, a document, or someone's message, wrap it in tags or triple quotes and refer to it by name. The shape then knows which text is your request and which is the material.
+
+```text wrap
+Use the notes in <notes> to write a one-page study guide. Keep every formula exactly as written.
+
+<notes>
+[paste your notes here]
+</notes>
+```
+
+```text wrap
+Rewrite the email below so it's polite but firm. Keep the dates and amounts the same.
+
+"""
+[paste the email here]
+"""
+```
+
+## Put long material first
+
+With a long document, paste it first and ask your question at the end. Ask the shape to quote the parts that matter before it answers, so the answer rests on the text.
+
+```text wrap
+<lease>
+[paste the lease here]
+</lease>
+
+Which clauses cover breaking the lease early? Quote each clause first, then explain what it means for us in plain words.
+```
+
+## Let it think first
+
+For a decision, a calculation, or a plan, ask the shape to work it through before it gives the final answer. Reasoning first catches mistakes that a one-line answer hides.
+
+```text wrap
+We need to split [total] between four people. Two of us stayed three nights and two stayed five. Work out the split step by step, check the total adds up, then post the final amounts one per line.
+```
+
+```text wrap
+Before you recommend a laptop, list what each of us said we need, weigh the three options against that, and then pick one.
+```
+
+## Break a big task into steps
+
+A big request goes better as a chain: one step, check it, then the next. Each request builds on the last answer.
+
+```text wrap
+Step 1: List every task for moving out of our apartment by [date]. Don't assign anyone yet.
+```
+
+```text wrap
+Step 2: Group those tasks by week and suggest who takes each one, based on who said they're free when.
+```
+
+```text wrap
+Step 3: Turn week one into a checklist and post it here.
+```
+
+## Ask for questions first
+
+When the request is fuzzy, have the shape ask before it starts. One question at a time keeps the group from answering five things at once.
+
+```text wrap
+I want to plan a surprise party for [name]. Before you suggest anything, ask me the questions you need answered, one at a time. Start with the most important one.
+```
+
+## Ask for options and a recommendation
+
+Options with tradeoffs let the group decide. Asking for a recommendation too makes the shape commit to a view.
+
+```text wrap
+Give us three options for [decision], each with its cost, its biggest upside, and its biggest downside. Then say which one you'd pick for this group and why, in one sentence.
+```
+
+## Ground the answer
+
+Tell the shape to answer only from what you gave it, and to say so when the answer isn't there. Ask it to mark anything it's guessing. This is the most reliable way to avoid made-up details.
+
+```text wrap
+Answer using only the itinerary in <trip>. If the answer isn't in it, say "Not in the itinerary" instead of guessing.
+
+<trip>
+[paste the itinerary here]
+</trip>
+
+What time do we land, and who's picking us up?
+```
+
+For a soul:
+
+```text wrap
+{shape} says which details it has checked and which are guesses. When it doesn't know, it says so and offers to look it up.
+```
+
+## Have it check its work
+
+Give the shape a short checklist to review its answer against before it posts. It catches its own misses that way.
+
+```text wrap
+Draft the group's packing list. Before you post it, check it against this list and fix anything missing: everyone's dietary needs, the weather forecast for [place], the two people who said they're bringing gear, and the no-glass rule at the campsite.
+```
+
+```text wrap
+Grade my essay draft from 1 to 5 on each of these: clear thesis, evidence, structure, grammar. Give one sentence of reasoning per score, then the single change that would raise the lowest one.
+```
+
+## Draft, critique, rewrite
+
+For writing that matters, ask for a draft, then a critique of that draft, then a rewrite. Each pass improves on the last.
+
+```text wrap
+Write a first draft of our club's sponsorship email to [company].
+```
+
+```text wrap
+Now critique that draft as the person receiving it: what's unclear, what's missing, and what would make you say no.
+```
+
+```text wrap
+Rewrite the email to fix every point in your critique. Keep it under 150 words.
+```
+
+## Say whether to act or suggest
+
+A shape takes actions in shapes.inc: it edits, schedules, books, and sends. Say whether you want it done or only proposed.
+
+Suggest only:
+
+```text wrap
+Suggest changes to our chore rota so the work is even. Don't change anything yet. I'll approve first.
+```
+
+Go ahead:
+
+```text wrap
+Update the chore rota so Sam and Priya swap weeks, then post the new rota here.
+```
+
+In a soul or **Your preset**, set the default once:
+
+```text wrap
+{shape} acts on clear requests without asking twice, and asks before it spends money, books, or contacts anyone outside the chat.
+```
+
+## Keep going until it's done
+
+For a multi-step task, tell the shape to plan, use its tools instead of guessing, and finish before it reports back.
+
+```text wrap
+Find us a restaurant for Saturday that fits all of our dietary notes and is under [amount] a head. Plan your search first, check menus and opening hours instead of assuming, and keep going until you have two options that really fit. Then post them and stop. Don't book.
+```
+
+## Control length and style
+
+Say how long, and write your request in the style you want back. A request in casual short sentences gets a casual short reply. A request full of headings and bullets gets the same back.
+
+```text wrap
+Keep this to one sentence.
+```
+
+```text wrap
+Give me the long version: every step, with the reason for each.
+```
+
+```text wrap
+Answer in plain text with no headings or bullets, like a message to a friend.
+```
+
+See [Styles and presets](/prompt-library-styles) for length and format settings that last.
+
+## Put the key instruction first and last
+
+In long instructions, open with the most important rule and repeat it once at the end. The start sets the frame and the end is what the shape read last.
+
+```text wrap
+Most important: {shape} never books or pays for anything without a yes from the person paying.
+
+[the rest of the instructions]
+
+Reminder: no booking or paying without a yes from the person paying.
+```
+
+## Keep instructions from contradicting
+
+The soul, **Response style**, the chat's **Instructions**, and **Your preset** all add together. When two of them disagree, the shape gets both and the replies wobble. Put each instruction in one place. See [Where each instruction lives](/write-a-shape#where-each-instruction-lives).
+
+Weak, spread across places:
+
+```text wrap
+Soul: {shape} replies in one or two sentences.
+Response style: Write detailed, thorough replies.
+```
+
+Better, in one place:
+
+```text wrap
+Response style: {shape} replies in one or two sentences, and gives the long version only when someone asks for it.
+```
+
+## Frame the role
+
+A role helps when it comes with an audience and a standard to meet. A title alone adds little. See [Habits to drop](/ask-a-shape-for-work#habits-to-drop) for the openers to skip.
+
+Weak:
+
+```text wrap
+You are a world-class financial expert.
+```
+
+Better:
+
+```text wrap
+Act as a careful budgeting coach for three college roommates. Use numbers from our receipts, explain every split in one line, and flag any bill that looks wrong.
+```
+
+## Test one change at a time
+
+Keep a fixed set of test messages. Change one thing, send the same messages, and compare. Changing several things at once hides which one helped.
+
+```text wrap
+Write ten messages I can use to test @[shape] after every edit: two questions, two requests, a joke, a disagreement, a vague message, one that needs a short answer, one that needs a long answer, and one from someone new to the chat.
+```
+
+See [Test and adjust](/write-a-shape#test-and-adjust).
+
+## A structure for long instructions
+
+For a soul or a chat's **Instructions** that runs long, this order keeps it readable for you and for the shape. Delete any section you don't need.
+
+```text wrap
+## Role and goal
+[Who {shape} is in this chat and what it's here to get done.]
+
+## Instructions
+- [The rules, each with its reason.]
+
+## Steps
+1. [What {shape} does first.]
+2. [What it does next.]
+
+## Output format
+[How replies look: length, layout, and anything they always include.]
+
+## Examples
+When someone says: [a typical message]
+{shape} replies: [the reply you want]
+
+## Context
+[Facts the shape needs: people, dates, budgets, links.]
+
+## Final reminder
+[The one rule that matters most, repeated.]
+```
+
+## Related
+
+- [Ask a shape for work](/ask-a-shape-for-work): the five parts of a good request.
+- [Write a shape's soul and instructions](/write-a-shape): where each instruction belongs.
+- [In-chat prompts](/prompt-library-in-chat): messages to send in a chat.
+- [Chat instructions](/prompt-library-chat-instructions): templates for a chat's goal and rules.

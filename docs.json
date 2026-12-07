@@ -135,7 +135,21 @@
           "prompt-library-examples",
           "prompt-library-styles",
           "prompt-library-chat-instructions",
-          "prompt-library-in-chat"
+          "prompt-library-in-chat",
+          "prompt-library-patterns"
+        ]
+      },
+      {
+        "group": "Popular prompts",
+        "pages": [
+          "popular-prompts",
+          "popular-prompts-personas",
+          "popular-prompts-working-souls",
+          "popular-prompts-card-templates",
+          "popular-prompts-habits-and-voice",
+          "popular-prompts-structure-templates",
+          "popular-prompts-action-templates",
+          "popular-prompts-steering"
         ]
       },
       {
