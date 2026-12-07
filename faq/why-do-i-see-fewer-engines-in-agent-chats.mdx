@@ -27,10 +27,18 @@ Shapes no longer have their own **AI Engine**, and the shape editor has no **AI 
 2. The chat owner's pick for new chats, as it was when the chat started.
 3. The shapes.inc default: a premium engine when you have 100 or more credits, **Formless v2.1** below that.
 
-A chat set to an engine that isn't one of the engines for work uses it for chatting replies. When a message in that chat needs a work reply, such as a real question, it runs on **Formless v2.1** and doesn't use credits. Tasks that use your computer, images or apps still run on the shapes.inc default. Until December 2026 every work reply there ran on the shapes.inc default, which could spend credits on a premium engine you hadn't picked.
+A chat set to an engine that isn't one of the engines for work uses it for chatting replies. What a work reply runs on depends on the engine you picked:
+
+| The chat's engine | Work replies run on | Credits |
+|---|---|---|
+| Premium, and you have credits | The newest engine for work from the same family | Uses your credits |
+| Premium, and you don't have credits | **Formless v2.1** | None |
+| Free, such as Gemma 4 31B | **Formless v2.1** for a reply to a question | None |
+
+A premium engine's work stays in its own family: it never moves to a pricier line you didn't pick, and it no longer drops to a free engine while you have credits. **Generation details** on the reply names the engine that answered and says when the reply uses credits. In a chat on a free engine, tasks that use your computer, images or apps still run on the shapes.inc default. Until December 2026 every work reply in these chats ran on the shapes.inc default, which could spend credits on a premium engine you hadn't picked.
 
 ## Use an engine that isn't on the list
 
-Engines that are good at just chatting are behind **Show more** at the bottom of the engines for work, and **+** in the picker adds any engine from the full catalog. They answer chatting replies; a work reply to a question runs on **Formless v2.1** and doesn't use credits. See [Engines in chats](/aienginecheatsheet#engines-in-agent-chats).
+Engines that are good at just chatting are behind **Show more** at the bottom of the engines for work, and **+** in the picker adds any engine from the full catalog. They answer chatting replies. Work replies run on **Formless v2.1** without using credits, or, for a premium engine when you have credits, on the newest engine for work from the same family. See [Engines in chats](/aienginecheatsheet#engines-in-agent-chats).
 
 For anything else, ask Tod in [Help Me](https://shapes.inc/help).
