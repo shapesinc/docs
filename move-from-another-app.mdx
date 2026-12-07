@@ -183,9 +183,9 @@ Importing an agent carries over everything shapes.inc can express.
 
 - `USER.md` becomes a new profile, used in this shape's chat. Your default profile doesn't change.
 - `MEMORY.md` becomes your own saved memories, one per fact, under **Settings** → **Memories** → **Personal**.
-- Each day of notes in `memory/` becomes one memory, newest days first. Notes that repeat something already kept are left out.
+- Each day of notes in `memory/` becomes one memory, newest days first. Notes that repeat something already kept are left out. Daily notes are off until you turn their switch on, because a saved memory is used in all your chats.
 
-The import note above the preview groups has a switch for the profile, a switch for memories, and **See what will be saved**. Turn a switch off to leave that part out.
+The import note above the preview groups has a switch for the profile, one for `MEMORY.md`, one for daily notes, and **See what will be saved**. The profile and `MEMORY.md` start on; turn a switch off to leave that part out.
 
 #### Working rules
 
@@ -194,12 +194,12 @@ shapes.inc reads `AGENTS.md` part by part and places each part where it applies:
 | The part says | It goes to |
 | --- | --- |
 | Who the agent is | The end of the **Soul** |
-| How it works | The chat's instructions, under the chat's **Settings** → **AI settings** → **Instructions** |
+| How it works | The chat's instructions, under the chat's **Settings** → **AI settings** → **Instructions**. Off until you turn them on |
 | A standing rule about a kind of message, such as "when someone shares a link" or "ignore messages that start with //" | A [hook](/hooks) in the chat, under the chat's **Settings** → **Hooks** |
 | Notes about you | Your memories, off until you turn the switch on |
 | Steps that only make sense in the app it came from, such as reading its own files at start-up or its commands | **Not brought over**, listed with the reason |
 
-The preview says how many working rules and notes land in the chat's **Instructions**. It is the same text as **Shared chat instructions** under the chat's **Settings** → **Engines** → **Engine settings**. See [Custom chat instructions](/custominstructions-chats).
+The preview says how many working rules and notes land in the chat's **Instructions**. They start off, because the chat's instructions shape every reply in that chat: select **Read the instructions**, then turn them on. It is the same text as **Shared chat instructions** under the chat's **Settings** → **Engines** → **Engine settings**. See [Custom chat instructions](/custominstructions-chats).
 
 #### Schedules
 
@@ -249,7 +249,7 @@ The preview shows the engine. Change it at any time in the chat's **Engines**. S
 
 #### How the files are read
 
-shapes.inc reads `AGENTS.md`, `TOOLS.md`, and `HEARTBEAT.md` with an AI engine when you import. You review the result before anything is saved. If that read isn't available, each file is placed whole in the chat's instructions and the preview says so.
+shapes.inc reads `AGENTS.md`, `TOOLS.md`, and `HEARTBEAT.md` with an AI engine when you import. You review the result before anything is saved. If that read isn't available, each file is placed whole in the chat's instructions, hidden comments removed, with the switch off, and the preview says so.
 
 ## Review the preview
 
@@ -259,7 +259,7 @@ The preview above the form groups everything by where it lands:
 | --- | --- |
 | **On the shape** | **Added to the Soul**: the passages about who the agent is. Select it to read them |
 | **For you** | Skills as custom commands, and notes about you found in the working files. The notes are off, with **Read the notes** to see them first |
-| **In the chat with** the shape's name | A switch for the instructions with **Read the instructions**, the engine when it is free, and one line per tool with where it lives |
+| **In the chat with** the shape's name | A switch for the instructions, off, with **Read the instructions**; the engine when it is free; and one line per tool with where it lives |
 | **Acts on its own or uses credits** | An engine that uses credits, each hook, and each routine. All are off |
 | **More shapes** | Sub-agents |
 | **Not brought over** | An engine shapes.inc doesn't offer, passages that are steps for the other app, `DREAMS.md`, script files in skills, a sub-agent's working files, and conversation starters. Each line says why, and what to do instead |
@@ -270,9 +270,9 @@ Under **Acts on its own or uses credits**, the preview says: "Off until you turn
 
 ## What needs your switch
 
-Text in an imported file can only be placed. It can't turn on a hook, a routine, or an engine that uses credits. Only your switch in the preview does. Tools are shown with where they live, and nothing is connected for you.
+Text in an imported file can only be placed. It can't turn on the chat's instructions, a hook, a routine, or an engine that uses credits. Only your switch in the preview does. Tools are shown with where they live, and nothing is connected for you.
 
-A file also can't save something to your memories as a fact about you unread. Notes about you found in the working files are off until you turn their switch on. Select **Read the notes** to see them first.
+A file also can't save something to your memories unread. Notes about you found in the working files, and daily notes, are off until you turn their switch on. Select **Read the notes** or **See what will be saved** to see them first.
 
 - **Hooks you leave off** are still added to the chat, switched off. Turn one on later under the chat's **Settings** → **Hooks**.
 - **Routines you leave off** aren't created. Ask the shape for one at any time.
@@ -316,7 +316,7 @@ Chat owners can bring an agent's working parts into an existing chat.
 
 1. Open the chat's **Settings** → **Hooks**.
 2. On **Import from an agent’s files**, select **Choose files**, or drop the files on that row. Pick `AGENTS.md`, `HEARTBEAT.md`, `TOOLS.md`, the agent's config file, or a zip of the folder.
-3. Review the preview. It shows only the chat's parts.
+3. Review the preview. It shows only the chat's parts. Passages about who the agent is, and notes about you, are listed under **Not brought over** with where to add them. In a chat with several shapes, pick which shape the hooks are for.
 4. Select **Add to this chat**.
 
 Routines you turned on are copied, so you can paste them into the message box and send them. They start after you send.
@@ -336,7 +336,7 @@ An assistant with custom instructions, a custom assistant, or a project has no e
 2. Select **Import a character card or soul files**. Pick the files, pick a zip, or drop the folder on the page.
 3. Review the preview, then select **Create**.
 
-- **Instructions:** who it is goes to the **Soul**, and how it works goes to the chat's **Instructions**. Standing rules about a kind of message become hooks, off until you turn them on.
+- **Instructions:** who it is goes to the **Soul**, and how it works goes to the chat's **Instructions**, off until you turn them on. Standing rules about a kind of message become hooks, also off.
 - **Knowledge:** each entry is looked up when a chat needs it. One import reads up to 50 files.
 - **Starters:** a starter is something you say, so it doesn't go on the shape. The first one is put in the new chat's message box for you to send. The preview lists starters under **Not brought over** with that reason.
 
@@ -382,7 +382,7 @@ To add an assistant's instructions to a chat you already have, save them as `AGE
 
 ## Limits
 
-- One import makes one shape, plus one for each sub-agent in the folder. Files up to 50 MB.
+- One import makes one shape, plus one for each sub-agent in the folder. A card or zip file can be up to 50 MB; each file in a dropped folder up to 20 MB.
 - The soul holds 64,000 characters, **First message** 3,000, and a custom **Response style** 8,000. Longer imported text stays whole, and **Create** waits until you shorten it.
 - An imported soul over its limit can move its scenario, or what doesn't fit, into **Knowledge**. See [A soul over the limit](#a-soul-over-the-limit).
 - One import adds up to 50 example chats and 50 knowledge entries. A longer lorebook is combined several entries to one, so nothing is dropped. See [What a lorebook becomes](#what-a-lorebook-becomes).
@@ -391,9 +391,8 @@ To add an assistant's instructions to a chat you already have, save them as `AGE
 - The chat's instructions hold 128,000 characters.
 - One import offers up to 12 hooks and 12 routines. Any beyond that stay in the chat's instructions as written rules.
 - A hook's condition holds up to 600 characters.
-- Working files are read part by part for 30 imports a day per person. After that, files are placed whole in the chat's instructions.
 - Imported skills count toward the 50 custom commands you can save. See [Custom command limits](/commands-and-shortcuts#custom-command-limits).
-- Scripts inside a skill, access tokens, and logins are never imported.
+- Scripts inside a skill are never imported. A password, key or login written in a working file stays in the text of the chat's instructions. The preview says when a note looks like one; remove it before you turn the instructions on, because everyone in the chat can read them.
 - Nothing is fetched from a link. A picture that an agent's file points to on the web isn't downloaded.
 
 You're responsible for what you import. Only import what you have the right to use.
@@ -410,7 +409,7 @@ Nothing in what you picked can be imported. Pick one of the files in the message
 
 ### The preview says the files could not be read part by part
 
-The AI engine that sorts `AGENTS.md`, `TOOLS.md`, and `HEARTBEAT.md` wasn't available. The import still works: each file is placed whole in the chat's instructions, and the preview says so. Edit them afterward under the chat's **Settings** → **AI settings** → **Instructions**.
+The AI engine that sorts `AGENTS.md`, `TOOLS.md`, and `HEARTBEAT.md` wasn't available. The import still works: each file is placed whole in the chat's instructions, off until you turn them on, and the preview says so. Read them first, or edit them afterward under the chat's **Settings** → **AI settings** → **Instructions**.
 
 ### A routine didn't start
 
