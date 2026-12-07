@@ -1,7 +1,7 @@
 ---
 title: "Make a shape"
 description: "Create a shape with a soul, knowledge, and a voice for your group, then edit it in Settings → Your shapes."
-keywords: ["make a shape", "create a shape", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio"]
+keywords: ["make a shape", "create a shape", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "SOUL.md", "IDENTITY.md", "OpenClaw", "Meta Muse", "import soul", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio"]
 sidebarTitle: "Build a shape"
 ---
 
@@ -19,7 +19,7 @@ This opens **Create a shape**. There's currently no limit on how many shapes you
 
 ## Import a character card
 
-To start from a character card, select **Import a character card** under **Create a shape**, or drop the file onto the page. shapes.inc reads cards saved as PNG, JSON or CHARX, in versions 1 to 3 of the character card format.
+To start from a character card, select **Import a character card or soul files** under **Create a shape**, or drop the file onto the page. shapes.inc reads cards saved as PNG, JSON or CHARX, in versions 1 to 3 of the character card format.
 
 The card fills the form for you to review before you create the shape:
 
@@ -31,13 +31,21 @@ The card fills the form for you to review before you create the shape:
 | System prompt and post-history instructions | A custom **Response style** |
 | First message | **First message** |
 | Example messages | **Example chats** |
-| Lorebook entries that are turned on | **Knowledge** entries |
+| Lorebook entries that are turned on | **Knowledge** entries. Always-on entries stay always on, and entries with keywords come up when someone mentions one. |
 
 `{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. The card's own words are kept as written; a soul, greeting or response style longer than its limit stays whole, and **Create** waits until you shorten it.
 
 A shape has one greeting, so the card's other greetings aren't carried over, and neither are creator notes or tags. A note above the form lists what was left out. Remove the import with its **×** to start over.
 
-You're responsible for what you import. Only import cards you have the right to use.
+### Import an agent's soul files
+
+You can also start from an OpenClaw or Meta Muse agent. Select **Import a character card or soul files** and pick its `SOUL.md` and `IDENTITY.md` (Muse names them `Soul.md` and `Identity.md`), along with its picture if you have it, or a zip of the agent's folder.
+
+- `SOUL.md` becomes the **Soul**, as written.
+- From `IDENTITY.md`, **Name** names the shape and **Avatar** becomes its picture when that file is part of the import. Its other details, like creature, vibe or emoji, go at the top of the soul under **Identity**.
+- `USER.md` and `MEMORY.md` aren't carried over. They're about you, and a shape is shared with everyone in its chats. `AGENTS.md`, `TOOLS.md` and the other workspace files aren't carried over either.
+
+You're responsible for what you import. Only import what you have the right to use.
 
 <span id="1-describe-the-shape" />
 
