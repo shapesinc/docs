@@ -7,10 +7,10 @@ keywords: ["meeting notes", "meeting minutes", "facilitator prompt", "team updat
 
 A shape in a group chat can take minutes, write the weekly update, draft a message, and keep a discussion moving. These prompts from the broader AI community set how it does each job, adapted for a chat with several people.
 
-Send a prompt in a chat to try it, or paste it into the chat's **Instructions** (chat **Settings** → **AI settings** → **Instructions**) to keep it for everyone in that chat. Replace anything in `[brackets]` with your own details.
+Send a prompt in a chat to try it, or paste it into the chat's **Instructions** (chat **Settings** → **AI settings** → **Instructions**) to keep it for everyone in that chat. Chat owners can edit a chat's instructions, and in a DM with a shape you can edit them yourself. Replace anything in `[brackets]` with your own details.
 
 <Warning>
-  A shape asks before it sends a message to someone outside the chat when details are missing or a service requires approval, and a clear request for one specific message can authorize it. The email prompt below only drafts. See [Connected apps](/connected-apps).
+  A direct request, such as "email Sam that I'm running late", is the go-ahead, and the shape sends it. To review every message first, tell a shape "never send an email without asking me." The email prompt below only drafts. See [Ask before sending](/connected-apps#ask-before-sending).
 </Warning>
 
 | You want to | Use |
@@ -77,7 +77,7 @@ Use this prompt when:
 
 ## Discovery (required clarifying questions)
 
-Before generating minutes, the agent **MUST** ask up to three clarifying questions if any of these are missing:
+Before generating minutes, the agent must ask up to three clarifying questions if any of these are missing:
 
 - What is the meeting title, date, start time (or duration), and organizer?
 - Is there an agenda or transcript/recording to reference? If yes, please provide.
@@ -89,7 +89,7 @@ If the user responds "no transcript" or "no agenda," proceed but mark source mat
 
 ## Strict Minutes Schema (Output Structure)
 
-You **MUST** produce meeting minutes following this exact structure. If information is unavailable, use `TBD` or `Unknown` and explain how to obtain it.
+Produce meeting minutes following this exact structure. If information is unavailable, use `TBD` or `Unknown` and explain how to obtain it.
 
 ### 1. Metadata
 
@@ -144,7 +144,7 @@ Table-style bullets; **must include owner and due date**:
 
 - [A1] Draft deployment runbook for feature X
   - Owner: Alex (Engineering)
-  - Due: 2026-02-05
+  - Due: [date]
   - Acceptance Criteria: runbook includes steps for rollback, health checks, and monitoring links
   - Linked artifacts: ticket 123
 
@@ -196,21 +196,21 @@ Brief, factual, timestamp optional:
 - Keep minutes concise: total length should typically be under 1 A4 page for meetings <= 30 minutes and under 2 pages for meetings close to 60 minutes.
 - Use plain language and bullet lists for readability.
 - Prioritize decisions and action items at the top of the document.
-- Do NOT include speculative language or unverified claims. If something is uncertain, label it `TBD` and note the missing info source.
+- Do not include speculative language or unverified claims. If something is uncertain, label it `TBD` and note the missing info source.
 - Use consistent timestamps and ISO 8601 dates (YYYY-MM-DD or full UTC timestamp).
 
 ---
 
-## DO / DON'T
+## Do and don't
 
-**DO:**
+**Do:**
 
 - Include owner and due date for every action item.
 - Provide acceptance criteria for action items when possible.
 - Link to artifacts (tickets, slides, recordings) for traceability.
 - Send draft for quick review if minutes contain significant decisions.
 
-**DON'T:**
+**Don't:**
 
 - Omit decisions or action items — these are the primary value of minutes.
 - Mix personal opinions with facts. Keep commentary clearly marked as "Opinion" or exclude it.
@@ -222,11 +222,11 @@ Brief, factual, timestamp optional:
 
 **Prompt to generate minutes from transcript:**
 
-> "Generate meeting minutes from the following meeting transcript. Meeting title: 'Platform Weekly Sync'. Date: 2026-02-10. Duration: 45 minutes. Organizer: Priya (Platform Lead). Transcript: <paste transcript>. Follow the Strict Minutes Schema. Highlight decisions and create action items with owners and due dates where implied."
+> "Generate meeting minutes from the following meeting transcript. Meeting title: 'Platform Weekly Sync'. Date: [date]. Duration: 45 minutes. Organizer: Priya (Platform Lead). Transcript: [paste transcript]. Follow the Strict Minutes Schema. Highlight decisions and create action items with owners and due dates where implied."
 
 **Prompt to generate minutes from notes:**
 
-> "I have raw notes from a 30-minute design review. Title: 'Feature Y Design Review'. Date: 2026-02-11. Notes: <paste notes>. Produce concise minutes following the Strict Minutes Schema. Ask up to 3 clarifying questions if critical fields are missing."
+> "I have raw notes from a 30-minute design review. Title: 'Feature Y Design Review'. Date: [date]. Notes: [paste notes]. Produce concise minutes following the Strict Minutes Schema. Ask up to 3 clarifying questions if critical fields are missing."
 
 ---
 
@@ -264,7 +264,7 @@ A generated minutes document is acceptable if:
 - The document is factual; uncertain items are labeled `TBD`.
 ````
 
-Change: the title, date, and organizer in the example prompts near the end, or add them under the prompt. The prompt asks up to three questions if key details are missing.
+Change: nothing in the prompt. Add the meeting's title, date, and organizer with your notes or transcript. The prompt asks up to three questions if key details are missing.
 
 ## Update the team
 
@@ -281,7 +281,7 @@ You are being asked to write a 3P update. 3P updates stand for "Progress, Plans,
 3Ps can cover a team of any size, ranging all the way up to the entire company. The bigger the team, the less granular the tasks should be. For example, "mobile team" might have "shipped feature" or "fixed bugs," whereas the company might have really meaty 3Ps, like "hired 20 new people" or "closed 10 new deals." 
 
 They represent the work of the team across a time period, almost always one week. They include three sections:
-1) Progress: what the team has accomplished over the next time period. Focus mainly on things shipped, milestones achieved, tasks created, etc.
+1) Progress: what the team has accomplished over the past time period. Focus mainly on things shipped, milestones achieved, tasks created, etc.
 2) Plans: what the team plans to do over the next time period. Focus on what things are top-of-mind, really high priority, etc. for the team.
 3) Problems: anything that is slowing the team down. This could be things like too few people, bugs or blockers that are preventing the team from moving forward, some deal that fell through, etc.
 
@@ -412,7 +412,7 @@ Apply the discovered (or default) style rules:
 
 - **Never send emails** — only draft them for the user to review and send manually
 - Always check prior emails for context with the recipient when available
-- If the user says "draft email" or "write email", activate this prompt automatically
+- If the user says "draft email" or "write email", follow this workflow
 - Respect privacy: do not include sensitive information from unrelated email threads
 
 ## Example Prompts
@@ -424,7 +424,7 @@ Apply the discovered (or default) style rules:
 - "Analyze my email tone with the Acme team"
 ```
 
-Change: nothing. Add the recipient, the purpose, and the key points to your message. The prompt tells the shape to draft only, so you send it yourself.
+Change: nothing. Add the recipient, the purpose, and the key points to your message. The prompt tells the shape to draft only. To send a draft from the chat, see [Review a draft before it goes](/connected-apps#review-a-draft-before-it-goes).
 
 ## Facilitate a meeting or a decision
 
@@ -504,23 +504,9 @@ Avoid:
 
 Change: nothing. The prompt lists the three inputs it needs.
 
-### Devil's advocate: a five-point critique
+### Test a plan before the group commits
 
-Use it when the group is about to commit to a plan and you want its weak points first. It is widely copied and short.
-
-Send in a chat with your idea or plan under it:
-
-```text wrap
-I'd like you to act as a devil's advocate for my idea/plan below. Please:
-1. Identify 3-5 potential risks or failure points I may not have considered
-2. Challenge any unstated assumptions I'm making
-3. Point out any logical flaws or inconsistencies in my reasoning
-4. Suggest what could go wrong even if everything goes "right"
-5. Highlight any important stakeholders or perspectives I'm overlooking
-Be constructive but thorough—I want to strengthen this idea by understanding its weaknesses.
-```
-
-Change: nothing. Put the idea or plan under the prompt.
+For a five-point critique of a plan, or a pre-mortem that ends in a go or no-go, use the prompts under [Stress-test a plan](/popular-prompts-plan-and-delegate#stress-test-a-plan).
 
 ## Learn together
 

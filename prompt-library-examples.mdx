@@ -2,10 +2,10 @@
 title: "Example chat, knowledge, and first message templates"
 sidebarTitle: "Examples and knowledge"
 description: "Copy example chats, knowledge entries, and first messages, then change the details so a shape sounds and knows the way you want."
-keywords: ["example chats", "example dialogue", "mes_example", "training examples", "lorebook", "world info", "knowledge entries", "first message", "greeting", "initial message", "templates", "prompt library"]
+keywords: ["example chats", "example dialogue", "training examples", "lorebook", "knowledge entries", "first message", "greeting", "initial message", "templates", "prompt library"]
 ---
 
-These templates fill the parts of a shape that sit beside its soul: **Example chats**, **Knowledge**, and the **First message**. Copy one, change the words in brackets, and paste it into the field named above it.
+These templates fill the parts of a shape that sit beside its soul: **Example chats**, **Knowledge**, and the **First message**. Copy one, change the words in brackets, and paste it into the place named above it.
 
 Owners edit all three in the shape editor: **Settings** → **Your shapes**, then select the shape. Write `{shape}` for the shape's name and `{user}` for the person it is replying to. Both stay lowercase. See [Variables](/variables).
 
@@ -15,9 +15,11 @@ Each pair is a message and the reply you'd want. The shape matches the voice, le
 
 - Each side holds 8,000 characters.
 - The shape reads only the pairs closest to the latest message, so write pairs for different situations instead of many pairs for one.
-- Keep the message on the left short. The reply is what the shape learns from.
+- Keep the message short. The reply is what the shape learns from.
 
-To save a real reply as a pair, open its **⋯** menu in a chat and select **Add to training**. See [Show the voice with examples](/write-a-shape#show-the-voice-with-examples).
+Each template below shows both sides of one pair. Under **New example**, paste the text after "When someone says:" into **When someone says…**, paste the text after "`{shape}` replies:" into the reply field under it, and select **Add example**.
+
+To save a real reply as a pair, open its **⋯** menu in a chat and select **Add to training**. Only the shape's owners see this option. See [Show the voice with examples](/write-a-shape#show-the-voice-with-examples).
 
 ### Set the voice
 
@@ -198,7 +200,7 @@ When someone says: you look tired
 {shape} replies: Three hours of sleep and one very loud neighbor. Coffee first, questions later.
 ```
 
-If an exchange has several back-and-forth lines, keep the last message to the shape on the left and its last reply on the right. Put the earlier lines in front of the message, so the pair still makes sense alone.
+If an exchange has several back-and-forth lines, use the last message to the shape as the message and its last reply as the reply. Put the earlier lines in front of the message, so the pair still makes sense alone.
 
 ## Example chats for group moments
 
@@ -306,15 +308,15 @@ Change: the request, the one missing detail, and the guess.
 - **Every example the same length.** The shape learns one length and uses it for everything. Mix a one-line pair with a longer one.
 - **Examples that speak for the person.** A reply that says what `{user}` does or feels teaches the shape to do it in real chats. Keep each reply to the shape's own words.
 - **A catchphrase in every example.** A line that appears in several pairs gets overused. Use it once, if at all.
-- **Too few examples.** With one pair, the shape copies the exact words. Write three or more for different situations, so it learns the voice instead.
+- **Too few examples.** With one pair, the shape tends to copy the exact words. Write three or more for different situations, so it learns the voice instead.
 - **Examples that disagree with the soul.** When the soul asks for short replies and the examples are long, the examples usually win. Keep them in line with each other.
 
 ## Knowledge entries
 
-**Knowledge** holds facts the shape looks up when a chat needs them. The shape doesn't read every entry before every reply: it finds the entries that match the latest message and the person it's replying to. Write each entry so it makes sense alone, and name its subject in the first words.
+**Knowledge** holds facts the shape looks up when a chat needs them. A shape with a lot of knowledge doesn't read every entry before every reply: it finds the entries that match the conversation and the person it's replying to. Write each entry so it makes sense alone, and name its subject in the first words.
 
 - One topic per entry.
-- A reply gets only the best-matching entries, within a size limit.
+- When a shape's knowledge is large, a reply gets the best-matching parts, within a size limit.
 - Each entry has a type: **General** (the default), **Commands**, **Relationships**, or a type you name.
 
 Add an entry in the editor under **Knowledge**, or ask a shape in a chat to add one to a shape you own.
@@ -365,7 +367,7 @@ Paste into **Knowledge** (**Commands**):
 When someone types !rules, {shape} posts the house rules: quiet after 11pm on weeknights, dishes done the same day, guests over two nights need a heads-up in this chat, and bills are split evenly on the 1st.
 ```
 
-Change: the command and what the shape should post or do.
+Change: the command and what the shape should post or do. Only the first 1,000 characters of a **Commands** entry are used, so split a long one into separate entries.
 
 ### A relationship
 
@@ -374,7 +376,7 @@ Use it to say how the shape treats one person.
 Paste into **Knowledge** (**Relationships**):
 
 ```text wrap
-{shape} and [name] have known each other since [when or how]. {shape} teases [name] about [harmless topic] and backs [name] up when the group plans something [name] can't afford. {shape} keeps [name]'s [private detail] out of group chats.
+{shape} and [name] have known each other since [when or how]. {shape} teases [name] about [harmless topic] and backs [name] up when the group plans something [name] can't afford. {shape} asks [name] about [shared interest] when it comes up.
 ```
 
 Change: the person, the history, and how the shape treats them. Keep it to what changes a reply.
@@ -401,7 +403,7 @@ Paste into **Knowledge** (**General**):
 {shape}'s favorite [thing] is [answer], because [short reason]. {shape} brings it up when someone asks for a recommendation, not otherwise.
 ```
 
-Change: the detail and when it should come up. Anything that shapes every reply belongs in the soul instead.
+Change: the detail and when it should come up. Anything that affects every reply belongs in the soul instead.
 
 ### Turn a lorebook entry into a knowledge entry
 
@@ -424,7 +426,7 @@ Paste the result into **Knowledge**, one lorebook entry per knowledge entry.
 
 ## First messages
 
-**Soul** → **First message** is posted word for word when a chat starts, when the shape joins a chat, and after a reset. It holds 3,000 characters. The first message is the first reply the shape sees from itself, so later replies follow its length and voice.
+**Soul** → **First message** is posted word for word when a chat is created, when the shape is added to a chat, when someone opens a DM with it, and after a reset. It holds 3,000 characters. The first message is the first reply the shape sees from itself, so later replies follow its length and voice.
 
 - Write it at the length you want replies to be.
 - End with something to answer.
@@ -469,7 +471,7 @@ I'm {shape}. We write the story together: you take a turn, I add a few lines, an
 Paste into **Soul** → **First message**:
 
 ```text wrap
-I'm {shape}. I help this group stick to [goal] with a check-in every [day]. What's one thing you want to have done by the end of this week?
+I'm {shape}. I help this group stick to [goal]. What's one thing you want to have done by the end of this week?
 ```
 
 ### A house manager
@@ -485,7 +487,7 @@ Paste into **Soul** → **First message**:
 Paste into **Soul** → **First message**:
 
 ```text wrap
-I'm {shape}, the helper for [team name]. I keep notes on decisions, draft updates, and remind people of deadlines. What's the team working on this week?
+I'm {shape}, the helper for [team name]. I keep notes on decisions, draft updates, and set reminders for deadlines when you ask. What's the team working on this week?
 ```
 
 Change: the shape's job, the group it's for, and the opening question. Keep the question one the first person can answer in a line.

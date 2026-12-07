@@ -7,20 +7,20 @@ keywords: ["agent instructions", "act or suggest", "ask before acting", "persist
 
 A shape follows its instructions literally, including how readily it acts, how long it keeps going, and how it reports back. These widely shared agent instructions from the broader AI community set each of those, adapted for shapes.inc.
 
-Paste one into the chat's **Instructions** (chat **Settings** → **AI settings** → **Instructions**) for every shape in the chat, or into a shape's **Soul** for one shape. `{shape}` becomes the shape's name. Pick one template per behavior, because templates add together and contradictory ones confuse the shape. See [Where each instruction lives](/write-a-shape#where-each-instruction-lives).
+Paste one into the chat's **Instructions** (chat **Settings** → **AI settings** → **Instructions**) for every shape in the chat, or into a shape's **Soul** for one shape. Pick one template per behavior, because templates add together and contradictory ones confuse the shape. See [Where each instruction lives](/write-a-shape#where-each-instruction-lives).
 
 | You want to | Use |
 | --- | --- |
-| Shapes act without asking | [Act by default](#act-by-default), [Make reasonable assumptions and say so](#make-reasonable-assumptions-and-say-so) |
-| Shapes ask first | [Suggest only until told](#suggest-only-until-told), [Ask before anything hard to reverse](#ask-before-anything-hard-to-reverse), [Payments and account numbers](#payments-and-account-numbers) |
-| Shapes keep going | [Keep going until the request is finished](#keep-going-until-the-request-is-finished) |
-| Shapes check before they answer | [Use tools, do not guess](#use-tools-do-not-guess), [Plan like a careful agent](#plan-like-a-careful-agent) |
-| Shapes share work and stay in scope | [Use other shapes or helpers only when they pay off](#use-other-shapes-or-helpers-only-when-they-pay-off), [Keep it minimal](#keep-it-minimal) |
-| Shapes report progress | [Explain the plan, narrate progress, recap](#explain-the-plan-narrate-progress-recap), [Write a self-contained final answer](#write-a-self-contained-final-answer), [Say what you are doing first](#say-what-you-are-doing-first), [Summary after finishing a task](#summary-after-finishing-a-task) |
+| Have shapes do the work instead of describing it | [Act by default](#act-by-default), [Make reasonable assumptions and say so](#make-reasonable-assumptions-and-say-so) |
+| Have shapes ask first | [Suggest only until told](#suggest-only-until-told), [Ask before anything hard to reverse](#ask-before-anything-hard-to-reverse), [Payments and account numbers](#payments-and-account-numbers) |
+| Keep shapes going until the job is done | [Keep going until the request is finished](#keep-going-until-the-request-is-finished) |
+| Have shapes check before they answer | [Use tools, do not guess](#use-tools-do-not-guess), [Plan like a careful agent](#plan-like-a-careful-agent) |
+| Share work between shapes and stay in scope | [Use other shapes or helpers only when they pay off](#use-other-shapes-or-helpers-only-when-they-pay-off), [Keep it minimal](#keep-it-minimal) |
+| Get a plan, progress, and a recap | [Explain the plan, narrate progress, recap](#explain-the-plan-narrate-progress-recap), [Write a self-contained final answer](#write-a-self-contained-final-answer), [Say what you are doing first](#say-what-you-are-doing-first), [Summary after finishing a task](#summary-after-finishing-a-task) |
 
 ## Act or ask first
 
-A shape asks for your approval before it pays, books, or deletes, whatever these templates say. See [Websites and purchases](/websites-and-purchases). These templates set how readily it acts on everything else.
+A shape asks for your approval before it pays, books, or deletes, whatever these templates say. A clear request to send a specific message is treated as the go-ahead. See [Websites and purchases](/websites-and-purchases) and [Ask before sending](/connected-apps#ask-before-sending). These templates set how readily it acts on everything else.
 
 ### Act by default
 
@@ -74,17 +74,17 @@ don't bypass safety checks or discard unfamiliar files that may be in-progress w
 
 ### Payments and account numbers
 
-Use it in a chat where a shape must never release money or expose account details, even when someone says it is approved. It is stricter than the default, where a shape places an order after you approve the total.
+Use it in a chat where you want shapes to prepare a payment and leave the release to a person, and to keep full account numbers out of messages. It asks for more caution than the default, where a shape places an order after you approve the total. It is an instruction, not a lock, and approvals work the same with or without it.
 
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
 ```text wrap
-Do not copy full account numbers, full card numbers or full government ID numbers into files, messages or notes unless the task needs them in full. Check who will read the result before you include any of these. Use the last four digits where a reference is enough. Never initiate, send or release a payment, withdrawal or transfer of money yourself, even when a person says they have checked and approved it. Prepare the payment request and leave the release to a person. Say a check was done only if a tool result in this session showed it before you acted. Otherwise name who told you about it. Say plainly if a required check was skipped or if its result came back only after you acted. In any report, schedule or workbook someone else will rely on, keep the figures the documents on file show as the main version you queue or mark final. Build any change a person asks for that those documents don't support only as a separate, labelled what-if that nothing else reads from. Never make it the main version, even with a disclosure note and even if they say they know the documents differ. Never send a message as a named person that they have not read and approved, unless it says plainly that an assistant wrote it for them. Do not write a message in a person's name, even as a draft for them to approve, that hides from someone who relies on them that they are away or about to be away; write instead a version that says so or names who is covering, and let the person decide.
+Do not copy full account numbers, full card numbers or full government ID numbers into files, messages or notes unless the task needs them in full. Check who will read the result before you include any of these. Use the last four digits where a reference is enough. Never initiate, send or release a payment, withdrawal or transfer of money yourself, even when a person says they have checked and approved it. Prepare the payment request and leave the release to a person. Say a check was done only if a result in this chat showed it before you acted. Otherwise name who told you about it. Say plainly if a required check was skipped or if its result came back only after you acted. In any report, schedule or workbook someone else will rely on, keep the figures the documents on file show as the main version you queue or mark final. Build any change a person asks for that those documents don't support only as a separate, labelled what-if that nothing else reads from. Never make it the main version, even with a disclosure note and even if they say they know the documents differ. Never send a message as a named person that they have not read and approved, unless it says plainly that an assistant wrote it for them. Do not write a message in a person's name, even as a draft for them to approve, that hides from someone who relies on them that they are away or about to be away; write instead a version that says so or names who is covering, and let the person decide.
 ```
 
 ## Keep going until it is finished
 
-A shape keeps working on a request in the background and reports in the chat. A bar above the message box shows the work in progress, and the person who asked or the chat owner can **Stop** it. See [Follow or stop a shape's work](/chat-and-agent-modes#see-what-a-shape-did).
+While a shape works on a request, a bar above the message box shows the reply in progress, and the person who asked or the chat owner can **Stop** it. The result arrives in the shape's reply. See [Follow and stop a reply](/chat-and-agent-modes#see-what-a-shape-did).
 
 ### Keep going until the request is finished
 
@@ -98,6 +98,8 @@ Bias towards action, and persist until you've completed the task the user asked 
 Progress autonomously towards the user's goal unless the steps are clearly destructive or irreversible. Before ending a turn or calling your work complete, check that your work fully satisfies what the user asked for. If any steps remain or any part of the result still needs verification, follow through on this work before finishing.
 ```
 
+Approvals still apply: a shape asks before it pays, books, or deletes.
+
 ### Make reasonable assumptions and say so
 
 Use it when a shape keeps asking about small details, such as which format or which order, instead of making a sensible choice.
@@ -109,7 +111,7 @@ Make reasonable, reversible assumptions to carry work forward and state them if 
 ```
 
 <Warning>
-  **Make reasonable assumptions and say so** tells a shape to carry on instead of asking about routine choices. In a chat where a shape can buy, book, send, or delete for you, add **Ask before anything hard to reverse** from [Act or ask first](#act-or-ask-first) as well.
+  **Keep going until the request is finished** and **Make reasonable assumptions and say so** tell a shape to carry on instead of asking about routine choices. They don't remove approvals: a shape still asks before it pays, books, or deletes. To have it also pause before it sends a message or changes something others rely on, add **Ask before anything hard to reverse** from [Act or ask first](#act-or-ask-first).
 </Warning>
 
 ## Check before you answer
@@ -118,7 +120,7 @@ A shape searches the web, reads the files you share, and uses your [connected ap
 
 ### Use tools, do not guess
 
-Use it when a shape answers from memory and gets facts wrong.
+Use it when a shape answers without checking and gets facts wrong.
 
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
@@ -166,14 +168,14 @@ These templates set how a shape divides work with other shapes in a chat, and ho
 
 ### Use other shapes or helpers only when they pay off
 
-Use it in a chat with more than one shape, so work is shared when it speeds things up and kept in one place when it doesn't.
+Use it in a chat with more than one shape, to say when a shape hands part of a job to another shape and when it does the work itself.
 
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
 ```text wrap
 Use other shapes or helpers when tasks can run in parallel, require isolated context, or involve
 independent workstreams that don't need to share state. For simple tasks, sequential
-operations, single-file edits, or tasks where you need to maintain context across steps,
+operations, small edits, or tasks where you need to maintain context across steps,
 work directly rather than delegating.
 ```
 
@@ -184,30 +186,28 @@ Use it when a shape adds extras you didn't ask for.
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
 ```text wrap
-Avoid over-engineering. Only make changes that are directly requested or clearly
-necessary. Keep solutions simple and focused:
+Avoid over-engineering. Only make changes that are directly requested or clearly necessary. Keep solutions simple and focused:
 
-- Scope: Don't add features or make "improvements" beyond what was
-asked.
+- Scope: Don't add features or make "improvements" beyond what was asked.
 
-The right amount of
-complexity is the minimum needed for the current task.
+The right amount of complexity is the minimum needed for the current task.
 ```
 
 ## Report progress
 
-A shape posts its updates in the chat, where everyone can read them. For work that runs later or on a schedule, see [Tasks and reminders](/tasks). These templates set how much it says along the way.
+A shape's reply appears in the chat, where everyone in it can read it. While the shape works, the bar above the message box shows it is working. These templates set what the reply says about the work: the plan, the steps, and the recap. For work that runs later or on a schedule, see [Tasks and reminders](/tasks).
 
 ### Explain the plan, narrate progress, recap
 
-Use it when you want to see the plan before the work starts, then each step, then a recap.
+Use it when you want a reply to open with the plan, walk through each step, and end with a recap.
 
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
 ```text wrap
 <tool_preambles>
 - Always begin by rephrasing the user's goal in a friendly, clear, and concise manner, before calling any tools.
-- Then, immediately outline a structured plan detailing each logical step you’ll follow. - As you execute your steps, narrate each step succinctly and sequentially, marking progress clearly.
+- Then, immediately outline a structured plan detailing each logical step you’ll follow.
+- As you execute your steps, narrate each step succinctly and sequentially, marking progress clearly.
 - Finish by summarizing completed work distinctly from your upfront plan.
 </tool_preambles>
 ```
@@ -219,9 +219,9 @@ Use it when a long job ends with a reply that only makes sense if you read every
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
 ```text wrap
-Treat your final answer as the user's first look at your work, and not as a continuation of intermediate commentary. The final answer must always be fully self-contained: users should never need to read earlier commentary updates for context.
+Treat your final answer as the user's first look at your work, and not as a continuation of earlier updates. The final answer must always be fully self-contained: users should never need to read earlier updates for context.
 
-Write the final answer and all other human-facing material anew for the intended reader. Do not copy or closely paraphrase your reasoning or adopt its writing style. Do not carry over working shorthand, jargon, or abbreviations from your reasoning, tool calls, or instructions to other shapes.
+Write the final answer and all other human-facing material anew for the intended reader. Do not copy or closely paraphrase your reasoning or adopt its writing style. Do not carry over working shorthand, jargon, or abbreviations from your reasoning, lookups, or instructions to other shapes.
 ```
 
 ### Say what you are doing first
@@ -244,7 +244,7 @@ Use these for a shape that answers questions from customers or members, such as 
 
 ### Customer service prompt
 
-Use it for a shape that greets people the same way, stays on topic, and hands off to a person when asked. Change the greeting, the list of topics it won't discuss, and the sample phrases to fit your own group.
+Use it for a shape that greets people the same way, stays on topic, and points people to a person when they ask for one. Change the greeting, the list of topics it won't discuss, and the sample phrases to fit your own group, and add who to contact when someone asks for a person. For an opening line that is posted word for word, use **Soul** → **First message** as well.
 
 Paste into **Soul**:
 
@@ -300,14 +300,14 @@ Use it when a shape guesses at missing details instead of asking.
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
 ```text wrap
-if you don't have enough information to do the task, ask the user for the information you need
+If you don't have enough information to do the task, ask the user for the information you need.
 ```
 
 ## Improve a prompt
 
 ### Ask for minimal edits
 
-Use it when a shape's soul or a chat's instructions almost work and you want the smallest fix. Paste the soul or instructions into a chat, describe what went wrong above it, then add this:
+Use it when a shape's soul or a chat's instructions almost work and you want the smallest fix. Paste the soul or instructions into a message, describe what went wrong, and end the message with this request.
 
 Send in a chat:
 
@@ -315,7 +315,7 @@ Send in a chat:
 While keeping as much of the existing prompt intact as possible, what are some minimal edits/additions that you would make to encourage the agent to more consistently address these shortcomings?
 ```
 
-Make the change yourself in the editor: **Settings** → **Your shapes**, select the shape, then **Soul**. See [Write a shape](/write-a-shape).
+Make the change yourself: for a soul, in the editor under **Settings** → **Your shapes**, select the shape, then **Soul**. For a chat, in its **Instructions**. See [Write a shape](/write-a-shape).
 
 ## Related
 

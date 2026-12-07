@@ -7,7 +7,7 @@ keywords: ["prompt engineering", "prompt tips", "system prompt", "few-shot examp
 
 These patterns help a shape do what you meant the first time. They come from the broader AI community, and they work in a request, a soul, a chat's **Instructions**, or **Your preset**.
 
-Each pattern says what it is and why it works, followed by a version to copy. Replace the parts in `[brackets]`.
+Each pattern says what it is and why it works, followed by a version to copy. Replace the parts in `[brackets]`. A block that uses `{shape}` belongs where a shape reads instructions, such as **Soul** or the chat's **Instructions**. In a message you send, `{shape}` and `{user}` aren't filled in.
 
 ## Be clear and direct
 
@@ -136,7 +136,7 @@ Which clauses cover breaking the lease early? Quote each clause first, then expl
 
 ## Ask for the working and a check
 
-Current engines reason before they answer without being told, so a line that says to think first adds little. What still helps is naming the working you want to see and the check the answer has to pass.
+An engine with the **Reasoning** badge works a problem through before it answers, so a line that says to think first adds little there. On any engine, name the working you want to see and the check the answer has to pass. Both catch mistakes that a one-line answer hides. See [AI engines](/aienginecheatsheet#what-the-badges-mean).
 
 ```text wrap
 We need to split [total] between four people. Two of us stayed three nights and two stayed five. Show the cost per night, check that the amounts add up to [total], then post the final amounts one per line.
@@ -180,7 +180,7 @@ Give us three options for [decision], each with its cost, its biggest upside, an
 
 ## Ground the answer
 
-Tell the shape to answer only from what you gave it, and to say so when the answer isn't there. Ask it to mark anything it's guessing. This is the most reliable way to avoid made-up details.
+Tell the shape to answer only from what you gave it, and to say so when the answer isn't there. Ask it to mark anything it's guessing. A check the shape can carry out works better than a general request to be accurate.
 
 ```text wrap
 Answer using only the itinerary in <trip>. If the answer isn't in it, say "Not in the itinerary" instead of guessing.
@@ -323,11 +323,7 @@ Act as a careful budgeting coach for three college roommates. Use numbers from o
 
 Keep a fixed set of test messages. Change one thing, send the same messages, and compare. Changing several things at once hides which one helped.
 
-```text wrap
-Write ten messages I can use to test @[shape] after every edit: two questions, two requests, a joke, a disagreement, a vague message, one that needs a short answer, one that needs a long answer, and one from someone new to the chat.
-```
-
-See [Test and adjust](/write-a-shape#test-and-adjust).
+To get a test script, send the request under [Test and improve a shape](/prompt-library-in-chat#test-and-improve-a-shape). In the shape editor, **Try** opens a practice chat with the shape as you've edited it, so you can send the same messages before you save. See [Test and adjust](/write-a-shape#test-and-adjust).
 
 ## A structure for long instructions
 
