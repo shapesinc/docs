@@ -1,7 +1,7 @@
 ---
 title: "Make a shape"
 description: "Create a shape with a soul, knowledge, and a voice for your group, then edit it in Settings → Your shapes."
-keywords: ["make a shape", "create a shape", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio"]
+keywords: ["make a shape", "create a shape", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio"]
 sidebarTitle: "Build a shape"
 ---
 
@@ -16,6 +16,28 @@ Give your shape a clear job: help a study group learn, compare options for a hou
 Sign in at [shapes.inc](https://shapes.inc), then open **Settings** → **Your shapes** → **New shape**.
 
 This opens **Create a shape**. There's currently no limit on how many shapes you can own, on any plan. You can create up to 30 shapes an hour.
+
+## Import a character card
+
+To start from a character card, select **Import a character card** under **Create a shape**, or drop the file onto the page. shapes.inc reads cards saved as PNG, JSON or CHARX, in versions 1 to 3 of the character card format.
+
+The card fills the form for you to review before you create the shape:
+
+| From the card | Becomes |
+| --- | --- |
+| Name, or nickname when the card has one | **Name** |
+| Card picture | The shape's picture. A card without one gets a picture made for it. |
+| Description, personality and scenario | The **Soul**, under short headings |
+| System prompt and post-history instructions | A custom **Response style** |
+| First message | **First message** |
+| Example messages | **Example chats** |
+| Lorebook entries that are turned on | **Knowledge** entries |
+
+`{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. The card's own words are kept as written; a soul, greeting or response style longer than its limit stays whole, and **Create** waits until you shorten it.
+
+A shape has one greeting, so the card's other greetings aren't carried over, and neither are creator notes or tags. A note above the form lists what was left out. Remove the import with its **×** to start over.
+
+You're responsible for what you import. Only import cards you have the right to use.
 
 <span id="1-describe-the-shape" />
 
