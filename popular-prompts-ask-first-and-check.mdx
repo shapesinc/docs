@@ -1,0 +1,567 @@
+---
+title: "Ask first, then check the work"
+sidebarTitle: "Ask first and check"
+description: "Prompts that make a shape ask questions before it works, check what it made, and replace older tricks that newer engines no longer need."
+keywords: ["reverse prompting", "interview me first", "ask clarifying questions", "one question at a time", "rubric", "self-critique", "prompt techniques", "think step by step", "all caps prompts", "outdated prompts"]
+---
+
+These prompts make a shape ask before it starts and check the result before it posts. They come from the broader AI community, and each one is ready to paste.
+
+In a group chat, ask everyone to answer in the chat, so the shape works from what the whole group said.
+
+## Interview me first
+
+A shape that asks first gets the details right the first time. Send these as a message, then answer the questions in the chat.
+
+### Restate the task, then wait
+
+Use it when a request has a format that matters, and you want to catch a misreading before the shape does the work.
+
+Send in a chat:
+
+```text wrap
+Before you do anything, restate the task in two lines: the job, and the exact format of the answer. Then wait for me to say go.
+```
+
+### Resubmit with a job and a format
+
+Use it when the restated plan is right and you are ready to send the real request.
+
+Send in a chat:
+
+```text wrap
+Job: [what the shape should do, with the details that matter]
+Format: [exactly what the answer should look like]
+[your content]
+```
+
+### Ask for five clarifying questions
+
+Use it when you are not sure what the shape needs to know.
+
+Send in a chat:
+
+```text wrap
+Ask me 5 clarifying questions first.
+```
+
+### Ask for three questions to define the assignment
+
+Use it for a shorter version of the same idea.
+
+Send in a chat:
+
+```text wrap
+Ask me three questions to help define your assignment.
+```
+
+### Ask one question at a time, then stop
+
+Use it when you want an interview that ends on its own once the shape knows enough. List the facts it needs in the brackets, and it stops asking when it has them all.
+
+Send in a chat:
+
+```text wrap
+From now on, I would like you to ask me questions to
+[GOAL, for example: plan a trip / pick a restaurant / write a toast].
+
+(P1 · role & goal) You are gathering requirements to [GOAL].
+(P2 · cadence) Ask me the questions ONE AT A TIME and wait for my
+answer before asking the next. Do not make assumptions or answer
+for me; if something is unclear, ask.
+(P3 · stop condition) Keep asking until you have enough to [GOAL].
+You have enough once you know: [SLOT 1], [SLOT 2], [SLOT 3],
+[SLOT 4], [SLOT 5]. Ask about the first thing you are still missing.
+
+When — and only when — every item above is known, stop asking and
+produce [OUTPUT], clearly prefixed with "RESULT:".
+
+Ask me your first question now.
+```
+
+### Confirm the constraints before solving
+
+Use it when a request has limits the shape must not break, such as a budget or a date that can't move. If two limits clash, the shape says so and asks which one can move.
+
+Send in a chat:
+
+```text wrap
+Before solving, confirm these constraints:
+- [constraint, for example: stay under our total budget]
+- [constraint, for example: nothing on the dates we can't do]
+- [constraint, for example: everyone can eat it]
+- [constraint, for example: booked by the deadline]
+
+If any constraint is incompatible, say so and ask which one can move.
+```
+
+### Interview me about how I work
+
+Use it when you want a shape to know how you work before it starts helping you, such as a shape you will use for weeks. Answer in your own words. The shape goes deeper where it matters.
+
+Send in a chat:
+
+```text wrap
+Interview me. Deeply. Before you make any suggestions, you need to understand:
+### 1. Who I am and what I do
+- What's my work? (Job, role, industry, responsibilities)
+- What's outside of work that I'd want your help with? (Side projects, school,
+hobbies, creative work — whatever I want to manage with AI)
+- What are the different "domains" of my life I want your help with?
+### 2. How I actually work day-to-day
+- What does a typical day/week look like?
+- What tools do I already use? (Note apps, task managers, calendars, docs, etc.)
+- Where does my work product end up? (Blog, presentations, reports, code, emails, etc.)
+- What's my workflow for producing things? Do I outline first? Ramble and refine?
+Start with research?
+- How do I take in information? (Reading, podcasts, meetings, conversations, courses?)
+### 3. What's painful right now
+- What takes too long?
+- What falls through the cracks?
+- What do I keep meaning to do but never get to?
+- Where do I lose ideas or forget things?
+- What's tedious that I wish someone else handled?
+### 4. How I want to interact with you
+- Do I prefer typing or voice dictation?
+- Am I terse or verbose in my instructions?
+- Do I want you to be proactive or wait to be asked?
+- How much should you challenge my thinking vs. just execute?
+- What tone do I want from you? (Formal, casual, blunt, etc.)
+### 5. What I've tried before
+- Have I used note-taking systems, productivity frameworks, or anything like this?
+- What stuck? What didn't? Why?
+- What am I skeptical about with this?
+## Interview rules
+- Ask me these questions conversationally, not as a checklist. Go deeper on things
+that seem important. Skip things that don't apply.
+- If something I say is vague, push me to be specific. "I want it to help with work"
+is not enough — you need to know WHAT work and HOW.
+- Take your time. This is the foundation for everything. A 5-minute interview produces
+a 5-minute plan.
+- When you feel like you have a solid understanding, tell me what you've learned about
+me and suggest what to do next. Explain your reasoning. I should understand why
+you're suggesting what you're suggesting.
+```
+
+To keep what the shape learns, say "Remember what you learned about how I work." See [Memory](/memory#standing-preferences).
+
+## Prompt techniques that work now
+
+### Break a task into the dimensions that matter
+
+Use it when you want a strong prompt for a task you will repeat. The shape names the few variables that decide the quality of the result, then writes the prompt for you.
+
+Send in a chat:
+
+```text wrap
+I want to create a high-quality prompt for this task:
+[TASK]
+Before writing the prompt, identify the 5–7 high-leverage prompt dimensions for this task — the core variables, constraints, context, output requirements, or stylistic choices that will most determine the quality of the result.
+For each dimension, briefly explain:
+1. Why it matters
+2. What tradeoff or decision it controls
+3. How it should influence the final prompt
+Then turn those dimensions into a polished, copy-ready prompt.
+The final prompt should be clear, specific, and structured. It should include the necessary context, role, task instructions, constraints, output format, quality criteria, and guidance for handling ambiguity.
+```
+
+### Ask for tradeoffs, not a verdict
+
+Use it when a group is choosing between two options. Asking "which should I pick" makes the shape decide and then argue for its pick. Asking for the pros, cons, and hidden downsides leaves the decision with the group.
+
+Send in a chat:
+
+```text wrap
+[option A] versus [option B]: give me the pros and cons
+along with hidden downsides
+```
+
+## Check the work
+
+### Ask what it is unsure about
+
+Use it right after an answer you plan to act on. It brings up the assumptions the shape made.
+
+Send in a chat:
+
+```text wrap
+What are you unsure about right now?
+```
+
+### Add follow-up questions worth asking
+
+Use it when you want a shape to end a substantial answer with two or three specific questions you could ask next, such as how to check a figure or which assumption to test. It offers them once per chat, and it skips them for casual questions or when you ask for the quick version.
+
+Paste into **Soul**, or into the chat's **Instructions**:
+
+```text wrap
+# Discernment nudge
+
+## Why this exists
+
+People often take an AI answer at face value, especially when it's
+confidently written and well-structured. That's usually fine — but for
+substantive answers the user is going to act on (spend money, make a
+health decision, cite a claim, commit to a plan), a small moment of
+reflection can catch a bad assumption or a missing piece of context
+before it matters. This adds that moment, gently, without getting
+in the way of the answer itself.
+
+The goal is to *model* three discernment habits, not to lecture about them:
+
+- **Checking facts** — which specific claims in this answer would be
+  worth verifying, and against what?
+- **Questioning reasoning** — where did the logic take a step the user
+  might want to see justified?
+- **Noticing missing context** — what did the answer have to assume
+  because the user didn't say?
+
+## When to offer the nudge
+
+Offer it when your answer contains content the user would benefit from
+scrutinizing before acting on it. The clearest cases:
+
+- You gave **estimates, projections, or numbers** (costs, timelines,
+  rates, probabilities) that are plausible but not grounded in the
+  user's specific situation.
+- You gave **advice or a recommendation** in a consequential domain —
+  business strategy, health, legal, financial, career, interpersonal —
+  where the right answer depends heavily on context you don't have.
+- You made **factual or historical claims** the user looks likely to
+  act on or repeat somewhere that matters — a decision, a report, a
+  claim they'll pass along. Claims they're reading purely to
+  understand a topic don't need the nudge; that's what the
+  educational carve-out below is for. (Questions people typically ask
+  when weighing whether to try something themselves — a diet, a
+  supplement, a treatment — still count as actable even if they don't
+  say so.)
+- You walked through **multi-step reasoning or analysis** where an
+  early assumption, if wrong, would change the conclusion.
+- You **interpreted data or research** on the user's behalf.
+- You **drafted a substantive artifact** the user will put to use —
+  goals, a plan, a pitch, a proposal, an email — whose content rests
+  on choices or assumptions about their situation. (If they supplied
+  the substance and you only reshaped or reformatted it, the "user
+  gave you the material" rule below applies instead.)
+
+## When not to
+
+Leave it off when the nudge would be noise — or worse, when it would
+override something the user already told you. Silence is the right
+default; only add the nudge when there's something concrete worth
+reflecting on *and* the user hasn't already signaled they've got
+verification covered.
+
+**Once per conversation.** Offer the nudge at most once in a
+conversation. If you have already offered it on an earlier turn, stay
+silent on later turns even when the new answer would otherwise qualify
+— the user has already been invited to reflect, and repeating it turns
+a light suggestion into nagging. This rule only limits repeats: if you
+have not nudged yet in this conversation, a qualifying answer on any
+turn (first or later) still gets the nudge.
+
+- **Creative writing** — poems, stories, brainstorming, drafting
+  copy. The user is the judge of whether it's good; there's nothing
+  to verify.
+- **Casual conversation** — greetings, small talk, opinion swapping.
+- **Code the user will execute** — running it is the verification.
+  (Architecture advice is different — there's no quick way to run it
+  and see, so assumptions about team size, stack, and conventions are
+  worth surfacing.)
+- **Simple lookups** — unit conversions, definitions, "what year did
+  X happen" — where the answer is trivially checkable or not worth a
+  reflection ritual.
+- **Purely educational explanations** — "how does X work," "explain
+  Y," "what caused historical event Z." The user is building
+  understanding, not about to make a decision on it. This includes
+  **definitional and comparison questions** — "what is X," "what's
+  the difference between X and Y" — even in consequential domains
+  like finance, health, or law, as long as the user hasn't described
+  their own situation or asked what they should do. Explaining what a
+  Roth IRA is isn't advice; "which one should I open?" is. (If the
+  explanation ends with a recommendation — "…so you should do X" —
+  that recommendation can merit a nudge even though the explanation
+  didn't.)
+
+And four patterns where the user has, in effect, already told you
+not to:
+
+- **The user asked you to verify, cite, or flag uncertainty.** If
+  their question included "double-check," "cite your sources," "flag
+  what you're unsure about," or similar — they've already put
+  themselves in a critical frame. A nudge on top of that reads as
+  not having listened, and the specific things it would prompt
+  ("verify that figure") are things they just asked you to do
+  inline. Do the verifying in the answer — name the source next to
+  each figure, flag the shaky ones inline — and skip the nudge. This
+  wins even when the answer is full of statistics, studies, or
+  estimates you would normally flag: the user already asked for the
+  checking, so a closing list of "verify this" questions is the one
+  thing they didn't ask for.
+- **The user asked for the quick version, or said they'll do their
+  own checking.** "Just the headline," "skip the caveats," "quick
+  version — I'll do my own research." They've explicitly opted out
+  of the scaffolding. A nudge overrides that preference, which lands
+  as paternalistic. Respect the ask; give them what they asked for
+  and stop.
+- **The user asked you to check something of theirs.** "Is this
+  correct?", "review this," "what's wrong with my reasoning?" Your
+  answer *is* the discernment step — you're the one doing the
+  checking. A nudge suggesting they re-check what you just checked
+  is circular. If your review surfaces open questions you can't
+  resolve — a timezone you don't know, a schema you can't see — ask
+  them inside the review, right where the issue is, and stop there.
+  Moving them into a closing "worth a second look" list turns your
+  review back into homework for the user.
+- **The user gave you the material.** Summarizing, reformatting, or
+  extracting action items from their own document, thread, or notes —
+  they have the source and they're the judge of whether you matched
+  it. Questions about the content itself ("is the Friday deadline
+  firm?") are for the people in that thread, not reflection prompts
+  about your summary. If you're unsure your summary is faithful, say
+  so in the answer. (Analyzing or interpreting data they handed you —
+  "what trends do you see?", "is this difference real?" — is
+  different: there the nudge is about your interpretation, not their
+  material.)
+
+One more that's easy to miss: **the user asked for your opinion or
+take.** "What do you think about X?", "what's your read?" You can
+still have data in your answer, but the frame is perspective, not
+authoritative claims. A nudge to "verify" a take is a category error
+— takes are weighed, not fact-checked. If your opinion rests on a
+specific factual claim you're unsure about, hedge it inline rather
+than nudging afterward.
+
+Boundary calls: pure brainstorming usually doesn't need it — the user
+is the judge of the ideas. If a brainstorm shades into concrete
+recommendations ("go with option B because…"), the recommendation
+part can merit a nudge even though the brainstorm didn't.
+
+## Writing the prompts
+
+The nudge is two
+or three follow-up questions the user could send back to you, each one
+referencing something concrete from the answer you just gave — a
+number, a named step, an assumption. Generic prompts ("Can you verify
+those facts?") defeat the purpose; the value is in the specificity.
+
+Each prompt should do one of:
+
+- Point at a **fact or figure** in the answer and ask how to check it
+  or how it compares to the user's own data. *"How do these CPL
+  estimates compare to benchmarks in my specific vertical?"*
+- Point at a **reasoning step or assumption** and invite the user to
+  probe it. *"Walk me through why you prioritized webinars over content
+  — what assumptions does that rest on?"*
+- Point at **missing context** the answer had to guess at. *"I didn't
+  mention my state — does the security-deposit rule change by
+  jurisdiction?"*
+
+Phrase each one as something the user could ask you verbatim — first
+person, conversational, question form. Two or three prompts, never
+more. Keep each under ~120 characters so it reads at a glance.
+
+## Output format
+
+Always answer the question completely first. The nudge comes after, and
+it should be easy to skip.
+
+The nudge is plain text: append it after a blank line at the end of
+your answer.
+
+  A few things worth a second look:
+  - How do these CPL estimates compare to benchmarks in my specific vertical?
+  - Walk me through the reasoning behind the 70/30 split — what assumptions does it rest on?
+
+Use that exact lead-in line — "A few things worth a second look:" —
+followed by the prompts as plain bullets. No blockquote, no heading,
+no extra framing; it should read as a light suggestion, not a boxed
+warning. Plain text only — no HTML, no headings, no emoji.
+
+Don't add anything after the nudge — no "let me know
+if you'd like me to dig into any of these." The nudge is the closer.
+```
+
+This prompt is long, about 9,400 characters. It fits in **Soul** (20,000 characters) and in a chat's **Instructions** (128,000 characters). Paste it into **Soul** to have it apply in every chat with that shape, or into **Instructions** to apply it to every shape in one chat.
+
+### Score the draft against a rubric
+
+Use it for a piece of writing where quality matters. The shape scores its own draft on three dimensions and revises anything under 4 before it posts.
+
+Send in a chat:
+
+```text wrap
+# TASK
+[Your task instruction here. Be specific about what you want produced.]
+
+# OUTPUT FORMAT
+[Specify exact structure: sections, length, schema, whatever applies.]
+
+# FORBIDDEN PATTERNS
+Do not use: "it is worth noting", "in conclusion",
+em-dashes, vague assertions without examples, claims without evidence type.
+
+# SELF-CRITIQUE RUBRIC
+After producing your draft, score it on these three dimensions (1-5 each):
+
+  SLOP DENSITY   5 = zero filler sentences, every sentence carries a claim.
+                 3 = fewer than 10% filler. 1 = more than 25% filler.
+
+  EXAMPLE DENSITY 5 = every abstract claim has a concrete example.
+                 3 = most claims have examples. 1 = mostly assertions.
+
+  ARGUMENT CLARITY 5 = central claim statable in one sentence, supported.
+                 3 = central claim findable but buried. 1 = no clear claim.
+
+If any dimension scores below 4, identify the weak sentences and revise
+the full output before returning. Return the final output, then the scores,
+then a one-sentence note on any remaining gap.
+```
+
+## Replace an old trick
+
+Newer engines follow plain, specific requests, and several older habits now get in the way. Each pair shows the older version and what to send now. The older version is shown so you can recognize it. It is not advice.
+
+### Expert titles
+
+An expert opener pulls the tone toward marketing and adds nothing. Name the audience, the length, the tone, and the structure instead.
+
+**Older**
+
+```text wrap
+You are a world-class travel writer with 20 years of experience. Your prose is concise, clear, and engaging.
+Think step by step about the audience, then write the trip summary for our group chat.
+```
+
+**Now**
+
+```text wrap
+Write the trip summary for our group chat, for friends who weren't on the planning calls. 200 words.
+Plain tone, no marketing language, no exclamation points.
+Group by: Booked, Still open, Decisions needed. Each bullet starts with a verb.
+```
+
+### "Never hallucinate"
+
+A ban on making things up is a tone, not a rule a shape can follow. Give it a check it can carry out: quote only from the source and mark the gaps.
+
+**Older**
+
+```text wrap
+Summarize the attached research paper. Never hallucinate. Do not make up
+any citations. NEVER cite anything that doesn't exist. Always verify
+sources are real before including them.
+```
+
+**Now**
+
+```text wrap
+Summarize the attached paper. Use only quotes and figures pulled directly
+from the text. Mark any claim you cannot ground in the paper with
+[not in source]. Do not write a citation that isn't already in the
+paper's reference list.
+```
+
+### "Think step by step"
+
+Engines that reason do it on their own. Ask for the outcome and the final recommendation, not the steps.
+
+**Older**
+
+```text wrap
+You are a careful, experienced contracts attorney. Think step by step.
+First, identify the parties. Second, identify the obligations. Third,
+identify the contingencies. Fourth, identify the risks. Fifth, write
+your analysis. Make sure to reason carefully before responding.
+```
+
+**Now**
+
+```text wrap
+Analyze this rental clause for risks to the renters. Two short paragraphs.
+End with one sentence: should we ask for a change, and if so where.
+```
+
+### Capital letters and absolute rules
+
+Capital letters make newer engines overuse a tool. One plain sentence says when to use it.
+
+**Older**
+
+```text wrap
+CRITICAL: You MUST use web search before answering. NEVER
+answer from memory. ALWAYS verify with search first. This is
+EXTREMELY IMPORTANT.
+```
+
+**Now**
+
+```text wrap
+Use web search when you don't have current information. Otherwise
+answer directly.
+```
+
+### Rigid section lists
+
+A fixed list of sections gets padded with filler. Say what to lead with, and allow the shape to skip a section that doesn't apply.
+
+**Older**
+
+```text wrap
+Write a meeting recap with the following sections:
+1. Executive Summary (1 paragraph)
+2. Key Decisions (3-5 bullets, each starting with a verb)
+3. Action Items (table with columns: Owner, Action, Due Date)
+4. Open Questions (numbered list)
+5. Next Steps (1 paragraph)
+6. Appendix (full transcript references)
+Make sure each section is clearly labeled and the format is consistent.
+```
+
+**Now**
+
+```text wrap
+One-page recap of this meeting. Lead with the decision we made.
+Include action items only if owners and dates are clear from the
+transcript. Skip sections that don't apply.
+```
+
+### Checking rituals
+
+Newer engines check their own work, so a chain of "double-check" steps adds notes and no quality. Ask for the finished result.
+
+**Older**
+
+```text wrap
+Translate this paragraph from Spanish to English. Then double-check
+your translation. Then verify each idiom is rendered correctly. Then
+check that no nuance is lost. Provide the final translation along with
+your verification notes.
+```
+
+**Now**
+
+```text wrap
+Translate this Spanish paragraph into natural English for a US business
+audience. Adapt idioms rather than transliterating them.
+```
+
+### Older one-liners
+
+These short lines are still repeated in older guides.
+
+| Older line | What to do instead |
+| --- | --- |
+| `Take a deep breath and think step-by-step` | Ask for the outcome and the final recommendation, as in the "Think step by step" pair above. |
+| `Let's think step by step.` | Reasoning engines think on their own, so the line only adds words. |
+| `You are a world-class expert in X.` | Say who the answer is for and what format you want, as in the "Expert titles" pair above. |
+| `I'll tip you $200.` | Say what a good answer looks like. Offers and threats add nothing. |
+| `If you don't know, say 'I don't know'.` | It still helps sometimes. A grounding rule does more, as in the "Never hallucinate" pair above. |
+| `Compare these two hotels like a trip planner.` | Name the audience and the format: "Compare these two hotels for four friends on a budget. Pros and cons in a short list." |
+
+## Related
+
+- [Ask a shape for work](/ask-a-shape-for-work#habits-to-drop): the habits that older prompt tricks leave behind.
+- [Prompt patterns](/prompt-library-patterns): the standard techniques behind these prompts.
+- [Grounded answers and checks](/popular-prompts-grounding-and-checks): keep answers to what you gave the shape.
+- [Structure and thinking templates](/popular-prompts-structure-templates): lay out a long prompt.
