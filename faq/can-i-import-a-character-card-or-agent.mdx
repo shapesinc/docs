@@ -1,17 +1,19 @@
 ---
 title: "Can I import a character card or an agent from another app?"
 description: "Yes. Import a character card or an OpenClaw or Meta Muse agent's files under Create a shape."
-keywords: ["import character card", "SillyTavern", "Chub", "RisuAI", "Janitor AI", "Character.AI", "OpenClaw", "Meta Muse", "SOUL.md", "migrate", "move to shapes.inc"]
+keywords: ["import character card", "import an agent", "AGENTS.md", "import memories", "custom instructions", "SillyTavern", "Chub", "RisuAI", "Janitor AI", "Character.AI", "OpenClaw", "Meta Muse", "SOUL.md", "migrate", "move to shapes.inc"]
 ---
 
-Yes. Open **Settings** → **Your shapes** → **New shape**, select **Import a character card or soul files**, and pick the file. The form fills in for you to review, then select **Create**.
+Yes. Open **Settings** → **Your shapes** → **New shape**, select **Import a character card or soul files**, and pick the file, a zip, or an agent's whole folder. A preview shows where each part lands. Select **Create**, and the shape's chat opens.
 
 shapes.inc reads:
 
 - **Character cards** as PNG, JSON, or CHARX (versions 1 to 3), the files SillyTavern, Chub, RisuAI, and Agnai export. The name, picture, soul, greeting, example chats, and lorebook come with it.
-- **An OpenClaw or Meta Muse agent's files**: `SOUL.md` and `IDENTITY.md` become the shape. `USER.md` becomes a profile for you, and `MEMORY.md` becomes your own saved memories.
+- **An OpenClaw or Meta Muse agent's files**: `SOUL.md` and `IDENTITY.md` become the shape. `USER.md` becomes a profile for you, and `MEMORY.md` and daily notes become your own saved memories. Working rules, schedules, tool notes, skills, sub-agents, and the engine come too, each in its place on the shape, in the chat, or on your account. Hooks, routines, and an engine that uses credits stay off until you turn them on.
+- **Your own things alone**: `USER.md`, `MEMORY.md`, daily notes, or skills import without an agent. No shape is made.
+- **An agent's files into a chat you already have**, from the chat's **Settings** → **Hooks**.
 
-Janitor AI, Character.AI, and Backyard AI don't export a file shapes.inc can read, so copy the text into **Create a shape** by hand.
+Janitor AI, Character.AI, and Backyard AI don't export a file shapes.inc can read, so copy the text into **Create a shape** by hand. An assistant with custom instructions, a custom assistant, or a project is copied by hand too.
 
 Importing is one-way: shapes.inc doesn't export character cards.
 
