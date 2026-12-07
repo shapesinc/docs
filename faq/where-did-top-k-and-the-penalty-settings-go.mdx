@@ -1,7 +1,7 @@
 ---
 title: "Where did Top K and the penalty settings go?"
 description: "Top K, Min P, Top A, and the repetition, frequency, and presence penalties were removed in November 2026 because most engines never received them. Temperature remains, in the chat's engine settings."
-keywords: ["Top K", "Min P", "Top A", "repetition penalty", "frequency penalty", "presence penalty", "advanced parameters", "engine parameters", "parameter toggles missing", "Reset all", "Top P", "temperature above 1"]
+keywords: ["Top K", "Min P", "Top A", "repetition penalty", "frequency penalty", "presence penalty", "advanced parameters", "engine parameters", "parameter toggles missing", "Reset all", "Top P", "temperature above 1", "max tokens", "max output tokens", "response length", "reply length", "context size", "context length"]
 ---
 
 **Top K**, **Min P**, **Top A**, **Repetition penalty**, **Frequency penalty**, **Presence penalty**, and **Reset all** were removed in November 2026.
@@ -17,6 +17,19 @@ The shape editor's **Advanced parameters**, with **Temperature** and **Top P**, 
 | Steadier or more varied replies | The chat's **Settings** → **Engines** → **Engine settings** → **Temperature** |
 | More thinking on engines that support it | **Reasoning effort** in the same chat panel |
 
-**Temperature** runs from 0 to 1, and higher values in a chat work the same as 1. See [What temperature should I use?](/faq/what-temperature-should-i-use)
+The **Temperature** slider runs from 0 to 1.5. Values above 1 work the same as 1. See [What temperature should I use?](/faq/what-temperature-should-i-use)
+
+**Temperature** and **Top P** are the only sampling settings.
+
+## Is there a max tokens or context size setting?
+
+No. The AI Engine handles both, so there's nothing to tune before you chat.
+
+| You want to | Use |
+| --- | --- |
+| Shorter or longer replies | The shape's **Response style**, or the chat's **Instructions**. Say the length you want: "Reply in two or three sentences." |
+| The shape to keep more of the chat in view | An engine with a larger context window. See [Context windows](/contextwindows) |
+
+For where everything else from another tool goes, see [Where to put what you already have](/how-to-make-a-shape#where-things-go).
 
 For anything else, ask Tod in [Help Me](https://shapes.inc/help).
