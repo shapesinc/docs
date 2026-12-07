@@ -31,7 +31,15 @@ These all add together and nothing overrides anything else, so contradictions be
 
 The soul is one document. The shape reads it before every reply. It replaces the old **Description** and the separate **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance**, and **Conversation goals** fields, and the sample lines under **Conversation**. On an older shape, those appear as lines at the end of its soul, and the shape replies the same.
 
-The editor still tells you what a soul should cover. Under the soul, **Add a section** starts a line for **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance** or **Conversation goals**, and ticks each one the soul already has. Examples go in **Example chats**; see [Show the voice with examples](#show-the-voice-with-examples). **What makes a good soul** opens a short list of tips, and it is open when the soul is empty. The editor also marks `{user}` and `{shape}` where they appear, with buttons to insert them, and shows the soul's size.
+The editor still tells you what a soul should cover. Under the soul, **Add a section** starts a line for **Traits**, **Tone**, **Age**, **History**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, **Birthday** or **Language**, and ticks each one the soul already has. Examples go in **Example chats**; see [Show the voice with examples](#show-the-voice-with-examples). **What makes a good soul** opens a short list of tips, and it is open when the soul is empty. The editor also marks `{user}` and `{shape}` where they appear, with buttons to insert them, and shows the soul's size.
+
+Three of those lines do more than describe the shape, the same way the old fields did:
+
+- `language: always reply in French` makes the shape reply in that language. Change the language on the line to change it; remove the line to go back to the language of the chat.
+- `birthday: March 5` tells the shape when its birthday is. On that day it knows, and can mention it.
+- `appearance:` and the lines under it, up to the next section, are what the shape looks like.
+
+Write each on its own line, starting at the beginning of the line, the way **Add a section** does.
 
 Most souls work best at 500 to 1,500 tokens. The bar under the soul's name marks that range. Under it, the editor says when a soul is very short, and when it is long enough that extra detail starts to blur who the shape is. Keep what changes how the shape talks and acts. The limit is still 20,000 characters.
 
