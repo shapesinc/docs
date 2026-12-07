@@ -29,7 +29,7 @@ These all add together and nothing overrides anything else, so contradictions be
 
 ## Write the soul
 
-The soul is one document. The shape reads it before every reply. It replaces the old **Description** and the separate **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance**, and **Conversation goals** fields, and the sample lines under **Conversation**. On an older shape, those appear as lines at the end of its soul. They are still the shape's fields, so the shape replies the same: editing a line changes that field, and deleting the line clears it.
+The soul is one document. The shape reads it before every reply. It replaces the old **Description** and the separate **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance**, and **Conversation goals** fields, and the sample lines under **Conversation**. On an older shape, those appear as lines at the end of its soul. They are still the shape's fields: editing a line changes that field, and deleting the line clears it. Editing the rest of the soul leaves them as they are.
 
 The editor still tells you what a soul should cover. Under the soul, **Add a section** starts a line for **Traits**, **Tone**, **Age**, **Likes**, **Dislikes**, **History**, **Conversation goals**, **Appearance**, **Birthday** or **Language**, and ticks each one the soul already has. When you save, the line becomes that field, and the soul shows the lines in the order the shape reads them. Examples go in **Example chats**; see [Show the voice with examples](#show-the-voice-with-examples). **What makes a good soul** opens a short list of tips, and it is open when the soul is empty. The editor also marks `{user}` and `{shape}` where they appear, with buttons to insert them, and shows the soul's size.
 
@@ -39,7 +39,7 @@ Three of those lines do what the old **Language**, **Birthday** and **Appearance
 - `birthday: March 5` (the month in English, then the day) works like the old **Birthday** field: on that day the shape is told it is its birthday and can mention it. On other days it is not told. To have a shape know its birthday all year, say it in a sentence of the soul as well.
 - `appearance:` and the lines under it, up to the next section line, are what the shape looks like.
 
-**Add a section** writes each of these the right way. A section line is lowercase and starts at the beginning of a line, below the rest of the soul. A line like `age: 16` that you type in the middle of the soul stays plain text, and text you type right under an age, birthday or language line moves up into the soul when you save.
+**Add a section** writes each of these the right way. A section line is lowercase and starts at the beginning of a line, below the rest of the soul. A line like `age: 16` that you type in the middle of the soul stays plain text. A new age, birthday or language line with more text typed right under it also stays plain text, line and all. Under an age, birthday or language line the shape already had, new text moves up into the soul when you save.
 
 Most souls work best at 500 to 1,500 tokens. The bar under the soul's name marks that range. Under it, the editor says when a soul is very short, and when it is long enough that extra detail starts to blur who the shape is. Keep what changes how the shape talks and acts. The limit is 64,000 characters, so a long soul you already wrote fits whole.
 
