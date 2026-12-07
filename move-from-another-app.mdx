@@ -146,7 +146,7 @@ Importing an agent carries over everything shapes.inc can express.
 - `MEMORY.md` becomes your own saved memories, one per fact, under **Settings** → **Memories** → **Personal**.
 - Each day of notes in `memory/` becomes one memory, newest days first. Notes that repeat something already kept are left out.
 
-The preview has **See what will be saved** and a switch. Turn the switch off to leave memories out.
+The import note above the preview groups has a switch for the profile, a switch for memories, and **See what will be saved**. Turn a switch off to leave that part out.
 
 #### Working rules
 
@@ -155,10 +155,12 @@ shapes.inc reads `AGENTS.md` part by part and places each part where it applies:
 | The part says | It goes to |
 | --- | --- |
 | Who the agent is | The end of the **Soul** |
-| How it works | The chat's **Shared chat instructions**, under the chat's **Settings** → **Engines** → **Engine settings** |
+| How it works | The chat's instructions, under the chat's **Settings** → **AI settings** → **Instructions** |
 | A standing rule about a kind of message, such as "when someone shares a link" or "ignore messages that start with //" | A [hook](/hooks) in the chat, under the chat's **Settings** → **Hooks** |
 | Notes about you | Your memories |
 | Steps that only make sense in the app it came from, such as reading its own files at start-up or its commands | **Not brought over**, listed with the reason |
+
+The preview says how many working rules and notes land in the chat's **Instructions**. It is the same text as **Shared chat instructions** under the chat's **Settings** → **Engines** → **Engine settings**. See [Custom chat instructions](/custominstructions-chats).
 
 #### Schedules
 
@@ -179,10 +181,10 @@ The preview shows each tool in `TOOLS.md` with its place on shapes.inc:
 | Browser, web search, images, files, memory, tasks, phone calls | [Built in](/shapeskills) |
 | Your computer | Connected once under **Settings** → **Computers**. See [Connect your computer](/connect-your-computer) |
 | An app | **Settings** → **Connected apps**. See [Connected apps](/connected-apps) |
-| An MCP server | Added in the chat's **Settings** → **Integrations** |
+| An MCP server | Added in the chat's **Settings** → **AI settings** → **MCP servers**. See [Add an MCP server](/shapeskills#add-an-mcp-server) |
 | A tool with no match | Kept as a note |
 
-All the notes are kept in the chat's instructions. Everyone in the chat can read its instructions, so the preview tells you when a note looks like it holds a password or a key. Access tokens and logins are never imported.
+Nothing is connected for you. All the notes are kept in the chat's instructions. Everyone in the chat can read its instructions, so the preview tells you when a note looks like it holds a password or a key. Access tokens and logins are never imported.
 
 #### Skills
 
@@ -214,18 +216,20 @@ The preview above the form groups everything by where it lands:
 
 | Group | What's in it |
 | --- | --- |
-| **On the shape** | Soul, name, picture, and anything added to the soul |
-| **For you** | Your profile, memories, and custom commands |
-| **In the chat with** the shape's name | Chat instructions, tool notes, and the engine |
-| **Acts on its own or uses credits** | Hooks, routines, and an engine that uses credits, each with a switch |
+| **On the shape** | **Added to the Soul**: the passages about who the agent is. Select it to read them |
+| **For you** | Skills as custom commands, and notes about you found in the working files |
+| **In the chat with** the shape's name | A switch for the instructions with **Read the instructions**, the engine when it is free, and one line per tool with where it lives |
+| **Acts on its own or uses credits** | An engine that uses credits, each hook, and each routine. All are off |
 | **More shapes** | Sub-agents |
-| **Not brought over** | Each line says why, and what to do instead |
+| **Not brought over** | An engine shapes.inc doesn't offer, passages that are steps for the other app, `DREAMS.md`, and script files in skills. Each line says why, and what to do instead |
+
+The switches for your profile and memories sit in the import note above these groups.
 
 Under **Acts on its own or uses credits**, the preview says: "Off until you turn it on. Nothing here starts by itself."
 
 ## What needs your switch
 
-Text in an imported file can only be placed. It can't turn on a hook, a routine, a tool, or an engine that uses credits. Only your switch in the preview does.
+Text in an imported file can only be placed. It can't turn on a hook, a routine, or an engine that uses credits. Only your switch in the preview does. Tools are shown with where they live, and nothing is connected for you.
 
 - **Hooks you leave off** are still added to the chat, switched off. Turn one on later under the chat's **Settings** → **Hooks**.
 - **Routines you leave off** aren't created. Ask the shape for one at any time.
@@ -278,14 +282,14 @@ An assistant with custom instructions, a custom assistant, or a project has no f
 | --- | --- |
 | Custom instructions about you | [**Settings** → **Personalization** → **Profiles** → **About you**](/personalization#create-a-profile) |
 | Custom instructions about how to respond, for every chat | [**Settings** → **Personalization** → **Your preset**](/personalization#your-preset) |
-| A custom assistant's instructions | Who it is goes in the shape's [**Soul**](/write-a-shape#write-the-soul). How it works in one conversation goes in that chat's [**Shared chat instructions**](/custominstructions-chats) |
+| A custom assistant's instructions | Who it is goes in the shape's [**Soul**](/write-a-shape#write-the-soul). How it works in one conversation goes in that chat's [**Instructions**](/custominstructions-chats) |
 | A custom assistant's knowledge files | The shape's [**Knowledge**](/how-to-make-a-shape#edit-your-shape), in the shape editor |
 | Conversation starters | The shape's [**First message**](/write-a-shape#set-the-first-message), which holds one. Or say them in the chat |
-| A project's instructions | The chat's [**Shared chat instructions**](/custominstructions-chats) |
+| A project's instructions | The chat's [**Instructions**](/custominstructions-chats), under the chat's **Settings** → **AI settings** |
 | A project's files | [Attach them in the chat](/files-and-attachments#attach-a-file), or add them to the shape's **Knowledge** |
 | Saved memories or project memory | [**Settings** → **Memories**](/memory#manage-memories). Or save the list as `MEMORY.md` and [import it on its own](#import-only-your-own-things) |
 | Scheduled tasks | Ask the shape in the chat. They appear under [**Settings** → **Tasks**](/tasks) |
-| Connected tools or connectors | [**Settings** → **Connected apps**](/connected-apps), or the chat's **Settings** → **Integrations** |
+| Connected tools or connectors | [**Settings** → **Connected apps**](/connected-apps), or the chat's [**Settings** → **AI settings** → **MCP servers**](/shapeskills#add-an-mcp-server) |
 
 To skip the sorting, save an assistant's instructions as `AGENTS.md` and import that file, with a `SOUL.md` or [on its own into a chat you already have](#import-into-a-chat-you-already-have). shapes.inc separates who it is from how it works.
 
@@ -295,7 +299,7 @@ To skip the sorting, save an assistant's instructions as `AGENTS.md` and import 
 - The soul holds 20,000 characters, **First message** 3,000, and a custom **Response style** 8,000. Longer imported text stays whole, and **Create** waits until you shorten it.
 - One import adds up to 50 example chats and 50 knowledge entries. A longer lorebook is packed several entries to one, so nothing is dropped.
 - One import saves up to 50 memories, counting `MEMORY.md` and daily notes together. A longer `MEMORY.md` is grouped by section.
-- Skills become custom commands, which have [their own limits](/commands-and-shortcuts#custom-command-limits).
+- Imported skills count toward the 50 custom commands you can save. See [Custom command limits](/commands-and-shortcuts#custom-command-limits).
 - Scripts inside a skill, access tokens, and logins are never imported.
 - Nothing is fetched from a link. A picture that an agent's file points to on the web isn't downloaded.
 
@@ -313,7 +317,7 @@ Nothing in what you picked can be imported. Pick one of the files in the message
 
 ### The preview says the files could not be read part by part
 
-The AI engine that sorts `AGENTS.md`, `TOOLS.md`, and `HEARTBEAT.md` wasn't available. Each file is placed whole in the chat's instructions instead. Create the shape and edit the chat's instructions, or remove the import and try again later.
+The AI engine that sorts `AGENTS.md`, `TOOLS.md`, and `HEARTBEAT.md` wasn't available. The import still works: each file is placed whole in the chat's instructions, and the preview says so. Edit them afterward under the chat's **Settings** → **AI settings** → **Instructions**.
 
 ### A routine didn't start
 
