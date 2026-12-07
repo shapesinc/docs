@@ -1,0 +1,160 @@
+---
+title: "Move to shapes.inc from another app"
+description: "Bring a character card or an OpenClaw or Meta Muse agent into shapes.inc as a shape, with steps for the app you're coming from."
+keywords: ["import", "migrate", "move to shapes.inc", "switch to shapes.inc", "character card", "SillyTavern", "Chub", "RisuAI", "Agnai", "Janitor AI", "Character.AI", "Backyard AI", "OpenClaw", "Meta Muse", "SOUL.md", "IDENTITY.md", "USER.md", "MEMORY.md", "CHARX", "lorebook", "chara_card_v2", "chara_card_v3"]
+sidebarTitle: "Move from another app"
+---
+
+A shape can start from what you already made somewhere else. Export a file from the other app, import it under **Create a shape**, review what filled in, and create.
+
+Available on every plan. Importing is one-way: shapes.inc reads these files and doesn't write them.
+
+## What you can bring
+
+| Coming from | What to export | How it arrives |
+| --- | --- | --- |
+| SillyTavern, Chub, RisuAI, Agnai, or any app that saves character cards | A character card: PNG, JSON, or CHARX (versions 1 to 3) | [Import the file](#import-the-file) |
+| OpenClaw | The agent's `SOUL.md` and `IDENTITY.md`, plus `USER.md` and `MEMORY.md` if you want them | [Import the file](#import-the-file) |
+| Meta Muse | The text of **Soul**, **Identity**, and **Memory**, saved as files | [Import the file](#import-the-file) |
+| Janitor AI, Character.AI, Backyard AI | Nothing to export | [Copy it by hand](#copy-it-by-hand) |
+
+Steps inside other apps were checked in December 2026. Their menus can change.
+
+## Export from the other app
+
+### SillyTavern
+
+1. Open the character you want to move.
+2. Select the **Export and Download** icon in its panel.
+3. Choose **PNG** or **JSON**.
+
+The card includes the example dialogue and the alternate greetings. A lorebook comes along only when it's the one bound to the card with the globe **Character Lore** button; other World Info files aren't in the card.
+
+### Chub
+
+1. Open the character's page on Chub.
+2. Hover **Download**.
+3. Choose **PNG** or **JSON**.
+
+### RisuAI
+
+1. Open the character's settings sidebar and select **Export Character**.
+2. Set **Type** to **Character Card V3**.
+3. Set **Format** to **CHARX**, **PNG**, or **JSON**, then select **Export**.
+
+**CHARX** keeps the picture and the lorebook in one file.
+
+### Agnai
+
+1. Open the character and select **Download Character**.
+2. Set **File type** to **Image Card** or **JSON**, and **Output Format** to **Tavern**.
+3. Select **Download**.
+
+### OpenClaw
+
+An OpenClaw agent keeps who it is in Markdown files in its workspace folder, `~/.openclaw/workspace` by default. You can also open them in OpenClaw's Control UI under **Settings** → **Agents** → **Files**.
+
+1. Open the workspace folder.
+2. Pick `SOUL.md` and `IDENTITY.md`. Add `USER.md` and `MEMORY.md` to bring what the agent knows about you, and the picture file if `IDENTITY.md` names one under **Avatar**.
+
+A zip of the workspace folder works too. Only those files and pictures are read; the `memory/` folder of daily notes is skipped.
+
+### Meta Muse
+
+Muse shows the same kind of files in its app: **Soul**, **Identity**, and **Memory**.
+
+1. In Muse, open the assistant icon, then **Identity**.
+2. Open **Soul**, copy the text, and save it on your device as `Soul.md`.
+3. Do the same for **Identity** (through **Edit**) as `Identity.md`, and for **Memory** as `Memory.md` if you want your memories to come with you.
+
+A plain text file works: `Soul.txt` is read the same way as `Soul.md`.
+
+## Import the file
+
+1. On shapes.inc, open **Settings** → **Your shapes** → **New shape**.
+2. Select **Import a character card or soul files**, or drop the files onto the page. Pick several files at once for an agent.
+3. Review the form. A note above it lists what will be added and what isn't carried over.
+4. Select **Create**.
+
+The shape's chat opens with its greeting.
+
+### What a character card becomes
+
+| From the card | Becomes |
+| --- | --- |
+| Name, or nickname when the card has one | **Name** |
+| Card picture | The shape's picture. A card without one gets a picture made for it. |
+| Description, personality, and scenario | The **Soul**, under short headings |
+| System prompt and post-history instructions | A custom **Response style** |
+| First message | **First message** |
+| Example messages | **Example chats** |
+| Lorebook entries that are turned on | **Knowledge**. Always-on entries stay always on, and entries with keywords come up when someone mentions one. |
+
+`{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. A shape has one greeting, so other greetings aren't carried over. Creator notes and tags aren't either.
+
+### What an agent's files become
+
+| File | Becomes |
+| --- | --- |
+| `SOUL.md` | The **Soul**, as written |
+| `IDENTITY.md` | **Name** names the shape, and **Avatar** becomes its picture when that file is part of the import. Other details, such as creature, vibe, or emoji, go at the top of the soul under **Identity**. |
+| `USER.md` | A new [profile](/personalization#profiles) for you, used in this shape's chat. Your default profile doesn't change. |
+| `MEMORY.md` | Your own saved memories, one per fact, under **Settings** → **Memories** → **Personal** |
+
+`USER.md` and `MEMORY.md` are about you, so they go to your account and never into the shape, which everyone in its chats shares. Each has a switch in the note above the form. Turn one off to leave it out.
+
+`AGENTS.md` and the other workspace files run the other app's tools and aren't carried over. On shapes.inc, shapes already search the web and take actions in every chat.
+
+## Copy it by hand
+
+Some apps don't export a file. Open what you made there and paste each part into **Create a shape**.
+
+| In the other app | Paste into |
+| --- | --- |
+| Name | **Name** |
+| Personality, description, or definition | **Soul** |
+| Scenario | **Soul**, under its own heading |
+| Initial message or greeting | **Advanced** → **First message** |
+| Example dialogue | **Example chats**, in the shape editor's **Soul** section after you create the shape |
+| Lorebook or world info | **Knowledge**, in the shape editor |
+
+Replace `{{char}}` with `{shape}` and `{{user}}` with `{user}` as you paste.
+
+- **Janitor AI** has no export. Copy **Character Name**, **Personality**, **Scenario**, and **Initial Message** from its edit form. Example dialogue sits inside **Personality**.
+- **Character.AI** exports your account data, not one character. Copy **Name**, **Description**, **Greeting**, and **Character Definition** from its edit screen.
+- **Backyard AI** saves its own `.byaf` files, which aren't character cards. Copy the persona, first message, and examples.
+
+## Limits
+
+- One import is one shape. Files up to 50 MB.
+- The soul holds 20,000 characters, **First message** 3,000, and a custom **Response style** 8,000. Longer imported text stays whole, and **Create** waits until you shorten it.
+- One import adds up to 50 example chats and 50 knowledge entries. A longer lorebook is packed several entries to one, so nothing is dropped.
+- One import saves up to 50 memories. A longer `MEMORY.md` is grouped by section.
+- Nothing is fetched from a link. A picture that an agent's file points to on the web isn't downloaded.
+
+You're responsible for what you import. Only import what you have the right to use.
+
+## Troubleshooting
+
+### "This picture has no character card in it"
+
+The PNG is a plain image. Some apps and image editors strip the card when they re-save a picture. Export it again from the original app, or use its JSON export.
+
+### "Pick a SOUL.md or IDENTITY.md file to import"
+
+An agent import needs the agent itself. `USER.md` and `MEMORY.md` come along with it, not alone. To add memories without importing an agent, open **Settings** → **Memories**.
+
+### The lorebook didn't come with a SillyTavern card
+
+Bind the lorebook to the card with the globe **Character Lore** button in SillyTavern, then export again.
+
+### The shape replies differently than it did before
+
+The engine belongs to the chat on shapes.inc, not to the shape. Pick one in the chat's engine picker. See [Switch engines in a chat](/aienginecheatsheet#switch-engines-in-a-chat).
+
+## Related
+
+- [Make a shape](/how-to-make-a-shape): everything in the create form and the editor.
+- [Write a shape](/write-a-shape): tighten an imported soul.
+- [Profiles](/personalization#profiles): where an imported `USER.md` lives.
+- [Memory](/memory): how shapes use your saved memories.

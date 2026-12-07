@@ -118,6 +118,7 @@
         "group": "Build a shape",
         "pages": [
           "how-to-make-a-shape",
+          "move-from-another-app",
           "write-a-shape",
           "designing-social-intelligence",
           "shapeschatsguide",
@@ -249,6 +250,7 @@
             "group": "Shapes",
             "pages": [
               "faq/how-to-make-a-shape",
+              "faq/can-i-import-a-character-card-or-agent",
               "faq/how-do-i-edit-my-shapes-profile",
               "faq/how-do-i-edit-my-shapes-personality",
               "faq/why-did-shapes-change",
