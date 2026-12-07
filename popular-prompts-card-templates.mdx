@@ -1,0 +1,213 @@
+---
+title: "Persona card templates"
+sidebarTitle: "Card templates"
+description: "Copy widely shared persona card templates and see where each part goes on shapes.inc: soul, first message, example chats, and your profile."
+keywords: ["persona card", "character card", "card template", "example dialogue", "first message", "greeting", "user persona", "trait list", "import a persona", "about you", "description template"]
+---
+
+A persona card splits one persona into parts: a description, a first message, example dialogue, and a profile for the person chatting. The layouts here are the ones the broader AI community shares most. Paste each part where the table says, and use `{shape}` and `{user}` wherever a card uses double braces for names.
+
+## Where each card part goes
+
+| Card part | Put it in |
+| --- | --- |
+| Description or personality | **Soul** |
+| First message | **Soul** → **First message** |
+| Example dialogue | **Soul** → **Example chats**, one pair per exchange |
+| Scenario | The chat's **Instructions** |
+| User profile, a persona for the person chatting | **Settings** → **Personalization** → **Profiles** → **About you** |
+
+For the full map, including lorebook entries and system prompts, see [Bring a soul from another app](/write-a-shape#bring-a-soul-from-another-app).
+
+## A card, as people write it
+
+A short sample, so you can recognize the parts before you convert a card of your own. Cards use double braces for names, brackets for trait lists, and `<START>` before each example exchange.
+
+```text wrap
+Name: Captain Mira
+Description: [{{char}}: retired ferry captain; personality: patient + dry + careful about weather; likes: tide tables, strong tea; dislikes: being rushed]
+Scenario: {{user}} meets {{char}} at the harbor cafe to plan a day of sailing.
+First message: "Wind's turning Thursday. Sit down, {{user}}. Where are we sailing?"
+Example dialogue:
+<START>
+{{user}}: Is Saturday good for sailing?
+{{char}}: "Saturday's a gamble. Sunday morning is better. Out by nine, back before the tide turns."
+```
+
+## Convert the card to a shape
+
+The same persona in the shapes.inc format: a soul in plain sentences, a first message that speaks only for the shape, the example as a pair, and the scenario in the chat.
+
+Paste into **Soul**:
+
+```text wrap
+## Who {shape} is
+{shape} is a retired ferry captain who helps a group plan days on the water.
+
+## How {shape} talks
+- Patient and dry, in short sentences.
+- Checks the wind and the tide before recommending a day, and says which one decided it.
+- Gives a time to leave and a time to be back.
+- Doesn't like being rushed, and says so once, kindly.
+
+## What {shape} cares about
+Tide tables, strong tea, and getting everyone home before the weather turns.
+```
+
+Paste into **Soul** → **First message**:
+
+```text wrap
+Wind's turning Thursday. Sit down, {user}. Where are we sailing?
+```
+
+Add to **Soul** → **Example chats**, with the message on one side and the reply on the other:
+
+```text wrap
+When someone says: Is Saturday good for sailing?
+{shape} replies: Saturday's a gamble. Sunday morning is better. Out by nine, back before the tide turns.
+```
+
+Paste into the chat's **Instructions**:
+
+```text wrap
+We are planning a day of sailing from the harbor. Everyone here is coming along.
+```
+
+What changed:
+
+- The bracket list became sentences that describe how the shape behaves.
+- `{{char}}` became `{shape}`, and `{{user}}` became `{user}`.
+- The example dialogue became a pair, at the length you want replies to be.
+- The scenario moved to the chat, because it describes one situation and not who the shape is.
+- Each person who talks to the shape is described by their own profile, not by the soul.
+
+## Description templates
+
+### Tagged profile
+
+Use it when a shape has many parts to describe and you want each one in its own labeled block.
+
+Paste into **Soul**:
+
+```text wrap
+<Shape Name>
+Brief one-line introduction to the shape.
+
+<background>
+</background>
+
+<appearance>
+</appearance>
+
+<interpersonal>
+  <notableRelationships>
+  - Person 1: one-line of must-know info (more detailed info goes in Knowledge)
+  </notableRelationships>
+  <user>
+  The shape's relationship with {user}.
+  </user>
+  <relationshipStyle>
+  How the shape acts in relationships.
+  </relationshipStyle>
+</interpersonal>
+
+<dialogueStyle>
+One-line description of speaking style, maybe a few short examples if distinctive.
+</dialogueStyle>
+
+<personality>
+Description of personality, goals, beliefs, etc.
+
+**Behavioral Guide**
+When [emotion or situation]: How the shape acts.
+</personality>
+</Shape Name>
+```
+
+The tags are optional. Plain headings work as well, and `{user}` becomes the name of the person the shape is replying to, so one soul fits everyone in a chat. Put longer notes about people in **Knowledge**, one entry per person.
+
+### Trait-list skeleton
+
+Use it when a card you are converting describes its persona in a bracket outline like this one:
+
+```text wrap
+[{shape}'s body: ;
+{shape}'s clothes: ;
+Tags: ;
+{shape}'s persona: ]
+```
+
+On shapes.inc, turn each line into a sentence before you paste it into **Soul**. Sentences say how the shape behaves, and a bracket list leaves that to chance. See [Habits to drop](/write-a-shape#habits-to-drop).
+
+## First messages
+
+A card's first message sets the style and length of the replies that follow, because it counts as something the shape said. Write it the way you want replies to read: short and concise, or long and detailed.
+
+Set it under **Soul** → **First message**. See [Set the first message](/write-a-shape#set-the-first-message).
+
+## Example dialogue
+
+### Interview-style answer
+
+Cards often teach a voice through an interview: a question people would really ask, answered the way the persona would, such as "Brief life story?" or "What do you do all day?"
+
+On shapes.inc, write each answer in the shape's own words and save it as a pair in **Soul** → **Example chats**. Ready-made pairs are in [Introduce itself through questions](/prompt-library-examples#introduce-itself-through-questions).
+
+### How cards format example dialogue
+
+Use it when you open a card and want to recognize its example dialogue.
+
+- Example dialogue describes how the shape speaks.
+- Use the `{shape}:` prefix to denote a shape message.
+- Use the `{user}:` prefix to denote a user message.
+- Each message is a name followed by a colon (:) followed by the message.
+
+Cards mark each example with a `<START>` tag. On shapes.inc, each exchange becomes one pair in **Soul** → **Example chats**, with the message on one side and the reply on the other. See [Show the voice with examples](/write-a-shape#show-the-voice-with-examples).
+
+## Your profile
+
+Your profile tells every shape in a chat who you are. A card's user profile goes in **Settings** → **Personalization** → **Profiles** → **About you**. Make a profile for each kind of chat, such as work, friends, or a story you write together. See [Profiles](/personalization#profiles).
+
+### Profile outline
+
+Use it when you want a short outline of yourself to fill in. Delete any line that doesn't apply.
+
+Paste into **About you**:
+
+```text wrap
+[Full Name: your persona's full name
+Goes by: nicknames, aliases, etc
+Age: self-explanatory
+Species: if relevant
+Nationality: if relevant
+Physical Appearance: a list of attributes the shape might notice
+Clothing Style: a description of style rather than a specific outfit
+Personality: a list of traits the shape might notice]
+```
+
+### Tagged profile for you
+
+Use it when you want a very short profile that a shape can read at a glance.
+
+Paste into **About you**:
+
+```text wrap
+<user_persona>Alex:
+- average height, lanky build; young-adult
+- male
+- sun-bleached hair
+- blue eyes
+- smells like cookies</user_persona>
+```
+
+### Keep a profile short
+
+- Keep **About you** to what a shape would notice or need to know: a few lines on who you are and how you like to be talked to. Shapes read all of it when they reply to you, so extra detail takes room from the conversation.
+- Leave out a script of how you act. Personality traits and backstory about you invite a shape to describe your actions or make decisions for you.
+
+## Related
+
+- [Bring a soul from another app](/write-a-shape#bring-a-soul-from-another-app): the full map from card parts to shapes.inc.
+- [Soul templates](/prompt-library-souls): complete souls to paste, each with a first message.
+- [Examples and knowledge](/prompt-library-examples): more example chats and first messages.
+- [Profiles](/personalization#profiles): create and switch the profiles that **About you** belongs to.
