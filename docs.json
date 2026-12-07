@@ -147,9 +147,21 @@
           "popular-prompts-working-souls",
           "popular-prompts-card-templates",
           "popular-prompts-habits-and-voice",
-          "popular-prompts-structure-templates",
-          "popular-prompts-action-templates",
           "popular-prompts-steering"
+        ]
+      },
+      {
+        "group": "Current prompt techniques",
+        "pages": [
+          "popular-prompts-structure-templates",
+          "popular-prompts-ask-first-and-check",
+          "popular-prompts-plan-and-delegate",
+          "popular-prompts-work-and-reporting",
+          "popular-prompts-action-templates",
+          "popular-prompts-grounding-and-checks",
+          "popular-prompts-personality-and-tone",
+          "popular-prompts-voice",
+          "popular-prompts-group-and-facilitation"
         ]
       },
       {

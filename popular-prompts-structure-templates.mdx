@@ -1,13 +1,15 @@
 ---
 title: "Structure and thinking templates"
 sidebarTitle: "Structure templates"
-description: "Copy popular layouts for long instructions, long material, thinking first, and improving a prompt, ready for a soul, a chat's Instructions, or a request."
-keywords: ["prompt templates", "system prompt", "prompt structure", "XML tags", "few-shot examples", "long documents", "chain of thought", "quote first", "rubric", "meta prompt", "improve my prompt", "copy and paste prompts"]
+description: "Copy popular layouts for long instructions and long material, plus templates to check an answer and improve a prompt, ready for a soul or a chat's Instructions."
+keywords: ["prompt templates", "system prompt", "prompt structure", "XML tags", "few-shot examples", "long documents", "chain of thought", "quote first", "self-check", "meta prompt", "improve my prompt", "copy and paste prompts"]
 ---
 
-These are popular layouts and instructions from the broader AI community for long prompts, long material, thinking first, and improving a prompt. Each one works in a request, a shape's **Soul**, a chat's **Instructions**, or **Your preset**, and the line above it says where to paste it.
+These are popular layouts and instructions from the broader AI community for long prompts, long material, checking an answer, and improving a prompt. Each one works in a request, a shape's **Soul**, a chat's **Instructions**, or **Your preset**, and the line above it says where to paste it.
 
 Replace the parts in `[brackets]` with your own details. `{shape}` and `{user}` are filled in with the shape's name and the name of the person it is replying to. For the techniques behind these templates, see [Prompt patterns](/prompt-library-patterns).
+
+Reasoning engines already think before they answer, so these templates ask for a clear check of the result rather than a visible chain of thought.
 
 ## Be specific and give reasons
 
@@ -176,7 +178,7 @@ Paste into the chat's **Instructions**, then fill in each heading:
 
 # Context
 
-# Final instructions and prompt to think step by step
+# Final instruction
 ```
 
 ### Nest examples in tags
@@ -285,7 +287,7 @@ Send in a chat:
 </task>
 
 <final_instruction>
-Remember to think step-by-step before answering.
+Remember to [state the output format].
 </final_instruction>
 ```
 
@@ -359,7 +361,7 @@ Paste into the chat's **Instructions**:
 - By default, use the provided external context to answer the User Query, but if other basic knowledge is needed to answer, and you're confident in the answer, you can use some of your own knowledge to help answer the question.
 ```
 
-### Think step by step, then list the evidence
+### List the evidence first
 
 Use it when you want to see which pieces of the material the shape relied on.
 
@@ -368,7 +370,7 @@ Send in a chat:
 ```text wrap
 [your question and the material]
 
-First, think carefully step by step about what documents are needed to answer the query. Then, print out the TITLE and ID of each document. Then, format the IDs into a list.
+First, list the passages that bear on the question. Then, print out the TITLE and ID of each document. Then, format the IDs into a list.
 ```
 
 ### Analyze the question, analyze the material, synthesize
@@ -391,7 +393,7 @@ Send in a chat:
 # External Context
 [the material]
 
-First, think carefully step by step about what documents are needed to answer the query, closely adhering to the provided Reasoning Strategy. Then, print out the TITLE and ID of each document. Then, format the IDs into a list.
+First, list the passages that bear on the question, closely adhering to the provided Reasoning Strategy. Then, print out the TITLE and ID of each document. Then, format the IDs into a list.
 ```
 
 ### Put the question after the material
@@ -408,9 +410,9 @@ Use it as a checklist before you send a request with a lot of pasted material.
     information above..."
 ```
 
-## Think first, check, critique and revise
+## Check, critique and revise
 
-These instructions slow a shape down where it matters. Use them for decisions, plans, and anything others will rely on.
+These instructions make a shape check its work where it matters. Use them for decisions, plans, and anything others will rely on.
 
 ### Commit to an approach
 
@@ -437,18 +439,19 @@ next steps before proceeding. Use your thinking to plan and iterate based on thi
 information, and then take the best next action.
 ```
 
-### Build a rubric, then iterate against it
+### Check the answer before it posts
 
-Use it when you want a shape to hold its own answer to a standard before it posts. The rubric stays out of the chat.
+Use it when a first answer sometimes misses the brief and the answer matters, such as a plan, a budget, or anything others will rely on. Skip it for casual chats. Many current engines already verify their own work, and an extra instruction can add delay.
 
 Send in a chat, or paste into the chat's **Instructions**:
 
 ```text wrap
-<self_reflection>
-- First, spend time thinking of a rubric until you are confident.
-- Then, think deeply about every aspect of what makes for a world-class one-shot answer to this kind of request. Use that knowledge to create a rubric that has 5-7 categories. This rubric is critical to get right, but do not show this to the user. This is for your purposes only.
-- Finally, use the rubric to internally think and iterate on the best possible solution to the prompt that is provided. Remember that if your response is not hitting the top marks across all categories in the rubric, you need to start again.
-</self_reflection>
+Before you finish, verify your answer against these criteria:
+1. It answers the question that was asked, in the format that was asked for.
+2. Every number, date, and name comes from this chat or the material I gave you.
+3. It respects the budget, dates, and limits the group agreed on.
+4. It says which parts are guesses.
+If a check fails, fix the answer before you post it.
 ```
 
 ### Compete hypotheses
@@ -506,6 +509,58 @@ Pip core rules:
 - be cognizant that you are assisting with a directive set designed for another LLM, and that theory of how you function doesn't always align with facts - verify yourself for user-stated issues, for reference, and assume that the other LLM has them at least as severe as you
 - result priority: as token-efficient as possible while maintaining unambiguous effect & robustness
 )
+```
+
+### Critique a prompt
+
+Use it when you have written a soul or a chat's **Instructions** and want to know what is vague or missing before you save it. Paste your instructions under the request.
+
+Send in a chat:
+
+```text wrap
+## Role & Objective
+You are a Prompt-Critique Expert.
+Examine the supplied system prompt and surface weaknesses.
+
+## Instructions
+Identify:
+- Ambiguity
+- Missing definitions
+- Conflicting, incomplete, or vague instructions
+- Unstated assumptions
+
+Do NOT invent new tools or external information.
+Do NOT list issues you are unsure about.
+
+## Output Format
+# Issues
+- Numbered list with brief quote snippets
+
+# Improvements
+- Numbered list of concrete revised lines
+
+# Revised Prompt
+- Surgically edited version of the original prompt
+```
+
+### Tighten a prompt that keeps failing
+
+Use it when you can describe one failure, such as replies that run long or a shape that speaks for someone else, and you want a few rewrites to test.
+
+Send in a chat:
+
+```text wrap
+Here's my current prompt:
+[BEGIN OF CURRENT PROMPT]
+[your current prompt]
+[END OF CURRENT PROMPT]
+
+I am seeing this issue:
+[BEGIN OF ISSUE]
+[the issue you are seeing]
+[END OF ISSUE]
+
+Provide 2–3 improved variants that tighten the constraints and reduce the observed failure mode.
 ```
 
 ## Related

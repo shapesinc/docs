@@ -314,7 +314,7 @@ Change: the request, the one missing detail, and the guess.
 **Knowledge** holds facts the shape looks up when a chat needs them. The shape doesn't read every entry before every reply: it finds the entries that match the latest message and the person it's replying to. Write each entry so it makes sense alone, and name its subject in the first words.
 
 - One topic per entry.
-- A shape loads at most 100 entries.
+- A reply gets only the best-matching entries, within a size limit.
 - Each entry has a type: **General** (the default), **Commands**, **Relationships**, or a type you name.
 
 Add an entry in the editor under **Knowledge**, or ask a shape in a chat to add one to a shape you own.

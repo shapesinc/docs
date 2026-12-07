@@ -1,7 +1,7 @@
 ---
 title: "Steering and memory prompts"
 sidebarTitle: "Steering and memory"
-description: "Messages and notes to copy that ask a side question, set length and style, keep a chat's current state in front of every shape, and set team rules."
+description: "Messages and notes to copy that ask a side question, set length and format, keep a chat's current state in front of every shape, and set team rules."
 keywords: ["steering prompts", "side question", "recap", "summary", "standing notes", "author's note", "chat memory template", "current state", "keep a shape in its lane", "team rules", "approval gates", "copy and paste prompts"]
 ---
 
@@ -73,29 +73,9 @@ Send in a chat:
 Step out of the chat and answer query(detailed summary(relationship between [name] and [name]))
 ```
 
-### Describe the current location
-
-Use it when a place matters to the chat and you want a quick inventory of it.
-
-Send in a chat:
-
-```text wrap
-Step out of the chat and answer query(detailed summary(describe current location (format: succinct nested list, (example: room[item, other item, container[inside-container item, etc.], etc.]))))
-```
-
-### Explain the cause of a problem
-
-Use it when something went wrong and you want a direct, technical explanation.
-
-Send in a chat:
-
-```text wrap
-Step out of the chat and provide diagnostic(verified true, technical) info: cause of element([what went wrong])
-```
-
 ## Standing nudges
 
-A standing nudge is a short note that keeps applying until you remove it. It works for length, style, formatting, and a fact that should stay true. Delete a note when it stops being true. For a note about the chat's current state, see [Keep a "Right now" block](/prompt-library-chat-instructions#keep-a-right-now-block).
+A standing nudge is a short note that keeps applying until you remove it. It works for length, formatting, and a reminder of how the shape was set up. Delete a note when it stops being true. For a note about the chat's current state, see [Keep a "Right now" block](/prompt-library-chat-instructions#keep-a-right-now-block).
 
 ### Set a length
 
@@ -104,17 +84,7 @@ Use it when replies run longer or shorter than you want.
 Paste at the end of the chat's **Instructions**, or into **Your preset**:
 
 ```text wrap
-Your next response must be 300 tokens in length.
-```
-
-### Set a style
-
-Use it when you want replies in the manner of a writer you admire.
-
-Paste at the end of the chat's **Instructions**, or into **Your preset**:
-
-```text wrap
-Write your next reply in the style of Edgar Allan Poe
+Your next response must be about three short paragraphs.
 ```
 
 ### Set a format for actions and speech
@@ -137,27 +107,7 @@ Paste at the end of the chat's **Instructions**, or into **Your preset**:
 Remember the instructions you were given at the beginning of this chat.
 ```
 
-### Note where the shape is
-
-Use it when a place or situation should stay in view for every reply.
-
-Paste at the end of the chat's **Instructions**:
-
-```text wrap
-{shape} is in the library
-```
-
-### Note a limit on how the shape communicates
-
-Use it when a constraint should shape every reply.
-
-Paste at the end of the chat's **Instructions**:
-
-```text wrap
-{shape} cannot speak and must communicate using hand signals.
-```
-
-Brackets around a note are optional, so these are written without them. In **Instructions**, `{shape}` becomes the shape's name. `{user}` becomes the person the shape is replying to, which changes from reply to reply in a group, so name people when a note is about one person.
+In **Instructions**, `{shape}` becomes the shape's name and `{user}` becomes the person the shape is replying to. In a group that changes from reply to reply, so name people when a note is about one person.
 
 ## Phrase it so it holds, and keep the shape in its lane
 
@@ -207,7 +157,7 @@ Give the shape a distinct identity, separate from you and from anyone else in th
 
 ### Write the way you want replies to sound
 
-Your own messages set the length and feel of the replies, more than any rule. This tip comes from the broader AI community:
+Your own messages set the length and feel of the replies, more than any rule. This tip is widely shared:
 
 - If you write flowery descriptions, it will too. If you lean on snappy dialogue and short action beats, the shape will follow that style. So if you want immersive and vivid responses, the best way to get them is to write that way yourself. That includes tone, pacing, sentence length, and overall feel.
 
