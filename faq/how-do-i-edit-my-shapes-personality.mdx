@@ -7,7 +7,7 @@ Open **Settings** → **Your shapes**, select the shape, and choose **Soul**. Yo
 
 The **Soul** section has these parts, in order:
 
-- **Soul:** one document, up to 20,000 characters, that says who the shape is and how it behaves. `{user}` and `{shape}` are highlighted as you type, and buttons above the text insert them.
+- **Soul:** one document, up to 64,000 characters, that says who the shape is and how it behaves. `{user}` and `{shape}` are highlighted as you type, and buttons above the text insert them.
 - **Response style:** choose a built-in style, or choose **Custom** and write in **Instructions**. Built-in instruction text is hidden while that style is selected.
 - **First message:** the first message the shape sends to someone new.
 - **Image instructions:** added to every picture the shape makes. The image engine and image size are chat settings, in the chat's **Settings** → **Engines** → **Engine settings** → **Images**.
@@ -21,6 +21,21 @@ Select **Try** at the top of the editor to open a panel beside it. On a phone it
 
 - **Try** is a practice chat with the shape as you've edited it, including changes you haven't saved yet: its soul, response style and first message. Nothing said there is saved, remembered, or shown in your chats. Under a reply, **What it read** shows what the shape used, such as its soul, example chats and knowledge. **Start over** clears the chat.
 - **Help** takes what you want changed, in your own words, like "make him gruffer", "write 3 example chats" or "write a first message". The suggested change is marked in the soul or the first message, or shown as new example chats, with **Accept** and **Discard**. Nothing changes until you accept it. An accepted change to the soul or first message is kept when you select **Save**; accepted example chats are added right away.
+
+### Choose the AI Engine for Try
+
+A shape has no AI Engine of its own: each chat picks one. The control above the message box in **Try** names the engine the practice chat replies on, so you can test on the engine your chats use.
+
+1. Select the engine name above the message box.
+2. Pick one of your favorite engines, or select **All free engines** to search and filter the full list.
+3. Send a message. The reply names the engine that wrote it.
+
+- **It starts on your last chat pick.** Until you choose, **Try** uses the AI Engine you picked last in a chat. If you haven't picked one, or that engine uses credits, it uses the shapes.inc default.
+- **It only affects Try.** The choice is yours, for every shape you edit. It isn't saved on the shape, it changes no chat, and new chats don't follow it. To change a chat's engine, see [Switch engines in a chat](/aienginecheatsheet#switch-engines-in-a-chat).
+- **Try never uses credits.** It runs free engines only, so engines that use credits aren't in the list. To see a shape on one of those, add it to a chat and pick the engine there.
+- **Switch whenever you like.** A reply is marked with its engine when the engine changed, and **What it read** lists the AI Engine and temperature.
+- **Try asks for a quick answer.** An engine that can think before replying answers without it in **Try**, or with as little as it allows. A chat with **Reasoning** on can answer more carefully than the same engine does here.
+- **When an engine takes too long or doesn't answer,** the reply comes from the shapes.inc default and says so under the reply.
 
 ## Can I undo a change or go back to an earlier soul?
 
@@ -36,7 +51,7 @@ The shape's name, avatar, banner, and **Bio** are in **Profile**. See [How do I 
 
 They are part of the soul now. The soul replaced the 3,000-character **Description** and the separate **Traits**, **Tone**, **Age**, **Birthday**, **Story**, **Likes**, **Dislikes**, **Appearance**, **Conversation goals**, and **Language** fields, and the sample lines under **Conversation**. On an older shape, each of those appears as a line at the end of its soul. Nothing you wrote is lost, and the shape replies the same.
 
-Why one document: a shape's character reads better, and is easier to edit, as one piece of writing than as a form, and it can now be up to 20,000 characters. The guidance the separate fields gave is still there. Under the soul, **Add a section** starts a line for each of them and ticks the ones your soul already covers, and **What makes a good soul** lists short writing tips.
+Why one document: a shape's character reads better, and is easier to edit, as one piece of writing than as a form, and it can now be up to 64,000 characters, more than twice what the old fields held together, so an older shape's text fits whole. The guidance the separate fields gave is still there. Under the soul, **Add a section** starts a line for each of them and ticks the ones your soul already covers, and **What makes a good soul** lists short writing tips.
 
 The custom **Reset message** and **Sleep message** are gone, because they were replies to commands, not part of the shape's character. For the other editor changes, see [What changed in the editor](/how-to-make-a-shape#what-changed-in-the-editor).
 
