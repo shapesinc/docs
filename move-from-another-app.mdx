@@ -73,10 +73,11 @@ A plain text file works: `Soul.txt` is read the same way as `Soul.md`.
 
 1. On shapes.inc, open **Settings** → **Your shapes** → **New shape**.
 2. Select **Import a character card or soul files**, or drop the files onto the page. Pick several files at once for an agent.
-3. Review the form. A note above it lists what will be added and what isn't carried over.
-4. Select **Create**.
+3. Review the form. A note above it lists what will be added, what changed on the way in, and what isn't carried over.
+4. A card with several greetings shows a **First message** list in that note. Pick the one the shape opens with.
+5. Select **Create**.
 
-The shape's chat opens with its greeting.
+The shape's chat opens with its greeting, ready for your first message.
 
 ### What a character card becomes
 
@@ -87,10 +88,70 @@ The shape's chat opens with its greeting.
 | Description, personality, and scenario | The **Soul**, under short headings |
 | System prompt and post-history instructions | A custom **Response style** |
 | First message | **First message** |
-| Example messages | **Example chats** |
-| Lorebook entries that are turned on | **Knowledge**. Always-on entries stay always on, and entries with keywords come up when someone mentions one. |
+| Alternate greetings and group-only greetings | You pick which greeting is the **First message**. The others are kept in **Knowledge** as one entry named **Other greetings**. |
+| Example messages | **Example chats**, one per exchange, in the order they were written |
+| Lorebook entries that are turned on | **Knowledge**, one entry each. See [What a lorebook becomes](#what-a-lorebook-becomes). |
 
-`{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. A shape has one greeting, so other greetings aren't carried over. Creator notes and tags aren't either.
+`{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. Creator notes and tags aren't carried over, and the note says so.
+
+A shape has one first message for every chat. To swap it later, open the shape's **Knowledge**, open **Other greetings**, and copy the greeting you want into **Soul** → **Greeting** → **First message**. The entry is set to **When mentioned**, so it stays out of replies unless someone asks for the other greetings by name.
+
+Example messages are read by speaker. Lines that start with `{{user}}:` are the person, and lines that start with `{{char}}:` or the card's name are the shape. In a conversation written without those, `You:`, `User:`, or `Human:` is the person and `Bot:`, `Assistant:`, `Char:`, or `AI:` is the shape. A conversation of several turns becomes that many example chats in a row. A line with no reply after it, or no message before it, stays in the soul under **Example messages**.
+
+A card that comes without a name is named after its file. Nothing is written into an imported soul for you.
+
+### What a lorebook becomes
+
+Each lorebook entry becomes one **Knowledge** entry with a **When to use**. The note above the form names every entry that changed.
+
+| In the lorebook | In Knowledge |
+| --- | --- |
+| Constant (always on) | **Always** |
+| Has keywords | **When mentioned**, with those keywords |
+| No keywords | **Auto**, looked up when a chat needs it |
+| Turned off | Not added. The note names it. |
+| A second keyword list that must also match | The first keyword list alone. The entry comes up every time it did before, and sometimes more. |
+| Case-sensitive keywords | Keywords ignore capital letters. |
+| A pattern as a keyword, such as `/dragons?/` | Written out as the words it matches (`dragon`, `dragons`). A pattern that can't be written as a short list of words sets the entry to **Auto**. |
+| Order | Entries are added in the lorebook's order. Always entries go first, highest priority first when the file has priorities. |
+| Position, depth, probability, and recursion | Not carried over. They place text in another app's prompt. |
+
+Three things to check in the note:
+
+- **Always entries share 6,000 characters in each reply, oldest first.** When a lorebook's always-on entries add up to more, the note says how many fit and names the rest. Those aren't lost: the shape looks them up when a chat needs them, like **Auto** entries. To keep one in every reply, shorten the others.
+- **More than 50 entries.** The always-on entries and the earliest others keep their own entry, 40 in all. The rest are combined into up to 10 **Auto** entries that list their keywords as text, so they're looked up instead of triggered. A lorebook too large for that says how many entries were not added; split it into smaller files.
+- **When mentioned** reads the newest message and the two before it. Keywords in Latin script match whole words, so `art` doesn't come up on `start`. Keywords in other scripts match anywhere in the text. Capital letters never matter.
+
+### A soul over the limit
+
+When an imported soul is longer than the limit, the note offers two ways through instead of trimming by hand:
+
+- **Move the scenario to Knowledge, set to Always** takes the card's scenario out of the soul and makes it a knowledge entry the shape reads in every reply.
+- **Move what doesn't fit to Knowledge, set to Always** splits the soul at a paragraph near the limit and keeps the rest as a knowledge entry.
+
+Moved text counts toward the 6,000 characters that Always entries share, and it goes in ahead of the lorebook's own always-on entries.
+
+## Import into a shape you already have
+
+Open **Settings** → **Your shapes**, then the shape.
+
+### Add a lorebook to its Knowledge
+
+1. Open **Knowledge** and select **Import lorebook**.
+2. Pick a lorebook or world info file (JSON), or a character card (PNG, JSON, or CHARX) to take only its lorebook.
+3. Review the list. Each entry shows its **When to use** and one of **New**, **Already here**, or **Yours is kept**.
+4. Select **Import**.
+
+Entries the shape already has are skipped. When an entry has the same title as one of yours but different text or settings, yours is kept. Turn on **Replace entries of yours** in the dialog to take the file's version instead. Nothing is replaced unless that switch is on.
+
+### Import a card over the shape
+
+1. Open **Soul** and select the import button at the top of the soul, beside **History**.
+2. Pick the card.
+3. The dialog shows each part that differs, with the change marked: **Soul**, **Response style**, and **First message**. Turn off any part you want to keep as it is.
+4. Select **Import**.
+
+The soul, response style, and first message go into the editor unsaved. Select **Save** to keep them or **Reset** to put them back. **History** keeps the version from before. Example chats and knowledge entries the shape doesn't have yet are added when you select **Import**. The name and picture don't change.
 
 ### What an agent's files become
 
@@ -127,8 +188,10 @@ Some apps don't export a file. Open what you made there and paste each part into
 ## Limits
 
 - One import is one shape. Files up to 50 MB.
-- The soul holds 20,000 characters, **First message** 3,000, and a custom **Response style** 8,000. Longer imported text stays whole, and **Create** waits until you shorten it.
-- One import adds up to 50 example chats and 50 knowledge entries. A longer lorebook is packed several entries to one, so nothing is dropped.
+- The soul holds 64,000 characters, **First message** 3,000, and a custom **Response style** 8,000. Longer imported text stays whole, and **Create** waits until you shorten it.
+- An imported soul over its limit can move its scenario, or what doesn't fit, into **Knowledge**. See [A soul over the limit](#a-soul-over-the-limit).
+- One import adds up to 50 example chats and 50 knowledge entries. A longer lorebook is combined several entries to one, so nothing is dropped. See [What a lorebook becomes](#what-a-lorebook-becomes).
+- An entry holds up to 25 keywords. The note names an entry that had more.
 - One import saves up to 50 memories. A longer `MEMORY.md` is grouped by section.
 - Nothing is fetched from a link. A picture that an agent's file points to on the web isn't downloaded.
 
@@ -147,6 +210,12 @@ An agent import needs the agent itself. `USER.md` and `MEMORY.md` come along wit
 ### The lorebook didn't come with a SillyTavern card
 
 Bind the lorebook to the card with the globe **Character Lore** button in SillyTavern, then export again.
+
+A lorebook saved as its own file works too: create the shape, then add the file with **Import lorebook** in the shape's **Knowledge**.
+
+### "This file is a lorebook, not a character card"
+
+A lorebook has no character to make a shape from. Create the shape first, then open its **Knowledge** and select **Import lorebook**.
 
 ### The shape replies differently than it did before
 

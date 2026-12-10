@@ -36,7 +36,7 @@ A shape's **Image instructions** stay on the shape, in the shape editor's **Soul
 
 <span id="fallback-engine" />
 
-Shapes no longer have their own **Fallback engine** setting. When the engine can't reply, for example because a premium engine can't be paid for or the provider fails, the reply comes from the same free engine for every shape. Free engines don't use credits, and **Generation details** shows why the engine switched. A premium engine for the chat that can't be paid for switches to Formless v2.1 instead; see [Engines in chats](#engines-in-agent-chats).
+Shapes no longer have their own **Fallback engine** setting. When the engine can't reply because its provider fails, the reply is retried on another engine, never a pricier one than the reply started on: a reply that started on a free engine is retried on a free engine, and one that started on a premium engine is retried on a premium engine that isn't pricier, or on a free engine. Free engines don't use credits, and **Generation details** shows why the engine switched. A premium engine for the chat that can't be paid for switches to Formless v2.1 instead; see [Engines in chats](#engines-in-agent-chats).
 
 The current chat interface no longer displays the old thinking panel. **Reasoning effort** changes generation effort; it does not make thinking text visible. See [Where did the thinking panel go?](/faq/where-did-the-thinking-panel-go)
 
