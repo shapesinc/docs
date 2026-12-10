@@ -4,7 +4,8 @@
 The app (shapesinc/shapes-chat) is the source of truth: each file in its
 content/whats-new/ folder is one release shown under Settings -> What's new.
 This script copies every published release into whats-new.mdx, word for word,
-between the two marker comments, so the docs and the app never disagree.
+between the two marker comments. Titles and summaries stay visible; release
+details can be opened on demand.
 
 Usage:
     python3 scripts/sync-whats-new-from-app-releases.py /path/to/shapes-chat
@@ -30,12 +31,12 @@ PREVIOUS_APP_PATHS = ("/premium", "/agents", "/mcp")
 
 # Guides that explain each release, shown under it. Add a line when a release ships.
 GUIDES = {
-    "2026-12-06-tv-control": [("Write a Shape's soul", "/write-a-shape#write-the-soul"), ("What changed in the editor", "/how-to-make-a-shape#what-changed-in-the-editor"), ("Images in a chat", "/aienginecheatsheet#images-in-a-chat"), ("Change a Shape's username", "/faq/how-do-i-edit-my-shapes-profile#change-a-shapes-username"), ("Soul history", "/faq/how-do-i-edit-my-shapes-personality#can-i-undo-a-change-or-go-back-to-an-earlier-soul"), ("Control your TV", "/connect-your-computer#control-your-tv"), ("Move a chat to another workspace", "/sidebar-organization#move-a-chat-to-another-workspace"), ("Move from another app", "/move-from-another-app"), ("Pick a new Shape's picture and name", "/faq/how-to-make-a-shape"), ("Generate picture", "/faq/how-do-i-edit-my-shapes-profile")],
+    "2026-12-06-tv-control": [("Write a shape's soul", "/write-a-shape#write-the-soul"), ("What changed in the editor", "/how-to-make-a-shape#what-changed-in-the-editor"), ("Images in a chat", "/aienginecheatsheet#images-in-a-chat"), ("Change a shape's username", "/faq/how-do-i-edit-my-shapes-profile#change-a-shapes-username"), ("Soul history", "/faq/how-do-i-edit-my-shapes-personality#can-i-undo-a-change-or-go-back-to-an-earlier-soul"), ("Control your TV", "/connect-your-computer#control-your-tv"), ("Move a chat to another workspace", "/sidebar-organization#move-a-chat-to-another-workspace"), ("Move from another app", "/move-from-another-app"), ("Pick a new shape's picture and name", "/faq/how-to-make-a-shape"), ("Generate picture", "/faq/how-do-i-edit-my-shapes-profile")],
     "2026-12-02-call-followups-and-task-completion": [("Hooks", "/hooks"), ("Schedule a call", "/phone-calls#schedule-a-call"), ("Stop a reply", "/chat-and-agent-modes#see-what-a-shape-did"), ("Tasks", "/tasks"), ("Call results", "/phone-calls#no-answer-busy-or-voicemail"), ("Mac app", "/apps#mac"), ("Windows app", "/apps#windows"), ("Copy message link", "/messageactionsmenu#copy-message-link"), ("Recover a computer connection", "/connect-your-computer#the-app-is-open-but-this-chat-says-offline"), ("Reconnect an app", "/connected-apps#an-app-says-needs-reconnecting-or-needs-permission"), ("Connect for this chat", "/connected-apps#share-an-app-with-a-chat"), ("Shapes in group chats", "/chat-and-agent-modes#what-shapes-do-in-a-chat"), ("Change what a task is for", "/tasks#change-what-a-task-is-for"), ("Connect your browser", "/websites-and-purchases#connect-your-browser")],
     "2026-11-25-no-modes-desktop-alerts": [('How chats work', '/chat-and-agent-modes#chat-agent-and-auto-are-gone'), ('Preset templates', '/custominstructions-chats#add-custom-chat-instructions'), ('Your coding agent', '/connect-your-computer#hand-coding-work-to-codex-or-claude-code'), ('Desktop alerts', '/notifications#mac-and-windows-app-alerts'), ('Replies to you', '/notifications#when-a-shape-answers-you'), ('Needs-you alerts', '/notifications#when-a-shape-is-waiting-on-you'), ('Notifications', '/notifications#reconnect-notifications-after-an-update'), ('Duplicate browser alerts', '/notifications#moving-from-the-previous-web-address'), ('Android app', '/apps#android'), ('Correct options', '/multiplayer-activities#correct-options-before-anyone-answers'), ('Choose an option', '/multiplayer-activities#choose-between-options'), ("Help Me", "/feedback#get-help-in-help-me"), ("Attach a file", "/files-and-attachments#attach-a-file"), ('Hand off a task', '/connect-your-computer#hand-off-a-task-someone-gave-you'), ('Offer answers', '/chat-and-agent-modes#interactive-answers')],
     "2026-11-22-coding-tasks-mac-apps-transcripts": [('Coding task cards', '/connect-your-computer#follow-a-coding-task'), ('Approvals in the chat', '/connect-your-computer#approve-requests-in-the-chat'), ('Coding sessions', '/connect-your-computer#open-a-shapes-coding-session'), ('Your Mac', '/connect-your-computer#see-and-use-your-macs-screen'), ('Files and attachments', '/files-and-attachments'), ('Accessibility', '/accessibility#keyboard-and-screen-readers'), ('Font size', '/accessibility#font-size'), ('Profile styles', '/faq/what-happened-to-rewards#profile-styles-are-free'), ('Shared pages', '/multiplayer-activities#shared-activity-pages')],
     "2026-11-18-computer-setup-watches": [('Connect your computer', '/connect-your-computer#when-a-shape-asks-for-your-computer'), ('Watches', '/tasks#keep-an-eye-out'), ('Purchases', '/websites-and-purchases#buy-something'), ('Free images', '/credits#how-many-free-images-do-i-get'), ('Account and sign-in', '/make-or-recover-account')],
-    "2026-11-15-windows-app-browser-read-only": [("Desktop app", "/connect-your-computer#get-the-desktop-app"), ("Connect your browser", "/websites-and-purchases#connect-your-browser"), ("Read-only apps", "/connected-apps#make-an-app-read-only"), ("Screen sharing", "/voicecalls#share-your-screen"), ("Coding instructions", "/connect-your-computer#use-my-coding-instructions"), ("Folder and account", "/connect-your-computer#choose-the-folder-and-account-for-local-tasks"), ("Invite link previews", "/create-a-chat#invite-link-previews"), ("Agent chat engines", "/aienginecheatsheet#engines-in-agent-chats")],
+    "2026-11-15-windows-app-browser-read-only": [("Desktop app", "/connect-your-computer#get-the-desktop-app"), ("Connect your browser", "/websites-and-purchases#connect-your-browser"), ("Read-only apps", "/connected-apps#make-an-app-read-only"), ("Screen sharing", "/voicecalls#share-your-screen"), ("Coding instructions", "/connect-your-computer#use-my-coding-instructions"), ("Folder and account", "/connect-your-computer#choose-the-folder-and-account-for-local-tasks"), ("Invite link previews", "/create-a-chat#invite-link-previews"), ("AI Engines", "/aienginecheatsheet#engines-in-agent-chats")],
     "2026-11-08-email-texting-routines": [("Email", "/connected-apps#have-a-shape-send-email"), ("Routines", "/tasks#pause-a-routine"), ("Scheduled calls", "/phone-calls#schedule-a-call-to-you"), ("Mac screen control", "/connect-your-computer#see-and-use-your-macs-screen"), ("Connect with a code", "/connect-your-computer#connect-with-a-code"), ("Texting", "/texting#which-chat-a-text-goes-to"), ("DMs", "/chat-and-agent-modes#dms-between-people"), ("Shared access", "/connected-apps#let-teammates-use-your-apps"), ("Check before replying", "/connected-apps#check-before-replying"), ("Manage people", "/sidebar-organization#manage-people"), ("Memory", "/memory#standing-preferences"), ("Personal notes", "/memory#personal-notes-in-group-chats"), ("AI Engines", "/aienginecheatsheet#find-the-right-engine"), ("Fallback engine", "/aienginecheatsheet#fallback-engine"), ("Calls with a shape", "/voicecalls#what-a-shape-can-do-on-a-call"), ("Post in another chat", "/chat-and-agent-modes#post-in-another-chat"), ("Today's allowances", "/credits#see-todays-allowances"), ("Push notifications", "/notifications#push-even-when-im-online"), ("Watches that end", "/tasks#watches-end-on-their-own"), ("Chat names", "/sidebar-organization#chat-names-that-follow-the-conversation"), ("Share Devin", "/connected-apps#share-devin-with-a-chat"), ("Edit profile", "/faq/how-do-i-edit-my-profile"), ("Shape timezone", "/shapes101#timezone")],
     "2026-11-01-call-tod-mac-app-archive": [("Call Tod", "/phone-calls#call-tod"), ("Mac app", "/connect-your-computer#use-the-mac-app"), ("Archive", "/archive"), ("Calls to you", "/phone-calls#on-a-call-with-you"), ("Caller's voice", "/phone-calls#pick-the-callers-voice"), ("Shopping where you are", "/websites-and-purchases#shopping-where-you-are"), ("Book travel", "/websites-and-purchases#book-travel"), ("Replies by text", "/texting#when-replies-come-by-text"), ("Who's working", "/chat-and-agent-modes#see-what-a-shape-did"), ("Photo viewer", "/files-and-attachments#look-at-photos"), ("Private Slack channels", "/slack-and-hooks#add-private-channels")],
     "2026-10-30-texting": [("Texting", "/texting")],
@@ -43,10 +44,62 @@ GUIDES = {
     "2026-10-30": [("Memory", "/memory#full-chat-history-in-agent-chats"), ("Memory under the hood", "/memory-under-the-hood"), ("Threads", "/threads"), ("Automatic threads", "/threads#let-shapes-start-threads"), ("Slack and hooks", "/slack-and-hooks"), ("Running out of credits", "/credits#when-you-run-out"), ("Get the most out", "/get-the-most-out-of-shapes-inc")],
     "2026-10-27": [("Message actions", "/messageactionsmenu"), ("Voice editor", "/how-to-give-your-shape-a-voice")],
     "2026-10-24": [("Purchases and travel", "/websites-and-purchases"), ("Website sign-ins", "/websites-and-purchases#sign-in-to-a-website"), ("Ask in the app", "/chat-and-agent-modes#ask-a-shape-to-do-it-in-the-app"), ("Saved details", "/saved-details"), ("Appearance", "/chat-appearance"), ("Voice allowance", "/how-to-receive-voice-messages#credits-and-the-daily-allowance"), ("Free coding limits", "/faq/how-do-free-coding-agent-limits-work")],
-    "2026-10-18": [("Chat and Agent", "/chat-and-agent-modes"), ("Tasks", "/tasks"), ("Ask for a shape", "/chat-and-agent-modes#ask-for-a-shape"), ("Files", "/files-and-attachments"), ("Presets", "/presets"), ("All features", "/features"), ("Docs for agents", "/docs-for-agents")],
+    "2026-10-18": [("How chats work", "/chat-and-agent-modes"), ("Tasks", "/tasks"), ("Ask for a shape", "/chat-and-agent-modes#ask-for-a-shape"), ("Files", "/files-and-attachments"), ("Presets", "/presets"), ("All features", "/features"), ("Docs for agents", "/docs-for-agents")],
     "2026-10-11": [("Shared activities", "/multiplayer-activities"), ("Connected apps", "/connected-apps"), ("AI agents", "/ai-agents")],
     "2026-10-04": [("Where everything moved", "#where-everything-moved"), ("Voice messages", "/faq/how-do-i-use-voice-messages"), ("Regenerate a reply", "/regeneration"), ("Credits", "/credits")],
 }
+
+
+# Published title anchors remain valid when release headlines are shortened.
+# Add an alias here before renaming a title that has already shipped.
+TITLE_ANCHORS = {
+    "2026-12-06-tv-control": "a-shape-is-its-soul-and-shapes-control-your-tv",
+    "2026-12-02-call-followups-and-task-completion": "call-follow-ups-clearer-results-and-app-links",
+    "2026-11-25-no-modes-desktop-alerts": "no-more-chat-modes-desktop-message-alerts-and-your-computer-in-all-chats",
+    "2026-11-22-coding-tasks-mac-apps-transcripts": "coding-task-cards-mac-apps-in-the-background-and-call-transcripts",
+    "2026-11-18-computer-setup-watches": "computer-setup-from-the-chat-and-watches-that-only-flag-what-needs-you",
+    "2026-11-15-windows-app-browser-read-only": "windows-app-your-own-chrome-and-read-only-apps",
+    "2026-11-08-email-texting-routines": "shapes-send-email-run-routines-and-use-your-mac",
+    "2026-11-01-call-tod-mac-app-archive": "call-tod-the-mac-app-and-archive",
+    "2026-10-30-texting": "text-your-chats-from-messages",
+    "2026-10-30-phone-calls": "shapes-can-make-phone-calls",
+    "2026-10-30": "memory-that-covers-the-whole-chat",
+    "2026-10-27": "mobile-ui-improvements",
+    "2026-10-24": "shapes-that-buy-book-and-act-in-the-app",
+    "2026-10-18": "buy-with-link-watch-the-browser-and-let-shapes-run-the-chat",
+    "2026-10-11": "polls-and-quizzes-in-chat-shared-apps-and-your-own-ai-agent",
+    "2026-10-04": "a-new-shapes-inc-and-where-everything-went",
+}
+
+
+# Section anchors from the published page before the December 10 reorganization.
+# The old generic headings used page-wide counters (added-2, fixed-3, ...).
+# Keep them at their release entry; new section IDs are scoped to the release.
+SECTION_ANCHORS = {'2026-12-06-tv-control': ['moved', 'added', 'changed', 'removed', 'improved'],
+ '2026-12-02-call-followups-and-task-completion': ['added-2', 'changed-2', 'fixed', 'improved-2'],
+ '2026-11-25-no-modes-desktop-alerts': ['moved-2', 'changed-3', 'improved-3', 'fixed-2', 'known-issues'],
+ '2026-11-22-coding-tasks-mac-apps-transcripts': ['moved-3', 'added-3', 'changed-4', 'improved-4', 'fixed-3'],
+ '2026-11-18-computer-setup-watches': ['added-4', 'changed-5', 'improved-5', 'fixed-4'],
+ '2026-11-15-windows-app-browser-read-only': ['added-5', 'changed-6', 'improved-6', 'fixed-5'],
+ '2026-11-08-email-texting-routines': ['moved-4',
+                                       'added-6',
+                                       'changed-7',
+                                       'improved-7',
+                                       'fixed-6',
+                                       'known-issues-2'],
+ '2026-11-01-call-tod-mac-app-archive': ['moved-5', 'added-7', 'changed-8', 'improved-8', 'fixed-7'],
+ '2026-10-30-texting': ['added-8', 'changed-9', 'known-issues-3'],
+ '2026-10-30-phone-calls': ['added-9', 'changed-10', 'known-issues-4'],
+ '2026-10-30': ['added-10', 'changed-11', 'improved-9', 'fixed-8'],
+ '2026-10-27': ['messages', 'reactions', 'menus-and-profiles'],
+ '2026-10-24': ['moved-6', 'added-11', 'changed-12', 'improved-10', 'fixed-9', 'known-issues-5'],
+ '2026-10-18': ['added-12', 'changed-13', 'improved-11', 'fixed-10'],
+ '2026-10-11': ['moved-7', 'added-13', 'changed-14', 'improved-12', 'fixed-11', 'known-issues-6'],
+ '2026-10-04': ['moved-8', 'added-14', 'changed-15', 'improved-13', 'fixed-12', 'known-issues-7']}
+
+
+def title_anchor(title):
+    return re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
 
 
 def parse(path):
@@ -68,7 +121,7 @@ def parse(path):
     when = datetime.datetime.fromisoformat(raw.replace("Z", "+00:00"))
     if when.tzinfo is None:
         when = when.replace(tzinfo=datetime.timezone.utc)
-    return {"id": path.stem, "title": fields["title"], "when": when, "body": match.group(2).strip()}
+    return {"id": path.stem, "title": fields["title"], "description": fields.get("description", ""), "when": when, "body": match.group(2).strip()}
 
 
 def app_for(release_id, target):
@@ -106,6 +159,25 @@ def to_mdx(body, release_id):
     return "\n".join(out)
 
 
+def release_body_to_mdx(body, release_id):
+    """Give sections stable IDs without reusing historical page-wide anchors."""
+    lines = []
+    counts = {}
+    fenced = False
+    for line in to_mdx(body, release_id).splitlines():
+        if re.match(r"^\s*(`{3,}|~{3,})", line):
+            fenced = not fenced
+        heading = re.match(r"^(#{2,6}) (.+)$", line) if not fenced else None
+        if heading:
+            level, title = len(heading[1]), heading[2]
+            slug = re.sub(r"[^\w]+", "-", title.lower()).strip("-")
+            counts[slug] = counts.get(slug, 0) + 1
+            suffix = f"-{counts[slug]}" if counts[slug] > 1 else ""
+            line = f'<h{level} id="{release_id}-{slug}{suffix}">{title}</h{level}>'
+        lines.append(line)
+    return "\n".join(lines)
+
+
 def attr(value):
     return value.replace("&", "&amp;").replace('"', "&quot;")
 
@@ -121,8 +193,22 @@ def main():
     for r in releases:
         label = f"{r['when'].strftime('%B')} {r['when'].day}, {r['when'].year}"
         guides = GUIDES.get(r["id"], [])
-        tail = "\n\nGuides: " + ", ".join(f"[{name}]({href})" for name, href in guides) if guides else ""
-        blocks.append(f'<Update label="{attr(label)}">\n\n## {r["title"]}\n\n{to_mdx(r["body"], r["id"])}{tail}\n\n</Update>')
+        guide_list = "\n".join(f"- [{name}]({href})" for name, href in guides)
+        tail = f'\n\n<div className="whats-new-guides">\n\n**Explore these features**\n\n{guide_list}\n\n</div>' if guides else ""
+        previous_anchor = TITLE_ANCHORS.get(r["id"])
+        alias = f'<span id="{previous_anchor}" />\n\n' if previous_anchor and previous_anchor != title_anchor(r["title"]) else ""
+        section_aliases = "".join(f'<span id="{anchor}" />\n' for anchor in SECTION_ANCHORS.get(r["id"], []))
+        description = to_mdx(r["description"], r["id"])
+        summary = f'\n\n<div className="whats-new-summary">\n\n{description}\n\n</div>' if description else ""
+        blocks.append(
+            f'<Update label="{attr(label)}">\n\n'
+            f'<span id="{attr(r["id"])}" />\n{section_aliases}\n{alias}## {r["title"]}{summary}\n\n'
+            '<div className="whats-new-details">\n\n'
+            f'<Accordion id="{attr(r["id"])}-details" title={{<span>Read update<span className="whats-new-release-name">: {attr(r["title"])}</span></span>}}>\n\n'
+            '<div className="whats-new-body">\n\n'
+            f'{release_body_to_mdx(r["body"], r["id"])}{tail}\n\n'
+            '</div>\n\n</Accordion>\n\n</div>\n\n</Update>'
+        )
     page = PAGE.read_text()
     if START not in page or END not in page:
         sys.exit("whats-new.mdx is missing the releases:start / releases:end markers")
