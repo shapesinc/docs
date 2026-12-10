@@ -108,7 +108,7 @@ I want my script to send events into this chat with curl. Whenever one comes in,
 Set up a hook so my store can send new orders here. For each one, post the item and the total.
 ```
 
-1. The shape sets up the hook in the same reply. It's on right away.
+1. The shape sets up the hook in the same reply. It's on right away, unless you ask to keep it off, for example while you wait for a key or for your app's address to go live. Then the shape saves it off and says what's left. Turn it on with its switch when you're ready. If your app's address can't be found yet, the hook stays off and a message says why.
 2. A card only you can open shows the **Push URL** and the **Secret**. The shape never sees the secret.
 3. Select **Copy test command** and run it in a terminal. The shape replies in the chat with what the test event said.
 4. Paste the **Push URL** and **Secret** into the other app's webhook settings, then select **Done**. The card stops showing the secret.
