@@ -271,6 +271,37 @@ Native release state used for availability claims (checked Nov 17): macOS 1.24.2
 
 Deliberately not documented: Chat-mode ad frequency, generated site-account passwords (held), Help Me report IDs and limits, and the Working steps switch (no effect for non-staff). Fixes that weren't verified live are worded as improvements still being watched. Labels were checked against shapes-chat `origin/main` and backend behavior against app `origin/master`; no live purchase, call, text, browser pairing, or computer permission grant was made for this docs change. Docs only: incremental recurring provider spend is $0/day.
 
+## Scannable release notes (December 10, 2026)
+
+`whats-new.mdx` keeps each published release's date, title and short description
+visible. Mintlify `Accordion` components keep every release body closed until
+selected, so even a busy release week does not dominate the page. They use the
+docs platform's keyboard and accessibility behavior without a custom widget or
+new client script. The full release text remains in the page and Markdown export. Guide links are a short-label list
+at the end of the expanded release, rather than a long inline paragraph.
+
+Editorial changes preserve every distinct shipped user-facing feature, fix,
+control, default, access rule and billing fact. Titles and previews help readers
+choose an update; complete articles organize the work by task and explain it
+plainly. Related items may be combined only when every visible result remains
+explicit. Shorter prose is not a reason to remove shipped work.
+
+The sync script reads the existing `description` field from shapes-chat; no
+second copy or new release schema is introduced. `TITLE_ANCHORS` preserves
+published headline anchors when titles change, and each release also has its
+stable filename as an anchor. Historical section IDs land at their release
+entry; new section IDs are scoped to their release so later edits cannot shift
+them. Existing update dates and compatibility anchors remain. Each accordion
+shows **Read update**, with its release title in the accessible name and a stable
+`<release-id>-details` fragment that opens it directly. Page-specific
+`.whats-new-*` styles leave other docs surfaces unchanged.
+
+Run `scripts/sync-whats-new-from-app-releases.py` after editing the source
+releases. Verify latest and older disclosures, keyboard focus, direct links,
+mobile/dark layouts and the complete Markdown export in the candidate preview.
+This presentation change adds no AI calls or retrieval work: $0/day incremental
+recurring provider spend.
+
 ## What's new mirrors the app (November 18, 2026)
 
 The release list in `whats-new.mdx` is generated, word for word, from the app's release files (`content/whats-new/*.md` in shapesinc/shapes-chat) by `scripts/sync-whats-new-from-app-releases.py <path to shapes-chat>`. Don't edit text between the `releases:start` and `releases:end` markers; change the release in shapes-chat and rerun the script. The script only escapes MDX characters, points in-app paths at the app, and appends a **Guides** line per release from its `GUIDES` map, which is where guide links for a new release go. The sections after the marker (old layout, Where everything moved, New for your group) are hand-written and hold only what the releases don't say.
