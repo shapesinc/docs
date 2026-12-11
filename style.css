@@ -681,6 +681,11 @@ pre,
 
 
 /* What's new: summaries first, release details on demand. */
+#content-area .whats-new-anchor {
+  display: block;
+  scroll-margin-top: 9rem;
+}
+
 #content-area .whats-new-summary {
   margin-top: 0.75rem;
   color: hsl(var(--sx-muted));

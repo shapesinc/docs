@@ -196,13 +196,13 @@ def main():
         guide_list = "\n".join(f"- [{name}]({href})" for name, href in guides)
         tail = f'\n\n<div className="whats-new-guides">\n\n**Explore these features**\n\n{guide_list}\n\n</div>' if guides else ""
         previous_anchor = TITLE_ANCHORS.get(r["id"])
-        alias = f'<span id="{previous_anchor}" />\n\n' if previous_anchor and previous_anchor != title_anchor(r["title"]) else ""
-        section_aliases = "".join(f'<span id="{anchor}" />\n' for anchor in SECTION_ANCHORS.get(r["id"], []))
+        alias = f'<span id="{previous_anchor}" className="whats-new-anchor" />\n\n' if previous_anchor and previous_anchor != title_anchor(r["title"]) else ""
+        section_aliases = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in SECTION_ANCHORS.get(r["id"], []))
         description = to_mdx(r["description"], r["id"])
         summary = f'\n\n<div className="whats-new-summary">\n\n{description}\n\n</div>' if description else ""
         blocks.append(
             f'<Update label="{attr(label)}">\n\n'
-            f'<span id="{attr(r["id"])}" />\n{section_aliases}\n{alias}## {r["title"]}{summary}\n\n'
+            f'<span id="{attr(r["id"])}" className="whats-new-anchor" />\n{section_aliases}\n{alias}## {r["title"]}{summary}\n\n'
             '<div className="whats-new-details">\n\n'
             f'<Accordion id="{attr(r["id"])}-details" title={{<span>Read update<span className="whats-new-release-name">: {attr(r["title"])}</span></span>}}>\n\n'
             '<div className="whats-new-body">\n\n'
