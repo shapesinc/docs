@@ -277,9 +277,14 @@ Deliberately not documented: Chat-mode ad frequency, generated site-account pass
 visible. Mintlify `Accordion` components keep every release body closed until
 selected, so even a busy release week does not dominate the page. They use the
 docs platform's keyboard and accessibility behavior without a custom widget or
-new client script. The full release
-text remains in the page and Markdown export. Guide links are a short-label list
+new client script. The full release text remains in the page and Markdown export. Guide links are a short-label list
 at the end of the expanded release, rather than a long inline paragraph.
+
+Editorial changes preserve every distinct shipped user-facing feature, fix,
+control, default, access rule and billing fact. Titles and previews help readers
+choose an update; complete articles organize the work by task and explain it
+plainly. Related items may be combined only when every visible result remains
+explicit. Shorter prose is not a reason to remove shipped work.
 
 The sync script reads the existing `description` field from shapes-chat; no
 second copy or new release schema is introduced. `TITLE_ANCHORS` preserves
@@ -288,7 +293,8 @@ stable filename as an anchor. Historical section IDs land at their release
 entry; new section IDs are scoped to their release so later edits cannot shift
 them. Existing update dates and compatibility anchors remain. Each accordion
 shows **Read update**, with its release title in the accessible name and a stable
-`<release-id>-details` fragment that opens it directly. Page-specific `.whats-new-*` styles leave other docs surfaces unchanged.
+`<release-id>-details` fragment that opens it directly. Page-specific
+`.whats-new-*` styles leave other docs surfaces unchanged.
 
 Run `scripts/sync-whats-new-from-app-releases.py` after editing the source
 releases. Verify latest and older disclosures, keyboard focus, direct links,
