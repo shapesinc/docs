@@ -1,7 +1,7 @@
 ---
 title: "Connect your computer"
 description: "Install the shapes.inc app for Mac or Windows, connect your computer, and choose which chats and members can have shapes work on it."
-keywords: ["connect your computer", "Computers settings", "Mac app", "Windows app", "desktop app", "shapes.inc for Mac", "shapes.inc for Windows", "Connect this Mac", "Connect this PC", "Use this Mac", "Use in all my chats", "Use my coding instructions", "Local task account", "Scan code", "Agent chats", "Codex", "Claude Code", "Code Projects", "shared computer access", "multiplayer assistant", "Ask Tod to do it", "Anything to add?", "Skip and send", "control your TV", "Android TV", "Google TV"]
+keywords: ["connect your computer", "Computers settings", "Mac app", "Windows app", "desktop app", "shapes.inc for Mac", "shapes.inc for Windows", "Connect this Mac", "Connect this PC", "Use this Mac", "Use in all my chats", "Use my coding instructions", "Local task account", "Scan code", "Agent chats", "Codex", "Claude Code", "Code Projects", "shared computer access", "multiplayer assistant", "Ask Tod to do it", "Anything to add?", "Skip and send", "control your TV", "Android TV", "Google TV", "lid closed", "close the lid", "stay online", "permission prompt", "administrator command", "admin password", "sudo"]
 sidebarTitle: "Connect your computer"
 ---
 
@@ -72,6 +72,8 @@ After you sign in, setup offers **Connect this Mac**. If you chose **Not now**, 
 2. On **Turn on permissions**, select **Allow** or **Open Settings** for each permission you want to give: **Keyboard and mouse** and **Screen recording**, plus the optional **Protected files** and **App control**. macOS asks once for each, and the list updates on its own as you allow them.
 3. Select **Continue**, then **Start chatting**.
 
+You can leave a permission for later. The Mac is connected as soon as it finishes connecting, and macOS [asks for a permission the first time a shape needs it](#allow-a-permission-when-a-shape-needs-it).
+
 All your chats can use this Mac. **Use in all my chats** is on when you connect: every chat you're in uses this computer and your last folder, including chats you already had and group chats. An earlier chat picks the computer up the first time you open it in the Mac or Windows app, or send a message in it. In a group chat it only works for your own requests; to let other members use it, [share it with them](#allow-a-chat-to-use-it). Public chats aren't included, and a chat you disconnected stays disconnected. Turn **Use in all my chats** off in **Connect your computer** if you'd rather allow every chat yourself. **Settings** → **Computers** shows the computer as **This Mac**, with each permission marked **Allowed** or with **Open System Settings**.
 
 This Mac **stays connected when you quit shapes.inc**: closing the window or quitting the app keeps it available to the chats you allowed, as long as it's on and online. When you reopen the app, the connection can pause for a moment while it checks your account.
@@ -86,6 +88,17 @@ To stop, select **Disconnect this Mac** in **Settings** → **Computers** or in 
 ## After you connect
 
 Your computer appears under **Settings** → **Computers** as **Online** or **Offline**. Keep it on and connected to the internet while shapes work on it. If it goes offline, it reconnects when it's on, signed in, and online, and its chat permissions are saved. Open **Permissions & background status** on a computer to see which system permissions it has.
+
+### Keep a laptop online with the lid closed
+
+A connected laptop stays online with its lid closed while it has Wi-Fi, so shapes keep working on it after you close it. This needs the latest Mac or Windows app; see [Update the app](#update-the-app).
+
+- **Mac:** the first time, macOS asks for your Mac password with the message "shapes.inc keeps this Mac online for your shapes when the lid is closed." Enter it once and you aren't asked again. If you cancel, the app remembers your answer and doesn't ask again, and the Mac sleeps when you close the lid, as before.
+- **Windows:** there is no prompt. While the PC is connected, closing the lid does nothing. Your own lid setting comes back when you disconnect the PC or uninstall the app.
+
+Keep the laptop plugged in, and don't leave it in a closed bag. A laptop that runs with the lid closed uses battery and makes heat.
+
+To have the laptop sleep on lid close again, select **Disconnect this Mac** or **Disconnect this PC**. On a Mac, disconnect before you delete the app.
 
 ### Use your computer from your phone
 
@@ -126,6 +139,25 @@ When a task on your computer needs a permission or an answer, the question appea
 In the Mac app 1.24.45 or later and the Windows app 1.1.8 or later, Claude Code uses your own permission settings: your allow, ask and deny rules and your permission mode. It asks in the chat when those settings call for it, for example a command that matches one of your ask rules, or a permission mode that asks before it acts. In auto mode, which it uses when you haven't chosen a mode, Claude Code decides most actions itself without asking, and that can include changing files outside the task's folder. When it does ask, the request shows the exact command or file and its folder, with **Approve once** and **Deny**. Approve once and the same session continues. Deny and it carries on without that step; the result lists what was denied.
 
 To stop a coding task, select **Stop** in its task card. A task that is ending shows **Stopping…**. While a shape is still replying, its steps show in the chat. A single reply has no **Stop**; if it goes quiet for two minutes, **Stop & retry** appears on its line and ends that reply and the computer tasks it started.
+
+## Allow a permission when a shape needs it
+
+If you skipped a permission during setup, your Mac is still connected, and the shape asks for the permission at the moment it needs it. This needs the latest Mac app.
+
+The first time a shape needs **Keyboard and mouse**, **Screen recording** or **Protected files**, your Mac shows the prompt for that permission and opens the right page in **System Settings** by itself: **Accessibility**, **Screen & System Audio Recording** or **Full Disk Access**. The shape says in the chat that a prompt is on your screen.
+
+Allow shapes.inc there and the shape carries on with your request. You don't need to open the app's setup or find the setting yourself. If you don't allow it, that action doesn't run.
+
+## Approve an administrator command
+
+A shape runs a command that needs administrator rights on your own computer instead of handing the step back to you. It runs only after you approve it on the computer itself. This needs the latest Mac or Windows app.
+
+Your computer shows its own system prompt with the command: the macOS password dialog, or the Windows **Do you want to allow this app to make changes to your device?** prompt. The shape says in the chat that a prompt is on your screen.
+
+- **Approve it on the computer** and the command runs.
+- **Close the prompt** and nothing runs. The shape doesn't send the command again unless you say yes.
+- **Your password stays on your computer.** You type it only into your computer's own prompt. shapes.inc never sees it, and a shape never asks for it in the chat.
+- **Only your own computer.** A computer that someone else shared with you never takes administrator commands, even with **Can make changes**.
 
 ## Ask about the computer itself
 
@@ -370,6 +402,8 @@ Update the app with **Help** → **Check for Updates…**. Versions 1.1.3 and 1.
 <a id="screen-or-keyboard-control-doesnt-work" />
 
 ### Screen or keyboard control doesn't work
+
+If you never allowed a permission, your Mac [asks for it the first time a shape needs it](#allow-a-permission-when-a-shape-needs-it).
 
 If **Keyboard and mouse** or **Screen recording** stays off after you allow it:
 
