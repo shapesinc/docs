@@ -367,3 +367,9 @@ without promising that intended behavior proves a user's chat is working.
 ## Windows link navigation (December 2, 2026)
 
 The Windows section in `apps.mdx` distinguishes links clicked inside the app from ordinary HTTPS links opened elsewhere. New and older chat, invite and message links stay in the updated app; links opened outside it continue to use the default browser. The current weekly release keeps its original date and includes the Windows update alongside the earlier Mac link update.
+
+## Agent import carries over the whole setup (December 7, 2026)
+
+`move-from-another-app.mdx` is the canonical guide for importing: the concept table (what stays on the shape, what belongs to the chat, what goes to your account), what each agent file becomes, the preview groups, the rule that only the reader's switch turns on a hook, a routine, a tool or an engine that uses credits, importing your own things without a shape, importing into an existing chat, and a hand-copy table for assistants with custom instructions, custom assistants and projects. `hooks.mdx`, `tasks.mdx`, `custominstructions-chats.mdx`, `memory.mdx`, `write-a-shape.mdx`, `how-to-make-a-shape.mdx` and the import FAQ link there instead of repeating it.
+
+New material names no other app; it uses generic words. App names that were already on the page stay until a decision is made on them. Labels come from the candidate product, not the deployed one: publish after the import change is released, and check the preview group labels, **Import to your account**, the **Import** button there, **Import from an agent’s files** and **Add to this chat** in the deployed UI. The release note lives in the app's release file for the open week; `whats-new.mdx` is not hand-edited.
