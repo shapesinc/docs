@@ -31,6 +31,7 @@
         "group": "Get started",
         "pages": [
           "introduction",
+          "features",
           "create-a-chat",
           "how-to-talk-to-shapes",
           "ask-a-shape-for-work",
@@ -50,19 +51,19 @@
           "ai-group-chats",
           "core-concepts",
           "chat-and-agent-modes",
-          "features",
           "docs-for-agents"
         ]
       },
       {
         "group": "Do things together",
         "pages": [
+          "get-the-most-out-of-shapes-inc",
+          "use-your-computer",
           "fun-and-friends",
           "plan-and-build-together",
           "ai-at-work",
           "multiplayer-activities",
-          "games",
-          "get-the-most-out-of-shapes-inc"
+          "games"
         ]
       },
       {
