@@ -1,5 +1,24 @@
 # Documentation architecture
 
+## One sidebar and personal folders (December 13, 2026)
+
+Workspaces are retired as a product concept. Organizing or finding a chat no
+longer needs setup or a switch between separate chat lists. Keep one sidebar
+and explain personal folders in `sidebar-organization.mdx`. Retain the old
+category FAQ URL, the `workspaces` and `move-a-chat-to-another-workspace`
+anchors, and historical release text so old links still help readers.
+
+A folder affects one person's sidebar. It never grants access or combines
+memories. Existing group memberships, group notes, Slack connections and chat
+transfers still have consequences for other people. Keep those controls under
+**Shared access** distinct from both personal filing and access to connected
+apps. A title icon helps readers distinguish chats without pictures. Symbols
+can repeat, and matching uses local rules with no AI call.
+
+Publish after the corresponding shapes-chat change. If its defaults roll back,
+revert the matching guides and sync What's new from the restored app releases.
+Neither rollback requires changing anyone's chats, folders or memberships.
+
 ## Multiple shapes in one chat (December 13, 2026)
 
 `multimessages.mdx` is the reference for explicit tags, their order and the single
