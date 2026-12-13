@@ -67,8 +67,8 @@ A shape uses your browser only for work that runs as you: your messages, and the
 For example, housemates can compare a table for their shared kitchen. Each person adds constraints such as measurements, delivery dates, and budget; the shape brings the options back into the chat.
 
 1. Ask the shape to compare suitable items and show the details the group needs to decide.
-2. Once you have chosen, the person paying asks to buy the specific item. Saying what to buy and who is paying is enough; you don't need to confirm twice.
-3. The shape checks out on the store's own website, in your own account there when you're signed in. Subscriptions, memberships, and rentals in your own streaming or app-store account are bought on that site. If the site needs you to sign in, that's your only step: use the sign-in card or the **Browser** button.
+2. Once you have chosen, the person paying asks to buy the specific item. You don't need to say yes again in the chat before approving the payment.
+3. The shape checks out with the store or a shopping service. It uses your [Saved details](/saved-details) when available and asks privately for missing contact or delivery details. If the site needs you to sign in, use the sign-in card or the **Browser** button. Subscriptions, memberships, and rentals in your own streaming or app-store account are bought on that site.
 4. Review the purchase card's store, items, total, and way to pay, then approve it. Nothing is ordered until you select **Place order** or approve the payment.
 5. Follow the final order status and receipt in the purchase card. Approval or a submitted checkout alone does not confirm the store placed the order.
 
@@ -93,7 +93,9 @@ To leave the pick to the shape, say so, for example "get Sam a fun birthday gift
 
 When you finish a step outside the chat, such as signing in to the store or saving a card, the shape picks the order back up by itself. You don't need to come back and say "done".
 
-Before you approve, the shape names the estimated price. If the store may hold a higher amount until the order is placed, it names that too, and the exact total comes once the store places the order. If you gave a budget and the total comes back above it, the shape tells you before asking for a yes. A budget is read the way you said it: "\$60 per person before tax and tip" is checked against the subtotal, and an all-in or plain budget against the estimated total with tax, tip, and fees. Asking for something else while an order is still waiting counts as a new request, not as an answer to that order.
+For a browser checkout, the shape checks the store's total with delivery, tax, and fees before asking you to approve. For some orders through a shopping service, such as food delivery, you see an estimate and any higher amount the store can hold. The exact total comes when the store places the order.
+
+If the price exceeds your budget, the shape tells you before asking for approval. It checks "\$60 per person before tax and tip" against the subtotal and an all-in or plain budget against the total or estimate with tax, tip, and fees. Asking for something else while an order is still waiting counts as a new request, not as an answer to that order.
 
 The person making the request is the payer. Other chat members can see the shared purchase summary and status, but cannot use the payer's private payment controls or card details.
 
@@ -101,7 +103,7 @@ If you reply to a shape while it's buying something for you, your reply counts a
 
 ### How a shape picks the way to pay
 
-Shapes don't ask how you want to pay. They use the first way that works, in this order:
+The shape checks what the store accepts and which ways to pay are ready for you. It tries these options in order when available:
 
 1. **Your account at that store**, when you're signed in there.
 2. **Your wallet.** At stores that take Shop Pay, this can be your Shop account.
@@ -110,7 +112,9 @@ Shapes don't ask how you want to pay. They use the first way that works, in this
 
 At a store that takes Shop Pay, a card you've already saved pays before a Shop account you'd still need to connect, so you aren't asked to connect a wallet you don't have.
 
-Name a way to pay and the shape uses it instead, for example "use my wallet", "use Shop Pay", or "pay on delivery". The only payment question you'll get is for a step only you can take: signing in, connecting your wallet, or adding a card.
+In your [connected Chrome](#connect-your-browser), the shape can use the account you're signed in to there. To fill a card from your shapes.inc payment settings on the store's site, the shape needs the cloud browser.
+
+If you name a way to pay, such as "use Shop Pay" or "pay on delivery", the shape sticks to your choice. If it's unavailable, you decide whether to use another method.
 
 ### Shopping where you are
 
@@ -130,7 +134,7 @@ The wallet is for the US and Canada (see below). Elsewhere, the shape uses your 
 Manage these in **Settings → Connected apps → Payments**:
 
 - **Wallet:** connect once, then approve each purchase in your wallet app. The wallet also covers larger purchases. For payers in the US and Canada, at US and Canadian stores, in US or Canadian dollars.
-- **Saved cards:** save a card once. You approve each payment on your phone within 15 minutes; the purchase card says so and shows **Approve on your phone**. The card pays the store's own checkout total, and the shape tells you that amount; a total shown before the store's payment step is labelled as an estimate. If no card is saved yet, the purchase card shows **Add a card**. Once you save one, the shape carries on with that checkout without being asked.
+- **Saved cards:** save a card once. You have 15 minutes to select **Approve on your phone** and approve the payment. New browser checkouts show the store's total before approval. An earlier purchase card can still show an estimate. If no card is saved yet, select **Add a card**. Once you save one, the shape continues with your request.
 - **Shop Pay:** at stores that take it, the purchase card shows a code and **Continue**, which opens Shop's own page to connect. After that, select **Place order**, or **Continue** to review and pay in Shop. To disconnect, remove shapes.inc from your connections in Shop.
 - **Pay on delivery:** available only when the store offers it. It still places an order.
 
@@ -170,7 +174,9 @@ Use the private browser controls when prompted. A shape may be unable to finish 
 
 ### A way to pay doesn't work
 
-The shape moves on to the next one by itself. If none is ready, it asks you to sign in, connect your wallet, or add a card. Check eligibility in **Settings → Connected apps → Payments**.
+If you haven't named a payment method and one is unavailable before payment starts, the shape tries the next available option. If none is ready, it asks you to sign in, connect your wallet, or add a card. Check eligibility in **Settings → Connected apps → Payments**.
+
+If a payment is already pending, check the existing order before trying another way to pay.
 
 ### A saved-card payment ended without an order
 
