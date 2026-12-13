@@ -1,16 +1,16 @@
 ---
 title: "Connect your computer"
-description: "Install the shapes.inc app for Mac or Windows, connect your computer, and choose which chats and members can have shapes work on it."
-keywords: ["connect your computer", "Computers settings", "Mac app", "Windows app", "desktop app", "shapes.inc for Mac", "shapes.inc for Windows", "Connect this Mac", "Connect this PC", "Use this Mac", "Use in all my chats", "Use my coding instructions", "Local task account", "Scan code", "Agent chats", "Codex", "Claude Code", "Code Projects", "shared computer access", "multiplayer assistant", "Ask Tod to do it", "Anything to add?", "Skip and send", "control your TV", "Android TV", "Google TV", "lid closed", "close the lid", "stay online", "permission prompt", "administrator command", "admin password", "sudo"]
+description: "Connect a Mac or Windows PC, use local files and apps from your phone, and choose who can ask a shape to work on your computer."
+keywords: ["connect your computer", "Computers settings", "Mac app", "Windows app", "desktop app", "shapes.inc for Mac", "shapes.inc for Windows", "Connect this Mac", "Connect this PC", "Use this Mac", "Use in all my chats", "Use my coding instructions", "Local task account", "Scan code", "Connect PC", "local files", "screenshots", "Codex", "Claude Code", "Code Projects", "shared computer access", "multiplayer assistant", "Ask Tod to do it", "Anything to add?", "Skip and send", "control your TV", "Android TV", "Google TV", "lid closed", "close the lid", "stay online", "permission prompt", "administrator command", "admin password", "sudo"]
 sidebarTitle: "Connect your computer"
 ---
 
-Connect a computer to a [chat](/chat-and-agent-modes) and a shape works on the files and tools there: the budget for a family trip, a class project's code, or the build your friend needs help fixing. The chat shows requests and results while the shape works on the computer you authorize.
+A shape reads files, runs commands and uses tools on your connected Mac or Windows PC. Ask from your phone and everyone in the chat can review the result.
 
-You set your computer up once, choose which chats can use it, and remove access at any time.
+[See what you can do from a chat](/use-your-computer), from making a contact sheet for friends to fixing a bug someone showed you on a call.
 
 <Warning>
-  When you allow a chat, shapes there can run commands, read and change files, use apps, control the keyboard and mouse, see your screen, and use the network, within the system permissions you give your computer. Results you ask for may be visible to other people in the chat. Only allow chats you trust.
+  **Use in all my chats** starts on for your requests in nonpublic chats, including groups. A shape can read and change files, run commands, use apps and access the network. On a Mac it can also see and use the screen with your permission. Other members see what it posts. They need a [separate share](#share-your-computer-with-chat-members) to use your computer themselves.
 </Warning>
 
 ## Before you begin
@@ -21,6 +21,8 @@ Check that the computer can run the shapes.inc app:
 - **Windows:** The app runs on 64-bit Windows.
 
 ## Choose where the work runs
+
+For a website where you already signed in, [connect your browser](/websites-and-purchases#connect-your-browser). The Chrome extension and the desktop app have separate connections.
 
 - **Your connected computer:** use files, apps, and tools on that machine. Coding tasks use your own Claude Code or Codex there by default; see [choose the account for local tasks](#choose-the-folder-and-account-for-local-tasks). The computer needs to stay online.
 - **Hosted Claude Code or Codex:** use coding agents run by shapes.inc. They do not use your computer or its local sign-in. See [hosted coding limits](/faq/how-do-free-coding-agent-limits-work) for allowances and billing.
@@ -74,7 +76,11 @@ After you sign in, setup offers **Connect this Mac**. If you chose **Not now**, 
 
 You can leave a permission for later. The Mac is connected as soon as it finishes connecting, and macOS [asks for a permission the first time a shape needs it](#allow-a-permission-when-a-shape-needs-it).
 
-All your chats can use this Mac. **Use in all my chats** is on when you connect: every chat you're in uses this computer and your last folder, including chats you already had and group chats. An earlier chat picks the computer up the first time you open it in the Mac or Windows app, or send a message in it. In a group chat it only works for your own requests; to let other members use it, [share it with them](#allow-a-chat-to-use-it). Public chats aren't included, and a chat you disconnected stays disconnected. Turn **Use in all my chats** off in **Connect your computer** if you'd rather allow every chat yourself. **Settings** → **Computers** shows the computer as **This Mac**, with each permission marked **Allowed** or with **Open System Settings**.
+**Use in all my chats** is on when you connect. New and existing nonpublic chats use your computer and last folder for your requests. Open an earlier chat in the desktop app or send a message there to pick up the connection. Public chats and chats you disconnected stay out.
+
+- To let others request work, [share with specific people](#share-your-computer-with-chat-members).
+- To allow each chat yourself, turn off **Use in all my chats** in **Connect your computer**.
+- To check permissions, open **Settings** → **Computers**. Under **This Mac**, each permission shows **Allowed** or **Open System Settings**.
 
 This Mac **stays connected when you quit shapes.inc**: closing the window or quitting the app keeps it available to the chats you allowed, as long as it's on and online. When you reopen the app, the connection can pause for a moment while it checks your account.
 
@@ -102,7 +108,11 @@ To have the laptop sleep on lid close again, select **Disconnect this Mac** or *
 
 ### Use your computer from your phone
 
-After setup, open the same shapes.inc account on your phone, enter the group's chat, and use **+** → **Connect your computer** to choose your online computer and allow the chat. Ask the shape to read a named file or run a task there, then review its reply on your phone. The work still runs on the connected computer, which must stay on and online. Other chat members can read what the shape shares in the conversation; they do not gain access to your machine because you are using it from your phone.
+1. Sign in to the same shapes.inc account on your phone and open the group's chat.
+2. If the chat doesn't have access, use **+** → **Connect your computer** and [allow the chat](#allow-a-chat-to-use-it).
+3. Ask for something you can check, such as the filenames of the latest two PDFs in Downloads. Read the result on your phone.
+
+The work runs on the computer. Keep it online. For more ideas, [try a request from your phone](/use-your-computer).
 
 ### Connect with a code
 
@@ -132,13 +142,23 @@ If you ask for something that needs your own computer, a setup card appears unde
 
 While you finish setup, the dialog shows **Waiting for your computer…**. When the computer appears, select **Allow and continue** and the shape picks up where it left off.
 
+## Bring a file from your computer into chat
+
+A shape can copy **one file at a time, up to 20 MB**, from your connected computer into chat storage. It can also use this copy to read or process a file when the computer lacks the right tool. This needs command access. A **Read-only** share doesn't allow the transfer.
+
+```text wrap
+On my PC, find the final running order in Documents/Show. Attach just that PDF here so we can open it on our phones.
+```
+
+Open the attachment and check the date and version. Anyone with the file link can open it. For a larger file, [attach it yourself](/files-and-attachments#attach-a-file) within the separate upload limit.
+
 ## Approve requests in the chat
 
 When a task on your computer needs a permission or an answer, the question appears in the chat for you to approve or answer. Nothing is chosen for you, and the task continues only after you respond. Only you can answer for your computer.
 
 In the Mac app 1.24.45 or later and the Windows app 1.1.8 or later, Claude Code uses your own permission settings: your allow, ask and deny rules and your permission mode. It asks in the chat when those settings call for it, for example a command that matches one of your ask rules, or a permission mode that asks before it acts. In auto mode, which it uses when you haven't chosen a mode, Claude Code decides most actions itself without asking, and that can include changing files outside the task's folder. When it does ask, the request shows the exact command or file and its folder, with **Approve once** and **Deny**. Approve once and the same session continues. Deny and it carries on without that step; the result lists what was denied.
 
-To stop a coding task, select **Stop** in its task card. A task that is ending shows **Stopping…**. While a shape is still replying, its steps show in the chat. A single reply has no **Stop**; if it goes quiet for two minutes, **Stop & retry** appears on its line and ends that reply and the computer tasks it started.
+To stop a coding task, select **Stop** in its task card. A task that is ending shows **Stopping…**. While a shape is still replying, its steps show in the chat. A quiet step can still be running. Check the task card and what changed on the computer before asking again.
 
 ## Allow a permission when a shape needs it
 
@@ -186,6 +206,8 @@ While it works, the shape shows its own pointer with its name on it, so you can 
 A few commands, such as **Save**, **Copy** and **Undo**, only work in an app that's in front. For those, the shape makes the app active for a split second, without bringing its windows forward, then puts your app straight back. It does this only when you haven't typed for a moment and the app's window is on the desktop you're using; otherwise it waits and tries again later, or asks you. After a save, it checks that the file was written.
 
 This works in chats you've allowed, and for members you've shared with **Can make changes**. **Read-only** shares can't control the screen.
+
+Only the owner can ask a shape directly to [post a screenshot of an app window](/use-your-computer#review-an-app-window-together-on-a-mac). A shape can inspect the window without posting the screenshot.
 
 The Mac needs **Keyboard and mouse** and **Screen recording** allowed. If either stays off, see [Screen or keyboard control doesn't work](#screen-or-keyboard-control-doesnt-work).
 
@@ -325,7 +347,7 @@ For a group project, one person can connect the repository and share the Code Pr
 
 ## Share your computer with chat members
 
-Let specific members use your computer in a chat where you've allowed it.
+Let specific members use your computer in a chat where you've allowed it. Naming a file or choosing a starting folder guides the task. The share applies to the computer, so a person with **Read-only** access can ask about other readable files too.
 
 1. Open **Connect your computer** in that chat.
 2. Under **Shared computer access**, select **Share with people** and choose up to 50 members.
@@ -333,7 +355,7 @@ Let specific members use your computer in a chat where you've allowed it.
    - **Read-only**: members can read files and ask Codex or Claude Code for read-only work. Commands, file changes, screen control, and opening apps are blocked.
    - **Can make changes**: members can run commands, change files, open apps, use the screen, keyboard, and mouse, and use Codex or Claude Code to make changes with your local accounts.
 4. Choose when access ends: **1 hour**, **24 hours**, or **Until I turn it off**.
-5. Select **Save access**. Saving replaces the computer's current shared access in that chat.
+5. Select **Save access**. Saving replaces the computer's current shared access in that chat. If you asked a shape to prepare the share, you still need to save it yourself.
 
 Each share shows its permission, who has it, and when it expires, or **Until turned off**. Select **Revoke** to end it early. Shapes check the current permission before every action, so revoking or expiry applies to the next action; it doesn't undo work already done. Only you can share your computer, and members who leave the chat lose access.
 

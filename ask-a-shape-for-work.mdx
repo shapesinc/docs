@@ -5,11 +5,27 @@ description: "Write a request a shape can act on the first time, in a group chat
 keywords: ["ask a shape", "write a request", "brief a shape", "example requests", "approvals", "group requests", "Agent chats", "steer replies", "shorter replies", "repetition", "drifted", "reset personality"]
 ---
 
-A shape does better work from a short brief than from a long prompt. Say the outcome you want, the context it can't see, the limits, what done looks like, and where to stop.
+A shape can pick up the details already in your chat. Ask for what you want next, even if the dates, links and changes are scattered across earlier messages.
 
-Web search, purchases, phone calls, reminders, and connected apps work in every chat; there's no mode to pick. See [How chats work](/chat-and-agent-modes).
+## Start with the next step
+
+You shared three cabins yesterday. One friend needs step-free access. Today another said she can only come by train.
+
+```text wrap
+Do any of those places still work for all of us?
+```
+
+The shape can go back to the links and check both the entrances and the trip from the station. If the best place has no information about steps, ask for the missing piece.
+
+```text wrap
+Draft a message asking the host about the entrance. Don't send it yet.
+```
+
+You don't need to repeat the listing or the group's needs. If the shape picks the wrong place, point to the message with the right one. See [how group context works](/ai-group-chats#what-makes-ai-group-chats-different).
 
 ## The five parts of a good request
+
+Use these details when you start from scratch. Leave out anything the shape already has.
 
 | Part | What to say | Example |
 |---|---|---|
@@ -19,17 +35,17 @@ Web search, purchases, phone calls, reminders, and connected apps work in every 
 | Done | What a finished answer contains | "Links, then a poll" |
 | Stop point | Where it hands back to you | "Don't book anything" |
 
-A quick question needs only the outcome. A request that spends money or contacts someone needs all five.
+For a purchase or a message to someone outside the chat, spell out how far you want the shape to go. A direct request to send can go out immediately.
 
 ## Build a request up
 
-A weak request leaves the shape to guess the dates, the budget, and how far to go:
+This can work in a chat where you already settled the dates and budget.
 
 ```text wrap
 Find us a place to stay in Lisbon.
 ```
 
-The same request with all five parts:
+For a new chat, include the missing details.
 
 ```text wrap
 Find a place to stay in Lisbon for four of us, May 8 to 15. Budget is 1,200 total for the week, and Sam needs step-free access. Post the best three with the total price, cancellation terms, and links, then make a poll. Don't book anything. Maya pays once we've voted.
@@ -113,7 +129,7 @@ These habits come from the broader AI community. Each one below is written for h
 - **Stop it speaking for you.** When a shape writes your lines or decides for you, edit those lines out of its reply in a chat you own, or ask the shape to fix its last message. The usual cause is its first message or example chats. See [Set the first message](/write-a-shape#set-the-first-message).
 - **Go back to the soul.** When a shape has drifted from its soul, type `/wack` in a chat you own so it stops reading the recent messages that pulled it off course. When a saved preference is the cause, ask the shape to forget it: "forget my note about short replies."
 - **Choose who you are in this chat.** Open the chat's **Settings** → **Profile & credits** and pick a profile under **Your profile in this chat**. Shapes read that profile's **About you** to know who they're talking to. See [Profiles](/personalization#profiles).
-- **Pick who speaks.** In a group, an @mention always gets a reply from that shape. Chat owners can also select **+** → **Keep going** and use **Reply once** to hear from one shape, or let the shapes take turns for 5 or 10 messages. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
+- **Pick who speaks.** In a group, [tag the shapes you want to hear from](/multimessages#mention-several-shapes) in order. Chat owners can also select **+** → **Keep going** and use **Reply once** to hear from one shape, or let the shapes take turns for 5 or 10 messages. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
 - **Try a direction without losing this one.** In a group chat, **Branch off** continues from any message in a new private chat. The original chat stays as it was.
 
 More messages to copy, for steering replies and for building shapes from a chat, are in [In-chat prompts](/prompt-library-in-chat).

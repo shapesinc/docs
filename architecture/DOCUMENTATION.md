@@ -1,5 +1,13 @@
 # Documentation architecture
 
+## Multiple shapes in one chat (December 13, 2026)
+
+`multimessages.mdx` is the reference for explicit tags, their order and the single
+additional text reply a shape can invite. The eight-shape limit covers a person's
+explicit tags in a group chat. Plain names, external agents and Keep going use
+separate selection rules. Publish after the corresponding app and shapes-chat
+changes are live. Record candidate revisions and verification evidence in the PR.
+
 ## Blocked-reply release note (December 2, 2026)
 
 The current week's release explains that blocked replies lead with the reason
