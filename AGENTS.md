@@ -77,6 +77,7 @@ shapes.inc docs read like the docs of a frontier agent product: Claude Code, Cod
 
 - Some mechanics stay high level in public docs: when ads do and don't appear and how they're chosen, eligibility rules and thresholds the product doesn't show in its own UI, and anything that reads as a way around a paid plan. Say what the reader sees and what they can do about it. Don't list the rules.
 - Plan benefits shown on the Premium page, such as no ads, are fine to state as benefits.
+- How a sponsored recommendation is chosen is public at the level of `sponsored-recommendations.mdx`: total value from the advertiser's bid, the chance it's seen and used, and people's feedback; at most one a message; that ad partners never see the chat (Anushk, December 12, 2026). Keep weights, prices, partner names, fill rates and comparison groups out. Every privacy claim must match what the ad partner integrations send today: read them before strengthening the wording, and don't call partner data anonymous or list what partners receive without checking. In prose, call them **sponsored recommendations**; **Sponsored** is the label on the card.
 - When a change would add this kind of detail, or you're unsure whether something belongs in public, write the conservative version and ask Anushk to double-check. It is not blocking: ship the conservative wording and flag the question.
 
 # Layout: how every page is put together
