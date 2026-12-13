@@ -648,6 +648,10 @@ pre,
     font-size: 21px !important;
     margin-top: 2.2em !important;
   }
+
+  #content-area .prose :is(#see-who-you-blocked, #find-a-setting) {
+    scroll-margin-top: 9rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
