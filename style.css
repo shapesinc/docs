@@ -304,7 +304,7 @@ pre,
   color: hsl(var(--sx-foreground)) !important;
 }
 
-/* Links: the one accent, with a quiet underline that firms up on hover. */
+/* Keep the underline stable while the link text changes color. */
 #content-area .prose a:not(.card):not([class*="card"]),
 #content-area .prose a.link {
   color: hsl(var(--sx-link)) !important;
@@ -314,12 +314,12 @@ pre,
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
   text-decoration-color: hsl(var(--sx-link) / 0.3);
-  transition: text-decoration-color 0.15s ease;
+  transition: color 0.15s ease;
 }
 
 #content-area .prose a:not(.card):not([class*="card"]):hover,
 #content-area .prose a.link:hover {
-  text-decoration-color: hsl(var(--sx-link));
+  color: hsl(var(--sx-foreground)) !important;
 }
 
 #content-area .prose a strong {
@@ -695,6 +695,12 @@ pre,
 
 #content-area .whats-new-details {
   margin: 1rem 0 1.5rem;
+}
+
+/* Mintlify renders paragraphs inside the accordion as inline spans. */
+#content-area .whats-new-body > span[data-as="p"] {
+  display: block;
+  margin-block: 0.875rem;
 }
 
 #content-area .whats-new-body > :first-child {
