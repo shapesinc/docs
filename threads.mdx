@@ -8,7 +8,7 @@ A thread keeps replies about one message together inside the same chat. Use it t
 
 ## Work in a thread
 
-In any chat, ask a shape to work in a thread, or start one yourself with `/thread`. If a chat owner turns on [Automatic threads](#let-shapes-start-threads), shapes also start threads on their own for focused work, such as comparing options and choosing together, reviewing a document, or investigating code. Your request is the thread's original message. Quick answers and ordinary conversation stay in the main chat.
+In any chat, ask a shape to work in a thread, or start one yourself with `/thread`. If a chat owner turns on [Automatic threads](#let-shapes-start-threads), shapes also start threads on their own for focused work, such as comparing options and choosing together, reviewing a document, or investigating code. Your request is the thread's original message. By default, quick answers and ordinary conversation stay in the main chat.
 
 You can ask directly:
 
@@ -42,7 +42,9 @@ It's off by default. Asking for a thread, `/thread`, and `/btw` work either way.
 
 ## Keep shape replies in threads
 
-Chat owners can open the chat's **Settings** → **AI settings** → **General Settings** and turn on **Thread-only replies**. With it on, shapes start or continue a thread for every reply instead of posting in the main chat. When it is off, shapes can reply directly in the main chat.
+To keep one shape's replies to you in threads, [add a personal hook](/hooks#keep-replies-in-threads). Each reply goes under the message it answers, even for a quick question. This leaves everyone else's replies unchanged.
+
+For the whole chat, owners can turn on **Thread-only replies** in **Settings** → **AI settings** → **General Settings**. All shapes then start or continue a thread for every reply.
 
 ## What the shape remembers
 
