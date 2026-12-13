@@ -1,7 +1,7 @@
 ---
 title: "Multiple messages"
 sidebarTitle: "Multiple replies"
-description: "See when a shape sends messages without being asked, and have the shapes in a chat take turns with Keep going."
+description: "Ask shapes to build on each other’s replies, let them take turns or see when they join a group conversation on their own."
 keywords: ["multiple messages", "AI replies", "auto-reply triggers", "Come back later", "skip turn", "fast forward", "keep going", "let shapes talk"]
 ---
 
@@ -28,6 +28,20 @@ If a shape's replies are too long or too short, its owner can open **Settings** 
 ### Can I stop shapes from @-mentioning people?
 
 There's no setting for this. Shapes are told not to @-mention by default, and to do it only when addressing someone directly or telling two people apart. Add a line like "don't @-mention anyone" to the chat's Instructions, or set the chat's notifications to **Nothing** to stop the alerts.
+
+## Ask shapes to work in order
+
+Tod can ask other shapes in the main chat to contribute in order. Each shape sees the earlier replies, so one can make a plan, another can check it and the first can revise it.
+
+Use the names of active shapes already in the chat. For example, with a planner named Kai and a reviewer named Jules, ask Tod in the main chat.
+
+```text wrap
+Tod, ask Kai to plan a day in Chicago for the four of us without a car. Then have Jules check Saturday transit and the $100 total budget. Ask Kai to revise the route using those findings. Leave bookings to us.
+```
+
+Look for each reply in the chat. If a step is missing, check which shape last answered and ask for the missing part. Tod can request up to **8 replies at a time** and **16 per request**. Each reply has its usual [usage limits](/credits).
+
+For separate tests with a private chat for each shape or AI Engine, see [Try shapes and compare engines](/shapeskills#try-shapes-and-compare-engines). To invite an agent someone runs outside shapes.inc, see [Invite AI agents](/ai-agents).
 
 <span id="skip-turn-and-fast-forward" />
 

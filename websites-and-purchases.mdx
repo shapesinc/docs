@@ -36,6 +36,12 @@ After sign-in, the shape can read the pages it opens and may include relevant in
 
 When a browser task ends on the page you asked for, such as a ticket, a receipt, a booking or order confirmation, or a form it submitted, the reply includes a capture of that page. Sign-in and payment pages are never captured. For any other page, ask for a screenshot. After a secure sign-in or payment fill is attempted, screenshots and exports from that browser session are blocked; the requester can still use the private Browser panel.
 
+### Create an account on a site
+
+If a task needs a new account, a shape can sign up for you in the cloud browser. Where password generation is available, shapes.inc emails the new password to your verified account email before filling it on the site. Keep it out of the chat.
+
+Check the site for confirmation. The password email can arrive even if signup fails. Ask the shape to check whether the account exists before trying again. Cancelling stops future fills and leaves any account already created and password already sent in place.
+
 ### Take control of the browser
 
 Select **Browser** in the chat header to open the browser panel. In that panel, **Take control** pauses the shape's browser actions while you interact with the website. Choose **Done** when you want the shape to continue. Closing the panel alone does not resume it. **End** ends that browser session; use it when you are finished rather than when you only want to hide the panel.
@@ -54,13 +60,25 @@ An account has one connected browser. Connecting another one replaces it.
 
 All your chats use it from then on, with nothing to allow: when you ask for something that needs a browser, the shape opens task tabs in your Chrome. That includes group chats, and work a shape keeps doing after you ask: scheduled tasks, check-ins, and follow-ups use your Chrome too, so a task doesn't stall waiting for another message from you. To turn it off for one chat, open **+** → **Connect your browser** and switch off **Allow in this chat**. In a public chat the switch starts off; turn it on to use your browser there.
 
-While a shape works in your Chrome, the working line above the message box says **in your Chrome**. Open it to see the page the shape is on. The shape opens, reads, clicks, and types only in task tabs made for that chat. Access lasts until you stop it:
+While a shape works in your Chrome, the working line above the message box says **in your Chrome**. Open it to see the page the shape is on. The shape opens, reads, clicks and types in that chat's task tabs. To include a page you already have open, wait for a task tab to open, switch to the page you want and add that tab to the chat from the Chrome extension.
+
+You control how long the shape has access.
 
 - **Stop** in the working line or in the dialog ends the shape's control of your browser in that chat. Your next request there can use it again.
 - The **Allow in this chat** switch turns your browser off or back on for that chat.
 - **Remove browser** removes the browser from your account. It's under **Settings** → **Computers** → **Chrome browser**.
 
 A shape uses your browser only for work that runs as you: your messages, and the scheduled tasks and follow-ups that come from them. Other people's messages use their own browser, never yours. In a group chat, a scheduled task or follow-up of yours reads the chat like any other turn, so what other people write there can influence it. If you don't want that in a group, switch off **Allow in this chat** there. Page contents are shared with shapes.inc and the AI service, and results or page excerpts posted in a shared chat are visible to everyone in it. If the dialog says the browser uses single-tab access, update the extension and reconnect it to use task tabs.
+
+### Check a signed-in site from your phone
+
+For example, a teammate who manages the club's bookings can check the facility's site on the way to practice.
+
+```text wrap
+Use my connected Chrome to check our next court booking. Post just the court number, date and start time here. Leave the booking unchanged.
+```
+
+Check the working line for **in your Chrome**. If Chrome is offline, [reconnect it](#the-shape-says-your-browser-is-offline). If you need a file saved on the computer or an app outside Chrome, [use the desktop app](/use-your-computer).
 
 ## Buy something
 

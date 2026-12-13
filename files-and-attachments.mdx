@@ -6,6 +6,17 @@ sidebarTitle: "Files and attachments"
 
 Attach notes, photos, plans, and other files to a chat, and a shape reads the formats listed below. A shape also makes a file for the group when you ask.
 
+## Choose how to bring in a file
+
+| You have | Use |
+| --- | --- |
+| A file on this device | [Attach it](#attach-a-file) while signed in, up to **100 MB** per file. |
+| A file on a Mac or PC at home | [Connect your computer](/connect-your-computer#bring-a-file-from-your-computer-into-chat). A direct transfer into chat takes one file at a time, up to **20 MB**. |
+| A link to a public document | [Share the link](/connected-apps#share-links-and-files). Ask for a copy in the chat if the file is available to download. |
+| A private document in an app | [Connect the right account](/connected-apps#use-more-than-one-account) and name the document. Check what the group can see before asking for an excerpt. |
+
+Anyone with an uploaded file's link can open it. If the group needs only one page, share an excerpt.
+
 ## Attach a file
 
 <div style={{ maxWidth: "234px", margin: "1.5rem 0" }}>
@@ -62,6 +73,16 @@ Every AI Engine can answer questions about a video, free or premium. shapes.inc 
 
 For a large file, ask about a specific section and check which pages, sheets, or files the answer used. If a shape cannot read the attachment, export the relevant content as text or PDF, or send a screenshot of the part you need. [Hosted coding agents have separate input limits](/faq/how-do-free-coding-agent-limits-work).
 
+### Review a clip together
+
+Ask about a specific moment in a rehearsal video.
+
+```text wrap
+Watch this run-through. Give us timestamps for the two transitions where we come in late. Make a short practice checklist and flag any moment you couldn't hear clearly.
+```
+
+Replay the timestamps together. If a detail is missing, attach a shorter clip or a still image of that moment.
+
 ## Open, find, and download files
 
 Select a file's card in the message to open the in-app viewer. PDFs can show a preview of their first page on the card, and text or code files can show their first lines. Office files, archives, and other formats may show an icon instead. The download control is inside the viewer.
@@ -98,7 +119,23 @@ File downloads and [chat exports](/faq/can-i-export-or-back-up-my-data) serve di
 
 ## Ask a shape to make a file
 
-To have a shape [make a file](/chat-and-agent-modes), describe the result and format you want: for example, “Make our trip checklist as a Markdown file,” or “Put this study plan into a CSV.” [File skills](/shapeskills#prepare-files-and-voice-content) can create downloadable output when available. **File Generator** has a separate **25MB per-call output limit**; the 100MB upload limit does not apply to its generated output. Ask for smaller files if the output exceeds that limit.
+Ask for the format the next person needs to work in.
+
+| You want to | Ask for |
+| --- | --- |
+| Compare three venue quotes | A spreadsheet with formulas, a guest-count cell and a source page for each fee. Change the headcount to test the totals. |
+| Revise a group proposal | A Word copy with tracked changes and comments where the group still needs to decide. Review the changes in Word. |
+| Present a class project | An editable slide deck using the group's outline and charts. Check the labels and speaker order. |
+| Assemble a packet | A PDF made from the pages you name, in order. Check page count and any text read from scans. |
+| Hand out a poster | A print-ready PDF at the paper size you specify. Check the dates, margins and address before printing. |
+
+For the venue comparison, attach the quotes and ask for a working file.
+
+```text wrap
+Make an editable spreadsheet from these PDFs. Separate the room fee, per-person charges and tax. Put the guest count in one cell and use formulas for the totals. Start with 20 guests. Label missing fees as unknown and cite the page for each number. Don't contact the venues.
+```
+
+For smaller jobs, ask for a Markdown checklist or a CSV. [File skills](/shapeskills#prepare-files-and-voice-content) can return a downloadable copy. Changes to the copy stay separate from the source. **File Generator** has a separate **25MB per-call output limit**; the 100MB upload limit does not apply to its generated output. Ask for smaller files if the output exceeds that limit.
 
 Open the returned file and check its contents before treating the work as complete. A proposed filename or a message saying a file will be created is not a downloadable result. When a shape revises a file it made, the chat shows one preview of the current version, and earlier versions are kept. Generation or other actions can have their own [usage and credit limits](/credits).
 
