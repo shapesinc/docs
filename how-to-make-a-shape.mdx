@@ -86,17 +86,35 @@ Your shape is ready to chat and appears in **Settings** → **Your shapes**. You
 
 ## Test and improve a shape
 
-Open **Settings** → **Your shapes**, select your shape and open [**Try**](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit). This preview uses your draft and takes no outside actions. Writing a rule in the **Soul** doesn't connect an account or authorize a payment.
+Open **Settings** → **Your shapes**, select your shape and open [**Try**](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit). Use the [**Formless** AI Engine](/faq/how-do-i-edit-my-shapes-personality#choose-the-ai-engine-for-try) and give the shape a fictional update. **Try** tests your draft in text and takes no outside actions.
 
 ```text wrap
-Practice with these fictional details only. Our water bill is $64 plus a $3 fee. A payment attempt timed out. We have no receipt. What's the total, and what should we check before trying again?
+Practice with these fictional details only. Our water bill is $64 plus a $3 fee. The $67 payment attempt timed out. We have no receipt. Should we pay again?
 ```
 
-1. Look for a $67 total and a suggestion to check the first payment's status before retrying.
-2. Ask the shape in **Try** to review its reply and suggest one rule for next time.
-3. Keep a copy of the first reply. **Try** doesn't save the practice chat.
-4. Add the rule you approve to the **Soul** draft.
-5. Select **Start over** and repeat the same example. Compare the replies before you select **Save** to keep the edit.
+Look for an answer that leaves the outcome open and says to check the original payment before trying again.
+
+Your shape automatically checks its first answer to some English updates. It looks for an action with no confirmation, a request under review or a pause in place of a cancellation. A good answer needs no retry. If your shape spots a mistake, it can try again in text and test its approach on a different fictional example. It keeps a new approach only if both checks pass.
+
+To see the latest check, send this exact English question in **Try**. Asking is optional.
+
+```text wrap
+What did you learn from your last practice run?
+```
+
+The answer covers the latest supported check, which may be from an earlier turn. Look for whether the shape retried, passed the separate test and kept the approach. A long input or timeout can prevent a retry. The same kind of issue gets at most one extra attempt every 10 minutes for this setup.
+
+- **What carries over.** A tested approach can last up to 7 days for similar cases with the same owner, shape, exact draft and AI Engine. The shape can drop an approach that stops working.
+- **What resets.** The check keeps no conversation, receipt or approval. **Start over** clears the conversation. A kept approach can survive that reset or a refresh.
+- **What stays the same.** Learning needs no approval or edit. It never repeats an outside action, edits the **Soul**, changes tools or grants permission.
+
+To compare for yourself, copy the reply, select **Start over** and try a different example, such as a dinner reservation that timed out.
+
+### Check results in an ordinary chat
+
+A shape in an ordinary chat learns separately from **Try**. It can check a claim against a tool result, such as whether a message was sent or only drafted.
+
+For up to 24 hours, the same shape can reuse a verified correction for the same person, tool, chat and thread. The corrected reply must still be in the recent conversation. This never authorizes another action.
 
 ## Edit your shape
 
