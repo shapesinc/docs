@@ -45,6 +45,13 @@ async function exercise(browser, width, colorScheme, denyClipboard) {
       } });
     }, denyClipboard);
     await page.goto(file);
+    for (const face of ['600 16px "Instrument Sans"', '400 13px "JetBrains Mono"']) {
+      // A system fallback can make fonts.check() true even when a face is missing.
+      assert.equal(await page.evaluate(async font => {
+        const matches = await document.fonts.load(font);
+        return matches.length === 1 && matches[0].status === "loaded";
+      }, face), true, face);
+    }
 
     const load = (content, name = "saved_posts.json") =>
       page.locator("input[type=file]").setInputFiles({
