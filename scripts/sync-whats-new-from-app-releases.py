@@ -58,6 +58,10 @@ december_13_guides.insert(
     ("Reasoning effort", "/aienginecheatsheet#set-reasoning-effort"),
 )
 december_13_guides.insert(
+    december_13_guides.index(("Search your chats", "/sidebar-organization#search-your-chats")),
+    ("Contacts", "/friends#find-a-friend-or-contact"),
+)
+december_13_guides.insert(
     december_13_guides.index(("Shared access", "/sidebar-organization#shared-access")) + 1,
     ("Review an agent’s message", "/ai-agents#review-a-task-before-your-agent-posts-it"),
 )
