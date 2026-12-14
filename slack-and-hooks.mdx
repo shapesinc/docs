@@ -1,19 +1,19 @@
 ---
 title: "Bring Slack and your tools into shapes.inc"
-description: "Import your Slack history into a workspace, keep channels in sync both ways, and post updates from GitHub, Linear, Ramp, or any tool into a chat."
-keywords: ["Slack import", "Slack sync", "move from Slack", "webhooks", "hooks", "GitHub notifications", "Linear notifications", "Ramp notifications", "team workspace"]
+description: "Import Slack history into an existing group, keep channels in sync both ways, and post updates from GitHub, Linear, Ramp, or any tool into a chat."
+keywords: ["Slack import", "Slack sync", "move from Slack", "webhooks", "hooks", "GitHub notifications", "Linear notifications", "Ramp notifications", "shared access"]
 sidebarTitle: "Slack and hooks"
 ---
 
 shapes.inc imports your team's Slack history, keeps channels in sync both ways while people switch over, and takes updates from the tools you use into a chat, where shapes can read them.
 
-All of this lives in a [workspace](/sidebar-organization). Open **Settings → Slack** to start. In your personal space, you'll be asked to create a workspace first. In a workspace you don't own, ask a workspace owner to connect Slack.
+Slack import and sync require an existing group in shapes.inc. If you own one, select it in **Settings** → [Shared access](/sidebar-organization#shared-access), then open **Slack**. Otherwise, ask the group owner to connect Slack. A personal folder can't receive an import.
 
 ## Import your Slack history
 
 1. In Slack, export your workspace. Slack workspace admins can do this from Slack's export settings; you'll get a .zip file.
 2. In shapes.inc, open **Settings → Slack → Bring your history** and drop the .zip in. It's read in your browser, not uploaded as a file.
-3. Choose a workspace you own, or create a new one.
+3. Under **Shared access**, select the group you own.
 4. Pick what to bring. Archived channels and DMs are off by default, and you'll only be offered DMs you were part of.
 5. Leave **Invite by email** on to invite the people from your Slack workspace, or turn it off to invite them later.
 
@@ -23,9 +23,9 @@ Imported chats start with only you in them, until the people you invited join. Y
 
 ## Keep Slack in sync
 
-Workspace owners can connect Slack so new messages flow both ways while people move over:
+Group owners can connect Slack so new messages flow both ways while people move over.
 
-1. Select **Connect Slack** in **Settings → Slack** or the workspace menu, then **Allow** in Slack.
+1. Select **Connect Slack** in **Settings** → **Slack**, then **Allow** in Slack.
 2. On **Add channels**, pick channels. Public channels are selected for you. Select **Add** to finish.
 
 After an import, the last step also offers **Keep in sync with Slack**.
@@ -33,7 +33,7 @@ After an import, the last step also offers **Keep in sync with Slack**.
 - New messages in either place show up in the other.
 - New public channels get a chat automatically. A private channel you didn't add from the list joins once someone types `/invite @shapes.inc` in it in Slack.
 - Channel renames carry over.
-- People in a channel whose email matches a shapes.inc account are added to its chat. People from other organizations in shared channels aren't added, and neither is anyone a workspace owner removed with **Manage people**.
+- People in a channel whose email matches a shapes.inc account are added to its chat. People from other organizations in shared channels aren't added, and neither is anyone a group owner removed with **Manage people**.
 
 In a chat's **Settings → Integrations → Slack**, owners can set which direction messages sync, turn on **Shapes reply to @mentions from Slack**, or **Unlink** the channel.
 
