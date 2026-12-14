@@ -805,6 +805,46 @@ pre,
   border-color: hsl(var(--sx-primary));
 }
 
+#content-area .sx-engines-sort {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: hsl(var(--sx-muted));
+}
+
+#content-area .sx-engines-sort select {
+  height: 36px;
+  padding: 0 30px 0 10px;
+  font: inherit;
+  font-size: 14px;
+  color: hsl(var(--sx-foreground));
+  background: hsl(var(--sx-card));
+  border: 1px solid var(--sx-hair);
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+}
+
+#content-area .sx-engines-sort select:focus-visible {
+  border-color: hsl(var(--sx-primary));
+}
+
+/* The docs theme hides the native arrow, so draw one. */
+#content-area .sx-engines-sort::after {
+  content: "";
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid hsl(var(--sx-muted));
+  border-bottom: 1.5px solid hsl(var(--sx-muted));
+  transform: translateY(-75%) rotate(45deg);
+  pointer-events: none;
+}
+
 #content-area .sx-engines-filters {
   display: flex;
   flex-wrap: wrap;
