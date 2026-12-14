@@ -98,7 +98,7 @@
           "messageactionsmenu",
           "regeneration",
           "threads",
-          "branch-off",
+          "fork",
           "files-and-attachments",
           "commands-and-shortcuts",
           "markdown"
@@ -360,6 +360,11 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/branch-off",
+      "destination": "/fork",
+      "permanent": true
+    },
     {
       "source": "/completed",
       "destination": "/archive",
