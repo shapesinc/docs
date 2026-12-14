@@ -759,6 +759,7 @@ pre,
 
 #content-area .sx-engines {
   margin-top: 8px;
+  container-type: inline-size;
 }
 
 #content-area .sx-engines-note,
@@ -867,6 +868,10 @@ pre,
   border-bottom: 0;
 }
 
+#content-area .sx-engines-table .sx-engines-name {
+  width: 46%;
+}
+
 #content-area .sx-engines-table td a {
   font-weight: 500;
 }
@@ -898,7 +903,7 @@ pre,
 }
 
 #content-area .sx-engines-status {
-  min-width: 160px;
+  margin-top: 6px;
 }
 
 #content-area .sx-engines-unstable {
@@ -917,18 +922,13 @@ pre,
   vertical-align: 1px;
 }
 
-#content-area .sx-engines-released {
-  white-space: nowrap;
-}
-
 #content-area .sx-engines-more {
   margin-top: 12px;
 }
 
-/* Phones: one stacked row per engine instead of a five-column table. */
-@media (max-width: 640px) {
-  #content-area .sx-engines-table thead,
-  #content-area .sx-engines-released {
+/* Narrow columns and phones: one stacked row per engine instead of a table. */
+@container (max-width: 480px) {
+  #content-area .sx-engines-table thead {
     display: none;
   }
 
@@ -949,22 +949,17 @@ pre,
     border-bottom: 0;
   }
 
+  #content-area .sx-engines-table .sx-engines-name {
+    width: auto;
+  }
+
   #content-area .sx-engines-table .sx-engines-cost {
     text-align: right;
     color: hsl(var(--sx-muted));
     font-size: 13px;
   }
 
-  #content-area .sx-engines-table .sx-engines-can,
-  #content-area .sx-engines-table .sx-engines-state {
+  #content-area .sx-engines-table .sx-engines-can {
     grid-column: 1 / -1;
-  }
-
-  #content-area .sx-engines-table .sx-engines-state:empty {
-    display: none;
-  }
-
-  #content-area .sx-engines-status {
-    min-width: 0;
   }
 }

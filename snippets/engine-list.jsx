@@ -163,8 +163,6 @@ export const EngineList = () => {
                 <th>Engine</th>
                 <th>Cost</th>
                 <th>Can</th>
-                <th className="sx-engines-released">Released</th>
-                <th>Status</th>
               </tr>
             </thead>
             <tbody>
@@ -179,7 +177,18 @@ export const EngineList = () => {
                   <tr key={engine.id}>
                     <td className="sx-engines-name">
                       <a href={link(engine.id)}>{engine.name}</a>
-                      {engine.maker ? <div className="sx-engines-sub">{engine.maker}</div> : null}
+                      <div className="sx-engines-sub">
+                        {[engine.maker, month(engine.released)].filter(Boolean).join(" · ")}
+                      </div>
+                      {engine.unstable ? (
+                        <div className="sx-engines-status">
+                          <span className="sx-engines-unstable">Unstable</span>
+                          <div className="sx-engines-sub">
+                            {(engine.reason && engine.reason.text) || "Failing our health checks right now."}
+                            {engine.reason && ago(engine.reason.checked_at) ? ` (${ago(engine.reason.checked_at)})` : ""}
+                          </div>
+                        </div>
+                      ) : null}
                     </td>
                     <td className="sx-engines-cost">{cost(engine)}</td>
                     <td className="sx-engines-can">
@@ -192,18 +201,6 @@ export const EngineList = () => {
                       ) : (
                         <span className="sx-engines-sub">Chat only</span>
                       )}
-                    </td>
-                    <td className="sx-engines-released">{month(engine.released)}</td>
-                    <td className="sx-engines-state">
-                      {engine.unstable ? (
-                        <div className="sx-engines-status">
-                          <span className="sx-engines-unstable">Unstable</span>
-                          <div className="sx-engines-sub">
-                            {(engine.reason && engine.reason.text) || "Failing our health checks right now."}
-                            {engine.reason && ago(engine.reason.checked_at) ? ` (${ago(engine.reason.checked_at)})` : ""}
-                          </div>
-                        </div>
-                      ) : null}
                     </td>
                   </tr>
                 );
