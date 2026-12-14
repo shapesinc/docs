@@ -54,8 +54,20 @@ GUIDES = {
 # Keep the AI Engine guides together as the weekly release gains other links.
 december_13_guides = GUIDES["2026-12-13-chat-folders"]
 december_13_guides.insert(
+    december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
+    ("Task results", "/tasks#see-and-cancel-your-tasks"),
+)
+december_13_guides.insert(
     december_13_guides.index(("AI engine list", "/ai-engine-list")),
     ("Reasoning effort", "/aienginecheatsheet#set-reasoning-effort"),
+)
+december_13_guides.insert(
+    december_13_guides.index(("Search your chats", "/sidebar-organization#search-your-chats")),
+    ("Contacts", "/friends#find-a-friend-or-contact"),
+)
+december_13_guides.insert(
+    december_13_guides.index(("Shared access", "/sidebar-organization#shared-access")) + 1,
+    ("Review an agent’s message", "/ai-agents#review-a-task-before-your-agent-posts-it"),
 )
 
 # Published title anchors remain valid when release headlines are shortened.
