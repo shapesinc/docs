@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Instagram saves · shapes.inc</title>
+<style>
+:root { color-scheme:light dark; --bg:#f8f8f8; --card:#fff; --ink:#18191c; --second:#61646b;
+  --line:#dfdfe3; --hover:#f0f1f3; --accent:#006eff; --on:#fff; font:16px/1.5 "Instrument Sans",sans-serif }
+@media(prefers-color-scheme:dark){ :root { --bg:#191b20; --card:#24272d; --ink:#f3f4f6;
+  --second:#b5bbc5; --line:#40444c; --hover:#30343c; --accent:#60a5fa; --on:#14171b } }
+* {box-sizing:border-box}
+body {margin:0; color:var(--ink); background:var(--bg)}
+main {width:min(620px,100%); padding:clamp(22px,7vh,84px) 18px 40px; margin:auto}
+h1 {margin:16px 0 4px; font-size:clamp(26px,6vw,32px); letter-spacing:-.04em; font-weight:650}
+p {color:var(--second); margin:0 0 20px}
+header,footer,.bar {display:flex; align-items:center; gap:12px; justify-content:space-between; flex-wrap:wrap}
+header {font-weight:650; letter-spacing:-.04em}
+header span, .meta, #notice, details {font-size:14px; color:var(--second); letter-spacing:normal; font-weight:400}
+.panel {background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px}
+button,input,textarea {font:inherit; color:inherit}
+button, .choose {cursor:pointer; display:inline-flex; align-items:center; justify-content:center; line-height:1.25;
+  border:0; background:var(--hover); border-radius:100px; min-height:44px; padding:10px 18px; font-size:15px; font-weight:600}
+.primary, .choose {background:var(--ink); color:var(--on)}
+button:hover:not(:disabled), .choose:hover, summary:hover {opacity:.8}
+button:disabled {opacity:.45; cursor:default}
+input[type=file] {position:absolute; width:1px; height:1px; opacity:0}
+:focus-visible, .choose:focus-within, label.row:has(:focus-visible) {outline:3px solid var(--accent); outline-offset:3px}
+input[type=search],textarea {border-radius:12px; padding:10px 14px; border:1px solid var(--line);
+  background:var(--card); width:100%; display:block; margin:12px 0}
+textarea {font:13px/1.5 "JetBrains Mono",monospace; resize:vertical; overflow-wrap:anywhere}
+summary {cursor:pointer; min-height:44px; padding:12px 0}
+ol {padding-left:20px; margin:0 0 8px}
+li {padding:3px 0}
+#notice:empty {display:none}
+#notice {margin:12px 0 0}
+#list {max-height:min(42vh,420px); overflow:auto; padding:4px; margin:0 -4px 12px}
+.row {display:flex; gap:12px; align-items:center; border-radius:10px; cursor:pointer; padding:10px 8px}
+.row:hover {background:var(--hover)}
+.row:has(:checked) {background:color-mix(in srgb,var(--ink) 8%,transparent)}
+input[type=checkbox] {accent-color:var(--ink); width:20px; height:20px; flex:none; margin:0}
+.row span {min-width:0; overflow-wrap:anywhere}
+.row small {display:block; color:var(--second); font-size:13px}
+footer {border-top:1px solid var(--line); padding-top:14px}
+#feedback {color:var(--second); font-size:14px}
+[hidden] {display:none !important}
+</style>
+</head>
+<body>
+<main>
+  <header>shapes.inc <span>On this device only</span></header>
+  <h1>Instagram saves</h1>
+  <p>Choose saved posts and Reels to copy into a chat. Your file stays on this device. Nothing is sent.</p>
+  <section class="panel" aria-label="Saved links">
+    <div id="start">
+      <div class="bar">
+        <label class="choose">Choose JSON file<input id="file" type="file" accept=".json,application/json" autocomplete="off"></label>
+        <span class="meta">saved_posts.json · up to 10 MB</span>
+      </div>
+      <details><summary>Get your saves from Instagram</summary>
+        <ol><li>In Instagram, open <b>Accounts Center</b> and export your information to your device.</li>
+        <li>Choose only <b>Saved</b> and use JSON format.</li>
+        <li>Unzip the download and choose <b>saved_posts.json</b>. Leave messages and other files out.</li></ol>
+      </details>
+    </div>
+    <div id="results" hidden>
+      <div class="bar"><strong id="total"></strong><button id="clear">Clear file</button></div>
+      <input id="search" type="search" placeholder="Find a creator or post" aria-label="Find a creator or post" autocomplete="off" spellcheck="false">
+      <div id="list" role="group" aria-label="Choose links"></div>
+      <button id="more" hidden>Show more</button>
+      <div id="review" hidden>
+        <label for="preview" class="meta">Selected links</label>
+        <textarea id="preview" rows="3" readonly spellcheck="false" autocomplete="off"></textarea>
+      </div>
+      <footer><span id="feedback" role="status">0 selected</span><button class="primary" id="copy" disabled>Copy links</button></footer>
+    </div>
+    <div role="status" id="notice"></div>
+  </section>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const selected = new Set();
+let records = [], limit = 40, revision = 0;
+
+// Only link records from the Saved category. Never traverse an archive, read an
+// inbox, embed a thumbnail, or resolve a link on behalf of the person.
+function savedLinks(data) {
+  if (!data || Object.keys(data).length !== 1 || !Array.isArray(data.saved_saved_media)) {
+    throw new Error('unsupported');
+  }
+  const unique = new Map();
+  const dateFormat = new Intl.DateTimeFormat(undefined, {dateStyle:'medium'});
+  let skipped = 0;
+  for (const item of data.saved_saved_media) {
+    const map = item?.string_map_data;
+    const entries = Array.isArray(item?.string_list_data) ? item.string_list_data :
+      (map && typeof map === 'object' && !Array.isArray(map) ? Object.values(map) : []);
+    let valid = false;
+    for (const entry of entries) {
+      if (typeof entry?.href !== 'string') continue;
+      const path = /^https:\/\/(?:www\.)?instagram\.com\/(p|reel|tv)\/([A-Za-z0-9_-]{1,64})\/?(?:[?#].*)?$/.exec(entry.href);
+      if (!path) continue;
+      const link = 'https://www.instagram.com/' + path[1] + '/' + path[2] + '/';
+      const creator = typeof item.title === 'string' && /^[a-zA-Z0-9_.]{1,30}$/.test(item.title) ? '@' + item.title : '';
+      const date = Number.isSafeInteger(entry.timestamp) && entry.timestamp > 0 && entry.timestamp < 253402300800
+        ? dateFormat.format(entry.timestamp * 1000) : '';
+      if (!unique.has(link)) unique.set(link, {link, creator, date});
+      valid = true;
+    }
+    if (!valid) skipped++;
+  }
+  return {rows:[...unique.values()], skipped};
+}
+function review() {
+  ++revision;
+  byId('preview').value = [...selected].join('\n');
+  byId('review').hidden = !selected.size;
+  byId('feedback').textContent = selected.size + ' selected';
+  byId('copy').disabled = !selected.size;
+}
+function render() {
+  const query = byId('search').value.trim().toLowerCase();
+  const found = records.filter(row => (row.creator + ' ' + row.link).toLowerCase().includes(query));
+  const list = byId('list');
+  list.replaceChildren();
+  if (!found.length) list.textContent = 'No matching saves';
+  for (const {link, creator, date} of found.slice(0,limit)) {
+    const label = document.createElement('label');
+    label.className = 'row';
+    const check = document.createElement('input');
+    check.type = 'checkbox';
+    check.checked = selected.has(link);
+    check.onchange = () => {
+      if (check.checked) selected.add(link);
+      else selected.delete(link);
+      review();
+    };
+    const info = document.createElement('span');
+    info.textContent = [creator || (link.includes('/reel/') ? 'Reel' : 'Post'), date].filter(Boolean).join(' · ');
+    const path = document.createElement('small');
+    path.textContent = link.slice('https://www.'.length);
+    info.append(path);
+    label.append(check,info);
+    list.append(label);
+  }
+  byId('more').hidden = found.length <= limit;
+}
+function reset() {
+  records = [];
+  selected.clear();
+  limit = 40;
+  byId('file').value = '';
+  byId('search').value = '';
+  byId('notice').textContent = byId('total').textContent = '';
+  byId('list').replaceChildren();
+  byId('results').hidden = true;
+  byId('start').hidden = false;
+  review();
+}
+byId('file').onchange = async event => {
+  const file = event.target.files[0];
+  reset();
+  if (!file) return;
+  if (!/\.json$/i.test(file.name) || file.size > 10_000_000) {
+    byId('notice').textContent = 'Choose the unzipped saved_posts.json file, up to 10 MB.';
+    return;
+  }
+  const ticket = revision;
+  try {
+    const result = savedLinks(JSON.parse(await file.text()));
+    if (revision !== ticket) return;
+    records = result.rows;
+    if (!records.length) {
+      byId('notice').textContent = 'No supported saved post or Reel links in this file.';
+      return;
+    }
+    byId('total').textContent = records.length === 1 ? '1 saved link' : records.length + ' saved links';
+    if (result.skipped) byId('notice').textContent = 'Skipped ' + result.skipped + ' unsupported entries.';
+    byId('start').hidden = true;
+    byId('results').hidden = false;
+    render();
+    byId('search').focus();
+  } catch {
+    if (revision === ticket) byId('notice').textContent = 'Choose a JSON export of Instagram saves only.';
+  }
+};
+byId('clear').onclick = () => {reset(); byId('file').focus()};
+byId('search').oninput = () => {limit = 40; render(); byId('list').scrollTop = 0};
+byId('more').onclick = () => {
+  const first = limit;
+  limit += 40;
+  render();
+  byId('list').querySelectorAll('input')[first]?.focus();
+};
+byId('copy').onclick = async () => {
+  const value = byId('preview').value, ticket = revision;
+  if (!value) return;
+  try {
+    await navigator.clipboard.writeText(value);
+    if (ticket === revision) byId('feedback').textContent = 'Copied to clipboard';
+  } catch {
+    if (ticket !== revision) return;
+    byId('preview').focus();
+    byId('preview').select();
+    byId('feedback').textContent = 'Use Copy on the selected text';
+  }
+};
+window.addEventListener('pagehide', reset);
+reset();
+</script>
+</body>
+</html>
