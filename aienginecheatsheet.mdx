@@ -2,7 +2,7 @@
 title: "AI engines"
 sidebarTitle: "AI engines"
 description: "Switch a chat's AI engine, pick an engine for the task, and read the live engine directory."
-keywords: ["AI engines", "Formless", "Formless v2.1", "switch engine", "Best for", "Quick picks", "Agent engines", "reasoning effort", "engine catalog", "premium engines", "free engines", "fallback engine", "Gemma 4 31B", "Upgrade to unlock", "retired engine", "own API key", "slow replies"]
+keywords: ["AI engines", "Formless", "Formless v2.1", "switch engine", "Best for", "Quick picks", "Agent engines", "reasoning effort", "Fable 5.2", "Max reasoning", "engine catalog", "premium engines", "free engines", "fallback engine", "Gemma 4 31B", "Upgrade to unlock", "retired engine", "own API key", "slow replies"]
 ---
 
 An AI engine writes a shape's replies. The [AI engine list](/ai-engine-list) shows every engine live: what a reply costs, what it can do, and why an engine is Unstable. [shapes.inc/engines](https://shapes.inc/engines) has each engine's page and reviews. The list changes often, so use those pages for both.
@@ -18,11 +18,23 @@ In a DM with a shape, or in a chat you own, change the engine the chat uses in a
 **Engines** opens **Choose an AI engine**, with two tabs:
 
 - **Choose engine:** find an engine for the task (see [Find the right engine](#find-the-right-engine)), pick **shapes.inc default** to clear the pick, and star the engines you use most to keep them in **Favorites**. Ask a shape to add an engine to your favorites, and it adds it without replacing the rest of your list.
-- **Engine settings:** set **Reasoning effort** to **Default**, **Off**, **Low**, **Medium**, or **High**. It applies to everyone in the chat, and only the levels the selected engine supports are available. Higher effort can take longer and use more credits. **Temperature**, **Top P**, the **Images** group, and **Shared chat instructions** are here too. See [Images in a chat](#images-in-a-chat) and [Custom chat instructions](/custominstructions-chats).
+- **Engine settings:** [set reasoning effort](#set-reasoning-effort) for everyone in the chat. **Temperature**, **Top P**, the **Images** group, and **Shared chat instructions** are here too. See [Images in a chat](#images-in-a-chat) and [Custom chat instructions](/custominstructions-chats).
 
 The engine built by shapes.inc is shown as **Formless**. Chats can also pick **Formless v2.1**; see [Engines in chats](#engines-in-agent-chats).
 
 Shapes don't have their own AI Engine. The AI Engine belongs to the chat, not the shape. The shape editor has no **AI Engine** section, and a shape's old engine, **Reasoning effort**, and **Show internal monologue** settings are gone. Pick the engine in the chat; new chats start on the engine you picked last, or the shapes.inc default if you haven't picked one.
+
+### Set reasoning effort
+
+In a DM with a shape or a chat you own, open **Settings** → **Engines** → **Engine settings** → **Reasoning effort**. Choose **Default** to clear your preference. Changes save immediately and apply to everyone in the chat.
+
+The menu shows which levels your AI Engine supports. These can include **Minimal**, **Low**, **Medium**, **High**, **Extra high**, and **Max**. Higher effort can take longer and use more [credits](/credits).
+
+For example, to use the highest effort on **Claude Fable 5.2**, select it under **Choose engine**, then choose **Max** under **Engine settings** → **Reasoning effort**.
+
+Some engines offer **On** and **Off** instead of levels. See [why a level is unavailable](/faq/why-did-an-engine-lose-its-reasoning-badge).
+
+If the engine always reasons, **Minimum** or **Minimum (hidden)** replaces **Off**. This asks for the lowest effort and hides the reasoning text. **Minimal** sets the effort alone.
 
 ### Images in a chat
 
