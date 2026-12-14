@@ -1,11 +1,11 @@
 ---
 title: "Hooks"
-description: "Tell a shape what to keep doing in a chat, what to leave alone, or what to do when another app sends it an event."
-keywords: ["hooks", "standing instructions", "always do", "from now on", "ignore messages", "stop replying", "read every link", "when shapes reply", "AI replies", "free will", "automatic", "webhook", "curl", "events", "push URL", "outside app", "integration"]
+description: "Tell a shape which messages to act on or ignore in one chat or across chats, and how to respond to events from another app."
+keywords: ["hooks", "account-wide hooks", "every chat", "across chats", "standing instructions", "always do", "from now on", "ignore messages", "stop replying", "read every link", "when shapes reply", "AI replies", "free will", "automatic", "webhook", "curl", "events", "push URL", "outside app", "integration"]
 sidebarTitle: "Hooks"
 ---
 
-A hook is a standing instruction for one chat. The shape follows it on every later message that matches, with no further ask: it reads each doc someone shares, writes up each bug someone reports, or stays quiet on your notes to self.
+A shape follows a standing instruction called a hook whenever a new message matches it. By default, a hook runs in one chat, and you can also set one for [your messages across chats](#use-a-hook-across-chats).
 
 A hook can also start outside the chat: your store, a form, a script, or any app that can send a web request sends an event, and the shape acts on it in the chat. See [Send events from other apps](#send-events-from-other-apps).
 
@@ -13,7 +13,7 @@ For something on a clock, use [Tasks](/tasks). To post updates from GitHub, Line
 
 ## Ask a shape for a hook
 
-Say what should keep happening, in the chat where it should happen.
+Tell the shape which messages to look for and what to do each time.
 
 For example:
 
@@ -34,6 +34,24 @@ The shape sets the hook up in the same reply. It doesn't ask you to confirm firs
 The reply shows a **Hook on** card: the hook as a sentence starting with "When", what the shape does, a switch, and **Edit**. A reply that says the shape will keep doing something, with no card under it, hasn't set a hook. Ask again, or [add the hook yourself](#add-a-hook-yourself).
 
 When a message matches a hook that asks for work, the shape does the work in its reply to that message. If nobody asked it anything, it takes a turn for that message on its own.
+
+## Use a hook across chats
+
+Tell a shape you want the rule to follow you across chats.
+
+```text wrap
+In every chat, when I suggest meeting at a park after dark, remind me to check the closing time before we decide.
+```
+
+Look for **Your messages in every chat** on the **Hook on** card. Only your new messages count. An active shape in each chat follows the rule, even if a different shape set it up.
+
+You can also ask shapes to stay quiet on matching messages across chats. In either case, the hook skips announcement chats and chats without an active shape.
+
+<Note>
+  In a group chat, everyone there can see your request and the shape’s replies. Only you can see and manage the saved rule in **Settings** → **Hooks**.
+</Note>
+
+You can save up to 12 hooks across chats, including paused hooks. Edit, pause, or remove a hook from any chat with a shape. Changes apply everywhere. Existing hooks stay in their original chat unless you [replace them](#a-hook-works-in-only-one-chat).
 
 ## Have a shape ignore certain messages
 
@@ -61,7 +79,7 @@ This hook puts one shape's replies under your new messages in this chat. It neve
 4. Under **What happens**, choose the option with the shape's name, such as **Tod replies in threads**.
 5. Select **Add hook**. The next time the shape answers you, open the reply count under your message to read it.
 
-If you already have a personal hook asking for threaded replies, select **Edit**, choose the same option under **What happens**, then select **Save**. You don't need a **When** condition.
+If you already have a personal hook for threaded replies in this chat, select **Edit**, choose the same option under **What happens**, then select **Save**. You don't need a **When** condition.
 
 ## See, change, or remove hooks
 
@@ -75,9 +93,11 @@ The words under **When** are what the shape goes by. Write them so one message i
 
 ### Add a hook yourself
 
-1. In **Settings** → **Hooks**, select **Add**, or select one of the examples at the top.
-2. Choose **What happens**. For a hook that asks the shape to do something or stay quiet, fill in **When** and any instructions.
-3. Select **Add hook**. The hook is on right away.
+1. In **Settings** → **Hooks**, select **Add**, or **Add a hook** if the list is empty.
+2. Under **Applies to**, keep **This chat** or choose **Every chat** for your own messages across chats.
+3. Choose **What happens**. For **Every chat**, choose **The shape does something** or **The shape stays quiet**.
+4. Fill in **When** and any instructions. Threaded replies skip this step.
+5. Select **Add hook**. The hook is on right away.
 
 ## Try a message before you rely on a hook
 
@@ -88,10 +108,10 @@ Each hook with a **When** condition shows whether that message would set it off.
 
 ## Who a hook applies to
 
-- **Chat owners:** a hook you set applies to everyone's messages by default. Threaded replies apply only to your own messages. You can change or remove any hook there.
-- **Everyone else:** a hook you set applies to your own messages only. You can change or remove your own.
-- A hook is set up or changed only by the message of the person asking. A shape's reply, a reminder, or another member can't change your hooks.
-- Hooks run on messages from people. A shape's own replies never set one off.
+- **This chat** covers everyone's messages by default if you own the chat. Other members can set and manage their own hooks. Owners can manage all hooks set for this chat.
+- **Every chat** covers only your messages in chats with a shape. Other members, including chat owners, can't change these hooks.
+- [Threaded replies](#keep-replies-in-threads) apply only to your own messages in one chat.
+- Only new messages from people trigger message hooks. Shape replies and scheduled reminders never trigger them.
 
 ## When shapes reply without a hook
 
@@ -167,6 +187,12 @@ A hook that has the shape do something counts as a reply from that shape each ti
 ### The shape said it would keep doing something, but nothing happens
 
 Open **Settings** → **Hooks**. If the hook isn't listed, it wasn't set. Ask again in plain words, such as "From now on, read every link shared here", or add it with **Add**.
+
+### A hook works in only one chat
+
+Check for **Your messages in every chat** in **Settings** → **Hooks**. If the hook applies to only one chat, turn it off, then [add a new hook](#add-a-hook-yourself) and choose **Every chat**.
+
+If the hook already covers every chat, check that the other chat has an active shape. Include the names or places you want the shape to recognize in **When**, then [try a message](#try-a-message-before-you-rely-on-a-hook).
 
 ### A hook runs on messages it shouldn't
 
