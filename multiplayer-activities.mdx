@@ -1,7 +1,7 @@
 ---
 title: "Choices, polls, and shared activities"
-description: "Choose together, answer an offer, study, or keep a shared tracker in your chat with choice cards, polls, quizzes, widgets, games, and forms."
-keywords: ["choice cards", "Ask the group", "Settle", "live poll", "group poll", "quiz night", "RSVP form", "shared checklist", "shared widget", "Custom UI", "multiplayer activities", "group decisions", "multiplayer assistant"]
+description: "Choose together with cards, offers, polls, quizzes, games and forms, pin a shared widget or start a private checklist or scoreboard from a template."
+keywords: ["choice cards", "Ask the group", "Settle", "live poll", "group poll", "quiz night", "RSVP form", "shared checklist", "shared widget", "Pin as app", "pinned apps", "widget templates", "My widgets", "scoreboard", "Custom UI", "multiplayer activities", "group decisions", "multiplayer assistant"]
 sidebarTitle: "Shared activities"
 ---
 
@@ -15,6 +15,7 @@ These activities are available in free and Premium chats. Choice cards and custo
 - **Collect opinions or availability:** use a poll. A single vote doesn't ask the shape to take the next step; in a group chat, the shape follows up once everyone it asked has answered ([details](#when-the-shape-follows-up)).
 - **Answer questions with correct answers:** use a quiz card.
 - **Keep a tracker, small editor, or interactive explanation in the chat:** ask for a custom widget with shared progress.
+- [Start a private widget](#make-a-private-widget) to keep your own checklist, choice or score.
 - **Compare or play with people outside the chat:** use a shared activity page and its separate share link.
 
 ## Ask for an activity
@@ -155,6 +156,24 @@ Make a shared picnic tracker here, with a row for each person to enter what they
 
 The widget appears with the shape's reply. Signed-in chat members can use its controls, see saved changes, and return to the same state after reopening. It is part of the message; it is not a downloadable activity page or a separately published website. To involve people outside the chat, invite them under the chat's access rules or ask for a [shared activity page](#shared-activity-pages).
 
+### Pin a widget as an app
+
+Pin a guest counter, packing list or scoreboard to reopen it without finding the original message. Only you see the shortcut. Everyone in the chat still shares the same widget.
+
+1. While signed in, select **Pin as app** on the widget in the chat.
+2. Find **Apps** in the sidebar on a computer or under **Chats** on a phone.
+3. Select the app. It opens with the latest saved changes.
+
+Select **Open chat** to return to the conversation or **Refresh** to load saved changes now.
+
+**Check for updates** is **Off** by default. Choose **Every 15 minutes**, **Every hour** or **Every 24 hours** to flag new changes under **Apps**, even while the widget is closed.
+
+Refreshes and scheduled checks read only the saved widget and use no credits. For fresh information from outside the chat, such as new prices, ask the shape or [schedule a task](/tasks). Those requests can use [credits or allowances](/credits).
+
+Choose **Off** to stop checks. **Unpin** stops checks and removes your shortcut. The widget stays in the chat.
+
+If you lose access to the chat, checks stop. You can still unpin the unavailable app.
+
 ### Shared data and each person's entries
 
 A widget can keep common data everyone changes and a separate entry each person changes themselves. The per-person entry is **not private**: the widget and the shape can use everyone's entries, and the group can see the activity. Use [private booking forms or Saved details](/saved-details) for personal information that should not appear in a shared activity.
@@ -178,10 +197,32 @@ Widgets keep up to **32 KB of shared data** and **4 KB per person**, with up to 
 <Accordion title="For agents: the widget bridge">
   Custom widgets use the built-in `window.shapes` bridge. `shapes.state`, `shapes.people`, and `shapes.me` provide the saved state and participant information. `setState` changes shared data; `setMine` changes only the acting person's entry; `onState` receives updates. Per-person data remains shared with the chat.
 
+  For a signed-in participant, `shapes.me.key` identifies that person in `shapes.people` for this widget. Use the same key when saving an entry and showing it beside a name. If `shapes.me` is `null`, the viewer can only read.
+
   `sendPrompt` and `callTool` send an interaction to the shape as the person who tapped. Despite its name, `callTool` does not directly execute an outside service: it asks the shape to handle the named action with its normal access and controls. `open` opens a link after the person's interaction. This bridge does not install a third-party app or grant a connection.
 
   The creating shape uses `SHAPES_WIDGET` to show, read, or update its widget in this chat. Code is an HTML fragment or SVG of up to **40,000 characters**, with a title up to **80 characters**. Prompt text is limited to **500 characters**, and named-action arguments to **2 KB**. State objects support nesting up to **eight levels** and keys up to **64 characters**, without dots or a leading `$`. Embed fetched data instead of attempting network requests inside the widget.
 </Accordion>
+
+## Make a private widget
+
+Use a template for your own copy. For example, keep score for each game you play with friends and start the next game at zero.
+
+1. Sign in and choose **+ → Widgets** beside the message box. On a shape's reply with a widget, **⋯ → Widget templates** opens the same list.
+2. Choose **Day out** for a choice and packing list, **Study session** for a checklist or **Scoreboard** for points. You can try the controls in the preview.
+3. Select **Make a copy**. Your copy opens with the template's original labels, no selections and zero points.
+
+Only you can see your copies. Each copy uses the original shapes.inc template. It leaves out preview changes, chat messages, participant details and entries from shared widgets. To reopen the group's live widget and see everyone's updates, [pin it as an app](#pin-a-widget-as-an-app).
+
+### Edit or reuse a copy
+
+Open **+ → Widgets → My widgets** and select a copy. It shows the original template and version. Choices, checkmarks and scores save as you change them.
+
+- Select **Edit** to rename the widget, sections or items. Use **Add item** or **×** to change the list, then select **Save**.
+- Select **View template → Make a copy** to start fresh from the original template. Earlier copies keep their edits and progress.
+- Select the trash icon and confirm **Delete** to remove only that copy.
+
+You can keep up to **50 copies**. A section holds up to **12 items**. A choice needs at least two options. If a change fails or another device saved an edit, select **Reload** and check **My widgets** before trying again.
 
 ## Shared activity pages
 
@@ -237,7 +278,9 @@ If saving fails, read the card's error and check its current state before retryi
 
 ### A widget is unavailable or a change did not save
 
-Check membership and sign-in, reopen the chat, and read the widget's error. An unavailable widget may show only its title. If another person changed it at the same time, check the current value before trying your edit again. A widget can also reach its saved-data or per-person-entry limit.
+For a private copy, check that you're signed in to the same account and open [My widgets](#edit-or-reuse-a-copy). A preview doesn't save your changes.
+
+For a shared widget, check membership and sign-in, reopen the chat, and read the widget's error. An unavailable widget may show only its title. If another person changed it at the same time, check the current value before trying your edit again. A widget can also reach its saved-data or per-person-entry limit.
 
 If a button asks you to wait, allow five seconds before requesting another shape reply through that widget. If the widget needs a fix, ask its creating shape in the conversation; do not keep repeating a tap whose outcome is uncertain. A request for text only does not create choice cards or widgets.
 
