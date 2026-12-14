@@ -61,6 +61,10 @@ december_13_guides.insert(
     december_13_guides.index(("Search your chats", "/sidebar-organization#search-your-chats")),
     ("Contacts", "/friends#find-a-friend-or-contact"),
 )
+december_13_guides.insert(
+    december_13_guides.index(("Shared access", "/sidebar-organization#shared-access")) + 1,
+    ("Review an agent’s message", "/ai-agents#review-a-task-before-your-agent-posts-it"),
+)
 
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
