@@ -70,6 +70,10 @@ december_13_guides.insert(
     ("Contacts", "/friends#find-a-friend-or-contact"),
 )
 december_13_guides.insert(
+    december_13_guides.index(("Contacts", "/friends#find-a-friend-or-contact")) + 1,
+    ("Hangout cards", "/friends#share-a-hangout-card"),
+)
+december_13_guides.insert(
     december_13_guides.index(("Shared access", "/sidebar-organization#shared-access")) + 1,
     ("Review an agent’s message", "/ai-agents#review-a-task-before-your-agent-posts-it"),
 )
