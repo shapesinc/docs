@@ -649,7 +649,13 @@ pre,
     margin-top: 2.2em !important;
   }
 
-  #content-area .prose :is(#see-who-you-blocked, #find-a-setting) {
+  #content-area .prose :is(
+    #see-who-you-blocked,
+    #find-a-setting,
+    #share-a-hangout-card,
+    #compare-picks-with-a-friend,
+    #revoke-a-link
+  ) {
     scroll-margin-top: 9rem;
   }
 }
