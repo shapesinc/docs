@@ -1,7 +1,7 @@
 ---
 title: "Tasks, reminders, and watches"
-description: "Set group reminders and routines, watch your inbox and flights, hand work to another chat, and pause or cancel schedules in Settings → Tasks."
-keywords: ["reminders", "recurring tasks", "routines", "pause a reminder", "watches", "scheduled checks", "flight alerts", "Settings Tasks", "cancel a reminder", "multiplayer assistant", "follow-ups"]
+description: "Set group reminders, watch your inbox and flights, hand work to another chat, and review messages for private follow-ups in Settings → Tasks."
+keywords: ["reminders", "recurring tasks", "routines", "pause a reminder", "watches", "scheduled checks", "flight alerts", "Settings Tasks", "cancel a reminder", "multiplayer assistant", "follow-ups", "review messages", "Telegram", "WhatsApp", "Messages on Mac"]
 sidebarTitle: "Tasks and reminders"
 ---
 
@@ -45,6 +45,33 @@ Remind this chat on Friday at 6 p.m. Pacific time to add our available travel da
 ```
 
 Check the saved reminder's time in **Tasks**. At the scheduled time, the reminder appears in the chat; people still need to supply their answers. Ask the shape to summarize the replies or make a [poll](/multiplayer-activities#vote-in-a-poll-card) for the remaining options. Scheduling the reminder does not choose a date or make a booking.
+
+## Review messages for missed requests
+
+Open **Settings** → **Tasks** → **Review messages** to check one conversation for questions you missed. The review runs in memory on your device without AI. It doesn't upload the conversation, connect to your messaging account or start a watch.
+
+Choose the app and bring in only messages you have permission to use.
+
+| App | What to use |
+| --- | --- |
+| Telegram | In Telegram Desktop, open one private chat or private group and choose **Export chat history**. Select JSON and open the resulting `result.json`. Full account exports aren't supported. |
+| WhatsApp | Open the chat and choose **Export chat** → **Without media**. Extract the `.txt` file first if you get a ZIP. Use an Android or iPhone export with numeric dates. If the chat blocks exports, leave it out. |
+| Messages on Mac | Copy the text you want to review from one conversation and paste it into **Review messages**. |
+
+If the review lists senders, select your own entry to flag your commitments. If two people share a name and you can't tell which is yours, choose **Not sure**. The review treats each line pasted from Messages on Mac as a separate entry with an unknown sender.
+
+The review uses question marks and common English phrases to suggest requests. **You replied later** means another message from the selected sender appears later in the export. Select **Show all** to see whether it answered the request and check for anything the suggestions missed.
+
+### Save a private follow-up
+
+1. Select **Follow up** on a message.
+2. Write your own note, such as “Confirm the picnic headcount.” The note starts blank.
+3. Choose a due time.
+4. Select **Save follow-up**. Your note, the app name and the due time appear in **Tasks** for your account only.
+
+Check **Tasks** to see what's due. A private follow-up doesn't send an alert, post in a chat or contact anyone.
+
+Select **Clear review** to discard the local copy. To check newer messages, bring in a fresh export or selection. Clearing the review leaves saved follow-ups in **Tasks**. Select **Remove** on a follow-up to delete it.
 
 ## See and cancel your tasks
 
@@ -135,7 +162,9 @@ Reopening resumes a pending occurrence. Missed recurring slots are skipped rathe
 
 ## Limits
 
-- A new reminder or task must start within the next **30 days**. Recurring work can continue after that first run.
+- A message review accepts up to **2 MB** and **10,000** Telegram entries or lines of text at a time. If an export is too large, choose a smaller selection where the app supports it.
+- You can keep up to **100** private message follow-ups. Remove one to make room for another.
+- A new reminder or scheduled task must start within the next **30 days**. Recurring work can continue after that first run.
 - Fixed repeat intervals can range from **5 minutes to 30 days** for reminders. A task the shape works on each time, and a check that uses general tools instead of the built-in Gmail/GitHub sources, repeats no faster than **15 minutes**. A task set up before this 15-minute limit keeps its interval when you edit it.
 - You can have up to **30** reminders, routines and watches at once, across all your chats. To set up another, cancel or change one in **Settings** → **Tasks**, or ask the shape to list them.
 - Watches normally check hourly unless you ask for another cadence. Faster fixed-interval checks slow down after two quiet hours; overnight they can slow further. Daily, weekly, and monthly schedules keep their calendar cadence. Watches are periodic checks, not a continuous live feed.
