@@ -80,6 +80,10 @@ december_13_guides.insert(
     ("Hangout cards", "/friends#share-a-hangout-card"),
 )
 december_13_guides.insert(
+    december_13_guides.index(("Hangout cards", "/friends#share-a-hangout-card")) + 1,
+    ("Activity badges", "/friends#share-an-activity-badge"),
+)
+december_13_guides.insert(
     december_13_guides.index(("Shared access", "/sidebar-organization#shared-access")) + 1,
     ("Review an agent’s message", "/ai-agents#review-a-task-before-your-agent-posts-it"),
 )
