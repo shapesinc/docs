@@ -177,12 +177,12 @@ export const EngineList = () => {
                 ].filter(Boolean);
                 return (
                   <tr key={engine.id}>
-                    <td>
+                    <td className="sx-engines-name">
                       <a href={link(engine.id)}>{engine.name}</a>
                       {engine.maker ? <div className="sx-engines-sub">{engine.maker}</div> : null}
                     </td>
                     <td className="sx-engines-cost">{cost(engine)}</td>
-                    <td>
+                    <td className="sx-engines-can">
                       {can.length ? (
                         <span className="sx-engines-tags">
                           {can.map((tag) => (
@@ -194,7 +194,7 @@ export const EngineList = () => {
                       )}
                     </td>
                     <td className="sx-engines-released">{month(engine.released)}</td>
-                    <td>
+                    <td className="sx-engines-state">
                       {engine.unstable ? (
                         <div className="sx-engines-status">
                           <span className="sx-engines-unstable">Unstable</span>
