@@ -1,5 +1,14 @@
 # Documentation architecture
 
+## Personal file library (December 13, 2026)
+
+Keep the Library steps in `files-and-attachments.mdx`. Library lists generated
+files across chats the viewer belongs to. Media & Files searches one chat.
+Removing a file from Library hides its existing versions for that person only.
+Leaving a chat ends Library access to its files without revoking public links
+or deleting downloads. Publish these steps once Library is available on
+shapes.inc. Record the checks and remaining gaps in the PR.
+
 ## One sidebar and personal folders (December 13, 2026)
 
 Workspaces are retired as a user-facing concept. Separate chat lists made
