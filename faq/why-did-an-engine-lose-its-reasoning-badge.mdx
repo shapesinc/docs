@@ -1,7 +1,7 @@
 ---
 title: "Why did an engine lose its Reasoning badge or Reasoning effort?"
 description: "See how shapes.inc checks AI Engine capabilities and why reasoning levels vary by engine."
-keywords: ["Reasoning badge missing", "badges disappeared", "lost reasoning", "Reasoning effort missing", "Reasoning effort greyed out", "This AI Engine does not support reasoning", "Gemma reasoning", "Gemma 4 31B reasoning", "Actions badge", "Native Vision", "engine capabilities", "thinking removed"]
+keywords: ["Reasoning badge missing", "badges disappeared", "lost reasoning", "Reasoning effort missing", "Reasoning effort greyed out", "Reasoning settings are unavailable for this AI Engine", "This AI Engine does not support reasoning", "Gemma reasoning", "Gemma 4 31B reasoning", "Actions badge", "Native Vision", "engine capabilities", "thinking removed"]
 ---
 
 A badge disappears when shapes.inc can no longer confirm that the AI Engine supports that feature. For reasoning, shapes.inc checks the capabilities the provider lists as well as test replies. A short answer without visible thinking won't remove the **Reasoning** badge when the provider confirms support.
@@ -23,13 +23,14 @@ A badge disappears when shapes.inc can no longer confirm that the AI Engine supp
 - If shapes.inc can no longer confirm a capability, its badge disappears until a later check confirms it.
 - An engine that loses its tool-use result leaves the engine list chats offer until the check passes again. See [why chats show fewer engines](/faq/why-do-i-see-fewer-engines-in-agent-chats).
 
-## "This AI Engine does not support reasoning"
+<span id="this-ai-engine-does-not-support-reasoning" />
+## Reasoning settings are unavailable for this AI Engine
 
-**Engine settings** shows this message, with **Reasoning effort** greyed out, when the selected engine has no confirmed reasoning result. Other settings in the panel still work. When the check passes again, **Reasoning effort** comes back with the levels the engine supports.
+When shapes.inc can't confirm that the AI Engine supports reasoning, **Reasoning effort** is greyed out. Other settings in **Engine settings** still work. Choose an engine with the **Reasoning** badge to change the setting now.
 
 If you see **High** but no **Max**, the selected engine doesn't offer **Max**. Higher effort can take longer and use more credits.
 
-If you switch engines, your saved level can appear greyed out. The new engine uses its default until you [choose a level it supports](/aienginecheatsheet#set-reasoning-effort). Switch back without changing the setting and your saved level applies again.
+If you switch engines and your saved level is greyed out, the new engine uses its default until you [choose a level it supports](/aienginecheatsheet#set-reasoning-effort). On engines without levels, a saved level appears as **On**. Switch back without changing the setting to use your saved level again.
 
 <span id="should-i-switch-engines" />
 ## Whether to switch engines
