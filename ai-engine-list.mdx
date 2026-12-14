@@ -1,0 +1,43 @@
+---
+title: "AI engine list"
+sidebarTitle: "AI engine list"
+description: "Every AI engine on shapes.inc right now: what a reply costs, what it can do, and why an engine is Unstable."
+keywords: ["AI engine list", "all engines", "which engines", "free engines", "premium engines", "engines for work", "Unstable", "why is an engine unstable", "engine status"]
+---
+
+import { EngineList } from "/snippets/engine-list.jsx";
+
+This page lists every AI engine on shapes.inc, live from the same catalog the engine picker uses. It changes on its own as engines are added, change price, or fail their health checks.
+
+- **Free:** replies don't use credits. A premium engine shows what a typical reply costs in credits.
+- **For work:** the engines the picker lists first for tasks. See [Engines in chats](/aienginecheatsheet#engines-in-chats).
+- **Can:** what the engine passed in shapes.inc's checks. **Images** understands images, **Thinks** thinks before replying, **Actions** takes actions.
+- **Unstable:** failing shapes.inc's automatic health checks right now. The reason shows what failed. Every engine is rechecked automatically, and the label clears on its own once it passes.
+
+Not sure which engine is best for you? Start with the engine picker's **Recommended** engines, or filter this list to free engines or engines for work.
+
+To switch a chat's engine, see [AI engines](/aienginecheatsheet#switch-engines-in-a-chat).
+
+<EngineList />
+
+## Why an engine is Unstable
+
+shapes.inc sends every engine short test replies on a schedule. An engine that fails is labelled **Unstable** until it passes again, and the list shows why:
+
+- **The provider is refusing requests:** the company that runs the engine turns away shapes.inc's requests for it.
+- **None of our providers serve it right now:** no provider shapes.inc uses offers this version yet.
+- **No provider within our price limit:** the engine is up, but not at a price shapes.inc can offer.
+- **The provider is returning errors:** its servers fail the test reply.
+- **The provider is rate-limiting:** it's turning away requests because it's busy.
+- **Not answering in time:** the test reply doesn't finish in time.
+- **The provider stopped serving it:** the engine is no longer offered.
+- **Doesn't answer a normal chat message:** the engine is built for another job, such as pulling data out of text.
+- **Failed only some test replies:** it answers some of the time. An engine has to pass every test reply.
+
+shapes.inc can't fix an engine on the provider's side. Pick another engine while it's Unstable; your chat keeps its history.
+
+## Related
+
+- [AI engines](/aienginecheatsheet): switch a chat's engine and pick one for the task.
+- [What does Unstable mean?](/faq/what-does-it-mean-if-an-engine-is-labelled-unstable): the short answer.
+- [Credits](/credits): what premium replies cost and what happens when you run out.

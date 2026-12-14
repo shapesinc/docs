@@ -1,0 +1,21 @@
+name: Instagram saves
+on:
+  pull_request:
+    paths:
+      - examples/instagram-saves.html
+      - scripts/test-instagram-saves.cjs
+      - .github/workflows/instagram-saves.yml
+permissions:
+  contents: read
+jobs:
+  offline-picker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install browser driver for the runner's Chrome
+        run: npm install --prefix "$RUNNER_TEMP/driver" --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.62.1
+      - name: Exercise the offline download at desktop and phone widths
+        run: NODE_PATH="$RUNNER_TEMP/driver/node_modules" node scripts/test-instagram-saves.cjs
