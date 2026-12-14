@@ -121,7 +121,7 @@ Follow the terminology rules in `AGENTS.md` for authored public labels, explanat
 
 ## Validation
 
-This repository is a Mintlify MDX site with no application TypeScript project or package test suite. For documentation changes:
+This repository is a Mintlify MDX site. The standalone Instagram picker has a [browser test](../scripts/test-instagram-saves.cjs). For documentation changes:
 
 1. Verify product terminology in the deployed UI. Source identifiers and older screenshots do not establish current labels. Inspect text, metadata, navigation, image text, and link labels.
 2. Check `docs.json` parses and all navigation pages exist.
