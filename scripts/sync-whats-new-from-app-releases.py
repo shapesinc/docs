@@ -51,6 +51,12 @@ GUIDES = {
     "2026-10-04": [("Where everything moved", "#where-everything-moved"), ("Voice messages", "/faq/how-do-i-use-voice-messages"), ("Regenerate a reply", "/regeneration"), ("Credits", "/credits")],
 }
 
+# Keep the AI Engine guides together as the weekly release gains other links.
+december_13_guides = GUIDES["2026-12-13-chat-folders"]
+december_13_guides.insert(
+    december_13_guides.index(("AI engine list", "/ai-engine-list")),
+    ("Reasoning effort", "/aienginecheatsheet#set-reasoning-effort"),
+)
 
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
