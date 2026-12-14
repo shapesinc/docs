@@ -1,5 +1,15 @@
 # Documentation architecture
 
+## Website chat and private requests (December 13, 2026)
+
+Hold publication until the shapes-chat database migration, login return,
+existing group chat and private request flow are verified and released.
+The guide lives under Shared access in `sidebar-organization.mdx`. It describes
+a link for existing members, a named owner and a private note. Keep it separate
+from connected app permissions, invitations, customer service and staffed
+support. Check the page, its two index links and Markdown exports at release.
+Add release notes only after the feature ships.
+
 ## One sidebar and personal folders (December 13, 2026)
 
 Workspaces are retired as a user-facing concept. Separate chat lists made
