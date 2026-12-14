@@ -15,7 +15,7 @@ Most assistants remember a conversation as a sliding window of recent messages p
 - **Understood, not just stored.** Each chat's history is also distilled into standalone facts linked in a memory graph, where a newer fact updates an older one, so a shape knows what's true now and what used to be. See [inside the chat history engine](#inside-the-chat-history-engine).
 - **Multiplayer.** Memory records who said what, so a shape can tell your preference from your friend's, and a chat note is shared with everyone in the chat on purpose.
 - **Scoped.** Personal, chat, and group memory are separate, and you choose where a note goes.
-- **Connected.** A chat in a shared group starts with background from your other chats in it, a new private chat starts with background from the chats everyone in it shares, and a shape can search your other chats when you ask.
+- **Connected.** A new private chat starts with background from chats everyone in it shares. In an existing shared group, a shape can draw on your other chats there. It can also search your other chats when you ask.
 - **Verifiable.** Asked about the past, a shape finds the moment and opens the original messages before it answers, instead of guessing from a summary.
 - **Bounded.** Automatic recall only draws on chats you've joined. In a shared group, you can also ask a shape to search group chats there you haven't joined. Recall never grants permission to act anywhere.
 
@@ -195,7 +195,7 @@ flowchart LR
 
 **Tips**
 
-- **Open with the project or tool by name.** A new chat in a shared group uses your first message to look up background. Try “Set up the launch checklist for Orbit, same conventions as the Orbit planning chat.”
+- **Name the project or tool.** In an existing group, this helps the shape find relevant background. Try “Set up the launch checklist for Orbit, same conventions as the Orbit planning chat.”
 - **Give chats descriptive titles.** Group memories name their chat, and you can ask about a chat by title. Try “Check what the train tickets chat decided.”
 - **Put team rules in group notes.** A group note applies to every chat in the group. A chat note only applies in that chat.
 
