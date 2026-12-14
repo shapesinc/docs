@@ -1,19 +1,19 @@
 ---
 title: "Make a shape"
-description: "Create a shape with a soul, knowledge, and a voice for your group, then edit it in Settings → Your shapes."
-keywords: ["make a shape", "create a shape", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "SOUL.md", "IDENTITY.md", "OpenClaw", "Meta Muse", "import soul", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio", "system prompt", "post-history instructions", "first message", "greeting", "example dialogue", "world info", "model", "temperature", "max tokens", "context size", "where do I put"]
+description: "Make a shape for your group, test it in the editor and choose where it uses what it learns from your feedback."
+keywords: ["make a shape", "create a shape", "Review learning", "Learned", "Applies to", "shape feedback", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "SOUL.md", "IDENTITY.md", "OpenClaw", "Meta Muse", "import soul", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio", "system prompt", "post-history instructions", "first message", "greeting", "example dialogue", "world info", "model", "temperature", "max tokens", "context size", "where do I put"]
 sidebarTitle: "Build a shape"
 ---
 
-A shape is its soul, knowledge, voice, and profile. You create one and edit it in **Settings** → **Your shapes**. Creating one is optional; you can start with [New chat](/create-a-chat).
+A shape uses its **Soul**, knowledge and voice to work with your group. Start with [New chat](/create-a-chat) to use an existing shape or ask for one of your own.
 
-Give your shape a clear job: help a study group learn, compare options for a household decision, or contribute to a team project. Describe whose preferences it considers and what useful work looks like.
+Describe what your group wants to do together, whose preferences matter and what to check before taking action. You can [review what a shape learns](#learn-in-the-chat) even if someone else made it.
 
 [How to make a shape](/faq/how-to-make-a-shape) is a shorter walkthrough with screenshots.
 
 ## Start a new shape
 
-Sign in at [shapes.inc](https://shapes.inc). In **New chat**, ask a shape to make a personal agent you own and can use across chats.
+Sign in at [shapes.inc](https://shapes.inc) and select **New chat**. Send this message to create a shape you can use in other chats.
 
 ```text wrap
 Make a shape named Rue for my account to use in other chats. Leave it out of this chat. Rue checks our household bills, includes fees in the total, asks the account owner before paying and only reports a bill paid when there's a receipt. Only create the shape today.
@@ -88,28 +88,55 @@ Your shape is ready to chat and appears in **Settings** → **Your shapes**. You
 
 ### Learn in the chat
 
-Give a shape feedback where you already talk. For example, if it rewrites a whole invitation, tell it what went wrong.
+A shape can learn from your feedback whether you're chatting or asking it to do something. If it rewrites a whole invitation, tell it in the same chat what to fix.
 
 ```text wrap
 I asked you to change the time. Keep the rest of the invitation in my words.
 ```
 
-A shape can compare its replies and check whether the revision fixed your complaint without introducing another problem. When you ask for a specific format, such as exactly two questions, it can test a new approach on the next similar request. If a tool reports that a message was drafted, it can check a claim that the message was sent. Learning never repeats an outside action.
+The shape can compare the drafts and learn to check that only the requested parts changed. It can also test a format on a new request or check a tool’s result before claiming it sent a message. Learning never repeats an outside action.
 
-**Learned** appears under a reply when a shape keeps a tested approach. Select it to see what changed and how many times the shape has used it since. Choose **Forget** to remove that approach. There's no need to approve each improvement or to own the shape.
+**Learned** appears under a reply when the shape keeps a tested approach. The shape chooses where to use the approach without asking for approval.
 
-An approach is private to you and that shape in this chat or thread. It has no fixed expiry. A shape keeps a limited set of recent approaches and can drop one that fails. Editing or deleting the messages it learned from can also stop it using that approach. A check can miss a mistake, especially with open-ended requests. The count tells you how often an approach was used, not how often the entire answer was right.
+| Label | When it applies to you |
+| --- | --- |
+| **This chat** | With any shape here. **This thread** stays in one thread. |
+| **With Rue** | With Rue in any of your chats. |
+| **All chats** | With any shape on your account. |
+
+A correction usually stays in the chat. Rue can reuse a receipt check across chats. If the same editing approach works for you in several chats with Rue, Rue can keep it for you too.
+
+An approach that works with different shapes in different chats can apply to your whole account. You can also say “across all my chats” when giving feedback.
+
+Only you see your list. In a group chat, others can read the replies to you. Leave private details out of an approach.
+
+### Review what a shape learned
+
+1. Select **Learned** under a reply or choose **Review learning** in the chat menu. For the whole list, open **Settings** → **Memories** → **Review learning**.
+2. Select **Edit**. You can change the wording (up to 240 characters).
+3. Under **Applies to**, choose the original chat or thread, the shape that learned it, or all your chats.
+4. Select **Save**. The entry shows where your change applies.
+
+Your edits apply to similar requests. Only you can expand where an edited approach applies.
+
+To remove an approach, choose **Delete** and confirm. Previous messages stay in place. A shape can learn it again from new feedback.
+
+**Uses** counts replies that used an approach. A check can miss mistakes. A shape can drop an approach if a later check fails or if you change, delete or lose access to its source messages.
+
+Entries have no fixed expiry. Each chat, thread and shape keeps up to 48 recent entries for you, plus up to 48 for **All chats**. The combined limit is 384, including pending checks and records of changes to memories and instructions.
 
 ### Instructions and memories
 
-- **Instructions** guide everyone in a chat. A chat owner's feedback can update a rule the shape learned earlier. For instance, “From now on, give us two options for movie night instead of five.” A shape leaves instructions you typed into settings alone.
-- **Memories** keep details you want to reuse. For example, “Correct my saved rehearsal day from Friday to Sunday.” A correction keeps the note's original audience.
+- [Chat instructions](/custominstructions-chats) guide everyone in the chat. A chat owner can correct a rule the shape learned earlier. The shape leaves instructions you typed in settings alone.
+- [Saved memories](/memory#manage-memories) keep details like a changed rehearsal day. A correction keeps the note's original audience.
 
-When you see a saved or updated instruction or memory under a reply, select it and choose **Manage** to review or change the original. Chat and workspace notes can be shared even though your list of changes is private.
+Select a saved or updated instruction or memory under a reply and choose **Manage**. People with permission can edit shared instructions or notes there.
 
 ### Practice in the editor
 
 Open **Settings** → **Your shapes**, select your shape and open [**Try**](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit). Use the [**Formless** AI Engine](/faq/how-do-i-edit-my-shapes-personality#choose-the-ai-engine-for-try). Practice is text only and separate from your chats.
+
+Send this message in **Try** to check how the shape handles a missing receipt.
 
 ```text wrap
 Practice with these fictional details only. Our water bill is $64 plus a $3 fee. The $67 payment attempt timed out. We have no receipt. Should we pay again?
