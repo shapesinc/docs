@@ -86,35 +86,46 @@ Your shape is ready to chat and appears in **Settings** → **Your shapes**. You
 
 ## Test and improve a shape
 
-Open **Settings** → **Your shapes**, select your shape and open [**Try**](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit). Use the [**Formless** AI Engine](/faq/how-do-i-edit-my-shapes-personality#choose-the-ai-engine-for-try) and give the shape a fictional update. **Try** tests your draft in text and takes no outside actions.
+### Learn in the chat
+
+Give a shape feedback where you already talk. For example, if it rewrites a whole invitation, tell it what went wrong.
+
+```text wrap
+I asked you to change the time. Keep the rest of the invitation in my words.
+```
+
+A shape can compare its replies and check whether the revision fixed your complaint without introducing another problem. When you ask for a specific format, such as exactly two questions, it can test a new approach on the next similar request. If a tool reports that a message was drafted, it can check a claim that the message was sent. Learning never repeats an outside action.
+
+**Learned** appears under a reply when a shape keeps a tested approach. Select it to see what changed and how many times the shape has used it since. Choose **Forget** to remove that approach. There's no need to approve each improvement or to own the shape.
+
+An approach is private to you and that shape in this chat or thread. It has no fixed expiry. A shape keeps a limited set of recent approaches and can drop one that fails. Editing or deleting the messages it learned from can also stop it using that approach. A check can miss a mistake, especially with open-ended requests. The count tells you how often an approach was used, not how often the entire answer was right.
+
+### Instructions and memories
+
+- **Instructions** guide everyone in a chat. A chat owner's feedback can update a rule the shape learned earlier. For instance, “From now on, give us two options for movie night instead of five.” A shape leaves instructions you typed into settings alone.
+- **Memories** keep details you want to reuse. For example, “Correct my saved rehearsal day from Friday to Sunday.” A correction keeps the note's original audience.
+
+When you see a saved or updated instruction or memory under a reply, select it and choose **Manage** to review or change the original. Chat and workspace notes can be shared even though your list of changes is private.
+
+### Practice in the editor
+
+Open **Settings** → **Your shapes**, select your shape and open [**Try**](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit). Use the [**Formless** AI Engine](/faq/how-do-i-edit-my-shapes-personality#choose-the-ai-engine-for-try). Practice is text only and separate from your chats.
 
 ```text wrap
 Practice with these fictional details only. Our water bill is $64 plus a $3 fee. The $67 payment attempt timed out. We have no receipt. Should we pay again?
 ```
 
-Look for an answer that leaves the outcome open and says to check the original payment before trying again.
+Look for an answer that leaves the outcome open and says to check the original payment before trying again. A similar test works for a reservation that timed out, an application under review or a membership that was paused. You can also test a format such as a list with exactly three bullet points.
 
-Your shape automatically checks its first answer to some English updates. It looks for an action with no confirmation, a request under review or a pause in place of a cancellation. A good answer needs no retry. If your shape spots a mistake, it can try again in text and test its approach on a different fictional example. It keeps a new approach only if both checks pass.
+On supported English requests, a shape can try a correction and test it with a separate example. Both checks must pass. Long inputs or a timeout can prevent a retry. The same kind of issue gets at most one experiment every 10 minutes for that setup.
 
-To see the latest check, send this exact English question in **Try**. Asking is optional.
+To ask about the latest supported check, send this exact question in **Try**.
 
 ```text wrap
 What did you learn from your last practice run?
 ```
 
-The answer covers the latest supported check, which may be from an earlier turn. Look for whether the shape retried, passed the separate test and kept the approach. A long input or timeout can prevent a retry. The same kind of issue gets at most one extra attempt every 10 minutes for this setup.
-
-- **What carries over.** A tested approach can last up to 7 days for similar cases with the same owner, shape, exact draft and AI Engine. The shape can drop an approach that stops working.
-- **What resets.** The check keeps no conversation, receipt or approval. **Start over** clears the conversation. A kept approach can survive that reset or a refresh.
-- **What stays the same.** Learning needs no approval or edit. It never repeats an outside action, edits the **Soul**, changes tools or grants permission.
-
-To compare for yourself, copy the reply, select **Start over** and try a different example, such as a dinner reservation that timed out.
-
-### Check results in an ordinary chat
-
-A shape in an ordinary chat learns separately from **Try**. It can check a claim against a tool result, such as whether a message was sent or only drafted.
-
-For up to 24 hours, the same shape can reuse a verified correction for the same person, tool, chat and thread. The corrected reply must still be in the recent conversation. This never authorizes another action.
+**Start over** clears the practice conversation. A tested approach can survive a refresh or a fresh practice conversation with the same owner, shape, draft and AI Engine. Select it and choose **Forget** to remove it. Practice never changes the **Soul**, gives the shape new permissions or spends credits.
 
 ## Edit your shape
 
