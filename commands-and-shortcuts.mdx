@@ -1,7 +1,7 @@
 ---
 title: "Commands and shortcuts"
 description: "Use slash commands in the message box, queue a message while a shape is working, and use keyboard shortcuts and phone gestures on shapes.inc."
-keywords: ["slash commands", "keyboard shortcuts", "queue messages", "composer commands", "mobile gestures", "remember command", "compact command", "shapes.inc shortcuts"]
+keywords: ["slash commands", "saved prompts", "prompt library", "custom commands", "keyboard shortcuts", "queue messages", "composer commands", "mobile gestures", "remember command", "compact command", "shapes.inc shortcuts"]
 sidebarTitle: "Commands and shortcuts"
 ---
 
@@ -50,7 +50,16 @@ These commands show a **chat owner only** label and appear only for chat owners.
 
 The menu also lists **Your custom commands**: reusable instructions you save once and attach with **/**. Select **Manage custom commands →** in the menu to create or edit them. If you haven't saved any yet, the entry reads **Create your first custom command →**.
 
-A custom command is personal. It appears only in your own menu, in every chat.
+Saving a command adds it to your own menu. It doesn't publish it in the [Prompt library](/prompt-library). **When you send a message with a command attached, people who can see the message also get its instructions.** Remove the chip before sending if you want to keep those instructions private.
+
+#### Find a prompt
+
+1. Type **/** and open **Manage custom commands →** or **Create your first custom command →**.
+2. Search **Saved** by name, instructions, description or trigger phrase. To start from an example, select **Prompt library** and search there.
+3. Select a result to read it. **Copy** puts the instructions on your clipboard.
+4. To keep an example, select **Save as custom command**. Review the name and instructions, then select **Create command**. It appears in **Saved**.
+
+If you already have a command with the same name, change the name and try again. If the list fails to load, select **Try again**.
 
 #### Write a custom command
 
@@ -62,7 +71,7 @@ A custom command is personal. It appears only in your own menu, in every chat.
 6. Write the **Instructions**: what the shape does when the command is attached.
 7. Select **Create command**. A confirmation shows the new command, such as **Saved /summarize**.
 
-For example, instructions for a `/summarize` command:
+Start with an [in-chat prompt](/prompt-library-in-chat) or write your own. For example, you could save this as `/summarize`.
 
 ```text wrap
 Summarize the last day of this chat in five bullets. List open questions and who owes what at the end.
@@ -74,11 +83,19 @@ Summarize the last day of this chat in five bullets. List open questions and who
 2. Select it under **Your custom commands**. It attaches to your message as a chip in the message box.
 3. Type the rest of your message and send it. The shape that replies follows the command's instructions for that message.
 
-To drop a command before sending, select the remove button on its chip. A command attached by a trigger phrase shows **auto** on its chip. Your sent message shows the command as a chip, and other signed-in people in the chat can select **+** on it to save a copy to their own custom commands.
+To drop a command before sending, select the remove button on its chip. A command attached by a trigger phrase shows **auto** on its chip.
+
+#### Save a command from a chat
+
+1. Find a message where someone else used a command.
+2. Select the command name to read its instructions, then **Save as custom command**. To save directly, select **+** on the command.
+3. Type **/** in the message box. Your copy appears under **Your custom commands**.
+
+Your copy is independent. Editing it leaves the original unchanged. If you already have a command with that name, the existing one stays in place. Older messages without the instructions have no **+** button.
 
 #### Edit or delete a custom command
 
-Open the **Custom commands** list from **Manage custom commands →**. Select the pencil to edit a command, then **Save changes**. Select the trash icon to delete one. Deleting takes effect right away, with no confirmation step.
+Open the **Custom commands** list from **Manage custom commands →**. Select the command in **Saved**, then the pencil to edit it. Choose **Save changes**. Select the trash icon to delete one. Deleting takes effect right away, with no confirmation step.
 
 #### Custom command limits
 
