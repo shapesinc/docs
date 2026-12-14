@@ -2,18 +2,22 @@
 
 ## One sidebar and personal folders (December 13, 2026)
 
-Workspaces are retired as a product concept. Organizing or finding a chat no
-longer needs setup or a switch between separate chat lists. Keep one sidebar
-and explain personal folders in `sidebar-organization.mdx`. Retain the old
-category FAQ URL, the `workspaces` and `move-a-chat-to-another-workspace`
-anchors, and historical release text so old links still help readers.
+Workspaces are retired as a user-facing concept. Separate chat lists made
+conversations harder to find, and opening one chat could silently change where
+the next one started. Keep a single sidebar and private folders. Keep workspace
+selection, setup, transfers, and invitations out of the current guides, even
+under a different name.
 
-A folder affects one person's sidebar. It never grants access or combines
-memories. Existing group memberships, group notes, Slack connections and chat
-transfers still have consequences for other people. Keep those controls under
-**Shared access** distinct from both personal filing and access to connected
-apps. A title icon helps readers distinguish chats without pictures. Symbols
-can repeat, and matching uses local rules with no AI call.
+Home, New chat, search, and starting a DM don't inherit a saved selection or
+the last room. Links to existing chats still open those chats with the same
+permissions. When two DMs share a peer, explain how to pick the right history.
+Filing a chat never grants access or combines memories. **Shared access** is
+for existing memberships, notes, and Slack connections, separate from access to
+connected apps. Matching a title icon uses local rules with no AI call.
+
+Keep the category FAQ URL and the old heading anchors in
+`sidebar-organization.mdx` so saved links still reach current help. Keep dated
+release history and sync the current release from shapes-chat.
 
 Publish after the corresponding shapes-chat change. If its defaults roll back,
 revert the matching guides and sync What's new from the restored app releases.
