@@ -2,7 +2,7 @@
 title: "Memory"
 sidebarTitle: "Memory"
 description: "See what a shape remembers in one chat, across chats, and with other people, and view, edit, or delete its memories."
-keywords: ["memory", "memories", "Manage memories", "remember", "chat history", "long-term memory", "short-term memory", "workspace memory", "cross-chat memory", "/remember", "/compact", "/clear"]
+keywords: ["memory", "memories", "Manage memories", "remember", "chat history", "long-term memory", "short-term memory", "group memory", "cross-chat memory", "/remember", "/compact", "/clear"]
 ---
 
 A shape remembers what your group has shared: decisions, preferences, and details that matter later. Memory is selective, not a perfect record. Check important details and correct anything a shape gets wrong.
@@ -27,7 +27,7 @@ flowchart LR
   Q --> N["Saved notes"]
   Q --> L["Long-term memories"]
   Q --> H["Chat history"]
-  Q --> W["Workspace memory<br/>in a workspace"]
+  Q --> W["Group memory<br/>in a shared group"]
   I["Instructions"] --> P["What the shape reads"]
   S["Short-term memory<br/>recent messages"] --> P
   N --> P
@@ -40,11 +40,11 @@ flowchart LR
 - **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. How many it reads depends on your plan; see [limits by plan](#chatting-reply-limits-by-plan).
 - **Chat history:** everything that has happened in this chat. When you send a message, the shape finds the moments in the chat's history that relate to it (names, decisions, promises, running jokes, details) and reads them with the dates they were said. This covers messages that left short-term memory long ago, and messages from before the shape joined the chat. Recent messages win when something has changed since. Behind it, the chat is kept both as text and as linked facts, so a shape knows what's true now and what used to be ([how](/memory-under-the-hood#inside-the-chat-history-engine)). Chat history is per chat: it never looks into other chats.
 - **Long-term memories:** summaries a shape writes about its conversations as they happen. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
-- **Saved notes:** things people asked a shape to remember, or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **workspace**. Notes are the most reliable kind of memory: a saved note comes up whenever it is relevant, and you decide its exact wording.
-- **Workspace memory (chats in a workspace):** relevant summaries from the other chats in the same workspace that you are also in, so a new chat starts with the apps, projects, trackers, and rules your other chats already set up. Each memory names the chat it came from.
+- **Saved notes** are things people asked a shape to remember or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **group**. You choose the exact wording and the shape reads the note when it’s relevant.
+- **Group memory** brings in relevant summaries from other chats you belong to in the same [shared group](/sidebar-organization#shared-access). Each summary names the chat it came from. Filing chats in a folder never combines their memories.
 - **Thread memory:** a [thread](/threads) works from its original request, a short summary of the chat up to that point, and the thread's own conversation. Long threads keep a running summary so earlier decisions and finished work stay in view.
 
-Memory is background for a reply, not permission. Recalling something from another chat never lets a shape change or send anything there. A shape recalls from chats you are in; the one exception is a workspace's group chats, which it can search when you ask ([below](#what-a-shape-can-look-up-for-itself)). Once you leave a chat, even one you created, its memory and messages are no longer recalled for you.
+Recalling something from another chat never lets a shape change or send anything there. A shape recalls from chats you belong to. The exception is group chats in a shared group, which it can [search on request](#what-a-shape-can-look-up-for-itself). Once you leave a chat, even one you created, its memory and messages are no longer recalled for you.
 
 <a id="memories-are-dated" />
 
@@ -52,7 +52,7 @@ Memory is also a record of what was true at the time, not a fresh check. A shape
 
 Every layer except short-term memory is retrieved by how well it matches your latest message, not read in full. [Memory under the hood](/memory-under-the-hood) explains how each layer is retrieved and the habits that get you much better recall.
 
-When you're [just chatting with a shape](/chat-and-agent-modes#just-chat-with-a-shape), its replies use short-term memory, long-term memories, and saved notes. Full chat history recall and workspace memory are part of its other replies. See [How chats work](/chat-and-agent-modes).
+When you're [just chatting with a shape](/chat-and-agent-modes#just-chat-with-a-shape), its replies use short-term memory, long-term memories, and saved notes. Full chat history recall and group memory are part of its other replies. See [How chats work](/chat-and-agent-modes).
 
 <span id="chat-mode-limits-by-plan" />
 
@@ -93,7 +93,7 @@ A shape also searches for itself. When a question is about the past, it can chec
 
 - **This chat's history**, by meaning or by exact words. Ask "what did we decide about the venue in March?" and it finds that stretch of the conversation, then opens the original messages to confirm names and specifics before answering.
 - **Your other chats.** Ask it to check another chat by name ("what did the trip chat say about dates?") or to look across your chats. It searches the chats you are a member of, most recently active first, by keyword or by meaning, and can read the exact messages it finds.
-- **The whole workspace.** In a workspace chat, "check the other chats in this workspace for how we file tickets" searches the chats in that workspace you are in. When you ask, it can also search the workspace's group chats you aren't in.
+- **Other chats in a shared group.** Ask “Check our other chats in this group for how we file tickets.” The shape searches the chats you belong to in that group. If you ask, it can also search group chats there you haven’t joined.
 - **Its own memories.** It can browse and summarize what it has saved about a chat, and write a fresh summary of the recent conversation on request.
 
 Tell the shape where to look when you can. "Check the dev chat" gets a better answer than "do you remember", because the first search is aimed at the right place.
@@ -114,12 +114,12 @@ The short version is below. For the mechanics behind each tip, and more of them,
 
 ### Across chats
 
-- **Personal notes follow you.** A personal note ("I'm vegetarian", "call me Al") is private to you and comes up on its own in your private chats with shapes: chats with no other people, outside a workspace. To save one from a group chat, say "remember this across my chats". See [personal notes in group chats](#personal-notes-in-group-chats).
+- **Personal notes follow you.** A personal note ("I'm vegetarian", "call me Al") is private to you and comes up on its own in your private chats with shapes outside a shared group, where there are no other people. To save one from a group chat, say "remember this across my chats". See [personal notes in group chats](#personal-notes-in-group-chats).
 - **A new private chat starts with background.** It gets relevant context from the other chats that everyone in it shares; on your own, that's all your chats. This doesn't happen in chats with more than 25 people.
-- **Workspace notes are for the team.** A rule, a convention, or a standing preference that applies to every chat in a workspace belongs in a workspace note. Say "remember this for the workspace" so the shape saves it there rather than in the current chat.
-- **Workspace background arrives on its own.** In a workspace, a chat starts with relevant memories from your other chats in that workspace. Mention the project or tool by name and the right background comes along.
+- **Group notes apply across chats.** To save a rule for everyone in an existing group, open **Settings** → **Memories** → **Groups** and select its name.
+- **Group memory works automatically.** Mention a project or tool by name to help a shape find relevant background from your other chats in the same group.
 - **Ask it to check another chat.** Anything that didn't come along on its own, the shape can go and find: "check what the planning chat decided" or "search my chats for the hotel we booked".
-- **Chats you aren't in stay closed, except workspace group chats on request.** Background arrives on its own only from chats where you are a member. In a workspace, you can ask a shape to search the workspace's group chats you aren't in. Anything else, such as a teammate's private chat, stays closed: join it or ask them to post the detail where you are.
+- **You can ask to search other group chats.** Automatic background comes only from chats you belong to. When you ask, a shape can also search group chats in the same shared group that you haven't joined. A teammate's private chat stays private.
 
 ### With other people
 
@@ -132,7 +132,7 @@ The short version is below. For the mechanics behind each tip, and more of them,
 
 ## Ask a shape to remember something
 
-Say what you want remembered, for example "Remember that Sam is vegetarian and we're booking for six." The shape saves it and confirms only once it's saved. Its reply says where the note went: **Personal**, a chat, or a workspace. To choose the destination, say it: "remember this for the workspace", "remember this just for me", or, in a group, "remember this across my chats". In a group chat, notes go to the chat unless you say otherwise. In a workspace chat, a team or work fact is saved for the workspace, and the reply says so.
+Say what you want remembered, for example “Remember that Sam is vegetarian and we’re booking for six.” The shape confirms the note only once it’s saved and tells you whether it’s personal, for this chat, or for the shared group. Say “Remember this just for me” or, in a group chat, “Remember this across my chats” to save a personal note. In a group chat, notes go to the chat unless you say otherwise. In a shared group, a team or work fact is saved for the group and the reply says so.
 
 <a id="standing-preferences" />
 
@@ -179,7 +179,7 @@ The **Memories** page has four views:
 
 - **Personal:** notes only you can add, edit, or delete.
 - **Chats:** notes for a chat. Pick the chat to see its memories. Search finds a chat by name across everything you can access.
-- **Workspaces:** notes for a workspace. Pick the workspace to see its memories.
+- **Groups** lists the shared groups you belong to. Select one to see its notes.
 - **Conversation summaries:** the summaries shapes made from your conversations.
 
 Each view shows whether its memories are **Private** or **Shared**. Use **Add memory** to write a new one, **Edit** or **Delete** on a memory to change or remove it, and **How this memory works** to see where it is used and who can change it. Shared memories can be changed by people allowed to manage them (others see them as view only), and conversation summaries can be viewed and changed by the people included in them. A note saved by an [AI agent](/ai-agents) you invited is stored on your account and labelled **via** that agent.
@@ -205,7 +205,7 @@ The October 2026 update didn't remove memories. If a memory seems missing, check
 - **Chats:** chats you can invite more people and shapes to.
 - **DMs:** private one-to-one conversations with a shape or another person. The **DMs** filter in the sidebar only shows the ones with people. Chats with just you and shapes are under **Private**. Every DM between two people includes Tod, which answers from the DM's history when one of you asks; see [DMs between people](/chat-and-agent-modes#dms-between-people).
 
-Long-term memory can be used in both DMs and chats. Short-term memory follows the current conversation or thread, as described above. Personal notes come up on their own in private chats with shapes, where there are no other people and no workspace; in other chats that aren't public, they're read only when you ask about yourself.
+Long-term memory can be used in both DMs and chats. Short-term memory follows the current conversation or thread, as described above. Personal notes come up on their own in private chats with shapes, where there are no other people and no shared group. In other chats that aren't public, they're read only when you ask about yourself.
 
 <span id="shape-memory-settings" />
 
@@ -219,7 +219,7 @@ The **Memory** section lists the shape's conversation summaries. Edit or delete 
 
 Every shape writes its memories the same way; the engine and instructions that write them aren't settings. Long-term memories record what really happened. A shape only remembers buying something when the purchase actually went through; something it offered or considered is remembered as an offer.
 
-Chat history recall and workspace memory also work the same for every shape.
+Chat history recall and group memory also work the same for every shape.
 
 <span id="fixing-a-memory" />
 
