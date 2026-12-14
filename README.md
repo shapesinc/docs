@@ -1,6 +1,6 @@
 # shapes.inc documentation
 
-Source for [docs.shapes.inc](https://docs.shapes.inc), the help site for shapes.inc. It is a [Mintlify](https://mintlify.com/) MDX site: pages are `.mdx` files, `docs.json` owns navigation and site metadata, and there is no application code, package manifest, or test suite in this repository. Merges to `main` publish the site.
+Source for [docs.shapes.inc](https://docs.shapes.inc), the help site for shapes.inc. The [Mintlify](https://mintlify.com/) site uses `.mdx` pages and keeps navigation and metadata in `docs.json`. Merges to `main` publish the site.
 
 Read [AGENTS.md](AGENTS.md) (terminology, positioning, feature-reference rules) and [architecture/DOCUMENTATION.md](architecture/DOCUMENTATION.md) (content structure, validation, dated handoff notes) before editing. This file only tells you how the repository works.
 
@@ -11,6 +11,7 @@ docs.json                   navigation, metadata, redirects, theme
 *.mdx                       guides (Docs tab)
 faq.mdx, faq/*.mdx          FAQ index and answers (Help → FAQ in the sidebar)
 images/                     screenshots and site images, served at /images/...
+examples/                   standalone downloads linked from guides
 images/october-2026/        current signed-in UI captures, dated -YYYYMMDD.jpg
 logo/, favicon.png          site logo (light/dark) and favicon
 AGENTS.md                   rules for people and agents writing these docs
@@ -29,6 +30,16 @@ mint dev --no-open
 ```
 
 `mint dev` renders the site locally. It does not serve the public `.md` and `llms.txt` aliases or live search; verify those on the deployed site after a merge. The local `/_markdown/<slug>` route shows the Markdown an agent would receive for a page.
+
+## Check the offline Instagram example
+
+The picker runs in the downloaded HTML file. The browser test uses synthetic exports, offline Chrome and a simulated clipboard. Run it from the repository root with Chrome installed. GitHub Actions runs the same test on changes to the picker, its test or its workflow.
+
+```bash
+driver=$(mktemp -d)
+npm install --prefix "$driver" --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.62.1
+NODE_PATH="$driver/node_modules" node scripts/test-instagram-saves.cjs
+```
 
 ## Pages
 
