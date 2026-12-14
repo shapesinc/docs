@@ -2,7 +2,7 @@
 
 - The user-facing platform and product name is **shapes.inc**. Always use this exact lowercase spelling with the dot; never use a space or a comma.
 - Never shorten the platform name to **Shapes** or **shapes**, including in headings, metadata, prompts, and compact UI copy. Always write **shapes.inc**.
-- A **shape** is a group assistant that participates in a shared chat on shapes.inc. Use **shapes** only as the plural of those AI participants.
+- A **shape** is an AI agent on shapes.inc that works for you in a chat. Use **shapes** only as the plural of those AI participants.
 - Call each individual a **shape** (plural **shapes**), never an “AI character” or a hyphenated variant.
 - Never use “roleplay,” “role-play,” “role play,” “RP,” or translated equivalents in authored public labels, explanations, or metadata. One exception: page `keywords` may include "roleplay", "is roleplay removed" and "roleplay mode", so a reader searching those words lands on the answer (Anushk, November 24, 2026). Never in titles, descriptions or body text. Preserve features, policies, technical identifiers, literal API values, and existing URLs or compatibility anchors; a copy correction does not authorize changing behavior.
 - Change AI-facing instructions only with explicit user authorization. The approved October 4 terminology cleanup includes the documented preset and direct-instruction examples: use narrated actions and scenes while preserving sentence counts, response constraints, placeholders, and behavior. Keep unrelated system/classifier instructions and saved user content unchanged. Display built-in response-style names as **Short creative**, **Long creative**, and **Skilled creative** where applicable; retain **Creative** as the preset group name.
@@ -15,12 +15,13 @@
 
 # Product positioning
 
-- Use the current [talk.shapes.inc homepage](https://talk.shapes.inc/) language: **Do things with your friends.** **Make a chat, invite your friends, and get things done together.** shapes.inc is a place to collaborate; do not invent replacement positioning.
-- Explain shapes as **group assistants**, built to help you all together, **for anything that you do with other people**. Use the homepage examples, including hangouts, family trips, study groups, and group projects.
+- Positioning (Anushk, December 14, 2026): **shapes.inc is a superintelligence that helps you in your life.** It is not a multiplayer or group tool. Write to "you", the one person reading, not to groups or friends. Do not invent other replacement positioning.
+- Do not call shapes **group assistants** or describe shapes.inc as "do things with your friends", "get things done together" or "for anything that you do with other people". Use examples from one person's life, such as trips, budgets, exams, moving and job hunts.
+- Group chats and invites are still features. Document them accurately on their own pages, but never as the product promise.
 - **New chat** is the primary starting action. Creating or customizing a shape is optional, and is never required before starting a chat.
 - Public Featured, tag, fandom, article-acquisition, and browse/search catalogs are gone and aren't coming back. Do not recommend them. Preserve direct shape links, existing chats, and the current owned/recent picker behavior.
-- The guiding principles are earning the group's trust, participating as an equal actor with its own perspective, and proactively adding useful work. Do not equate proactivity with more messages.
-- Personality and creative or social uses can support collaboration; entertainment, companionship, and “talk to AI with friends” are not the primary product promise.
+- The guiding principles are earning your trust, participating as an equal actor with its own perspective, and proactively adding useful work. Do not equate proactivity with more messages.
+- Personality and creative or social uses are supporting uses; entertainment, companionship, and “talk to AI with friends” are not the primary product promise.
 - Keep feature steps and troubleshooting concrete. Verify interface labels and capabilities; distinguish product direction from available behavior. Do not promise automatic app access, perfect memory, unlimited usage, or actions that depend on unconfigured skills.
 - See [documentation architecture](architecture/DOCUMENTATION.md) for the site's content structure and validation expectations.
 
@@ -34,7 +35,7 @@
 
 # Voice: write like frontier agent docs
 
-shapes.inc docs read like the docs of a frontier agent product: Claude Code, Codex, ChatGPT agent. Shapes are agents that act for a group. Say what they do, what you'll see, and where the limits are. This section governs wording only; the terminology and positioning rules above still apply, and facts, labels, limits, routes, and anchors never change in a voice edit.
+shapes.inc docs read like the docs of a frontier agent product: Claude Code, Codex, ChatGPT agent. Shapes are agents that act for you. Say what they do, what you'll see, and where the limits are. This section governs wording only; the terminology and positioning rules above still apply, and facts, labels, limits, routes, and anchors never change in a voice edit.
 
 ## How a page is built
 
@@ -57,7 +58,7 @@ shapes.inc docs read like the docs of a frontier agent product: Claude Code, Cod
 - **Limits are exact:** numbers, units, reset times, who is covered. If you don't know the number, link the page that has it.
 - **Failure is the next state, not an apology.** Say what happened, what was and wasn't done, and the next move. "The payment didn't go through. Nothing was charged. Pick another way to pay on the card."
 - **Flat and certain for steps; precise for limits.** No "might", "should be able to", "feel free". Use "can" for a capability and "may" only for permission.
-- **shapes.inc is a group chat app.** Write "shapes.inc is a group chat app", never "shapes.inc is a group chat". A chat is one conversation inside the app.
+- **shapes.inc is a superintelligence that helps you.** Never write "shapes.inc is a group chat app" or "shapes.inc is a group chat". A chat is one conversation inside the app.
 - **Name each thing once and keep the name:** shape, chat, task, routine, watch, connected app, engine, credits. Bold the exact UI label.
 
 ## Words
