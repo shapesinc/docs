@@ -1,5 +1,22 @@
 # Documentation architecture
 
+## Offline Instagram saves picker (December 13, 2026)
+
+`connected-apps.mdx` links to a reviewed revision of `examples/instagram-saves.html`.
+Keep this example a standalone download. A file chooser on the hosted docs page
+would put the export in the same page as third-party scripts. The file uses
+no remote assets, API calls, embedded media or persistent browser storage.
+When updating the picker, commit the file first and point the guide at the
+reviewed commit. Preserve that commit in the merge.
+
+The picker accepts the saved-media category in a JSON export up to 10 MB.
+Instagram can change its export format. Keep the manual link fallback and
+test both map and list entries, malformed files, inbox and mixed exports,
+selection across searches, denied clipboard access and clear on reload.
+Use synthetic fixtures. The picker grants no access to private posts or
+messages. It leaves professional Instagram and Facebook Page connections
+unchanged.
+
 ## One sidebar and personal folders (December 13, 2026)
 
 Workspaces are retired as a user-facing concept. Separate chat lists made
