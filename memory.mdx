@@ -37,7 +37,7 @@ flowchart LR
   P --> R["Reply"]
 ```
 
-- **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. How many it reads depends on your plan; see [limits by plan](#chatting-reply-limits-by-plan).
+- **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. How many it reads depends on your plan; see [limits by plan](#recent-messages-by-plan).
 - **Chat history:** everything that has happened in this chat. When you send a message, the shape finds the moments in the chat's history that relate to it (names, decisions, promises, running jokes, details) and reads them with the dates they were said. This covers messages that left short-term memory long ago, and messages from before the shape joined the chat. Recent messages win when something has changed since. Behind it, the chat is kept both as text and as linked facts, so a shape knows what's true now and what used to be ([how](/memory-under-the-hood#inside-the-chat-history-engine)). Chat history is per chat: it never looks into other chats.
 - **Long-term memories:** summaries a shape writes about its conversations as they happen. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
 - **Saved notes** are things people asked a shape to remember or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **group**. You choose the exact wording and the shape reads the note when it’s relevant.
@@ -52,30 +52,25 @@ Memory is also a record of what was true at the time, not a fresh check. A shape
 
 Every layer except short-term memory is retrieved by how well it matches your latest message, not read in full. [Memory under the hood](/memory-under-the-hood) explains how each layer is retrieved and the habits that get you much better recall.
 
-When you're [just chatting with a shape](/chat-and-agent-modes#just-chat-with-a-shape), its replies use short-term memory, long-term memories, and saved notes. Full chat history recall and group memory are part of its other replies. See [How chats work](/chat-and-agent-modes).
+When you're [just chatting with a shape](/chat-and-agent-modes#just-chat-with-a-shape), its replies use the same memory as any other reply, including full chat history and group memory. See [How chats work](/chat-and-agent-modes).
 
 <span id="chat-mode-limits-by-plan" />
 
 <span id="scene-reply-limits-by-plan" />
 
-## Chatting reply limits by plan
-
-When you're just chatting with a shape, your plan sets how much it reads before that reply.
-
-| Per chatting reply | Free plan | Premium plan or any account credits |
-| --- | --- | --- |
-| Recent messages | Up to 40, limited to their most recent 14,000 characters | Up to 200, with no character limit |
-| Long-term memories | Up to 4,000 characters | Up to 16,000 characters |
-
-- The latest message is always read in full, however long it is.
-- Whole messages and whole memories are included or left out. Nothing is cut in the middle.
-- You don't need a plan for the larger limits. Any account-credit balance above zero gives you them.
+<span id="chatting-reply-limits-by-plan" />
 
 <span id="chat-mode-and-agent-mode" />
 
-### Other replies
+## Recent messages by plan
 
-These limits apply only to chatting replies. Other replies aren't affected, and neither are replies on premium AI engines.
+Your plan sets how many recent messages a shape reads before it replies.
+
+| Per reply | Free plan | Premium plan or any account credits |
+| --- | --- | --- |
+| Recent messages | Up to 40 | Up to 200 |
+
+The latest message is always read in full, however long it is. Until December 2026, replies on the free plan when you were just chatting also stopped at 14,000 characters of recent messages and 4,000 characters of long-term memories. Those two limits are gone.
 
 <span id="full-chat-history-in-agent-chats" />
 
@@ -85,7 +80,6 @@ In any chat, shapes search the chat's whole history, not only summaries. Ask "wh
 
 - Deleted messages stop being recalled within a few minutes. Edited and removed messages, and deleted chats, drop out within a day.
 - Messages from people banned from the chat are never recalled.
-- A shape's replies when you're just chatting with it use short-term memory, long-term memories, and saved notes, not this search.
 
 ## What a shape can look up for itself
 
