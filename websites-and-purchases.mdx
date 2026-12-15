@@ -16,17 +16,17 @@ The shape uses its cloud browser, or [your own Chrome](#connect-your-browser) if
 
 ## Sign in to a website
 
-When a site needs your account, a private sign-in card can ask for the required details. Only the person whose request opened the browser can use that card or its private Browser panel.
+The cloud browser checks for a saved sign-in before asking you to sign in. Only the person whose request opened the browser can use the private sign-in card or the private **Browser** panel.
 
 1. Check which website the card is signing in to.
-2. Enter the requested information in the private card, not as a chat message.
-3. Complete any verification the site needs. When available, the sign-in flow can use your own connected Gmail to find a matching sign-in code; it does not post the code into the chat.
+2. Fill in the fields on the private card. Keep passwords and codes out of chat.
+3. If the site emails you a code, the cloud browser can fill a matching code from your own [connected Gmail](/connected-apps#connect-an-app). If the code doesn't fill automatically, enter it on the private card.
 4. If the site needs direct interaction, such as a passkey, use **Browser** to view the browser and take control.
 5. Check that sign-in succeeded before continuing the task.
 
-When a site's first step is a single email box and your [Saved details](/saved-details) have an email, the card shows **Use my saved email** under the box. One tap fills it in; the card then reads that your saved email went to the site, and the shape carries on to the next step, such as a code. Your address isn't shown on the card, in the chat, or to the shape.
+If you have an email in [Saved details](/saved-details), the cloud browser can enter it on the site without showing a card. When the same form needs a password or code, the card asks only for what's missing. If you see **Use my saved email** on a card, select it to fill your email. The site receives the address without it appearing in the chat.
 
-The card passes credentials to the website without putting them into shared chat or memory. Filling it is not by itself proof that the website signed you in. After the shape confirms the signed-in page, your card can show **Saved** when that browser is keeping the sign-in for future requests. A saved sign-in is checked before asking you to sign in again.
+The card passes credentials to the website without putting them into shared chat or memory. Filling it is not by itself proof that the website signed you in. After the shape confirms the signed-in page, your card can show **Saved** when that browser is keeping the sign-in for future requests. A sign-in saved here doesn't carry over to your own Chrome tabs or a separate shopping service.
 
 Manage these under **Settings** → **Connected apps** → **Saved sign-ins**. Select **Remove** beside a site to remove its saved sign-in, or **Remove all saved sign-ins** for all sites. If removal cannot finish while a browser is using the saved profile, end that browser session and retry. This is separate from [Saved details](/saved-details), which does not store passwords or one-time codes.
 
@@ -62,7 +62,9 @@ If a shape offers **Connect your browser** in a reply, select it to open the sam
 
 An account has one connected browser. Connecting another one replaces it.
 
-All your chats use it from then on, with nothing to allow: when you ask for something that needs a browser, the shape opens task tabs in your Chrome. That includes group chats, and work a shape keeps doing after you ask: scheduled tasks, check-ins, and follow-ups use your Chrome too, so a task doesn't stall waiting for another message from you. To turn it off for one chat, open **+** → **Connect your browser** and switch off **Allow in this chat**. In a public chat the switch starts off; turn it on to use your browser there.
+For most browser tasks, the shape opens task tabs in your Chrome. This includes group chats, scheduled tasks, check-ins, and follow-ups. [Shopping](#buy-something) usually starts in the cloud browser unless Chrome is already in use for that chat.
+
+To turn Chrome off for one chat, open **+** → **Connect your browser** and switch off **Allow in this chat**. In a public chat the switch starts off; turn it on to use your browser there.
 
 With **shapes.inc Browser** 0.3.6 or later, you can keep using other Chrome tabs or another app while the shape works. It opens task tabs in the background and reads, clicks and types there. Chrome or a website can still ask you to sign in or grant permission.
 
@@ -129,12 +131,16 @@ If you reply to a shape while it's buying something for you, your reply counts a
 
 ### How a shape picks the way to pay
 
-The shape checks what the store accepts and which ways to pay are ready for you. It tries these options in order when available:
+The shape checks what the store accepts and which ways to pay are ready for you. For supported deliveries, it can check a shopping service at the same time. Checking availability doesn't place an order.
+
+The shape tries the available options in this order.
 
 1. **Your account at that store**, when you're signed in there.
 2. **Your wallet.** At stores that take Shop Pay, this can be your Shop account.
 3. **A shopping service** that can order from large stores and food delivery for you.
 4. **Your saved card**, at the store's checkout.
+
+If a store requires an account and you aren't signed in, the shape can try a shopping service before asking you to sign in, even when your wallet is connected. Delivery still depends on the store and your address.
 
 At a store that takes Shop Pay, a card you've already saved pays before a Shop account you'd still need to connect, so you aren't asked to connect a wallet you don't have.
 
@@ -168,7 +174,7 @@ Other options depend on the store.
 - **Shop Pay** connects at checkout. If the purchase card shows a code, select **Continue** to connect on Shop's page. After that, select **Place order**, or **Continue** to review and pay in Shop. To disconnect, remove shapes.inc from your connections in Shop.
 - **Pay on delivery** lets you approve the order with **Place order** and pay when it arrives.
 
-If details like your address or phone number are missing, a private **Your details for this form** card asks for them and saves them to [Saved details](/saved-details). A state or ZIP code a store can't use is asked for there too: write a US state or Canadian province as two letters, such as CA. A state already saved as a full name, like California, is sent as its code.
+If your wallet lacks an email or phone number, the shape can fill those fields from [Saved details](/saved-details) in the cloud browser. Your selected wallet address stays the same. If a field is still missing, enter it on the private **Your details for this form** card.
 
 If a total changes, check the updated amount and any renewed approval request. If status is pending or uncertain, ask the shape to check the existing purchase before starting another one. Cancelling an unfinished purchase attempt does not cancel an order the store has already placed.
 
@@ -215,6 +221,12 @@ Your [free computer and browser allowance](/faq/how-do-free-coding-agent-limits-
 If you haven't named a payment method and one is unavailable before payment starts, the shape tries the next available option. If none is ready, it asks you to sign in, connect your wallet, or add a card. Check where to connect each [way to pay](#payment-options).
 
 If a payment is already pending, check the existing order before trying another way to pay.
+
+### The store rejects your delivery address
+
+If a shopping service rejects your saved address before you submit an order, check the private card for the field to correct. If the store didn't say which field failed, review the full address, including the apartment or unit. Use two letters for a US state or Canadian province, such as CA for California.
+
+Send the correction on the card. It updates your [Saved details](/saved-details) and the shape resumes the order. If you don't see a card, update your address in Saved details and ask the shape to check the existing order before trying again.
 
 ### A saved-card payment ended without an order
 

@@ -1,23 +1,30 @@
 ---
 title: "AI engine list"
 sidebarTitle: "AI engine list"
-description: "Every AI engine on shapes.inc right now: what a reply costs, what it can do, and why an engine is Unstable."
-keywords: ["AI engine list", "all engines", "which engines", "free engines", "premium engines", "engines for work", "Unstable", "why is an engine unstable", "engine status", "newest engines", "most popular engines", "best engines by score", "cheapest engines"]
+description: "Compare AI Engines on shapes.inc by estimated credits per reply, capabilities, and current availability."
+keywords: ["AI engine list", "all engines", "which engines", "free engines", "premium engines", "Unstable", "why is an engine unstable", "engine status", "newest engines", "engine score", "best engines by score", "cheapest engines"]
 ---
 
 import { EngineList } from "/snippets/engine-list.jsx";
 
-This page lists every AI engine on shapes.inc, live from the same catalog the engine picker uses. It changes on its own as engines are added, change price, or fail their health checks. An engine leaves the list three months after its release, so everything here is current. See [Why did my AI engine disappear?](/faq/why-did-my-ai-engine-disappear)
+This page lists every AI engine on shapes.inc, live from the same catalog the engine picker uses. It changes on its own as engines are added, change price, or fail their health checks. We only offer engines at the frontier: each one is less than three months old, passes our test of real tasks, and scores at least 55% as high as the best engine. So any engine here can chat and do tasks. See [What an engine needs to stay](/faq/why-did-my-ai-engine-disappear#what-an-engine-needs-to-stay).
 
-- **Free:** replies don't use credits. A premium engine shows what a typical reply costs in credits.
-- **For work:** the engines the picker lists first for tasks. See [Engines in chats](/aienginecheatsheet#engines-in-chats).
+- **Cost:** **Free** means the AI Engine itself uses no credits. For a premium AI Engine, the number estimates the credits for a typical reply.
 - **Can:** what the engine passed in shapes.inc's checks. **Images** understands images, **Thinks** thinks before replying, **Actions** takes actions.
-- **Sort:** **Highest score** ranks engines by public benchmark results, **Most popular** by how many replies people rated on shapes.inc, **Newest** by release date, and **Lowest cost** puts free engines first, then premium ones by what a reply costs. Unstable engines go last in every sort but Recommended.
+- **Sort:** **Highest score** ranks engines by the Artificial Analysis Intelligence Index, the same score the engine picker shows, or our estimate while a new version waits for its own, **Newest** by release date, and **Lowest cost** puts free engines first, then premium ones by estimated cost per reply. Unstable engines go last in every sort but Recommended.
 - **Unstable:** failing shapes.inc's automatic health checks right now. The reason shows what failed. Every engine is rechecked automatically, and the label clears on its own once it passes.
 
-Not sure which engine is best for you? Start with the engine picker's **Recommended** engines, sort this list by **Highest score**, or filter it to free engines or engines for work.
+Not sure which engine is best for you? Start with the engine picker's **Recommended** engines, sort this list by **Highest score**, or filter it to **Free** or **Premium**.
 
 To switch a chat's engine, see [AI engines](/aienginecheatsheet#switch-engines-in-a-chat).
+
+## How to read the estimate
+
+shapes.inc estimates the cost from recent replies on that AI Engine. When there are too few replies, it applies that engine's current rates to typical input and output lengths across premium AI Engines.
+
+The estimate doesn't set a price or a [spending limit](/credits#personal-credits-per-reply). Even a short message can cost more if the shape reads a long chat history or takes several steps to reply. Paid tools can cost extra.
+
+To see how many credits a reply used, open the ⋯ menu on the shape's message and choose **Generation details**.
 
 <EngineList />
 

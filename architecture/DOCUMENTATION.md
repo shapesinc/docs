@@ -6,7 +6,8 @@ An engine leaves shapes.inc three calendar months after its release, and chats
 set to it move to a current one. The canonical explanation is
 `faq/why-did-my-ai-engine-disappear.mdx`; other pages link to it. Give the
 reason plainly: AI moves fast, and people get the best experience from the
-best engines available now. **Formless**, the default, is the one exception.
+best engines available now. **Formless 3.0**, the free engine, is the one exception.
+Formless v2 is no longer offered (December 15, 2026); its chats use Formless 3.0.
 
 `formless.mdx` is the canonical page for Formless: what improved, what to expect,
 which version answers, and what happened to chats that used Gemma. Claims there
@@ -241,7 +242,7 @@ Brings the guides up to the product as merged between the October 30 refresh (ap
 - `phone-calls.mdx`: calling the shapes.inc number (Call Tod), calls to you and the second ring, picking the caller's voice, the call card's request list, Free calls continuing on account credits, call lengths, and new recovery items. `faq/how-do-i-stop-shapes-from-calling-me.mdx` separates calls to your number from **Who can call me**.
 - `voicecalls.mdx`: calls with a shape (persona, memory, Agent-chat requests handed to the chat, call card, account-credit billing, error table, call voices) versus calls with people. Phone screen sharing and the iPhone minimize bar are merged but not yet in a store build, so the page says they arrive with the next app update.
 - `connect-your-computer.mdx`: the Mac app (download, browser sign-in, **Connect this Mac**, permissions, staying connected after quit, updates) and asking about the computer itself. The live **Connect this Mac** permission flow was not exercised for this change.
-- `aienginecheatsheet.mdx`, `credits.mdx`, Premium pages and FAQs: the task-ranked engine picker, the Agent engine list and Formless v2.2, removal of the per-shape **Fallback engine**, the credits card, and benefit lines that would otherwise be false now that an available credit balance carries plan benefits. Per the product decision on app#5855, that rule gets no section of its own. Ad frequency is not documented.
+- `aienginecheatsheet.mdx`, `credits.mdx`, Premium pages and FAQs: the task-ranked engine picker, the Agent engine list and Formless 3.0, removal of the per-shape **Fallback engine**, the credits card, and benefit lines that would otherwise be false now that an available credit balance carries plan benefits. Per the product decision on app#5855, that rule gets no section of its own. Ad frequency is not documented.
 - `websites-and-purchases.mdx`, `saved-details.mdx`: shopping by the requester's country, checkouts resuming after sign-in or adding a card, saved-card end reasons and the 15-minute approval, multi-airport flight search, **Use my saved email**, and the header **Browser** button replacing the removed task card.
 - `texting.mdx`, `notifications.mdx`: texting rollout wording, 24-hour reply rule regardless of mute, no texts from chats of 10 or more people, typing dots, and calling the same number.
 - `chat-and-agent-modes.mdx`, `tasks.mdx`, `threads.mdx`, and related pages: a reply in progress shows its steps in the chat, with no bar above the message box for several or queued replies, only the working line while a shape is in your Chrome (December 2026); a reply has no Stop, only Stop & retry after two minutes of silence; step details show only to the person who asked; watches end themselves; Agent chat titles follow the topic; posting in another chat; private Slack channels; Devin as a shared app; dated memories; the photo viewer.
@@ -453,3 +454,34 @@ without promising that intended behavior proves a user's chat is working.
 ## Windows link navigation (December 2, 2026)
 
 The Windows section in `apps.mdx` distinguishes links clicked inside the app from ordinary HTTPS links opened elsewhere. New and older chat, invite and message links stay in the updated app; links opened outside it continue to use the default browser. The current weekly release keeps its original date and includes the Windows update alongside the earlier Mac link update.
+
+## Why the engine list is short (December 15, 2026)
+
+`faq/why-did-my-ai-engine-disappear.mdx` is the canonical page for the rule and
+the reason: shapes.inc only offers engines at the frontier. An engine is listed
+while it is less than three months old, passes the action test, and scores at
+least 55% of the best Artificial Analysis Intelligence Index score; new engines
+need no score for two weeks. Formless 3.0 is exempt; Formless v2 is not offered. The numbers come
+from `engine_frontier_policy.py` in the app, so change both together. Keep exact
+counts out of the guides except the dated example in
+`faq/why-do-i-see-fewer-engines-in-agent-chats.mdx`.
+
+There are no "engines for work" (retired December 15, 2026). The action test is part
+of being listed at all, so every engine people can pick can chat and do tasks. Don't
+bring back a "for work" or "chat only" group, label or filter.
+
+The picker shows one score for every engine and has no Ratings column or Most
+popular sort. `snippets/engine-list.jsx` follows it: same score, same sorts.
+
+## Asking for changes in a chat (December 15, 2026)
+
+The reply length FAQ and the work guide distinguish a one-time correction, a
+chat owner’s instructions and an edit to a saved reply. The regeneration guide
+explains the difference between checking a request and starting a new version.
+The profile FAQ covers owner edits using a supplied image. The multiple-shape
+guide distinguishes asking for one answer here from tagging several shapes or
+starting a private conversation.
+
+Checked against app `c69225e19` and Talk `ba0697ce8`. Keep existing routes
+and anchors. Recheck the examples when the reply editor, regeneration receipts,
+owner access or how shapes address each other changes.
