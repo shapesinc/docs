@@ -142,6 +142,14 @@ december_13_guides.extend([
     ("Import personal memories", "/move-from-another-app#import-personal-memories"),
 ])
 
+december_13_guides.extend([
+    ("Ask for a longer reply", "/faq/why-did-my-shapes-replies-get-shorter"),
+    ("Steer a shape’s replies", "/ask-a-shape-for-work#steer-a-shape’s-replies"),
+    ("Check a regeneration", "/regeneration"),
+    ("Edit a shape’s profile", "/faq/how-do-i-edit-my-shapes-profile"),
+    ("Get another shape’s answer", "/multimessages"),
+])
+
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
 TITLE_ANCHORS = {
