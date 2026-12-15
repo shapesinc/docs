@@ -8,7 +8,7 @@ export const EngineList = () => {
     ["premium", "Premium"],
     ["unstable", "Unstable"],
   ];
-  // Same sorts, names and rules as the engine picker on shapes.inc.
+  // Same sorts, names and rules as the engine picker on shapesSI.
   const SORTS = [
     ["recommended", "Recommended"],
     ["score", "Highest score"],

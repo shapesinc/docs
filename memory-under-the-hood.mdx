@@ -1,7 +1,7 @@
 ---
 title: "Memory under the hood"
 description: "See how a shape retrieves each layer of memory for a reply, and the habits that get you better recall."
-keywords: ["memory", "how memory works", "memory tips", "recall", "chat history", "saved notes", "long-term memory", "group memory", "memory settings", "shapes.inc"]
+keywords: ["memory", "how memory works", "memory tips", "recall", "chat history", "saved notes", "long-term memory", "group memory", "memory settings", "shapesSI"]
 sidebarTitle: "How memory works"
 ---
 
@@ -129,7 +129,7 @@ flowchart LR
 
 **One search covers three sources.** Your message is matched against facts and passages together, over the transcript, the chat's long-term summaries, and the chat's saved notes at once, so a note and the conversation that led to it come back side by side. A matched fact brings its source passage along as evidence. Asking about the past also runs an exact-word search over the messages themselves, next to the meaning search.
 
-**Tuned on real chats, not demos.** Before this shipped, every option was replayed against real conversations from shapes.inc with questions whose answers were known: how many matches to include, whether to re-rank them, whether to rewrite the query, whether facts alone or passages alone did better, and how to word the header the shape reads. The plain match over facts and passages, filtered to history older than short-term memory, was the most faithful to what was actually said, so that is what runs.
+**Tuned on real chats, not demos.** Before this shipped, every option was replayed against real conversations from shapesSI with questions whose answers were known: how many matches to include, whether to re-rank them, whether to rewrite the query, whether facts alone or passages alone did better, and how to word the header the shape reads. The plain match over facts and passages, filtered to history older than short-term memory, was the most faithful to what was actually said, so that is what runs.
 
 ### Saved notes
 

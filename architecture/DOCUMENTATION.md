@@ -2,7 +2,7 @@
 
 ## Engines stay current (December 14, 2026)
 
-An engine leaves shapes.inc three calendar months after its release, and chats
+An engine leaves shapesSI three calendar months after its release, and chats
 set to it move to a current one. The canonical explanation is
 `faq/why-did-my-ai-engine-disappear.mdx`; other pages link to it. Give the
 reason plainly: AI moves fast, and people get the best experience from the
@@ -13,7 +13,7 @@ Formless v2 is no longer offered (December 15, 2026); its chats use Formless 3.0
 which version answers, and what happened to chats that used Gemma. Claims there
 come from blind tests, so update them when Formless moves to another engine.
 State the trade-offs (wait, long chats) next to the gains.
-Tod, the engine list and shapes.inc web searches repeat the claims on that page, so
+Tod, the engine list and shapesSI web searches repeat the claims on that page, so
 a changed number there needs the same change in the product's shared facts.
 Explain an engine leaving with the reason first (we support only the best engines);
 the age and score rules are the detail. Send a bad reply to Tod with its message link,
@@ -47,7 +47,7 @@ unchanged.
 Keep the guide under Shared access in `sidebar-organization.mdx`. A website
 link opens a private chat for existing members of both the group and chat.
 It neither invites new members nor assigns requests to support staff.
-Check the owner controls and link revocation on shapes.inc. Use an isolated
+Check the owner controls and link revocation on shapesSI. Use an isolated
 group with separate owner and member accounts to check a private question,
 the reply, cancellation and deletion without contacting other people.
 Verify the guide, its index links and Markdown exports after publication.
@@ -123,7 +123,7 @@ change adds no runtime work or provider spend ($0/day).
 ## Support sources (December 1, 2026)
 
 The safety FAQ distinguishes provider refusal text from the fallback also shown
-by shapes.inc's own reply check, without treating an engine label as evidence of
+by shapesSI's own reply check, without treating an engine label as evidence of
 which check blocked a reply. The initial-message guide links to current
 participation behavior instead of removed auto-reply triggers. Content policy
 and participation behavior are unchanged. See the
@@ -141,12 +141,12 @@ Source contracts: app `architecture/DIRECT_NOTIFICATIONS.md` and shapes-chat
 ## Reddit promotion removal (October 22, 2026; CIR-5874)
 
 `docs.json` no longer advertises Reddit in the site footer. The footer keeps its
-shapes.inc link, and the existing documentation and support navigation remain
+shapesSI link, and the existing documentation and support navigation remain
 unchanged. Keep Reddit community promotions out of authored documentation.
 
 ## Product model
 
-Use the [talk.shapes.inc homepage](https://talk.shapes.inc/) as the source for positioning: “Do things with your friends” and “make a chat, invite your friends, and get things done together.” shapes.inc is a place to collaborate. Shapes are “group assistants,” built to “help you all together,” for “anything that you do with other people.” Reuse this language rather than inventing a new slogan. Manual shape creation is optional.
+Use the [talk.shapes.inc homepage](https://talk.shapes.inc/) as the source for positioning: “Do things with your friends” and “make a chat, invite your friends, and get things done together.” shapesSI is a place to collaborate. Shapes are “group assistants,” built to “help you all together,” for “anything that you do with other people.” Reuse this language rather than inventing a new slogan. Manual shape creation is optional.
 
 Three principles organize the product explanation: earn the group's trust, participate as an equal actor, and proactively add value. These are design principles, not guarantees that every Shape has complete context or can act in connected services without configuration.
 
@@ -158,12 +158,12 @@ Three principles organize the product explanation: earn the group's trust, parti
 - Use-case guides cover everyday decisions, planning and learning, and team projects. Each gives a concrete goal, a shared prompt, and relevant controls.
 - Feature guides remain operational references, including creative features. Their introductions explain how the feature supports a shared activity.
 - `faq.mdx` and `faq/` remain the support path for account, access, replies, privacy, voice, engine, and billing questions. Keep exact UI labels current and retain only screenshots that match the documented interface.
-- The Articles tab is retired (November 2026). Its files are deleted, and `docs.json` redirects each `/articles/...` route to the closest guide. Don't add articles; put explanations in a guide and marketing on shapes.inc.
+- The Articles tab is retired (November 2026). Its files are deleted, and `docs.json` redirects each `/articles/...` route to the closest guide. Don't add articles; put explanations in a guide and marketing on shapesSI.
 - `docs.json` owns navigation and site metadata. Existing page paths remain stable, including older entertainment-oriented slugs, so external links continue to work.
 
 ## Writing and maintenance
 
-Use **shapes.inc** for the product and **shape/shapes** for AI participants. Use **chat** or **group chat** in public prose, headings, metadata, and link labels. Preserve current visible control labels; do not infer them from old screenshots or technical identifiers. Prefer everyday collaboration examples as well as work examples; multiplayer assistance is broader than workplace productivity.
+Use **shapesSI** for the product and **shape/shapes** for AI participants. Use **chat** or **group chat** in public prose, headings, metadata, and link labels. Preserve current visible control labels; do not infer them from old screenshots or technical identifiers. Prefer everyday collaboration examples as well as work examples; multiplayer assistance is broader than workplace productivity.
 
 Describe what a reader can actually configure or do. Link to the live engine catalog for changing availability and pricing. Built-in skills are included automatically. External MCP servers require configuration and may need each member to sign in; capabilities still depend on the selected engine and permissions. Keep fundraising, financial projections, hiring plans, and other internal strategy out of public help pages.
 
@@ -232,7 +232,7 @@ The public docs MCP endpoint exposes search and filesystem tools. A read-only MC
 
 This is a docs-only change. It adds no AI calls, permanent prompt context, or runtime retrieval steps; incremental recurring provider spend is **$0/day**. The live walkthrough used a one-off shape response, separate from recurring production cost.
 
-## Get the most out of shapes.inc and October 29–30 launches (2026-10-30)
+## Get the most out of shapesSI and October 29–30 launches (2026-10-30)
 
 `get-the-most-out-of-shapes-inc.mdx` is the practical entry point: five-minute setup, ready-to-send requests for what people actually do, new features, power moves, habits, free allowances, and recovery. Its use cases and ordering come from an internal, aggregate review of October usage. Public pages carry no usage numbers; the study and its method are kept in the team's private handoff, not in this repository.
 
@@ -252,7 +252,7 @@ This is a docs-only change: no AI calls, prompts, or retrieval steps are added, 
 
 Brings the guides up to the product as merged between the October 30 refresh (app `8fe075248`, shapes-chat `c134eea6d`) and app `55f899bb1` (production `v5.3.1407`), shapes-chat `cfce4df3c`, and shapes-inc-native-apps `c21c082`: 154 merged PRs across app, shapes-chat, shapes.inc, shapes-inc-native-apps, and bridge. Docs #42 and #43 had already covered saved numbers for "call me" and today's allowances.
 
-- `phone-calls.mdx`: calling the shapes.inc number (Call Tod), calls to you and the second ring, picking the caller's voice, the call card's request list, Free calls continuing on account credits, call lengths, and new recovery items. `faq/how-do-i-stop-shapes-from-calling-me.mdx` separates calls to your number from **Who can call me**.
+- `phone-calls.mdx`: calling the shapesSI number (Call Tod), calls to you and the second ring, picking the caller's voice, the call card's request list, Free calls continuing on account credits, call lengths, and new recovery items. `faq/how-do-i-stop-shapes-from-calling-me.mdx` separates calls to your number from **Who can call me**.
 - `voicecalls.mdx`: calls with a shape (persona, memory, Agent-chat requests handed to the chat, call card, account-credit billing, error table, call voices) versus calls with people. Phone screen sharing and the iPhone minimize bar are merged but not yet in a store build, so the page says they arrive with the next app update.
 - `connect-your-computer.mdx`: the Mac app (download, browser sign-in, **Connect this Mac**, permissions, staying connected after quit, updates) and asking about the computer itself. The live **Connect this Mac** permission flow was not exercised for this change.
 - `aienginecheatsheet.mdx`, `credits.mdx`, Premium pages and FAQs: the task-ranked engine picker, the Agent engine list and Formless 3.0, removal of the per-shape **Fallback engine**, the credits card, and benefit lines that would otherwise be false now that an available credit balance carries plan benefits. Per the product decision on app#5855, that rule gets no section of its own. Ad frequency is not documented.
@@ -270,7 +270,7 @@ Validation: `mint validate` and `mint broken-links --check-anchors`; labels chec
 Checked against the deployed frontend source (`shapes-chat` `main`) after the October 4 release, plus the signed-out sign-in and agent pages on `talk.shapes.inc`. The in-app **Settings** → **What's new** release notes list everything that moved.
 
 - **New Chat** opens a **New chat** picker with **Quick chat** and the **Shapes** and **People** tabs, then **Continue**. The header ⋯ → **New chat** dialog uses **Next** → **Chat details** → **Create Chat**. There is no **AI** tab.
-- Chats are **Chat** or **Agent**; **Auto** chooses per message. The account default is the **New chats** setting on the Settings page; owners change a chat's mode in its **Settings** → **AI Configurations**. One-to-one conversations are **DMs**. The shapes.inc engine is **Formless**.
+- Chats are **Chat** or **Agent**; **Auto** chooses per message. The account default is the **New chats** setting on the Settings page; owners change a chat's mode in its **Settings** → **AI Configurations**. One-to-one conversations are **DMs**. The shapesSI engine is **Formless**.
 - Selecting a chat's name opens its **Settings** panel: **AI Configurations**, **Engines**, **Chat Appearance**, **Profile & credits**, **Manage memories**, **Participants**, **Notifications**, **Moderation**, **Pinned Messages**, **Media & Files**, **Leave Chat**, and **Delete chat**. "Chat Menu" is no longer a visible label.
 - The chat header's **More actions** menu no longer has Members, Invite, Share, or Delete. Group chats have an **Invite** button in the header; the sidebar ⋯ menu has **Invite**, **Share**, **Archive**, and **Delete**.
 - Account settings: **Personalization** (preset, Location, Credits, Chats & Shapes, Profiles), **My Shapes**, **Connected apps**, **Computers**, **Manage memories**, **Tasks**, **Archive**, **Notifications & privacy**, and the **Support** group (**What's new**, **Feedback**, **Support Chat**, **For AI agents**).
@@ -471,7 +471,7 @@ The Windows section in `apps.mdx` distinguishes links clicked inside the app fro
 ## Why the engine list is short (December 15, 2026)
 
 `faq/why-did-my-ai-engine-disappear.mdx` is the canonical page for the rule and
-the reason: shapes.inc only offers engines at the frontier. An engine is listed
+the reason: shapesSI only offers engines at the frontier. An engine is listed
 while it is less than three months old, passes the action test, and scores at
 least 55% of the best Artificial Analysis Intelligence Index score; new engines
 need no score for two weeks. Formless 3.0 is exempt; Formless v2 is not offered. The numbers come
@@ -501,7 +501,7 @@ owner access or how shapes address each other changes.
 
 ## Formless 3.0 evaluations (December 15, 2026)
 
-Keep the four charts in `images/december-2026/formless-3-*.png`, their alt
+Keep the four charts in `images/december-2026/formless-3-*-shapessi.png`, their alt
 text and the results in `formless.mdx` together. For each blind comparison,
 count one result per message with two complete ratings, using the higher
 mean to decide the winner. The tests used different settings. All nine AI Engines attempted the same 12 tasks.
@@ -510,7 +510,7 @@ runs (three per task). The separate next-step and checkout
 tests measure different outcomes.
 
 The public benchmark results date to December 14 and were measured outside
-shapes.inc. Keep the offline OSWorld subset explicit. The December 15 AI Engine scores are a
-catalog snapshot. Only the 39 for Formless 3.0 was a shapes.inc estimate. Check the live catalog and the shared
+shapesSI. Keep the offline OSWorld subset explicit. The December 15 AI Engine scores are a
+catalog snapshot. Only the 39 for Formless 3.0 was a shapesSI estimate. Check the live catalog and the shared
 Formless facts before updating these figures. Keep the charts self-contained
 and omit supplier names, outgoing benchmark links and private examples.
