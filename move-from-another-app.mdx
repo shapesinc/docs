@@ -1,24 +1,48 @@
 ---
 title: "Move to shapes.inc from another app"
-description: "Bring a character card or an OpenClaw or Meta Muse agent into shapes.inc as a shape, with steps for the app you're coming from."
-keywords: ["import", "migrate", "move to shapes.inc", "switch to shapes.inc", "character card", "SillyTavern", "Chub", "RisuAI", "Agnai", "Janitor AI", "Character.AI", "Backyard AI", "OpenClaw", "Meta Muse", "SOUL.md", "IDENTITY.md", "USER.md", "MEMORY.md", "CHARX", "lorebook", "chara_card_v2", "chara_card_v3"]
+description: "Save selected ChatGPT or Claude messages as personal memories or bring a card or agent into shapes.inc as a shape."
+keywords: ["ChatGPT", "Claude", "history ZIP", "personal memories", "import", "migrate", "move to shapes.inc", "switch to shapes.inc", "character card", "SillyTavern", "Chub", "RisuAI", "Agnai", "Janitor AI", "Character.AI", "Backyard AI", "OpenClaw", "Meta Muse", "SOUL.md", "IDENTITY.md", "USER.md", "MEMORY.md", "CHARX", "lorebook", "chara_card_v2", "chara_card_v3"]
 sidebarTitle: "Move from another app"
 ---
 
+To bring your own preferences and other details from ChatGPT or Claude, [choose messages to remember](#import-personal-memories).
+
 A shape can start from what you already made somewhere else. Export a file from the other app, import it under **Create a shape**, review what filled in, and create.
 
-Available on every plan. Importing is one-way: shapes.inc reads these files and doesn't write them.
+Card and agent imports are available on every plan. Importing leaves your original files alone.
 
 ## What you can bring
 
 | Coming from | What to export | How it arrives |
 | --- | --- | --- |
+| ChatGPT or Claude | A ZIP of your conversation history | [Choose your own messages to save as personal memories](#import-personal-memories) |
 | SillyTavern, Chub, RisuAI, Agnai, or any app that saves character cards | A character card: PNG, JSON, or CHARX (versions 1 to 3) | [Import the file](#import-the-file) |
 | OpenClaw | The agent's `SOUL.md` and `IDENTITY.md`, plus `USER.md` and `MEMORY.md` if you want them | [Import the file](#import-the-file) |
 | Meta Muse | The text of **Soul**, **Identity**, and **Memory**, saved as files | [Import the file](#import-the-file) |
 | Janitor AI, Character.AI, Backyard AI | Nothing to export | [Copy it by hand](#copy-it-by-hand) |
 
 Steps inside other apps were checked in December 2026. Their menus can change.
+
+## Import personal memories
+
+For example, you can bring over “I like quiet restaurants near the train station” without saving the rest of a dinner conversation.
+
+1. Get a copy of your history from ChatGPT or Claude. Keep it as a ZIP containing `conversations.json` or numbered files such as `conversations-000.json`.
+2. In shapes.inc, open **Settings** → **Memories** → **Personal** → **Data controls** → **Import memories**. Choose the ZIP on your device.
+3. Search your messages and select up to 20. Nothing starts selected. Choose **Review** and read each message carefully. Leave out passwords, private details about other people and instructions you don't want a shape to follow.
+4. Choose **Save to personal memories**. Each selected message becomes a separate note. You can stop after the current note. Notes already saved stay in **Personal**.
+
+The ZIP stays on your device. Only the messages you confirm are sent to shapes.inc. Replies from the other assistant and attachments are skipped. The import doesn't create chats or change a shape's Soul.
+
+These notes work like [other personal memories](/memory#personal-notes-in-group-chats). If you ask about yourself in a group chat that isn't public, a shape can use a note in its answer. Everyone there can read that answer.
+
+### Undo an import
+
+**Data controls** → **Recent imports** lists up to 100 imported notes. Find the app and time, then select **Undo** → **Undo import**. Notes you edited afterward and duplicates you already had stay in place. You can also edit or delete a single note in **Personal**. Removing a note doesn't change past replies.
+
+### If the ZIP won't open
+
+Use a ZIP up to 64 MB with up to 16 MB of conversation history. Try a smaller export if yours is too large. The preview skips duplicates, messages over 2,000 characters, Markdown images and some messages that look like they contain passwords or keys. You can always add a note yourself in **Personal**.
 
 ## Export from the other app
 
