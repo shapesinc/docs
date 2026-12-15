@@ -57,6 +57,10 @@ december_13_guides.insert(
     december_13_guides.index(("Draw a sketch", "/files-and-attachments#draw-a-sketch")) + 1,
     ("Voice message playback", "/how-to-receive-voice-messages#play-a-voice-message-with-an-avatar"),
 )
+december_13_guides.insert(
+    december_13_guides.index(("Voice message playback", "/how-to-receive-voice-messages#play-a-voice-message-with-an-avatar")) + 1,
+    ("Ask for a voice message", "/how-to-receive-voice-messages#ask-for-a-voice-message"),
+)
 december_13_guides.append(("Find a prompt", "/commands-and-shortcuts#find-a-prompt"))
 december_13_guides.append(("Community prompts", "/commands-and-shortcuts#community-prompts"))
 december_13_guides.insert(
