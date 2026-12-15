@@ -70,6 +70,7 @@
         "group": "Agent actions",
         "pages": [
           "shapeskills",
+          "skills-directory",
           "connected-apps",
           "websites-and-purchases",
           "phone-calls",
