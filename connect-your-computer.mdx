@@ -13,6 +13,8 @@ A shape reads files, runs commands and uses tools on your connected Mac or Windo
   **Use in all my chats** starts on for your requests in nonpublic chats, including groups. A shape can read and change files, run commands, use apps and access the network. On a Mac it can also see and use the screen with your permission. Other members see what it posts. They need a [separate share](#share-your-computer-with-chat-members) to use your computer themselves.
 </Warning>
 
+From your phone, you can also [use Codex or Claude Code online](#use-codex-or-claude-code-online) without connecting a Mac or PC.
+
 ## Before you begin
 
 Check that the computer can run the shapes.inc app:
@@ -25,12 +27,26 @@ Check that the computer can run the shapes.inc app:
 For a website where you already signed in, [connect your browser](/websites-and-purchases#connect-your-browser). The Chrome extension and the desktop app have separate connections.
 
 - **Your connected computer** runs tasks with the files, apps and tools on that Mac or PC. It can be a remote computer you control. Keep it online and [sign in on that computer](#sign-in-to-codex-or-claude-code) to use your own account.
-- **Hosted Claude Code or Codex:** use coding agents run by shapes.inc. They do not use your computer or its local sign-in. See [hosted coding limits](/faq/how-do-free-coding-agent-limits-work) for allowances and billing.
+- **Codex or Claude Code online** runs the task in your provider's account. [Copy the task and send it there](#use-codex-or-claude-code-online) from a phone or browser.
+- **Coding agents hosted by shapes.inc** use [separate allowances and billing](/faq/how-do-free-coding-agent-limits-work). A shape runs the task and reports back in the chat.
 - **Code Projects:** connect a GitHub repository and its saved environment to coding work in a chat. This is separate from connecting a personal computer. A project starts private and has its own [sharing controls](#code-projects).
 
 Name the computer or project in your request, especially when you have both personal and shared access. For example, “Review the project on Maya's shared computer using her local Codex.” A shape should report an unavailable computer or agent rather than silently moving the task somewhere else.
 
 With your computer connected and online, shapes use it for your own code and data, such as a repository, a local tool, or a project database (read-only), instead of saying they can't check from there. This works on the free engine too.
+
+## Use Codex or Claude Code online
+
+Use your own account from a phone or browser. You decide what to send and what to share back with the group.
+
+1. Select **ChatGPT or Claude** on a task offer or the sign-in link in a shape's reply. In the desktop app, select **Continue online**.
+2. Review the task text. Edit it or write your request if the box is empty. Remove anything you don't want to share with the provider.
+3. Select **Copy task**. Look for **Copied**. If the browser blocks copying, copy the selected text yourself.
+4. Select **Codex with ChatGPT** or **Claude Code**. A sign-in link for one of them shows only that option.
+5. Sign in on the provider's site and set up the project there if needed. Paste the task and send it.
+6. Review the result there. Paste the part you want to share or a pull request link back into the chat.
+
+Opening the site doesn't send the task, your chat history or any files. Your provider controls access, usage limits and charges. Track or stop the task on the provider's site.
 
 <a id="use-the-mac-app"></a>
 
@@ -265,7 +281,9 @@ Always use a thread and my local Codex for code changes in this chat.
 
 ### Sign in to Codex or Claude Code
 
-If the agent you asked for is signed out, the shape can offer **sign in to Codex with ChatGPT** or **sign in to Claude Code** in its reply. You can also select **ChatGPT or Claude** on a task offer to check your accounts before you send it.
+If the local agent you asked for is signed out, the shape can offer **sign in to Codex with ChatGPT** or **sign in to Claude Code** in its reply. You can also select **ChatGPT or Claude** on a task offer.
+
+On a phone or in a browser, the link opens [online options](#use-codex-or-claude-code-online). To let a shape run the task on your Mac or PC, sign in on that computer.
 
 1. Open the chat in the shapes.inc desktop app on the Mac or PC that will do the work. In a desktop browser, choose **Open in app** or **Get the desktop app**.
 2. [Allow the chat to use that computer](#allow-a-chat-to-use-it) if needed, then select the link in the reply or task offer.
@@ -290,7 +308,9 @@ When someone in a group chat asks you to do something you'd do at your computer,
 
 Select **Ask Tod to do it** and the card asks **Anything to add?** Type what Tod should pass on, such as which repo to use or what to leave alone, or select **Skip and send**. Tod then starts a thread under the message (for a message in a thread, it carries on in that thread), where your note and the task show as your message, and hands the task to Claude Code or Codex on your connected computer: what to do and where, worked out from the chat, with your note first. If the agent doesn't start in the right project, it looks for it on your computer.
 
-Nothing starts until you send it, and Tod doesn't research or run anything itself first; your coding agent's own permission settings still apply. The task card under Tod's reply shows the agent's progress and any question it has (see [Follow a coding task](#follow-a-coding-task)). Select **✕** to dismiss the card. If your computer isn't connected, Tod asks you to connect it first.
+Nothing starts until you send it. Tod passes the request straight to your agent, which uses your usual permission settings. [Follow the task](#follow-a-coding-task) on the card under Tod's reply. Select **✕** to dismiss the card.
+
+If the card says your computer is offline or asks you to connect one, select **ChatGPT or Claude** to [continue online](#use-codex-or-claude-code-online). To keep the task on your computer, reconnect it and ask the shape again in the thread.
 
 It works on calls with people too. When someone on the call asks you to do something at your computer, or you say you'll take it on, the same card shows on the call screen, only to you, so you can hand it over without leaving the call. If you minimize the call, it's at the end of the chat. Tod spots it in the call's live transcript. After the call, it's under **Your to-dos from this call** on the call summary. Selecting it posts a "From the call" message as you, with what was said, and Tod's thread goes under it.
 
