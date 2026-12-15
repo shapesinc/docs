@@ -1,8 +1,8 @@
 ---
 title: "Run an eval on replies"
 sidebarTitle: "Evals"
-description: "Turn feedback on a reply into a goal. Track results, let a shape try a different approach and keep your goal when you switch AI Engines."
-keywords: ["Evals", "personal superintelligence", "switch AI Engines", "New eval", "Auto-apply", "Forget strategy", "pass rate", "feedback", "reply length", "writing style", "tone", "pacing", "Review learning"]
+description: "Set a goal for a shape’s replies, see which strategies work and keep your goal and results when you switch AI Engines."
+keywords: ["Evals", "personal superintelligence", "switch AI Engines", "New eval", "Writing strategy", "Auto-apply", "Forget strategy", "pass rate", "feedback", "reply length", "writing style", "tone", "pacing", "Review learning"]
 ---
 
 **Evals** are a step toward personal superintelligence. Set a goal once for how a shape replies to you. The shape can try different ways to meet it. Your goal and results stay with you when you switch to another AI Engine that supports Evals.
@@ -21,31 +21,40 @@ See what changes over the next few replies. You can keep giving feedback without
 
 Say your group is solving a puzzle and the shape gives away the answer.
 
-1. Open the reply’s **⋯** menu and select **New eval**. Under the latest reply to you, you can also select **Evals** → **New eval**.
-2. In **What went wrong?**, you can write “You gave away the answer before we could guess.” This field is optional and takes up to 240 characters. The reply isn’t copied into it.
-3. Choose a **Criterion**. For **Custom**, answer **What counts as a pass?** with “Give us one hint and wait for our guess.” For an automatic check, pick **Word count** and set the range to 1–50.
+1. Under the latest reply to you, select **Evals** → **New eval**. For an older reply, open its **⋯** menu and choose **New eval**.
+2. The reply appears for reference. **What went wrong?** starts empty. Leave it blank or write up to 240 characters, like “You gave away the answer before we could guess.”
+3. Choose **Custom** under **Criterion**. In **What counts as a pass?**, enter “Give us one hint and wait for our guess.”
 4. Under **Scope**, choose this chat or thread, one shape across chats, or **All chats**.
 5. Leave **Auto-apply** on to guide future replies. Turn it off to measure only.
 6. Select **Save** and send a message. Scoring starts with the next text reply to you in that scope. The original reply stays in the chat.
 
-Only you see your evals and results. Everyone in a group chat can read the replies they influence. Leave private details out of your feedback and goals.
+Only you see your evals, strategies and results. Everyone in a group chat can read the replies they influence. Leave private details out of your feedback and goals.
 
 ## Use Auto-apply
 
 **Auto-apply** is on by default. The shape gets your goal when it replies to you. Your current request takes priority, so you can still ask for a detailed answer when you usually prefer short ones.
 
-After you add feedback or a reply misses the goal, the shape can try a new strategy. A strategy is a short, private instruction, like “Stop after the first clue.” To write it, the shape uses your goal, your feedback and a summary of the scores. The chat messages stay out of this step.
+Turn **Auto-apply** off to measure only. Your goal and strategy stay saved, but the shape stops using them in replies and stops testing new strategies. Scoring continues.
 
-Open **Evals** to see the strategy. While it’s **Testing**, new scores show how it compares with your earlier results. **Kept** means the shape saved a strategy that worked better. If a strategy makes things worse, the shape can go back to the previous approach.
+## Review a strategy
 
-- Turn **Auto-apply** off to keep scoring without giving the shape instructions from this eval. The strategy stays saved. The shape pauses testing and stops using that strategy.
-- Select **Forget strategy** to remove the instruction and keep the goal and scores. With **Auto-apply** on, the shape can try another strategy later.
+A strategy is a short, private instruction like “Stop after the first clue.” The shape can try one after a miss. If you filled in **What went wrong?**, it can suggest one after the first reply, even before you score it.
 
-A strategy only applies within the scope you chose. It leaves shared chat instructions, the shape’s profile and knowledge, and your saved memories unchanged.
+To suggest a strategy, the shape uses only your goal, your feedback and recent pass and fail counts. Your chat messages stay out of this step. If there’s no new strategy, scoring continues.
+
+Open **Evals** and look under **Writing strategy**. The counts here show how that strategy is doing.
+
+- **Testing** means the shape is trying the strategy on new replies. The test ends after four scored replies or two misses, whichever comes first. **Unrated** replies don’t count.
+- **Kept** means the strategy passed at least twice and improved on the previous approach. If the results are worse or tied, the shape goes back to the previous approach.
+- Select **Forget strategy** → **Forget** to remove the instruction and keep the goal and scores. With **Auto-apply** on, the shape can try another strategy later.
+
+A strategy applies only where you chose. It leaves your settings and memories, shared chat instructions and the shape’s profile and knowledge unchanged.
 
 ## Score a reply
 
-Word and paragraph counts, phrases, question marks and emoji are scored automatically. For a custom eval, open **Evals** under the latest reply to you and choose **Pass** or **Fail**. You can change your score. Each reply counts once per eval.
+For automatic scoring, pick a criterion like **Word count** and set the range to 1–50. A reply of 50 words passes. One with 51 fails.
+
+For a custom eval, open **Evals** under the latest reply to you and choose **Pass** or **Fail**. You can change your score. Each reply counts once per eval.
 
 For a custom goal, pick one thing you can recognize in a reply.
 
@@ -66,7 +75,9 @@ To score a custom eval, return to the chat or thread where the shape replied. If
 
 ## Switch AI Engines
 
-Say you set a 50-word limit. When you [switch AI Engines](/aienginecheatsheet#switch-engines-in-a-chat), the same eval keeps counting words automatically. You can keep scoring custom goals yourself. Your pass rate includes results from both AI Engines, so it can change as new replies come in.
+Say you set a 50-word limit. When you [switch AI Engines](/aienginecheatsheet#switch-engines-in-a-chat), the same eval keeps counting words automatically. You can keep scoring custom goals yourself. Your pass rate includes results from both AI Engines.
+
+With **Auto-apply** on, the shape tests your current strategy again on a new AI Engine. If you switch back to an AI Engine you used recently, the shape can pick up where it left off. The same strategy can work better on one AI Engine than another.
 
 ## Change or delete an eval
 
