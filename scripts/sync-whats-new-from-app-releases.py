@@ -147,6 +147,7 @@ december_13_guides.extend([
     ("Steer a shape’s replies", "/ask-a-shape-for-work#steer-a-shape’s-replies"),
     ("Check a regeneration", "/regeneration"),
     ("Edit a shape’s profile", "/faq/how-do-i-edit-my-shapes-profile"),
+    ("Keep going", "/multimessages#keep-the-conversation-going"),
     ("Get another shape’s answer", "/multimessages"),
 ])
 
