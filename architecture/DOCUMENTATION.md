@@ -490,3 +490,19 @@ starting a private conversation.
 Checked against app `c69225e19` and Talk `ba0697ce8`. Keep existing routes
 and anchors. Recheck the examples when the reply editor, regeneration receipts,
 owner access or how shapes address each other changes.
+
+## Formless 3.0 evaluations (December 15, 2026)
+
+Keep the four charts in `images/december-2026/formless-3-*.png`, their alt
+text and the results in `formless.mdx` together. For each blind comparison,
+count one result per message with two complete ratings, using the higher
+mean to decide the winner. The tests used different settings. All nine AI Engines attempted the same 12 tasks.
+Keep the November runs (one or two per task) separate from the December
+runs (three per task). The separate next-step and checkout
+tests measure different outcomes.
+
+The public benchmark results date to December 14 and were measured outside
+shapes.inc. Keep the offline OSWorld subset explicit. The December 15 AI Engine scores are a
+catalog snapshot. Only the 39 for Formless 3.0 was a shapes.inc estimate. Check the live catalog and the shared
+Formless facts before updating these figures. Keep the charts self-contained
+and omit supplier names, outgoing benchmark links and private examples.
