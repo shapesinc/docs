@@ -1,5 +1,5 @@
 /*
-  docs.shapes.inc theme: the shapes.inc app look on Mintlify.
+  docs.shapes.inc theme: the shapesSI app look on Mintlify.
 
   Tokens come from shapes-chat app/globals.css ("White" light theme, "Graphite"
   dark theme) and architecture/design-guide/index.html. One accent (the app
@@ -652,6 +652,7 @@ pre,
   #content-area .prose :is(
     #see-who-you-blocked,
     #find-a-setting,
+    #find-a-file-in-library,
     #share-a-hangout-card,
     #compare-picks-with-a-friend,
     #play-a-voice-message-with-an-avatar,

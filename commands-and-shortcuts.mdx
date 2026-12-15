@@ -1,11 +1,11 @@
 ---
 title: "Commands and shortcuts"
-description: "Use slash commands in the message box, queue a message while a shape is working, and use keyboard shortcuts and phone gestures on shapes.inc."
-keywords: ["slash commands", "saved prompts", "prompt library", "custom commands", "keyboard shortcuts", "queue messages", "composer commands", "mobile gestures", "remember command", "compact command", "shapes.inc shortcuts"]
+description: "Use slash commands, send a follow-up while a shape works, and find keyboard shortcuts and phone gestures on shapesSI."
+keywords: ["slash commands", "/job", "/goal", "saved prompts", "prompt library", "custom commands", "keyboard shortcuts", "follow-up messages", "composer commands", "mobile gestures", "remember command", "compact command", "shapesSI shortcuts"]
 sidebarTitle: "Commands and shortcuts"
 ---
 
-Slash commands, message queueing, and keyboard shortcuts work from the message box. Use them to save a decision to memory without leaving the chat, switch engines mid-conversation, or line up your next question while a shape is still answering.
+Use the message box to save a decision to memory, switch engines or add a detail while a shape works. Type **/** to see commands.
 
 ## Slash commands
 
@@ -19,6 +19,8 @@ You need to be signed in, and commands aren't available in DMs between people.
 | `/model` | Choose the AI Engine for this chat |
 | `/memory` | Open the memories for this chat |
 | `/tasks` | See reminders and work shapes are doing for you |
+| `/job` | Draft a request for a shape to keep doing work on a schedule |
+| `/goal` | Draft a request to keep trying until a specific result or deadline |
 | `/remember` | Save a note to this chat's memory |
 | `/compact` | Save this chat to memory so shapes keep the gist (also available as `/sleep`) |
 | `/help` | Ask for help or report a problem |
@@ -26,6 +28,8 @@ You need to be signed in, and commands aren't available in DMs between people.
 | `/web` | Use web search with a query |
 | `/thread` | Start a thread with your message, for example `/thread @shape hi` |
 | `/btw` | Ask a side question in a thread, for example `/btw is it open late` |
+
+Where available, choosing `/job` or `/goal` puts it in the message box. Finish the request and send it. You can also ask in your own words. See [Jobs and goals](/tasks#give-a-shape-a-job-or-a-goal) for examples and how to check the next run.
 
 For `/imagine`, `/web`, and `/compact`, you choose which shape handles the request. See [Memory](/memory) for how saved notes and summaries work, [Tasks and reminders](/tasks) for the page `/tasks` opens, and [Feedback and help](/feedback) for what `/help` opens.
 
@@ -73,7 +77,7 @@ Each count includes a signed-in person at most once per published copy, excludin
 
 #### Publish a prompt
 
-Your commands stay private by default. To share one with anyone who visits shapes.inc, open it in **Saved** and select **Publish**.
+Your commands stay private by default. To share one with anyone who visits shapesSI, open it in **Saved** and select **Publish**.
 
 1. Check the exact name and instructions. Remove any private details from both before submitting. The public copy can have up to 4,000 characters of instructions. It leaves out your chat, description and trigger phrases.
 2. Choose **Submit for review**. Reviewers can read the copy. It appears in **Community prompts** only if approved.
@@ -127,16 +131,23 @@ Open the **Custom commands** list from **Manage custom commands →**. Select th
 - **Trigger phrases:** up to 10 per command, each up to 64 characters.
 - **Instructions:** required, up to 128,000 characters.
 
-## Queue a message while a shape is working
+<span id="queue-a-message-while-a-shape-is-working" />
 
-Your message posts right away, even while a shape is replying. To hold a message for the shape instead, so it sends after the current reply:
+## Send a follow-up while a shape works
 
-- **Desktop:** press `Cmd+Enter` (Mac) or `Ctrl+Enter` (Windows) while a reply is in progress.
-- **Phone:** type your message, then tap the queue button beside Send. It appears while a reply is in progress.
+Send a short text message to the same shape in the same chat or [thread](/threads). For example, while it looks for dinner spots, add “We need a place open after 9.” Your message posts right away.
 
-Held messages appear above the message box under **Queued messages**. Select **Send now** to post one immediately, or **Remove** to drop it. When no reply is in progress, `Cmd+Enter` or `Ctrl+Enter` sends the message.
+If your follow-up calls for a reply, a shape working on your request can use it at the [next step](/chat-and-agent-modes#see-what-a-shape-did), such as when a search finishes. If you’re just chatting or the shape has no steps left, it replies separately.
 
-If a message you send normally while a shape is answering also needs a reply from that shape, it waits its turn: a shape answers one message at a time in each chat or thread, so that reply starts when the current one finishes. See [Follow a reply](/chat-and-agent-modes#see-what-a-shape-did).
+Other people’s requests, attachments and commands stay separate. Messages between people don’t interrupt the shape. A follow-up doesn’t undo completed actions or change permissions.
+
+### Find a message you queued
+
+We removed **Queue** so you can send a correction while the shape still has time to use it. Tap **Send** on your phone. On desktop, `Cmd+Enter` (Mac) and `Ctrl+Enter` (Windows) now send right away.
+
+If you had messages waiting in a private DM with a shape, sign in to the same account in the same browser. Reopen the DM with an empty message box and no attachments. The saved messages appear together as one draft for you to review.
+
+The draft won’t send on its own. Group chats don’t restore queued messages.
 
 ## Keyboard shortcuts
 

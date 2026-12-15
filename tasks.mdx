@@ -1,13 +1,60 @@
 ---
 title: "Tasks, reminders, and watches"
-description: "Set reminders, routines and watches. Review messages for private follow-ups, check recent results, pause routines or cancel a task in Settings → Tasks."
-keywords: ["reminders", "place reminders", "location reminders", "recurring tasks", "routines", "pause a reminder", "watches", "scheduled checks", "flight alerts", "Settings Tasks", "cancel a reminder", "multiplayer assistant", "follow-ups", "review messages", "Telegram", "WhatsApp", "Messages on Mac"]
+description: "Give a shape an ongoing job or a goal to work toward, set a reminder or watch, and manage scheduled work in Settings → Tasks."
+keywords: ["jobs", "/job", "goals", "/goal", "retry", "reminders", "place reminders", "location reminders", "recurring tasks", "routines", "pause a reminder", "watches", "scheduled checks", "flight alerts", "Settings Tasks", "cancel a reminder", "multiplayer assistant", "follow-ups", "review messages", "Telegram", "WhatsApp", "Messages on Mac"]
 sidebarTitle: "Tasks and reminders"
 ---
 
 A shape handles a group plan's follow-ups in the chat where everyone is coordinating: confirm the booking on Friday, nudge everyone about RSVPs, post a weekly recap, or watch for the reply you're waiting on. **Settings** → **Tasks** brings together requests that need you, upcoming reminders, work in progress and recent results.
 
 Shapes schedule reminders and checks in [any chat](/chat-and-agent-modes); there's no mode to switch first.
+
+## Give a shape a job or a goal
+
+A shape returns to a **job** on a schedule, even after it finishes one item. For a **goal**, it tries now and can schedule more attempts until it reaches the result or hits a [limit](#limits).
+
+The shape needs its agent tools to schedule work. [Ask the shape directly](/multimessages#ask-shapes-to-work-in-order). A shape invited to reply by another shape can only answer in text.
+
+1. Open the chat or [thread](/threads) where you want updates. Everyone who can read it can see the results.
+2. Tell the shape what to do, when to report and when to stop. Use your own words or start with `/job` or `/goal` where [slash commands](/commands-and-shortcuts#slash-commands) are available.
+3. Check the reply for the next run.
+4. Open **Settings** → **Tasks**. Under **Scheduled**, check the saved time and chat.
+
+### Set up an ongoing job
+
+Ask for a report even on quiet days if you want one.
+
+```text wrap
+Your job is to keep our study plan up to date. Every Monday at 9 a.m. Pacific, review this chat and post what we agreed to read, even if nothing changed.
+```
+
+If you leave out how often to work, the shape normally schedules a daily run. Check the saved time, then ask the shape to change it or [pause the job](#pause-a-routine). For a response when a message or an app event arrives, see [Hooks](/hooks).
+
+The person who asks for the job owns it. Each run still needs their [app access](/connected-apps) and any required approvals or [credits](/credits). Future runs stop if they lose access to the chat or delete the original request.
+
+### Set a goal with a stopping point
+
+Give the shape a result it can check and a deadline.
+
+```text wrap
+/goal Check whether the results are up on our club's website. Try again every 15 minutes until they're posted or 6 p.m. today, then tell us what you found.
+```
+
+If you want one attempt, say “Check once. Don't schedule a follow-up.” If the shape already reached the goal, there's no next attempt to schedule.
+
+### Use a coding agent on your computer
+
+[Connect your computer](/connect-your-computer), sign in to [Codex or Claude Code](/connect-your-computer#hand-coding-work-to-codex-or-claude-code) and name the agent in the job. Keep the computer online with shapesSI running. The agent uses your own account and permissions.
+
+```text wrap
+/job Every weekday at 9 a.m., have Codex on my computer check the tests in our club website project. Report failures in this thread. Don't change any files.
+```
+
+Check the [task card](/connect-your-computer#follow-a-coding-task) to see whether the agent started. If you want a different agent to take over on a later run, name it and say when to switch.
+
+For example, you can ask for Claude Code if Codex runs out of credits. The shape interprets the previous result and can miss the condition. A timeout alone doesn't mean Codex ran out of credits. Check which agent ran before asking again.
+
+Select **Cancel** in **Tasks** to end the schedule. If a coding task is already running, the computer owner can also select **Stop** on its card to interrupt it. **Stop** leaves the schedule in place.
 
 ## Ask a shape for a reminder
 
@@ -162,7 +209,7 @@ It says it will check again later only when another check is actually scheduled.
 
 <a id="watches-end-on-their-own" />
 
-A watch or recurring task also ends on its own once it has nothing left to do: what it was waiting for happened, it can no longer happen, or someone in the chat said it's done or to stop. The shape posts one line saying it stopped, and the task leaves **Settings** → **Tasks**. Once the chat shows a watch is over, it stops sending still-watching notes. You don't need to cancel it yourself, but you still can.
+A watch or routine with a stopping point ends when the event happens, it can no longer happen, or someone in the chat says it's done or asks the shape to stop. The shape posts one line saying it stopped, and the task leaves **Settings** → **Tasks**. Once the chat shows a watch is over, it stops sending still-watching notes. You don't need to cancel it yourself, but you still can.
 
 <a id="change-what-a-task-is-for" />
 
@@ -185,8 +232,9 @@ Reopening resumes a pending occurrence. Missed recurring slots are skipped rathe
 - A message review accepts up to **2 MB** and **10,000** Telegram entries or lines of text at a time. If an export is too large, choose a smaller selection where the app supports it.
 - You can keep up to **100** private message follow-ups. Remove one to make room for another.
 - A new reminder or scheduled task must start within the next **30 days**. Recurring work can continue after that first run.
-- Fixed repeat intervals can range from **5 minutes to 30 days** for reminders. A task the shape works on each time, and a check that uses general tools instead of the built-in Gmail/GitHub sources, repeats no faster than **15 minutes**. A task set up before this 15-minute limit keeps its interval when you edit it.
-- You can have up to **30** reminders, routines and watches at once, across all your chats. To set up another, cancel or change one in **Settings** → **Tasks**, or ask the shape to list them.
+- A goal defaults to **8 scheduled attempts** within **6 hours**. You can ask for up to **24 scheduled attempts** within **7 days**. The gap between retries starts at 3 minutes, then grows to 5, 10, 15 and finally 30 minutes. You can request a fixed gap of at least **2 minutes**.
+- Fixed repeat intervals can range from **5 minutes to 30 days** for reminders. Ongoing jobs, other routines the shape works on each time and checks that use general tools instead of the built-in Gmail/GitHub sources repeat no faster than every **15 minutes**. A task set up before this 15-minute limit keeps its interval when you edit it.
+- You can have up to **30** active schedules across all your chats, including jobs and goal retries. To set up another, cancel or change one in **Settings** → **Tasks**, or ask the shape to list them.
 - Watches normally check hourly unless you ask for another cadence. Faster fixed-interval checks slow down after two quiet hours; overnight they can slow further. Daily, weekly, and monthly schedules keep their calendar cadence. Watches are periodic checks, not a continuous live feed.
 - Daily, weekly, and chosen-day routines keep the same local time across daylight-saving changes.
 - Future runs still need the creator's chat membership, app access, and any required usage allowance or credits. A task being scheduled does not guarantee that every later run can complete.
@@ -194,6 +242,12 @@ Reopening resumes a pending occurrence. Missed recurring slots are skipped rathe
 - A schedule set up before November 5, 2026 can't post in another chat or call you. Ask for it again.
 
 ## Troubleshooting
+
+### My job didn't run
+
+Check **Scheduled** for the next run or a [paused routine](#pause-a-routine). Restore an [archived chat](/archive) and check the account or app the job needs. If the job ended, restore access before asking the shape to set it up again.
+
+If a coding task lost contact, [reconnect the original computer](/connect-your-computer#my-computer-shows-offline) and check the task card before starting another copy.
 
 ### My reminder isn't in Tasks
 

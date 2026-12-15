@@ -1,7 +1,7 @@
 ---
 title: "Connect your computer"
 description: "Connect a Mac or Windows PC, use local files and apps from your phone, and choose who can ask a shape to work on your computer."
-keywords: ["connect your computer", "Computers settings", "Mac app", "Windows app", "desktop app", "shapes.inc for Mac", "shapes.inc for Windows", "Connect this Mac", "Connect this PC", "Use this Mac", "Use in all my chats", "Use my coding instructions", "Local task account", "Scan code", "Connect PC", "local files", "screenshots", "Codex", "Claude Code", "Code Projects", "shared computer access", "multiplayer assistant", "Ask Tod to do it", "Anything to add?", "Skip and send", "control your TV", "Android TV", "Google TV", "lid closed", "close the lid", "stay online", "permission prompt", "administrator command", "admin password", "sudo"]
+keywords: ["connect your computer", "Computers settings", "Mac app", "Windows app", "desktop app", "shapesSI for Mac", "shapesSI for Windows", "Connect this Mac", "Connect this PC", "Use this Mac", "Use in all my chats", "Use my coding instructions", "Local task account", "Scan code", "Connect PC", "local files", "screenshots", "Codex", "Claude Code", "Code Projects", "shared computer access", "multiplayer assistant", "Ask Tod to do it", "Anything to add?", "Skip and send", "control your TV", "Android TV", "Google TV", "lid closed", "close the lid", "stay online", "permission prompt", "administrator command", "admin password", "sudo"]
 sidebarTitle: "Connect your computer"
 ---
 
@@ -13,9 +13,11 @@ A shape reads files, runs commands and uses tools on your connected Mac or Windo
   **Use in all my chats** starts on for your requests in nonpublic chats, including groups. A shape can read and change files, run commands, use apps and access the network. On a Mac it can also see and use the screen with your permission. Other members see what it posts. They need a [separate share](#share-your-computer-with-chat-members) to use your computer themselves.
 </Warning>
 
+From your phone, you can also [use Codex or Claude Code online](#use-codex-or-claude-code-online) without connecting a Mac or PC.
+
 ## Before you begin
 
-Check that the computer can run the shapes.inc app:
+Check that the computer can run the shapesSI app:
 
 - **Mac:** The app needs macOS 13.5 or later.
 - **Windows:** The app runs on 64-bit Windows.
@@ -24,21 +26,35 @@ Check that the computer can run the shapes.inc app:
 
 For a website where you already signed in, [connect your browser](/websites-and-purchases#connect-your-browser). The Chrome extension and the desktop app have separate connections.
 
-- **Your connected computer:** use files, apps, and tools on that machine. Coding tasks use your own Claude Code or Codex there by default; see [choose the account for local tasks](#choose-the-folder-and-account-for-local-tasks). The computer needs to stay online.
-- **Hosted Claude Code or Codex:** use coding agents run by shapes.inc. They do not use your computer or its local sign-in. See [hosted coding limits](/faq/how-do-free-coding-agent-limits-work) for allowances and billing.
+- **Your connected computer** runs tasks with the files, apps and tools on that Mac or PC. It can be a remote computer you control. Keep it online and [sign in on that computer](#sign-in-to-codex-or-claude-code) to use your own account.
+- **Codex or Claude Code online** runs the task in your provider's account. [Copy the task and send it there](#use-codex-or-claude-code-online) from a phone or browser.
+- **Coding agents hosted by shapesSI** use [separate allowances and billing](/faq/how-do-free-coding-agent-limits-work). A shape runs the task and reports back in the chat.
 - **Code Projects:** connect a GitHub repository and its saved environment to coding work in a chat. This is separate from connecting a personal computer. A project starts private and has its own [sharing controls](#code-projects).
 
 Name the computer or project in your request, especially when you have both personal and shared access. For example, “Review the project on Maya's shared computer using her local Codex.” A shape should report an unavailable computer or agent rather than silently moving the task somewhere else.
 
 With your computer connected and online, shapes use it for your own code and data, such as a repository, a local tool, or a project database (read-only), instead of saying they can't check from there. This works on the free engine too.
 
+## Use Codex or Claude Code online
+
+Use your own account from a phone or browser. You decide what to send and what to share back with the group.
+
+1. Select **ChatGPT or Claude** on a task offer or the sign-in link in a shape's reply. In the desktop app, select **Continue online**.
+2. Review the task text. Edit it or write your request if the box is empty. Remove anything you don't want to share with the provider.
+3. Select **Copy task**. Look for **Copied**. If the browser blocks copying, copy the selected text yourself.
+4. Select **Codex with ChatGPT** or **Claude Code**. A sign-in link for one of them shows only that option.
+5. Sign in on the provider's site and set up the project there if needed. Paste the task and send it.
+6. Review the result there. Paste the part you want to share or a pull request link back into the chat.
+
+Opening the site doesn't send the task, your chat history or any files. Your provider controls access, usage limits and charges. Track or stop the task on the provider's site.
+
 <a id="use-the-mac-app"></a>
 
 ## Get the desktop app
 
-The shapes.inc app for Mac or Windows connects the computer it runs on. Setup is three steps: download the app, sign in, and select **Connect this Mac** or **Connect this PC**. No Terminal or install command is needed. Connecting is optional: you can use the app only for your chats and connect later.
+The shapesSI app for Mac or Windows connects the computer it runs on. Setup is three steps: download the app, sign in, and select **Connect this Mac** or **Connect this PC**. No Terminal or install command is needed. On your computer, the app and its menus still show the name **shapes.inc**. Connecting is optional: you can use the app only for your chats and connect later.
 
-On the web, the sidebar shows a **shapes.inc for Mac** or **shapes.inc for Windows** card with **Get the app**. **Dismiss for today** hides it until tomorrow. You can also find the downloads under **Settings** → **Download the app**.
+On the web, the sidebar shows a **shapesSI for Mac** or **shapesSI for Windows** card with **Get the app**. **Dismiss for today** hides it until tomorrow. You can also find the downloads under **Settings** → **Download the app**.
 
 ### Install on a Mac
 
@@ -61,7 +77,7 @@ On Windows, the steps below are the same, with **This PC**, **Connect this PC**,
 On first launch, a **Set up shapes.inc** window takes you through setup one step at a time.
 
 1. On **Welcome to shapes.inc**, select **Continue with** your browser. To pick a different one, select **Use another browser**, or choose **Copy sign-in link** and open it in any browser. On Windows, select **Sign in**.
-2. In the browser, sign in or create an account if you need to. On **Sign in to shapes.inc**, select **Continue as** your name. Only continue if you started this sign-in from the app.
+2. In the browser, sign in or create an account if you need to. On **Sign in to shapesSI**, select **Continue as** your name. Only continue if you started this sign-in from the app.
 3. The app comes back on its own, signed in.
 
 If sign-in doesn't finish, select **Try again** in the app. To sign in later, choose **shapes.inc** → **Sign In…** in the menu bar (**File** → **Sign In…** on Windows). It shows only while you're signed out.
@@ -82,7 +98,7 @@ You can leave a permission for later. The Mac is connected as soon as it finishe
 - To allow each chat yourself, turn off **Use in all my chats** in **Connect your computer**.
 - To check permissions, open **Settings** → **Computers**. Under **This Mac**, each permission shows **Allowed** or **Open System Settings**.
 
-This Mac **stays connected when you quit shapes.inc**: closing the window or quitting the app keeps it available to the chats you allowed, as long as it's on and online. When you reopen the app, the connection can pause for a moment while it checks your account.
+This Mac **stays connected when you quit shapesSI**: closing the window or quitting the app keeps it available to the chats you allowed, as long as it's on and online. When you reopen the app, the connection can pause for a moment while it checks your account.
 
 To stop, select **Disconnect this Mac** in **Settings** → **Computers** or in **Computer connection…**. A disconnected Mac stays on your account; select **Reconnect this Mac** to use it again. **Remove computer** removes it from your account and stops access in every chat.
 
@@ -114,7 +130,7 @@ To have the laptop sleep on lid close again, select **Disconnect this Mac** or *
 
 ### Use your computer from your phone
 
-1. Sign in to the same shapes.inc account on your phone and open the group's chat.
+1. Sign in to the same shapesSI account on your phone and open the group's chat.
 2. If the chat doesn't have access, use **+** → **Connect your computer** and [allow the chat](#allow-a-chat-to-use-it).
 3. Ask for something you can check, such as the filenames of the latest two PDFs in Downloads. Read the result on your phone.
 
@@ -141,8 +157,8 @@ An account has one computer. Connecting a new Mac or PC replaces the one you had
 
 If you ask for something that needs your own computer, a setup card appears under the shape's reply. It shows once per conversation and depends on where you are:
 
-- **No computer yet, on a Mac or Windows browser:** **shapes.inc for Mac** or **shapes.inc for Windows** with **Download**. If the app is already installed, select **Already installed? Open in app**; after downloading, the button reads **Open this chat in the app**.
-- **No computer yet, on a phone:** **Get shapes.inc on your computer**. Select **Copy download link** and open it on the Mac or PC you want to use.
+- **No computer yet, on a Mac or Windows browser:** **shapesSI for Mac** or **shapesSI for Windows** with **Download**. If the app is already installed, select **Already installed? Open in app**; after downloading, the button reads **Open this chat in the app**.
+- **No computer yet, on a phone:** **Get shapesSI on your computer**. Select **Copy download link** and open it on the Mac or PC you want to use.
 - **In the desktop app:** **Connect this Mac** or **Connect this PC**.
 - **A computer is already set up:** **Use your computer** → **Choose computer**.
 
@@ -172,7 +188,7 @@ If you skipped a permission during setup, your Mac is still connected, and the s
 
 The first time a shape needs **Keyboard and mouse**, **Screen recording** or **Protected files**, your Mac shows the prompt for that permission and opens the right page in **System Settings** by itself: **Accessibility**, **Screen & System Audio Recording** or **Full Disk Access**. The shape says in the chat that a prompt is on your screen.
 
-Allow shapes.inc there and the shape carries on with your request. You don't need to open the app's setup or find the setting yourself. If you don't allow it, that action doesn't run.
+Allow shapesSI there and the shape carries on with your request. You don't need to open the app's setup or find the setting yourself. If you don't allow it, that action doesn't run.
 
 ## Approve an administrator command
 
@@ -182,7 +198,7 @@ Your computer shows its own system prompt with the command: the macOS password d
 
 - **Approve it on the computer** and the command runs.
 - **Close the prompt** and nothing runs. The shape doesn't send the command again unless you say yes.
-- **Your password stays on your computer.** You type it only into your computer's own prompt. shapes.inc never sees it, and a shape never asks for it in the chat.
+- **Your password stays on your computer.** You type it only into your computer's own prompt. shapesSI never sees it, and a shape never asks for it in the chat.
 - **Only your own computer.** A computer that someone else shared with you never takes administrator commands, even with **Can make changes**.
 
 ## Ask about the computer itself
@@ -243,13 +259,11 @@ The shape never presses Subscribe, Rent or Buy buttons. If a title is offered on
 
 Shapes can hand parts of a task to Codex or Claude Code on your computer. Ask for one by name, or let the shape choose. The result comes back in the task card and the shape's summary.
 
-The shape starts the task as soon as you ask and gives your agent a brief it can act on by itself: what you asked for, with its meaning and details unchanged, plus what the chat knows that your agent can't see. Small talk around the request is left out. It doesn't read your files first, plan the work for it, or add limits you didn't ask for. Your agent runs the way it runs for you:
+When the agent is ready, the shape gives it your request and the details it needs from the chat, leaving out small talk. The shape doesn't read your files first, plan the work for the agent, or add limits you didn't ask for. Your agent uses your usual setup.
 
 - **Your settings:** your Claude Code or Codex sign-in, settings and permission mode. Claude Code asks in the chat only when those settings call for it.
 - **Your folders:** it edits where the task needs, including other folders and repositories on that computer.
 - **Your images:** images you attach to the request go to the agent with it.
-
-Claude Code has its own sign-in, separate from the Claude app, so being signed in to the Claude app isn't enough. If the shape says Claude Code is signed out, select **sign in to Claude Code** in its reply once on that computer, or run `claude auth login` in Terminal, then ask again. If you sign Claude Code or Codex in through your shell profile, for example an API key or token in `~/.zshrc`, the Mac app uses that too from its next update.
 
 To keep it from changing anything, say so in the request:
 
@@ -265,13 +279,38 @@ Ask a shape to remember a preference for this chat, then check that it confirms 
 Always use a thread and my local Codex for code changes in this chat.
 ```
 
+### Sign in to Codex or Claude Code
+
+If the local agent you asked for is signed out, the shape can offer **sign in to Codex with ChatGPT** or **sign in to Claude Code** in its reply. You can also select **ChatGPT or Claude** on a task offer.
+
+On a phone or in a browser, the link opens [online options](#use-codex-or-claude-code-online). To let a shape run the task on your Mac or PC, sign in on that computer.
+
+1. Open the chat in the shapesSI desktop app on the Mac or PC that will do the work. In a desktop browser, choose **Open in app** or **Get the desktop app**.
+2. [Allow the chat to use that computer](#allow-a-chat-to-use-it) if needed, then select the link in the reply or task offer.
+3. Select **Sign in** for **Codex with ChatGPT** or **Claude Code**. If you see **Not installed**, select **Install** first.
+4. Confirm on that computer and finish signing in with the provider. Keep passwords and sign-in codes out of the chat.
+5. Return to the app and check for **Signed in**. Select **Refresh** if the status hasn't changed.
+6. To save that account for local tasks in this chat, select **Use for tasks**. The row shows **Selected**.
+
+With **Use in all my chats** on, this also sets the default for chats that connect to this computer later, including older chats. Other chats keep their saved choices.
+
+Signing in or choosing an account doesn't start or resume a task. If the shape stopped to ask you to sign in, ask again. If you opened a task offer, return to it to send the task.
+
+Your provider's limits and charges apply. **Signed in** confirms the connection but doesn't guarantee that your plan covers the task or has usage left. [Hosted coding runs](/faq/how-do-free-coding-agent-limits-work) use separate allowances and Shape Credits.
+
+To sign in without a task offer, select the computer icon beside the message box, then **Personal accounts**. Set your preference under [Local task account](#choose-the-folder-and-account-for-local-tasks).
+
+Claude Code has its own sign-in, separate from the Claude app. You can also run `claude auth login` in Terminal on that computer. The Mac app checks your shell profile for an existing Claude Code or Codex sign-in.
+
 ### Hand off a task someone gave you
 
 When someone in a group chat asks you to do something you'd do at your computer, such as fixing a bug, updating a page or reviewing a pull request, or you say you'll take something on, a card can appear under that message offering **Ask Tod to do it**, in the chat or in a thread. Only you see it. In a chat without Tod, the chat's own shape offers instead.
 
 Select **Ask Tod to do it** and the card asks **Anything to add?** Type what Tod should pass on, such as which repo to use or what to leave alone, or select **Skip and send**. Tod then starts a thread under the message (for a message in a thread, it carries on in that thread), where your note and the task show as your message, and hands the task to Claude Code or Codex on your connected computer: what to do and where, worked out from the chat, with your note first. If the agent doesn't start in the right project, it looks for it on your computer.
 
-Nothing starts until you send it, and Tod doesn't research or run anything itself first; your coding agent's own permission settings still apply. The task card under Tod's reply shows the agent's progress and any question it has (see [Follow a coding task](#follow-a-coding-task)). Select **✕** to dismiss the card. If your computer isn't connected, Tod asks you to connect it first.
+Nothing starts until you send it. Tod passes the request straight to your agent, which uses your usual permission settings. [Follow the task](#follow-a-coding-task) on the card under Tod's reply. Select **✕** to dismiss the card.
+
+If the card says your computer is offline or asks you to connect one, select **ChatGPT or Claude** to [continue online](#use-codex-or-claude-code-online). To keep the task on your computer, reconnect it and ask the shape again in the thread.
 
 It works on calls with people too. When someone on the call asks you to do something at your computer, or you say you'll take it on, the same card shows on the call screen, only to you, so you can hand it over without leaving the call. If you minimize the call, it's at the end of the chat. Tod spots it in the call's live transcript. After the call, it's under **Your to-dos from this call** on the call summary. Selecting it posts a "From the call" message as you, with what was said, and Tod's thread goes under it.
 
@@ -281,14 +320,14 @@ One message or stretch of a call can give several people a card each, such as "y
 
 When a shape uses your own Claude Code or Codex, it replies as soon as the task starts, with a task card. The card shows:
 
-- the session name, and for you, **Open in Claude** or **Open in Codex** in the shapes.inc app on the computer that runs it
+- the session name, and for you, **Open in Claude** or **Open in Codex** in the shapesSI app on the computer that runs it
 - what the agent is doing now, and how long it has run
 - any request waiting for your approval
 - **Stop**, for you as the computer's owner
 
 When the task ends, the card shows the result and the shape posts a short summary in the chat. A task that finishes its work shows **Done**, even if you denied a step along the way. Select **Details** to see what was denied.
 
-In the Mac app 1.24.50 or later and the Windows app 1.1.12 or later, a task has no time limit: it keeps working until it's done or you select **Stop**, even for hours or days, while the computer is on and shapes.inc is running. If the computer sleeps, the card says it lost touch and picks up again when the computer wakes. Quitting or updating shapes.inc on a Mac stops the task. The card says so, and when you ask, the shape continues in the same session.
+In the Mac app 1.24.50 or later and the Windows app 1.1.12 or later, a task has no time limit: it keeps working until it's done or you select **Stop**, even for hours or days, while the computer is on and shapesSI is running. If the computer sleeps, the card says it lost touch and picks up again when the computer wakes. Quitting or updating shapesSI on a Mac stops the task. The card says so, and when you ask, the shape continues in the same session.
 
 <a id="open-a-shapes-coding-session" />
 
@@ -296,7 +335,7 @@ In the Mac app 1.24.50 or later and the Windows app 1.1.12 or later, a task has 
 
 When a shape uses your own Claude Code or Codex, it works in a session named for the shape and the task, for example "Tod: Release checklist TODO.md". You can open that session on the computer that runs it.
 
-In the shapes.inc app on that computer (Mac app 1.24.46 or later, Windows app 1.1.9 or later):
+In the shapesSI app on that computer (Mac app 1.24.46 or later, Windows app 1.1.9 or later):
 
 - Select **Open in Claude** or **Open in Codex** on the task card.
 - Or select a link to the session in a message.
@@ -323,12 +362,16 @@ If Codex is set to an engine your ChatGPT account doesn't offer, the task uses y
 
 ### Choose the folder and account for local tasks
 
-In the desktop app, select **Use this Mac** (or **Use this PC**) beside the message box in a chat. Then:
+In the desktop app, select the computer icon beside the message box.
 
 - **Folder:** select **Choose** or **Change** to pick where local tasks work. Your chats reuse your last folder unless you picked another one there.
-- **Local task account:** choose **Use Claude account**, **Use Codex account**, or **Use shapes.inc credits**. Your own Claude or Codex account uses the sign-in already set up in Claude Code or Codex, not shapes.inc credits.
+- **Local task account** lets you choose **Use Claude account**, **Use Codex account**, or **Use shapesSI credits**.
 
-If you haven't chosen, a coding task uses your own signed-in Claude Code first, then Codex, on your own accounts with no shapes.inc credits. If neither is ready, it uses the built-in agent on shapes.inc credits. A **Use shapes.inc credits** choice saved before November 10 now counts as not chosen, so choose it again if you want credits to pay.
+If you chose credits, [signing in](#sign-in-to-codex-or-claude-code) alone leaves that choice in place. To switch, select **choose a personal account** when the shape offers it, then **Use for tasks**, or change **Local task account** directly.
+
+If you haven't chosen an account or named an agent, the shape prefers your signed-in Claude Code, then Codex. Work on your own account uses your provider's plan or billing. If neither agent is ready, the built-in agent can run on eligible Shape Credits when available.
+
+If you ask for your own Codex or Claude Code by name and it needs sign-in, finish signing in and ask again. A **Use shapesSI credits** choice saved before November 10 counts as unset, so choose it again if you want credits to pay.
 
 ### Use my coding instructions
 
@@ -369,13 +412,23 @@ Each share shows its permission, who has it, and when it expires, or **Until tur
 
 ### Bring a local file into the discussion
 
-Maya has the trip budget on her laptop. The rest of the family needs to compare two accommodation options.
+Maya's family is comparing two places to stay. Maya [allows the family chat to use her computer](#allow-a-chat-to-use-it) and asks a shape to read a small text file by name.
 
-1. Maya connects her computer, allows the family chat, and asks the shape to read the named budget file and summarize the relevant totals in that chat.
-2. Everyone compares the summary and adds missing requirements. They can discuss what Maya shared without getting access to her computer.
-3. Maya asks for any further file reads or changes herself, or explicitly [shares computer access](#share-your-computer-with-chat-members) with selected people.
+```text wrap
+Read trip-budget.txt on my laptop and check our lodging budget for Friday.
+```
 
-Give the file's location and the question you want answered. Check the figures against the original file before deciding. A summary in the chat is shared information; it does not give other members permission to browse the rest of the computer.
+In the same private chat and thread, Drew asks about that result. He names Maya and uses the exact filename.
+
+```text wrap
+From Maya's trip-budget.txt, how much can we spend per night if we stay three nights?
+```
+
+The shape checks the request, the file contents and who can see the answer. It can reuse the text it read for Maya if the people in the chat are the same and the same computer is still allowed. It doesn't reopen the file, see later edits or give Drew access to other files.
+
+The shape needs a recent, complete text result in the conversation. If the result is missing or out of date, Maya can ask for a fresh read. Check the figures against the original before booking.
+
+To limit future answers, open **Settings** → **Permissions** → **Shared access** and choose **Computer files** for that person and chat. [Choose when to ask, add limits or turn access off](/connected-apps#review-or-change-shared-access). To end a separate [computer share](#share-your-computer-with-chat-members), revoke it in **Connect your computer**.
 
 ### Let a friend review without changing files
 
@@ -404,7 +457,11 @@ Every chat has it now; there's no mode to switch. See [How chats work](/chat-and
 
 ### My computer shows Offline
 
-Make sure it's on, signed in, and connected to the internet, then select **Check for my computer** in **Settings** → **Computers**. If it still does not reconnect, open shapes.inc on that computer. If **This Mac** or **This PC** shows **Disconnected**, select **Reconnect this Mac** or **Reconnect this PC**.
+If a shape can still run tasks on your Mac, select **This Mac** beside the message box, then the **Refresh computers** icon. If the chat still shows **Offline**, [update the Mac app](#update-the-app).
+
+Make sure your computer is on, signed in and connected to the internet. A Mac you've already connected can take several minutes to come back online. Leave the connection running while shapesSI keeps trying.
+
+To check any computer, select **Check for my computer** in **Settings** → **Computers**. If it still does not reconnect, open shapesSI on that computer. If **This Mac** or **This PC** shows **Disconnected**, select **Reconnect this Mac** or **Reconnect this PC**.
 
 ### The app is open, but this chat says Offline
 
@@ -414,7 +471,7 @@ The chat can still be using an older computer connection, even when its name mat
 2. When the dialog says your current computer is online, select **Use this Mac** or **Use this PC**. In a browser, select **Use online computer** when it appears.
 3. Wait for the computer to show **Online**. If a task is waiting, select **Continue** on its card.
 
-The button appears when shapes.inc can identify an online replacement on your account. It changes your computer access in this chat. To share the replacement with other people or use it in all your chats, review those choices separately.
+The button appears when shapesSI can identify an online replacement on your account. It changes your computer access in this chat. To share the replacement with other people or use it in all your chats, review those choices separately.
 
 ### My Windows PC refuses every command
 
@@ -436,7 +493,7 @@ If you never allowed a permission, your Mac [asks for it the first time a shape 
 If **Keyboard and mouse** or **Screen recording** stays off after you allow it:
 
 - **Keyboard and mouse:** in **System Settings** → **Privacy & Security** → **Accessibility**, turn on **ComputerConnectionHost**.
-- **Screen recording:** in **Privacy & Security** → **Screen & System Audio Recording**, turn on shapes.inc. If it isn't listed, select **+** and add shapes.inc from Applications. Quit and reopen shapes.inc if macOS asks.
+- **Screen recording:** in **Privacy & Security** → **Screen & System Audio Recording**, turn on shapes.inc. If it isn't listed, select **+** and add shapes.inc from Applications. Quit and reopen the app if macOS asks.
 
 A **Read-only** share can't use the screen, keyboard, or mouse; the computer's owner must save **Can make changes** for that member.
 

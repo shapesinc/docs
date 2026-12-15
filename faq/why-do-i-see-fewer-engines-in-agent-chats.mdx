@@ -1,45 +1,42 @@
 ---
-title: "Which engines are for work, and which ones are free?"
-description: "The engine picker lists engines for work first, some of them free, then engines that are good at just chatting."
-keywords: ["only 17 engines", "only 18 engines", "Gemini 4 Neon in Agent", "new engines in Agent", "fewer engines", "engines missing", "where did my engine go", "Agent engines", "Agent engine list", "free engines", "best free engine", "free Agent engine", "Formless v2.1", "MiMo-V2.6-Flash", "Gemma 4 31B", "Chat mode engines", "400 engines"]
+title: "Which AI engines can I use, and which ones are free?"
+description: "Every AI engine you can pick on shapesSI can chat and do tasks. Formless 3.0 is free."
+keywords: ["only 17 engines", "only 18 engines", "only 33 engines", "engines for work", "which engines can do tasks", "DeepSeek V4.1 Flash 1214", "Gemini 4 Neon in Agent", "new engines in Agent", "fewer engines", "engines missing", "where did my engine go", "Agent engines", "Agent engine list", "free engines", "best free engine", "free Agent engine", "Formless 3.0", "Formless v2.1", "Chat mode engines", "400 engines"]
 ---
 
-Every chat's engine picker lists engines for work. Engines that are good at just chatting are behind **Show more** at the bottom of the list, and a search shows them right away. The manual mode selector was removed; see [How chats work](/chat-and-agent-modes).
+Every engine in the picker can chat and do tasks, so you can pick any of them. We only list an engine once it passes our test of real tasks with actions, the one behind the **Can take actions** label. There's no separate group of engines for work. **Formless 3.0** is free, and premium engines use [credits](/credits).
 
-The list of engines for work updates on its own. An engine is on it when it scores at least 40% of the best engine on the [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/), a public benchmark, and passes its automatic check for actions. The bar rises as better engines come out, so new engines join without waiting for a manual update, and engines that fall far behind leave. Only the newest version of each engine family is listed; when a newer version passes the same checks, it replaces the older one. **Formless v2.1** is always on the list.
+The list updates on its own. A new engine joins as soon as it passes, often on its release day, and gets two weeks for an independent lab to score it. An engine leaves [when it's no longer at the frontier](/faq/why-did-my-ai-engine-disappear#what-an-engine-needs-to-stay): three months after its release, or sooner if it scores less than 55% as high as the best engine. **Formless 3.0** is always on the list.
+
+The engine picker lists the newest version of each engine. Older versions we still offer are behind **Show more** at the bottom, and a search shows them right away. The manual mode selector was removed; see [How chats work](/chat-and-agent-modes).
 
 <span id="engines-in-agent-chats" />
 
-In late November 2026 the list has about 30 engines, including Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.2; GPT-6 Sol, Astra, Terra and Luna; Gemini 4 Neon, Carbon, Hydrogen and Argon; Grok 4.7, Qwen 4 Max, Kimi K3.1 Pro, GLM 5.3, DeepSeek V4.1 Flash, MiniMax M3.1 Flash, MiMo-V2.6-Pro and MiMo-V2.6-Flash, and Ling 3.1 Flash. The engine picker always shows the current list first.
+In mid-December 2026 the list has about 40 engines, including Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.2; GPT-6.2 Sol and Astra, and GPT-6.1 Terra; Gemini 4 Neon, Carbon, Hydrogen and Argon; Grok 4.7, Qwen 4 Max, GLM 5.4, DeepSeek V4.1 Flash 1214, and MiniMax M4. The engine picker and the [AI engine list](/ai-engine-list) always show the current ones.
 
-- **Formless v2.1** is the free shapes.inc engine. Replies on it don't use credits, whatever your balance. It has a daily limit across shapes.inc; past it, replies move to another free engine.
-- An engine is free while its provider's price stays under the limit shapes.inc sets, so an engine can move between free and premium. The **Free** filter in **Choose an AI engine** always shows the current free engines.
+- **Formless 3.0** is the free shapesSI engine. Replies on it don't use credits, whatever your balance. It has a daily limit across shapesSI; past it, replies move to another free engine.
+- An engine is free while its provider's price stays under the limit shapesSI sets, so an engine can move between free and premium. The **Free** filter in **Choose an AI engine** always shows the current free engines.
 
 ## The best free engine
 
-**Formless v2.1**. Pick it in the chat's **Settings** → **Engines**.
+**Formless 3.0**. Pick it in the chat's **Settings** → **Engines**. See [Formless](/formless) for how it did in our tests and what to expect.
 
-## A shape set to an engine that isn't on the list
+<span id="a-shape-set-to-an-engine-that-isnt-on-the-list" />
+
+## Which engine answers in a chat
 
 Shapes no longer have their own **AI Engine**, and the shape editor has no **AI Engine** section. The AI Engine belongs to the chat, not the shape. The reply comes from, in order:
 
 1. The engine picked for the chat in its **Settings** → **Engines**.
 2. The chat owner's pick for new chats, as it was when the chat started.
-3. The shapes.inc default: a premium engine when you have 100 or more credits, **Formless v2.1** below that.
+3. The shapesSI default: a premium engine when you have 100 or more credits, **Formless 3.0** below that.
 
-A chat set to an engine that isn't one of the engines for work uses it for chatting replies. What a work reply runs on depends on the engine you picked:
+If you can't pay for the chat's premium engine, the reply runs on **Formless 3.0** and doesn't use credits. **Generation details** in the reply's **⋯** menu names the engine that answered.
 
-| The chat's engine | Work replies run on | Credits |
-|---|---|---|
-| Premium, and you have 100 or more credits | A newer engine for work from the same family, at the same price or lower | Uses your credits |
-| Premium, and you have fewer than 100 credits | **Formless v2.1** | None |
-| Premium, with no newer engine for work in its family at its price or lower | **Formless v2.1** for a reply to a question | None |
-| Free, such as Gemma 4 31B | **Formless v2.1** for a reply to a question | None |
+<span id="use-an-engine-that-isnt-on-the-list" />
 
-A premium engine's work stays in its own family: it never moves to a line you didn't pick or to an engine that costs more than yours. The 100 credits are your own; credits a chat or a shape shares with you don't count here. **Generation details** on the reply names the engine that answered and says when the reply uses credits. In the two **Formless v2.1** rows for a reply to a question, tasks that use your computer, images or apps still run on the shapes.inc default. Until December 2026 every work reply in these chats ran on the shapes.inc default, which could spend credits on a premium engine you hadn't picked.
+## Older engines
 
-## Use an engine that isn't on the list
-
-Engines that are good at just chatting are behind **Show more** at the bottom of the engines for work, and **+** in the picker adds any engine from the full catalog. They answer chatting replies. With a premium engine and 100 or more credits, work replies run on a newer engine for work from the same family, if there is one. Otherwise a work reply to a question runs on **Formless v2.1** and doesn't use credits. See [Engines in chats](/aienginecheatsheet#engines-in-agent-chats).
+A chat where you pick an older version we still offer stays on it until the next new version comes out, then moves to the newest. An engine that left shapesSI can't be picked, and chats set to it move to a current engine on their own; see [which engine a chat moves to](/faq/why-did-my-ai-engine-disappear#which-engine-a-chat-moves-to). See also [Engines in chats](/aienginecheatsheet#engines-in-chats).
 
 For anything else, ask Tod in [Help Me](https://shapes.inc/help).
