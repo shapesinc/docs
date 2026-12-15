@@ -1,7 +1,7 @@
 ---
 title: "Connected apps"
 description: "Connect Gmail, Google Calendar, Notion, Google Drive, and more, then control what shapes can do with them for you and your teammates."
-keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive", "multiple accounts", "read-only", "send email", "Shared access", "MCP", "Check before replying", "Agent chats", "multiplayer assistant"]
+keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive", "multiple accounts", "read-only", "send email", "Shared access", "Permissions", "Limits", "Computer files", "MCP", "Check before replying", "Agent chats", "multiplayer assistant"]
 sidebarTitle: "Connected apps"
 ---
 
@@ -228,27 +228,46 @@ After you connect Gmail, Calendar, or GitHub, a shape offers this once. "Watch m
 
 ## Let teammates use your apps
 
-In a group chat, a shape can use a member's connected app for a teammate's request when the request names that member. The member has to be in the chat. What it may do depends on the access the member gave that teammate.
+A shape can use your connected app for a teammate in the same group chat. Ask your teammate to name you and the app in their request.
 
-Open **Settings → Connected apps → Shared access** to see this, grouped by chat:
+```text wrap
+What's the launch date on the checklist in Maya's Google Docs?
+```
 
-- **Your apps** lists who can have shapes use your apps, with a note such as how often it was used and when, or **Set by you**.
-- **Others' apps you can use** lists what you can ask for.
+On **Automatic**, the shape considers the task, how you've worked together in this chat and who can see the answer. It checks the request before using the app and checks the result before sharing it. If the result includes unrelated private details, the shape holds it back.
 
-For each person in each chat, choose:
+To save permission for later requests, name the person, app and limits in that chat.
 
-| Option | What shapes can do for that person |
+```text wrap
+Let Drew read the launch checklist in my Google Docs when he asks here. Keep the budget and other documents private.
+```
+
+Check **Shared access** for the saved permission. The shape also records access it inferred when it used your app. Approving a single request doesn't grant standing access.
+
+### Review or change shared access
+
+1. Open **Settings** → **Permissions**.
+2. Under **Shared access**, find the person and chat. Select the app to see how the permission was set and when the shape last used it.
+3. Choose an **Access** option. To stop future use for this person here, choose **Off**.
+4. In **Limits**, describe what the shape can use in up to 400 characters, such as “Launch checklist only. Exclude costs.” Limits can narrow access. Clearing them leaves the selected access level in effect.
+5. Select **Save**. The row shows your updated choice.
+
+Other people can see messages you send in the chat. They can't see the text you enter in **Limits** in Settings. **Off** doesn't undo earlier actions or remove information already shared.
+
+**Shared with you** shows what other people let you use. Only the owner can edit a setting. You can also open **Shared access** from **Settings** → **Connected apps**.
+
+| Access | What the shape can do for this person in this chat |
 |---|---|
-| **Automatic** | Routine work only: reading, searching, drafting something unsent, or a small edit. Anything more asks you in the chat. |
-| **Ask me first** | Nothing until you say yes in the chat. |
-| **Read** | Read and search, until you change it. |
-| **Read and edit** | Read, search, and make changes, but not send. |
+| **Automatic** | Read, search, draft without sending, or make a small edit when it fits the shared task. |
+| **Ask me first** | Ask you to approve each use in the chat. |
+| **Read** | Read and search. |
+| **Read and edit** | Also make changes in the app. |
 | **Read, edit and send** | Also send messages and email. |
-| **Off** | Nothing. |
+| **Off** | Stop using this app for that person here. |
 
-Reading never allows edits, and editing never allows sending. No option covers paying, bookings, deleting, archiving, publishing, or changing who has access: those always need you to say yes in the chat.
+Paying, booking, deleting, archiving, publishing and changing who has access still need your approval. An app you [made read-only](#make-an-app-read-only) stays read-only. If your choice changed while you were editing, check the latest setting before trying again.
 
-You can also set it by telling a shape, for example "if Drew asks, let him use my Notion", or "don't use my apps for anyone here", which sets that person to **Ask me first**. Your choice is saved for later requests. An app that's [read-only](#make-an-app-read-only) stays read-only whatever you choose here.
+[Computer files](/connect-your-computer#bring-a-local-file-into-the-discussion), MCP apps and shapes.inc offer **Automatic**, **Ask me first** and **Off**. A file result gives no control of your computer.
 
 Your shapes.inc account works differently. A teammate asking a shape to change your settings, your profile or your shapes needs your yes in the chat each time, whatever you chose above. The shape can offer it to you on a card made for you: only you can answer it, and the change happens only if you tap yes. That card has just **Just once** and **No**, and your yes covers only the change it names, nothing else your teammate asked for. In Help me, shapes change your account only when you ask for it yourself: in your own message, by answering a shape's card, or in something you scheduled.
 
