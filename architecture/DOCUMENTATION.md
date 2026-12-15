@@ -1,5 +1,32 @@
 # Documentation architecture
 
+## Offline Instagram saves picker (December 13, 2026)
+
+`connected-apps.mdx` links to a reviewed revision of `examples/instagram-saves.html`.
+Keep this example a standalone download. A file chooser on the hosted docs page
+would put the export in the same page as third-party scripts. The file uses
+no remote assets, API calls, embedded media or persistent browser storage.
+When updating the picker, commit the file first and point the guide at the
+reviewed commit. Preserve that commit in the merge.
+
+The picker accepts the saved-media category in a JSON export up to 10 MB.
+Instagram can change its export format. Keep the manual link fallback and
+test both map and list entries, malformed files, inbox and mixed exports,
+selection across searches, denied clipboard access and clear on reload.
+Use synthetic fixtures. The picker grants no access to private posts or
+messages. It leaves professional Instagram and Facebook Page connections
+unchanged.
+
+## Website chat and private requests (December 14, 2026)
+
+Keep the guide under Shared access in `sidebar-organization.mdx`. A website
+link opens a private chat for existing members of both the group and chat.
+It neither invites new members nor assigns requests to support staff.
+Check the owner controls and link revocation on shapes.inc. Use an isolated
+group with separate owner and member accounts to check a private question,
+the reply, cancellation and deletion without contacting other people.
+Verify the guide, its index links and Markdown exports after publication.
+
 ## One sidebar and personal folders (December 13, 2026)
 
 Workspaces are retired as a user-facing concept. Separate chat lists made
@@ -104,7 +131,7 @@ Follow the terminology rules in `AGENTS.md` for authored public labels, explanat
 
 ## Validation
 
-This repository is a Mintlify MDX site with no application TypeScript project or package test suite. For documentation changes:
+This repository is a Mintlify MDX site. The standalone Instagram picker has a [browser test](../scripts/test-instagram-saves.cjs). For documentation changes:
 
 1. Verify product terminology in the deployed UI. Source identifiers and older screenshots do not establish current labels. Inspect text, metadata, navigation, image text, and link labels.
 2. Check `docs.json` parses and all navigation pages exist.

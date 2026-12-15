@@ -1,7 +1,7 @@
 ---
 title: "Organize chats in folders"
 description: "Keep chats together, pin favorites, find unread messages in closed folders, and tell conversations with the same person apart."
-keywords: ["sidebar", "chat folders", "move to folder", "pin chats", "filters", "archive", "categories", "direct messages", "shared access", "chat icons", "organize my sidebar", "ask Tod to organize"]
+keywords: ["sidebar", "search chats", "search recent messages", "chat folders", "move to folder", "pin chats", "filters", "archive", "categories", "direct messages", "shared access", "website chat", "private requests", "chat icons", "organize my sidebar", "ask Tod to organize"]
 sidebarTitle: "Folders and pins"
 ---
 
@@ -60,6 +60,10 @@ Dragging a pinned chat into a folder unpins it. Choose **Undo** right away to pu
 Select **Search...** at the top of the sidebar, or press **Cmd+K** on a Mac or **Ctrl+K** on other computers. You can find a chat by name even if its folder is closed.
 
 Results are grouped under **All**, **Chats**, **Shapes**, and **People**. Before you type, you can browse **Your Shapes**, **Followers**, **Following**, and **Friends**.
+
+When you're signed in, type 3 to 120 characters from a recent message, like "blue cooler". In **All** or **Chats**, each chat with matching text appears once with a preview of the newest matching message. Select the result to jump to that message, even if the chat name also matches.
+
+Search checks up to 25 messages in each of your 20 most recently active chats, including archived chats (up to 500 messages total). It checks visible text and skips very long messages and unsupported formats. For older messages, open the chat and choose **More actions** → **Search messages**.
 
 To continue a conversation, choose the chat under **Chats** or follow its link. If you have more than one DM with the same person or shape, look for the group name beside a DM to tell the conversations apart. Each keeps its own history.
 
@@ -127,6 +131,29 @@ To manage an existing membership, open **Settings** → **Shared access** under 
 - **Manage memories** opens the [shared notes](/memory#manage-memories).
 - **Slack** lets owners [manage sync](/slack-and-hooks#keep-slack-in-sync) when available.
 - **Leave group** removes your access to its chats and DMs.
+
+### Put a chat link on your website
+
+Add a button to your site so people can open the chat or ask you a private question. The button opens shapes.inc in a new tab. Only people who already belong to both the group and the chat can use it. The link doesn't invite anyone.
+
+1. Open **Settings** → **Shared access** under **Chats & agents**.
+2. Select **Website chat**. The option appears only where the feature is available and you own both the group and an eligible private chat. Locked chats and direct messages aren't eligible.
+3. Select **Create link** beside the chat.
+4. Select **Copy widget** and paste the HTML into your site. If copying fails, select the code and copy it yourself.
+
+#### Ask the owner a question
+
+Open **Chat on shapes.inc** on the website and sign in with the account you use for the chat. If the link is unavailable, check the account and ask the owner whether the link is still active.
+
+**Open chat** takes you to the existing conversation. To ask privately, check the username above the box, enter up to 500 characters and select **Send request**. For example, “Can I pick up my prints on Saturday?” The named owner sees your username and note. The request includes no chat history and posts nothing to the group.
+
+You can have one open request per link. Reopen the link and select **Refresh** to check for a reply. **Requested** means your note was saved. **Accepted** means the owner took it. **Resolved** shows their reply. **Cancel request** closes an open request, including one the owner accepted. Both of you can still see the cancelled note while you both have access. Removing either person's membership in the chat or group deletes their requests and replies for that link.
+
+#### Answer a request
+
+If you created the link, open **Website chat** → **View requests** and select **Accept**. Enter a reply of up to 500 characters and select **Resolve**. Only the requester and that owner can read the exchange. Check the inbox yourself. Sending a request doesn't notify anyone or guarantee a reply.
+
+**Disable link** stops the button from working and deletes all requests and replies for that link after you confirm. Creating a new link gives you new code to put on your site.
 
 ### Manage people
 

@@ -3,16 +3,22 @@ title: 'What does it mean if an engine is labelled "Unstable"?'
 description: "Why an AI engine is labelled Unstable and how to switch to another one."
 ---
 
-An engine labelled **Unstable** is temporarily unavailable and can't be used right now.
+An engine labelled **Unstable** is failing shapes.inc's automatic health checks and can't be used right now. The [AI engine list](/ai-engine-list) shows each Unstable engine's reason, live.
 
-Causes include:
+The reason is one of these:
 
-- The engine has been rate-limited by its provider
-- The engine provider is experiencing an outage or downtime
-- The engine provider has stopped supporting the engine
+- The provider is refusing requests
+- None of our providers serve it right now
+- No provider within our price limit
+- The provider is returning errors
+- The provider is rate-limiting
+- Not answering in time
+- The provider stopped serving it
+- Doesn't answer a normal chat message
+- Failed only some test replies
 
 Choose another available engine to continue chatting. In a DM with a shape or a chat you own, open **+** → **Engine** in the composer, type `/model`, or open the chat's **Settings** → **Engines**. See the [AI engine guide](/aienginecheatsheet) for help choosing.
 
-Try the unstable engine again later to see if it is available.
+Every engine is rechecked automatically, and the label clears on its own once it passes.
 
 For anything else, ask Tod in [Help Me](https://shapes.inc/help).
