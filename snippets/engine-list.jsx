@@ -6,7 +6,6 @@ export const EngineList = () => {
     ["all", "All"],
     ["free", "Free"],
     ["premium", "Premium"],
-    ["work", "For work"],
     ["unstable", "Unstable"],
   ];
   // Same sorts, names and rules as the engine picker on shapes.inc.
@@ -53,7 +52,6 @@ export const EngineList = () => {
               images: option.vision_supported === true,
               thinks: reasoning === true || (typeof reasoning === "string" && reasoning !== "unsupported"),
               actions: (option.actions_supported !== undefined ? option.actions_supported : option.tools_supported) === true,
-              work: option.agent_supported === true,
               released: Number(option.created_ts) || null,
               unstable: option.unstable === true,
               reason: option.unstable_reason && typeof option.unstable_reason === "object" ? option.unstable_reason : null,
@@ -76,7 +74,6 @@ export const EngineList = () => {
   const matches = (engine, key) => {
     if (key === "free") return engine.free;
     if (key === "premium") return !engine.free;
-    if (key === "work") return engine.work;
     if (key === "unstable") return engine.unstable;
     return true;
   };
@@ -157,7 +154,7 @@ export const EngineList = () => {
     <div className="sx-engines">
       <p className="sx-engines-totals">
         Right now: <strong>{counts.all}</strong> engines, <strong>{counts.free}</strong> free,{" "}
-        <strong>{counts.work}</strong> for work, <strong>{counts.unstable}</strong> unstable.
+        <strong>{counts.unstable}</strong> unstable.
       </p>
 
       <div className="sx-engines-controls">
@@ -223,7 +220,6 @@ export const EngineList = () => {
                   engine.images && "Images",
                   engine.thinks && "Thinks",
                   engine.actions && "Actions",
-                  engine.work && "For work",
                 ].filter(Boolean);
                 return (
                   <tr key={engine.id}>
@@ -250,9 +246,7 @@ export const EngineList = () => {
                             <span key={tag} className="sx-engines-tag">{tag}</span>
                           ))}
                         </span>
-                      ) : (
-                        <span className="sx-engines-sub">Chat only</span>
-                      )}
+                      ) : null}
                     </td>
                   </tr>
                 );
