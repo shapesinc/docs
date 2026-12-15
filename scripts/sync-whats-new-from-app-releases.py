@@ -64,6 +64,10 @@ GUIDES = {
 # Keep the AI Engine guides together as the weekly release gains other links.
 december_13_guides = GUIDES["2026-12-13-chat-folders"]
 december_13_guides.insert(
+    december_13_guides.index(("Review what a shape learned", "/how-to-make-a-shape#learn-in-the-chat")),
+    ("Evals", "/evals"),
+)
+december_13_guides.insert(
     december_13_guides.index(("Switch engines in a chat", "/aienginecheatsheet#switch-engines-in-a-chat")) + 1,
     ("Auto upgrade", "/aienginecheatsheet#automatic-upgrades"),
 )
