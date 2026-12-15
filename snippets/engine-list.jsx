@@ -1,7 +1,7 @@
 export const EngineList = () => {
   const CATALOG_URL = "https://api.shapes.inc/engines/catalog";
   const PAGE_SIZE = 50;
-  const NAMES = { "shapesinc/formless-v2": "Formless", "shapesinc/formless-v2.1": "Formless v2.2" };
+  const NAMES = { "shapesinc/formless-v2": "Formless", "shapesinc/formless-v2.1": "Formless 3.0" };
   const FILTERS = [
     ["all", "All"],
     ["free", "Free"],
