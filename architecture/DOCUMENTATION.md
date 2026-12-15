@@ -454,7 +454,7 @@ The Windows section in `apps.mdx` distinguishes links clicked inside the app fro
 `faq/why-did-my-ai-engine-disappear.mdx` is the canonical page for the rule and
 the reason: shapes.inc only offers engines at the frontier. An engine is listed
 while it is less than three months old, passes the action test, and scores at
-least half of the best Artificial Analysis Intelligence Index score; new engines
+least 55% of the best Artificial Analysis Intelligence Index score; new engines
 need no score for two weeks. Formless v2 and v2.2 are exempt. The numbers come
 from `engine_frontier_policy.py` in the app, so change both together. Keep exact
 counts out of the guides except the dated example in the engines-for-work FAQ.

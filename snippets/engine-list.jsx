@@ -59,6 +59,7 @@ export const EngineList = () => {
               reason: option.unstable_reason && typeof option.unstable_reason === "object" ? option.unstable_reason : null,
               order: list.length,
               score: number(option.benchmark_score),
+              estimated: option.benchmark_score_estimated === true,
             });
           }
         }
@@ -125,7 +126,7 @@ export const EngineList = () => {
   };
 
   const detail = (engine) => {
-    if (sort === "score") return engine.score !== null ? `Score ${Math.round(engine.score)}` : "No score yet";
+    if (sort === "score") return engine.score !== null ? `Score ${Math.round(engine.score)}${engine.estimated ? " (our estimate)" : ""}` : "No score yet";
     return "";
   };
 
