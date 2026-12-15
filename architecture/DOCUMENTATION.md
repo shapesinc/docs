@@ -6,7 +6,8 @@ An engine leaves shapes.inc three calendar months after its release, and chats
 set to it move to a current one. The canonical explanation is
 `faq/why-did-my-ai-engine-disappear.mdx`; other pages link to it. Give the
 reason plainly: AI moves fast, and people get the best experience from the
-best engines available now. **Formless**, the default, is the one exception.
+best engines available now. **Formless v2.2**, the free engine, is the one exception.
+Formless v2 is no longer offered (December 15, 2026); its chats use v2.2.
 
 `formless.mdx` is the canonical page for Formless: what improved, what to expect,
 which version answers, and what happened to chats that used Gemma. Claims there
@@ -453,3 +454,21 @@ without promising that intended behavior proves a user's chat is working.
 ## Windows link navigation (December 2, 2026)
 
 The Windows section in `apps.mdx` distinguishes links clicked inside the app from ordinary HTTPS links opened elsewhere. New and older chat, invite and message links stay in the updated app; links opened outside it continue to use the default browser. The current weekly release keeps its original date and includes the Windows update alongside the earlier Mac link update.
+
+## Why the engine list is short (December 15, 2026)
+
+`faq/why-did-my-ai-engine-disappear.mdx` is the canonical page for the rule and
+the reason: shapes.inc only offers engines at the frontier. An engine is listed
+while it is less than three months old, passes the action test, and scores at
+least 55% of the best Artificial Analysis Intelligence Index score; new engines
+need no score for two weeks. Formless v2.2 is exempt; Formless v2 is not offered. The numbers come
+from `engine_frontier_policy.py` in the app, so change both together. Keep exact
+counts out of the guides except the dated example in
+`faq/why-do-i-see-fewer-engines-in-agent-chats.mdx`.
+
+There are no "engines for work" (retired December 15, 2026). The action test is part
+of being listed at all, so every engine people can pick can chat and do tasks. Don't
+bring back a "for work" or "chat only" group, label or filter.
+
+The picker shows one score for every engine and has no Ratings column or Most
+popular sort. `snippets/engine-list.jsx` follows it: same score, same sorts.
