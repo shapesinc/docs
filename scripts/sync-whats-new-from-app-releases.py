@@ -111,6 +111,14 @@ december_13_guides.insert(
     ("Website chat", "/sidebar-organization#put-a-chat-link-on-your-website"),
 )
 
+coding_guide_index = december_13_guides.index(
+    ("Switch accounts on a Mac", "/connect-your-computer#switch-accounts-on-a-mac")
+) + 1
+december_13_guides[coding_guide_index:coding_guide_index] = [
+    ("Codex and Claude Code online", "/connect-your-computer#use-codex-or-claude-code-online"),
+    ("Cloud coding limits", "/faq/how-do-free-coding-agent-limits-work#continue-online-from-your-phone"),
+]
+
 december_13_guides.extend([
     ("Download your data", "/faq/can-i-export-or-back-up-my-data"),
     ("Import personal memories", "/move-from-another-app#import-personal-memories"),

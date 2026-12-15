@@ -13,6 +13,8 @@ A shape reads files, runs commands and uses tools on your connected Mac or Windo
   **Use in all my chats** starts on for your requests in nonpublic chats, including groups. A shape can read and change files, run commands, use apps and access the network. On a Mac it can also see and use the screen with your permission. Other members see what it posts. They need a [separate share](#share-your-computer-with-chat-members) to use your computer themselves.
 </Warning>
 
+From your phone, you can also [use Codex or Claude Code online](#use-codex-or-claude-code-online) without connecting a Mac or PC.
+
 ## Before you begin
 
 Check that the computer can run the shapes.inc app:
@@ -24,13 +26,27 @@ Check that the computer can run the shapes.inc app:
 
 For a website where you already signed in, [connect your browser](/websites-and-purchases#connect-your-browser). The Chrome extension and the desktop app have separate connections.
 
-- **Your connected computer:** use files, apps, and tools on that machine. Coding tasks use your own Claude Code or Codex there by default; see [choose the account for local tasks](#choose-the-folder-and-account-for-local-tasks). The computer needs to stay online.
-- **Hosted Claude Code or Codex:** use coding agents run by shapes.inc. They do not use your computer or its local sign-in. See [hosted coding limits](/faq/how-do-free-coding-agent-limits-work) for allowances and billing.
+- **Your connected computer** runs tasks with the files, apps and tools on that Mac or PC. It can be a remote computer you control. Keep it online and [sign in on that computer](#sign-in-to-codex-or-claude-code) to use your own account.
+- **Codex or Claude Code online** runs the task in your provider's account. [Copy the task and send it there](#use-codex-or-claude-code-online) from a phone or browser.
+- **Coding agents hosted by shapes.inc** use [separate allowances and billing](/faq/how-do-free-coding-agent-limits-work). A shape runs the task and reports back in the chat.
 - **Code Projects:** connect a GitHub repository and its saved environment to coding work in a chat. This is separate from connecting a personal computer. A project starts private and has its own [sharing controls](#code-projects).
 
 Name the computer or project in your request, especially when you have both personal and shared access. For example, “Review the project on Maya's shared computer using her local Codex.” A shape should report an unavailable computer or agent rather than silently moving the task somewhere else.
 
 With your computer connected and online, shapes use it for your own code and data, such as a repository, a local tool, or a project database (read-only), instead of saying they can't check from there. This works on the free engine too.
+
+## Use Codex or Claude Code online
+
+Use your own account from a phone or browser. You decide what to send and what to share back with the group.
+
+1. Select **ChatGPT or Claude** on a task offer or the sign-in link in a shape's reply. In the desktop app, select **Continue online**.
+2. Review the task text. Edit it or write your request if the box is empty. Remove anything you don't want to share with the provider.
+3. Select **Copy task**. Look for **Copied**. If the browser blocks copying, copy the selected text yourself.
+4. Select **Codex with ChatGPT** or **Claude Code**. A sign-in link for one of them shows only that option.
+5. Sign in on the provider's site and set up the project there if needed. Paste the task and send it.
+6. Review the result there. Paste the part you want to share or a pull request link back into the chat.
+
+Opening the site doesn't send the task, your chat history or any files. Your provider controls access, usage limits and charges. Track or stop the task on the provider's site.
 
 <a id="use-the-mac-app"></a>
 
@@ -243,13 +259,11 @@ The shape never presses Subscribe, Rent or Buy buttons. If a title is offered on
 
 Shapes can hand parts of a task to Codex or Claude Code on your computer. Ask for one by name, or let the shape choose. The result comes back in the task card and the shape's summary.
 
-The shape starts the task as soon as you ask and gives your agent a brief it can act on by itself: what you asked for, with its meaning and details unchanged, plus what the chat knows that your agent can't see. Small talk around the request is left out. It doesn't read your files first, plan the work for it, or add limits you didn't ask for. Your agent runs the way it runs for you:
+When the agent is ready, the shape gives it your request and the details it needs from the chat, leaving out small talk. The shape doesn't read your files first, plan the work for the agent, or add limits you didn't ask for. Your agent uses your usual setup.
 
 - **Your settings:** your Claude Code or Codex sign-in, settings and permission mode. Claude Code asks in the chat only when those settings call for it.
 - **Your folders:** it edits where the task needs, including other folders and repositories on that computer.
 - **Your images:** images you attach to the request go to the agent with it.
-
-Claude Code has its own sign-in, separate from the Claude app, so being signed in to the Claude app isn't enough. If the shape says Claude Code is signed out, select **sign in to Claude Code** in its reply once on that computer, or run `claude auth login` in Terminal, then ask again. If you sign Claude Code or Codex in through your shell profile, for example an API key or token in `~/.zshrc`, the Mac app uses that too from its next update.
 
 To keep it from changing anything, say so in the request:
 
@@ -265,13 +279,38 @@ Ask a shape to remember a preference for this chat, then check that it confirms 
 Always use a thread and my local Codex for code changes in this chat.
 ```
 
+### Sign in to Codex or Claude Code
+
+If the local agent you asked for is signed out, the shape can offer **sign in to Codex with ChatGPT** or **sign in to Claude Code** in its reply. You can also select **ChatGPT or Claude** on a task offer.
+
+On a phone or in a browser, the link opens [online options](#use-codex-or-claude-code-online). To let a shape run the task on your Mac or PC, sign in on that computer.
+
+1. Open the chat in the shapes.inc desktop app on the Mac or PC that will do the work. In a desktop browser, choose **Open in app** or **Get the desktop app**.
+2. [Allow the chat to use that computer](#allow-a-chat-to-use-it) if needed, then select the link in the reply or task offer.
+3. Select **Sign in** for **Codex with ChatGPT** or **Claude Code**. If you see **Not installed**, select **Install** first.
+4. Confirm on that computer and finish signing in with the provider. Keep passwords and sign-in codes out of the chat.
+5. Return to the app and check for **Signed in**. Select **Refresh** if the status hasn't changed.
+6. To save that account for local tasks in this chat, select **Use for tasks**. The row shows **Selected**.
+
+With **Use in all my chats** on, this also sets the default for chats that connect to this computer later, including older chats. Other chats keep their saved choices.
+
+Signing in or choosing an account doesn't start or resume a task. If the shape stopped to ask you to sign in, ask again. If you opened a task offer, return to it to send the task.
+
+Your provider's limits and charges apply. **Signed in** confirms the connection but doesn't guarantee that your plan covers the task or has usage left. [Hosted coding runs](/faq/how-do-free-coding-agent-limits-work) use separate allowances and Shape Credits.
+
+To sign in without a task offer, select the computer icon beside the message box, then **Personal accounts**. Set your preference under [Local task account](#choose-the-folder-and-account-for-local-tasks).
+
+Claude Code has its own sign-in, separate from the Claude app. You can also run `claude auth login` in Terminal on that computer. The Mac app checks your shell profile for an existing Claude Code or Codex sign-in.
+
 ### Hand off a task someone gave you
 
 When someone in a group chat asks you to do something you'd do at your computer, such as fixing a bug, updating a page or reviewing a pull request, or you say you'll take something on, a card can appear under that message offering **Ask Tod to do it**, in the chat or in a thread. Only you see it. In a chat without Tod, the chat's own shape offers instead.
 
 Select **Ask Tod to do it** and the card asks **Anything to add?** Type what Tod should pass on, such as which repo to use or what to leave alone, or select **Skip and send**. Tod then starts a thread under the message (for a message in a thread, it carries on in that thread), where your note and the task show as your message, and hands the task to Claude Code or Codex on your connected computer: what to do and where, worked out from the chat, with your note first. If the agent doesn't start in the right project, it looks for it on your computer.
 
-Nothing starts until you send it, and Tod doesn't research or run anything itself first; your coding agent's own permission settings still apply. The task card under Tod's reply shows the agent's progress and any question it has (see [Follow a coding task](#follow-a-coding-task)). Select **✕** to dismiss the card. If your computer isn't connected, Tod asks you to connect it first.
+Nothing starts until you send it. Tod passes the request straight to your agent, which uses your usual permission settings. [Follow the task](#follow-a-coding-task) on the card under Tod's reply. Select **✕** to dismiss the card.
+
+If the card says your computer is offline or asks you to connect one, select **ChatGPT or Claude** to [continue online](#use-codex-or-claude-code-online). To keep the task on your computer, reconnect it and ask the shape again in the thread.
 
 It works on calls with people too. When someone on the call asks you to do something at your computer, or you say you'll take it on, the same card shows on the call screen, only to you, so you can hand it over without leaving the call. If you minimize the call, it's at the end of the chat. Tod spots it in the call's live transcript. After the call, it's under **Your to-dos from this call** on the call summary. Selecting it posts a "From the call" message as you, with what was said, and Tod's thread goes under it.
 
@@ -323,12 +362,16 @@ If Codex is set to an engine your ChatGPT account doesn't offer, the task uses y
 
 ### Choose the folder and account for local tasks
 
-In the desktop app, select **Use this Mac** (or **Use this PC**) beside the message box in a chat. Then:
+In the desktop app, select the computer icon beside the message box.
 
 - **Folder:** select **Choose** or **Change** to pick where local tasks work. Your chats reuse your last folder unless you picked another one there.
-- **Local task account:** choose **Use Claude account**, **Use Codex account**, or **Use shapes.inc credits**. Your own Claude or Codex account uses the sign-in already set up in Claude Code or Codex, not shapes.inc credits.
+- **Local task account** lets you choose **Use Claude account**, **Use Codex account**, or **Use shapes.inc credits**.
 
-If you haven't chosen, a coding task uses your own signed-in Claude Code first, then Codex, on your own accounts with no shapes.inc credits. If neither is ready, it uses the built-in agent on shapes.inc credits. A **Use shapes.inc credits** choice saved before November 10 now counts as not chosen, so choose it again if you want credits to pay.
+If you chose credits, [signing in](#sign-in-to-codex-or-claude-code) alone leaves that choice in place. To switch, select **choose a personal account** when the shape offers it, then **Use for tasks**, or change **Local task account** directly.
+
+If you haven't chosen an account or named an agent, the shape prefers your signed-in Claude Code, then Codex. Work on your own account uses your provider's plan or billing. If neither agent is ready, the built-in agent can run on eligible Shape Credits when available.
+
+If you ask for your own Codex or Claude Code by name and it needs sign-in, finish signing in and ask again. A **Use shapes.inc credits** choice saved before November 10 counts as unset, so choose it again if you want credits to pay.
 
 ### Use my coding instructions
 
