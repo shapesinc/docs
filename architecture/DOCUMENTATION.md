@@ -6,7 +6,13 @@ An engine leaves shapes.inc three calendar months after its release, and chats
 set to it move to a current one. The canonical explanation is
 `faq/why-did-my-ai-engine-disappear.mdx`; other pages link to it. Give the
 reason plainly: AI moves fast, and people get the best experience from the
-best engines available now. **Formless**, the default, is the one exception.
+best engines available now. **Formless v2.2**, the free engine, is the one exception.
+Formless v2 is no longer offered (December 15, 2026); its chats use v2.2.
+
+`formless.mdx` is the canonical page for Formless: what improved, what to expect,
+which version answers, and what happened to chats that used Gemma. Claims there
+come from blind tests, so update them when Formless moves to another engine.
+State the trade-offs (wait, long chats) next to the gains.
 
 Don't write pages about one engine, and don't use one as the example when a
 description such as "a free engine" works, because it will leave. Check the
@@ -455,7 +461,7 @@ The Windows section in `apps.mdx` distinguishes links clicked inside the app fro
 the reason: shapes.inc only offers engines at the frontier. An engine is listed
 while it is less than three months old, passes the action test, and scores at
 least 55% of the best Artificial Analysis Intelligence Index score; new engines
-need no score for two weeks. Formless v2 and v2.2 are exempt. The numbers come
+need no score for two weeks. Formless v2.2 is exempt; Formless v2 is not offered. The numbers come
 from `engine_frontier_policy.py` in the app, so change both together. Keep exact
 counts out of the guides except the dated example in the engines-for-work FAQ.
 
