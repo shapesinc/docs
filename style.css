@@ -655,7 +655,10 @@ pre,
     #share-a-hangout-card,
     #compare-picks-with-a-friend,
     #play-a-voice-message-with-an-avatar,
-    #revoke-a-link
+    #revoke-a-link,
+    #share-an-activity-badge,
+    #confirm-an-activity,
+    #remove-your-confirmations
   ) {
     scroll-margin-top: 9rem;
   }
