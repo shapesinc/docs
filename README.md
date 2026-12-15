@@ -1,6 +1,6 @@
-# shapes.inc documentation
+# shapesSI documentation
 
-Source for [docs.shapes.inc](https://docs.shapes.inc), the help site for shapes.inc. The [Mintlify](https://mintlify.com/) site uses `.mdx` pages and keeps navigation and metadata in `docs.json`. Merges to `main` publish the site.
+Source for [docs.shapes.inc](https://docs.shapes.inc), the help site for shapesSI. The [Mintlify](https://mintlify.com/) site uses `.mdx` pages and keeps navigation and metadata in `docs.json`. Merges to `main` publish the site.
 
 Read [AGENTS.md](AGENTS.md) (terminology, positioning, feature-reference rules) and [architecture/DOCUMENTATION.md](architecture/DOCUMENTATION.md) (content structure, validation, dated handoff notes) before editing. This file only tells you how the repository works.
 
@@ -73,7 +73,7 @@ Every illustrated step also needs written instructions. Replace or retire screen
 
 ## docs.json
 
-`docs.json` follows the Mintlify `docs.json` schema (`"theme": "mint"`). It holds the site name, colors, logo, favicon, Instrument Sans font, navbar (FAQ link to `/faq`, Support link to `shapes.inc/help`, **New chat** button to `shapes.inc`), footer, Open Graph tags, one redirect, and the navigation.
+`docs.json` follows the Mintlify `docs.json` schema (`"theme": "mint"`). It holds the site name, colors, logo, favicon, Instrument Sans font, navbar (FAQ link to `/faq`, Support link to `shapes.inc/help`, **New chat** button to `https://shapes.inc`), footer, Open Graph tags, one redirect, and the navigation.
 
 `style.css` at the repository root is the site theme; Mintlify loads it on every page. See the design rules in `AGENTS.md` before changing either file.
 
@@ -85,7 +85,7 @@ Every navigation entry must exist on disk; `mint validate` and `mint broken-link
 
 Short version of [AGENTS.md](AGENTS.md) and [architecture/DOCUMENTATION.md](architecture/DOCUMENTATION.md); those files win.
 
-- The product is **shapes.inc**, always lowercase with the dot. An individual AI is a **shape**; **shapes** is only the plural of those participants. The conversation is a **chat** or **group chat**.
+- The product is **shapesSI**, one word with a capital S and I. The full name is **shapes superintelligence inc**. Never write shapes.inc except in an address or the name an installed app shows. An individual AI is a **shape**; **shapes** is only the plural of those participants. The conversation is a **chat** or **group chat**.
 - Positioning comes from the talk.shapes.inc homepage: "Do things with your friends." Shapes are group assistants for anything you do with other people. **New chat** is the primary action; making a shape is optional.
 - Use the labels readers see in the deployed product. Do not infer labels from source identifiers, old screenshots, or database fields. If you cannot verify a control, describe the task without naming it.
 - Describe what people can actually do today, with the access and usage limits that apply. Do not promise automatic app access, perfect memory, unlimited usage, or features that depend on unconfigured skills. Prices and allowances are written in credits.
