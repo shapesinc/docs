@@ -8,6 +8,11 @@ set to it move to a current one. The canonical explanation is
 reason plainly: AI moves fast, and people get the best experience from the
 best engines available now. **Formless**, the default, is the one exception.
 
+`formless.mdx` is the canonical page for Formless: what improved, what to expect,
+which version answers, and what happened to chats that used Gemma. Claims there
+come from blind tests, so update them when Formless moves to another engine.
+State the trade-offs (wait, long chats) next to the gains.
+
 Don't write pages about one engine, and don't use one as the example when a
 description such as "a free engine" works, because it will leave. Check the
 engine names and the count in `faq/why-do-i-see-fewer-engines-in-agent-chats.mdx`
