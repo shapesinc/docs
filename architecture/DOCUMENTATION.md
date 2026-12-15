@@ -6,8 +6,8 @@ An engine leaves shapes.inc three calendar months after its release, and chats
 set to it move to a current one. The canonical explanation is
 `faq/why-did-my-ai-engine-disappear.mdx`; other pages link to it. Give the
 reason plainly: AI moves fast, and people get the best experience from the
-best engines available now. **Formless v2.2**, the free engine, is the one exception.
-Formless v2 is no longer offered (December 15, 2026); its chats use v2.2.
+best engines available now. **Formless 3.0**, the free engine, is the one exception.
+Formless v2 is no longer offered (December 15, 2026); its chats use Formless 3.0.
 
 `formless.mdx` is the canonical page for Formless: what improved, what to expect,
 which version answers, and what happened to chats that used Gemma. Claims there
@@ -242,7 +242,7 @@ Brings the guides up to the product as merged between the October 30 refresh (ap
 - `phone-calls.mdx`: calling the shapes.inc number (Call Tod), calls to you and the second ring, picking the caller's voice, the call card's request list, Free calls continuing on account credits, call lengths, and new recovery items. `faq/how-do-i-stop-shapes-from-calling-me.mdx` separates calls to your number from **Who can call me**.
 - `voicecalls.mdx`: calls with a shape (persona, memory, Agent-chat requests handed to the chat, call card, account-credit billing, error table, call voices) versus calls with people. Phone screen sharing and the iPhone minimize bar are merged but not yet in a store build, so the page says they arrive with the next app update.
 - `connect-your-computer.mdx`: the Mac app (download, browser sign-in, **Connect this Mac**, permissions, staying connected after quit, updates) and asking about the computer itself. The live **Connect this Mac** permission flow was not exercised for this change.
-- `aienginecheatsheet.mdx`, `credits.mdx`, Premium pages and FAQs: the task-ranked engine picker, the Agent engine list and Formless v2.2, removal of the per-shape **Fallback engine**, the credits card, and benefit lines that would otherwise be false now that an available credit balance carries plan benefits. Per the product decision on app#5855, that rule gets no section of its own. Ad frequency is not documented.
+- `aienginecheatsheet.mdx`, `credits.mdx`, Premium pages and FAQs: the task-ranked engine picker, the Agent engine list and Formless 3.0, removal of the per-shape **Fallback engine**, the credits card, and benefit lines that would otherwise be false now that an available credit balance carries plan benefits. Per the product decision on app#5855, that rule gets no section of its own. Ad frequency is not documented.
 - `websites-and-purchases.mdx`, `saved-details.mdx`: shopping by the requester's country, checkouts resuming after sign-in or adding a card, saved-card end reasons and the 15-minute approval, multi-airport flight search, **Use my saved email**, and the header **Browser** button replacing the removed task card.
 - `texting.mdx`, `notifications.mdx`: texting rollout wording, 24-hour reply rule regardless of mute, no texts from chats of 10 or more people, typing dots, and calling the same number.
 - `chat-and-agent-modes.mdx`, `tasks.mdx`, `threads.mdx`, and related pages: a reply in progress shows its steps in the chat, with no bar above the message box for several or queued replies, only the working line while a shape is in your Chrome (December 2026); a reply has no Stop, only Stop & retry after two minutes of silence; step details show only to the person who asked; watches end themselves; Agent chat titles follow the topic; posting in another chat; private Slack channels; Devin as a shared app; dated memories; the photo viewer.
@@ -461,7 +461,7 @@ The Windows section in `apps.mdx` distinguishes links clicked inside the app fro
 the reason: shapes.inc only offers engines at the frontier. An engine is listed
 while it is less than three months old, passes the action test, and scores at
 least 55% of the best Artificial Analysis Intelligence Index score; new engines
-need no score for two weeks. Formless v2.2 is exempt; Formless v2 is not offered. The numbers come
+need no score for two weeks. Formless 3.0 is exempt; Formless v2 is not offered. The numbers come
 from `engine_frontier_policy.py` in the app, so change both together. Keep exact
 counts out of the guides except the dated example in
 `faq/why-do-i-see-fewer-engines-in-agent-chats.mdx`.
