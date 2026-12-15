@@ -13,6 +13,11 @@ Formless v2 is no longer offered (December 15, 2026); its chats use Formless 3.0
 which version answers, and what happened to chats that used Gemma. Claims there
 come from blind tests, so update them when Formless moves to another engine.
 State the trade-offs (wait, long chats) next to the gains.
+Tod, the engine list and shapes.inc web searches repeat the claims on that page, so
+a changed number there needs the same change in the product's shared facts.
+Explain an engine leaving with the reason first (we support only the best engines);
+the age and score rules are the detail. Send a bad reply to Tod with its message link,
+never to "try another engine" first.
 
 Don't write pages about one engine, and don't use one as the example when a
 description such as "a free engine" works, because it will leave. Check the
