@@ -17,6 +17,16 @@ Use synthetic fixtures. The picker grants no access to private posts or
 messages. It leaves professional Instagram and Facebook Page connections
 unchanged.
 
+## Website chat and private requests (December 14, 2026)
+
+Keep the guide under Shared access in `sidebar-organization.mdx`. A website
+link opens a private chat for existing members of both the group and chat.
+It neither invites new members nor assigns requests to support staff.
+Check the owner controls and link revocation on shapes.inc. Use an isolated
+group with separate owner and member accounts to check a private question,
+the reply, cancellation and deletion without contacting other people.
+Verify the guide, its index links and Markdown exports after publication.
+
 ## One sidebar and personal folders (December 13, 2026)
 
 Workspaces are retired as a user-facing concept. Separate chat lists made
