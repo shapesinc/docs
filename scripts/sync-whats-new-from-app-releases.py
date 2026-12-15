@@ -81,6 +81,11 @@ december_13_guides.insert(
 december_13_guides.append(("Rewind to here", "/messageactionsmenu#rewind-to-here"))
 december_13_guides.append(("Fork a chat", "/fork"))
 
+december_13_guides.insert(
+    december_13_guides.index(("Shared access", "/sidebar-organization#shared-access")) + 1,
+    ("Website chat", "/sidebar-organization#put-a-chat-link-on-your-website"),
+)
+
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
 TITLE_ANCHORS = {
