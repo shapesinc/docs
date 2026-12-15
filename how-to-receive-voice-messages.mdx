@@ -1,22 +1,29 @@
 ---
 title: "Receive a voice message from a shape"
 sidebarTitle: "Voice messages"
-description: "Hear your shape speak: set how often it replies with voice, send it a voice message, or use Read out loud on its replies."
+description: "Hear your shape speak: ask it for a voice message, send it one, or use Read out loud on its replies."
 ---
 
 <span id="getting-a-voice-message-from-your-shape" />
 
-A shape's voice reaches you in three ways: its **Voice replies** setting, a reply to your voice message, or **Read out loud**.
+A shape's voice reaches you in three ways: a voice message you ask for, a reply to your voice message, or **Read out loud**. It sends voice only when someone asks.
 
 <span id="1-set-up-a-voice--reply-frequency" />
+<span id="set-up-a-voice--reply-frequency" />
 
-## Set up a voice & reply frequency
+## Ask for a voice message
 
-- In **Settings** → **Your shapes** → your shape → **Voice Engine**, pick a voice and set **Voice replies** under **How often**, then select **Save**. The presets are **Never**, **Sometimes**, and **Often**; the slider sets a frequency up to 50%.
-- Your shape includes voice messages in its replies based on that setting.
-  - Example: At about 50%, your shape replies with audio roughly half the time.
+Ask in the chat:
 
-For the full setup, see [Give a shape a voice](/how-to-give-your-shape-a-voice).
+```text wrap
+Send me a voice message wishing me good luck for tomorrow.
+```
+
+You can also start a message with `!voice` to get the reply to it as a voice message.
+
+The shape speaks in the voice its owner picked, or a default one. To choose your own shape's voice, see [Give a shape a voice](/how-to-give-your-shape-a-voice).
+
+Shapes used to add voice to some replies on their own, based on a **How often** setting in **Voice Engine**. That setting was removed in December 2026. A shape that used it now replies in text unless someone asks for voice.
 
 <span id="2-send-your-shape-a-voice-message" />
 
@@ -63,16 +70,15 @@ Generated voice normally uses account credits. If your balance cannot cover the 
 
 When your credits can cover the audio, ordinary billing applies; the free allowance is a fallback, not the first ten paid replies waived. Failed audio generation or upload returns the free use. Once the allowance is used up and your credits can't cover the audio:
 
-- **Voice a shape adds on its own**, from its **Voice replies** setting, quietly falls back to text. No notice or out-of-credits card appears.
-- **Voice someone asked for**, such as a reply to your voice message, `!voice`, or a regenerated voice reply, still sends its text and shows a card to get more credits, such as **You're out of credits**.
+- **A voice reply**, such as a reply to your voice message, `!voice`, or a regenerated voice reply, still sends its text and shows a card to get more credits, such as **You're out of credits**.
 - **Read out loud** can't play new audio without available funding.
 
 Playing audio that is already saved does not generate a new voice charge. This allowance covers voice generation; any premium AI Engine used to produce the text has separate [credit requirements](/credits).
 
 ## Tips
 
-- **More audio replies:** Ask the shape's owner to raise **Voice replies**, or use Read out loud.
-- **Fewer audio replies from a shape you don't own:** Only the shape's owner controls **Voice replies**. Voice messages don't play until you tap them, and a shape replies with voice only when your latest message was a voice message.
+- **More audio replies:** Ask for a voice message, send your own, or use Read out loud.
+- **Fewer audio replies:** Type instead of sending a voice message. Voice messages don't play until you tap them.
 - **Text and audio:** Turn on captions in the shape's **Voice Engine** settings to get both formats in replies.
 - **No custom voice yet:** Your shape uses a default voice until you configure one.
-- **Voice didn't play:** Check the notice for credit, daily-allowance, or audio-generation limits. A voice message's text reply can still arrive when its audio is unavailable. A shape that would have added voice on its own replies in text once today's free voice is used, without a notice.
+- **Voice didn't play:** Check the notice for credit, daily-allowance, or audio-generation limits. A voice message's text reply can still arrive when its audio is unavailable.
