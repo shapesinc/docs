@@ -472,3 +472,16 @@ bring back a "for work" or "chat only" group, label or filter.
 
 The picker shows one score for every engine and has no Ratings column or Most
 popular sort. `snippets/engine-list.jsx` follows it: same score, same sorts.
+
+## Asking for changes in a chat (December 15, 2026)
+
+The reply length FAQ and the work guide distinguish a one-time correction, a
+chat owner’s instructions and an edit to a saved reply. The regeneration guide
+explains the difference between checking a request and starting a new version.
+The profile FAQ covers owner edits using a supplied image. The multiple-shape
+guide distinguishes asking for one answer here from tagging several shapes or
+starting a private conversation.
+
+Checked against app `c69225e19` and Talk `ba0697ce8`. Keep existing routes
+and anchors. Recheck the examples when the reply editor, regeneration receipts,
+owner access or how shapes address each other changes.
