@@ -158,6 +158,11 @@ december_13_guides[permission_guide_index:permission_guide_index + 1] = [
     ("Shared access", "/connected-apps#review-or-change-shared-access"),
 ]
 
+december_13_guides.extend([
+    ("Check a WhatsApp conversation", "/shapeskills#check-a-whatsapp-conversation"),
+    ("Skill directory", "/skills-directory"),
+])
+
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
 TITLE_ANCHORS = {
