@@ -150,6 +150,14 @@ december_13_guides.extend([
     ("Get another shape’s answer", "/multimessages"),
 ])
 
+permission_guide_index = december_13_guides.index(
+    ("Activity and permissions", "/chat-and-agent-modes#review-your-activity-and-permissions")
+)
+december_13_guides[permission_guide_index:permission_guide_index + 1] = [
+    ("Permissions", "/chat-and-agent-modes#review-your-activity-and-permissions"),
+    ("Shared access", "/connected-apps#review-or-change-shared-access"),
+]
+
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
 TITLE_ANCHORS = {
