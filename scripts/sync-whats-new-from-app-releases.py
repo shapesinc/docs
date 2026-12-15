@@ -167,6 +167,7 @@ december_13_guides.extend([
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
 TITLE_ANCHORS = {
+    "2026-12-13-chat-folders": "make-shapes-inc-yours",
     "2026-12-06-tv-control": "a-shape-is-its-soul-and-shapes-control-your-tv",
     "2026-12-02-call-followups-and-task-completion": "call-follow-ups-clearer-results-and-app-links",
     "2026-11-25-no-modes-desktop-alerts": "no-more-chat-modes-desktop-message-alerts-and-your-computer-in-all-chats",
