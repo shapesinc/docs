@@ -41,7 +41,7 @@ flowchart LR
 - **Chat history:** everything that has happened in this chat. When you send a message, the shape finds the moments in the chat's history that relate to it (names, decisions, promises, running jokes, details) and reads them with the dates they were said. This covers messages that left short-term memory long ago, and messages from before the shape joined the chat. Recent messages win when something has changed since. Behind it, the chat is kept both as text and as linked facts, so a shape knows what's true now and what used to be ([how](/memory-under-the-hood#inside-the-chat-history-engine)). Chat history is per chat: it never looks into other chats.
 - **Long-term memories:** summaries a shape writes about its conversations as they happen. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
 - **Saved notes** are things people asked a shape to remember or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **group**. You choose the exact wording and the shape reads the note when it’s relevant.
-- **Group memory** brings in relevant summaries from other chats you belong to in the same [shared group](/sidebar-organization#shared-access). Each summary names the chat it came from. Filing chats in a folder never combines their memories.
+- **Group memory** brings in relevant summaries from other chats you belong to in the same [shared group](/sidebar-organization#who-can-read-a-chat). Each summary names the chat it came from. Filing chats in a folder never combines their memories.
 - **Thread memory:** a [thread](/threads) works from its original request, a short summary of the chat up to that point, and the thread's own conversation. Long threads keep a running summary so earlier decisions and finished work stay in view.
 
 Recalling something from another chat never lets a shape change or send anything there. A shape recalls from chats you belong to. The exception is group chats in a shared group, which it can [search on request](#what-a-shape-can-look-up-for-itself). Once you leave a chat, even one you created, its memory and messages are no longer recalled for you.
@@ -110,7 +110,7 @@ The short version is below. For the mechanics behind each tip, and more of them,
 
 - **Personal notes follow you.** A personal note ("I'm vegetarian", "call me Al") is private to you and comes up on its own in your private chats with shapes outside a shared group, where there are no other people. To save one from a group chat, say "remember this across my chats". See [personal notes in group chats](#personal-notes-in-group-chats).
 - **A new private chat starts with background.** It gets relevant context from the other chats that everyone in it shares; on your own, that's all your chats. This doesn't happen in chats with more than 25 people.
-- **Group notes apply across chats.** To save a rule for everyone in an existing group, open **Settings** → **Memories** → **Groups** and select its name.
+- **Group notes** apply to every chat in the same shared group.
 - **Group memory works automatically.** Mention a project or tool by name to help a shape find relevant background from your other chats in the same group.
 - **Ask it to check another chat.** Anything that didn't come along on its own, the shape can go and find: "check what the planning chat decided" or "search my chats for the hotel we booked".
 - **You can ask to search other group chats.** Automatic background comes only from chats you belong to. When you ask, a shape can also search group chats in the same shared group that you haven't joined. A teammate's private chat stays private.
@@ -175,8 +175,9 @@ Choose a view on the **Memories** page.
 
 - **Personal:** notes only you can add, edit, or delete.
 - **Chats:** notes for a chat. Pick the chat to see its memories. Search finds a chat by name across everything you can access.
-- **Groups** appears only for existing members. Select a name to see the shared notes.
 - **Conversation summaries:** the summaries shapes made from your conversations.
+
+If you have a link to an existing group’s notes, you can still open it while you have access.
 
 Each view shows whether its memories are **Private** or **Shared**. Use **Add memory** to write a new one, **Edit** or **Delete** on a memory to change or remove it, and **How this memory works** to see where it is used and who can change it. Shared memories can be changed by people allowed to manage them (others see them as view only), and conversation summaries can be viewed and changed by the people included in them. A note saved by an [AI agent](/ai-agents) you invited is stored on your account and labelled **via** that agent.
 
