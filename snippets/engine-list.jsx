@@ -13,7 +13,6 @@ export const EngineList = () => {
   const SORTS = [
     ["recommended", "Recommended"],
     ["score", "Highest score"],
-    ["popular", "Most popular"],
     ["newest", "Newest"],
     ["cheapest", "Lowest cost"],
     ["name", "A to Z"],
@@ -59,29 +58,9 @@ export const EngineList = () => {
               unstable: option.unstable === true,
               reason: option.unstable_reason && typeof option.unstable_reason === "object" ? option.unstable_reason : null,
               order: list.length,
-              ratings: number(option.feedback_count) || 0,
-              arena: number(option.arena_ratings && option.arena_ratings.overall),
-              benchmark: number(option.benchmark_score),
+              score: number(option.benchmark_score),
             });
           }
-        }
-        // Score = place among engines rated on the same benchmark, so different scales stay comparable.
-        const rated = { arena: [], benchmark: [] };
-        for (const engine of list) {
-          engine.source = engine.arena !== null ? "arena" : engine.benchmark !== null ? "benchmark" : null;
-          engine.score = engine.source ? engine[engine.source] : null;
-          engine.position = null;
-          engine.top = null;
-          if (engine.source) rated[engine.source].push(engine);
-        }
-        for (const group of Object.values(rated)) {
-          group.sort((a, b) => b.score - a.score);
-          group.forEach((engine, index) => {
-            const previous = group[index - 1];
-            engine.rank = previous && previous.score === engine.score ? previous.rank : index + 1;
-            engine.position = (engine.rank - 1) / group.length;
-            engine.top = Math.max(1, Math.ceil(engine.position * 100));
-          });
         }
         if (active) setEngines(list);
       })
@@ -126,9 +105,6 @@ export const EngineList = () => {
     return `checked ${Math.round(hours / 24)} days ago`;
   };
 
-  const count = (value) =>
-    new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(value);
-
   const desc = (a, b) => (a === b ? 0 : a === null ? 1 : b === null ? -1 : b - a);
   const asc = (a, b) => (a === b ? 0 : a === null ? 1 : b === null ? -1 : a - b);
   const compare = (a, b) => {
@@ -136,12 +112,8 @@ export const EngineList = () => {
     // Unstable engines can't be picked, so every other sort lists them last.
     if (a.unstable !== b.unstable) return a.unstable ? 1 : -1;
     if (sort === "score") {
-      return asc(a.position, b.position)
-        || (a.source === b.source ? desc(a.score, b.score) : 0)
-        || desc(a.ratings, b.ratings)
-        || a.order - b.order;
+      return desc(a.score, b.score) || a.order - b.order;
     }
-    if (sort === "popular") return desc(a.ratings, b.ratings) || a.order - b.order;
     if (sort === "newest") return desc(a.released, b.released) || a.order - b.order;
     if (sort === "cheapest") {
       // Free engines first, then premium ones by what a reply costs.
@@ -153,8 +125,7 @@ export const EngineList = () => {
   };
 
   const detail = (engine) => {
-    if (sort === "score") return engine.top !== null ? `Top ${engine.top}% by score` : "No score yet";
-    if (sort === "popular" && engine.ratings > 0) return `${count(engine.ratings)} ratings`;
+    if (sort === "score") return engine.score !== null ? `Score ${Math.round(engine.score)}` : "No score yet";
     return "";
   };
 
