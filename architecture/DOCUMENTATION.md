@@ -61,6 +61,14 @@ Leaving a chat ends Library access to its files without revoking public links
 or deleting downloads. Keep the Library link after Search your chats in the
 weekly guide list. Regenerate the weekly page from the published release.
 
+### Private pages (December 15, 2026)
+
+Keep page creation, editing, deletion and optional GitHub search in the same
+guide. Pages belong to the signed-in person and survive chat deletion.
+Search uses the person's GitHub access when they open or refresh the page
+and every five minutes while the first set of results is visible.
+Keep alerts and scheduled checks in the connected apps and tasks guides.
+
 ## One sidebar and personal folders (December 13, 2026)
 
 Workspaces are retired as a user-facing concept. Separate chat lists made
