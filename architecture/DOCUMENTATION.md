@@ -514,3 +514,14 @@ shapesSI. Keep the offline OSWorld subset explicit. The December 15 AI Engine sc
 catalog snapshot. Only the 39 for Formless 3.0 was a shapesSI estimate. Check the live catalog and the shared
 Formless facts before updating these figures. Keep the charts self-contained
 and omit supplier names, outgoing benchmark links and private examples.
+
+## Saving a conversation (December 15, 2026)
+
+Keep the distinction in `faq/can-i-export-or-back-up-my-data.mdx`. The personal
+download includes the owner's eligible messages. Entries in `messages.json`
+can alternate between chats. Use the `room` field to find a chat and
+`manifest.json` to check counts. A shape's replies need to be copied separately.
+
+A long chat loads in sections. Scrolling to the beginning can move newer
+messages off the page, so saving the page as HTML can leave gaps. Recheck both
+the download contents and the chat view before recommending a backup method.
