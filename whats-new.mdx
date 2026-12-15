@@ -129,6 +129,7 @@ An empty chat list now leads with **New chat** on every device. You can start ta
 - If a chat fails to open while you’re on a call, you stay connected. Choose **Retry** to open the chat again.
 - When we ship an update while shapes.inc is open, the app reloads itself and opens the page you were going to. Before, some pages showed **Something went wrong** until you chose **Try again**.
 - The loading screen now shows the shapes.inc logo in motion.
+- When a chat opens from what's saved on your device and its newest messages are slow to arrive, shapes.inc keeps trying until they do. **Loading newer messages…** shows under the chat's name meanwhile. If they still can't load, choose **Retry**. Before, a chat could keep showing older messages after a refresh.
 
 <h3 id="2026-12-13-chat-folders-ask-a-shape-to-change-a-reply">Ask a shape to change a reply</h3>
 
@@ -342,6 +343,8 @@ When someone on a call asks you to do something at your computer, or you say you
 - **Keep typing while a shape uses Chrome.** The shape works in background tabs, so you can stay in another tab or another app.
 - While a shape works, its steps show in the chat where its reply will land. Each step appears as a line when it finishes, and the step in progress has a timer. The bar above the message box that listed replies in progress is gone. It still appears while a shape uses your Chrome, with **Stop**.
 - What a shape says along the way, like “I'll check Best Buy next,” now shows in that list, right before the step it leads to. Before, each of those sentences arrived as its own message.
+- For a longer job, like a deck, a shape now shows its plan as a task list. Everyone in the chat sees the step it's on, what's done, anything it skipped and why, and who asked for each step.
+- When the job is done, the list goes away and the shape's answer is the result. If it ends with steps left, the list stays, so everyone sees what wasn't done.
 - When you ask a shape to attach a file and summarize the results in one sentence, it’s less likely to give you a list instead.
 
 <div className="whats-new-guides">
@@ -396,6 +399,7 @@ When someone on a call asks you to do something at your computer, or you say you
 - [Find a prompt](/commands-and-shortcuts#find-a-prompt)
 - [Community prompts](/commands-and-shortcuts#community-prompts)
 - [Find updates in the app](/feedback#see-whats-new)
+- [Task lists](/chat-and-agent-modes#see-what-a-shape-did)
 - [Rewind to here](/messageactionsmenu#rewind-to-here)
 - [Fork a chat](/fork)
 - [Download your data](/faq/can-i-export-or-back-up-my-data)
