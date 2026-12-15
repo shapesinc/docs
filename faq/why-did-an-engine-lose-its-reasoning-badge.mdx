@@ -1,10 +1,10 @@
 ---
 title: "Why did an engine lose its Reasoning badge or Reasoning effort?"
-description: "See how shapes.inc checks AI Engine capabilities and why reasoning levels vary by engine."
+description: "See how shapesSI checks AI Engine capabilities and why reasoning levels vary by engine."
 keywords: ["Reasoning badge missing", "badges disappeared", "lost reasoning", "Reasoning effort missing", "Reasoning effort greyed out", "Reasoning settings are unavailable for this AI Engine", "This AI Engine does not support reasoning", "Gemma reasoning", "Gemma 4 31B reasoning", "Actions badge", "Native Vision", "engine capabilities", "thinking removed"]
 ---
 
-A badge disappears when shapes.inc can no longer confirm that the AI Engine supports that feature. For reasoning, shapes.inc checks the capabilities the provider lists as well as test replies. A short answer without visible thinking won't remove the **Reasoning** badge when the provider confirms support.
+A badge disappears when shapesSI can no longer confirm that the AI Engine supports that feature. For reasoning, shapesSI checks the capabilities the provider lists as well as test replies. A short answer without visible thinking won't remove the **Reasoning** badge when the provider confirms support.
 
 ## What each check controls
 
@@ -17,16 +17,16 @@ A badge disappears when shapes.inc can no longer confirm that the AI Engine supp
 
 ## How the checks behave
 
-- A badge appears when shapes.inc confirms the capability. An engine can support reasoning without offering a choice of effort levels.
-- Each result is checked again every 6 hours. The everyday-task test is the exception: it runs once for each engine, and again when shapes.inc updates the test.
+- A badge appears when shapesSI confirms the capability. An engine can support reasoning without offering a choice of effort levels.
+- Each result is checked again every 6 hours. The everyday-task test is the exception: it runs once for each engine, and again when shapesSI updates the test.
 - When the provider doesn't answer, because it's rate-limited, timed out, or down, the previous result stays for up to 24 hours and the engine is checked again after 1 hour.
-- If shapes.inc can no longer confirm a capability, its badge disappears until a later check confirms it.
+- If shapesSI can no longer confirm a capability, its badge disappears until a later check confirms it.
 - An engine that loses its tool-use result leaves the engine list chats offer until the check passes again. See [why chats show fewer engines](/faq/why-do-i-see-fewer-engines-in-agent-chats).
 
 <span id="this-ai-engine-does-not-support-reasoning" />
 ## Reasoning settings are unavailable for this AI Engine
 
-When shapes.inc can't confirm that the AI Engine supports reasoning, **Reasoning effort** is greyed out. Other settings in **Engine settings** still work. Choose an engine with the **Reasoning** badge to change the setting now.
+When shapesSI can't confirm that the AI Engine supports reasoning, **Reasoning effort** is greyed out. Other settings in **Engine settings** still work. Choose an engine with the **Reasoning** badge to change the setting now.
 
 If you see **High** but no **Max**, the selected engine doesn't offer **Max**. Higher effort can take longer and use more credits.
 
