@@ -53,7 +53,12 @@ GUIDES = {
 
 # Keep the AI Engine guides together as the weekly release gains other links.
 december_13_guides = GUIDES["2026-12-13-chat-folders"]
+december_13_guides.insert(
+    december_13_guides.index(("Draw a sketch", "/files-and-attachments#draw-a-sketch")) + 1,
+    ("Voice message playback", "/how-to-receive-voice-messages#play-a-voice-message-with-an-avatar"),
+)
 december_13_guides.append(("Find a prompt", "/commands-and-shortcuts#find-a-prompt"))
+december_13_guides.append(("Community prompts", "/commands-and-shortcuts#community-prompts"))
 december_13_guides.insert(
     december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
     ("Task results", "/tasks#see-and-cancel-your-tasks"),
@@ -80,6 +85,15 @@ december_13_guides.insert(
 )
 december_13_guides.append(("Rewind to here", "/messageactionsmenu#rewind-to-here"))
 december_13_guides.append(("Fork a chat", "/fork"))
+december_13_guides.insert(
+    december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
+    ("Connect your browser", "/websites-and-purchases#connect-your-browser"),
+)
+
+december_13_guides.insert(
+    december_13_guides.index(("Shared access", "/sidebar-organization#shared-access")) + 1,
+    ("Website chat", "/sidebar-organization#put-a-chat-link-on-your-website"),
+)
 
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
