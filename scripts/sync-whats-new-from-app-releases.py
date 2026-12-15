@@ -99,6 +99,11 @@ december_13_guides.insert(
     ("Website chat", "/sidebar-organization#put-a-chat-link-on-your-website"),
 )
 
+december_13_guides.extend([
+    ("Download your data", "/faq/can-i-export-or-back-up-my-data"),
+    ("Import personal memories", "/move-from-another-app#import-personal-memories"),
+])
+
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
 TITLE_ANCHORS = {
