@@ -98,7 +98,7 @@
           "messageactionsmenu",
           "regeneration",
           "threads",
-          "branch-off",
+          "fork",
           "files-and-attachments",
           "commands-and-shortcuts",
           "markdown"
@@ -170,6 +170,7 @@
         "group": "Engines, prompts and memory",
         "pages": [
           "aienginecheatsheet",
+          "ai-engine-list",
           "contextwindows",
           "memory",
           "memory-under-the-hood",
@@ -359,6 +360,11 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/branch-off",
+      "destination": "/fork",
+      "permanent": true
+    },
     {
       "source": "/completed",
       "destination": "/archive",
