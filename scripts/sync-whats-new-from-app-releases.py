@@ -116,6 +116,11 @@ december_13_guides.insert(
     ("Website chat", "/sidebar-organization#put-a-chat-link-on-your-website"),
 )
 
+december_13_guides.insert(
+    december_13_guides.index(("Start a chat", "/create-a-chat")) + 1,
+    ("Switch chats during a call", "/voicecalls#switch-chats-during-a-call"),
+)
+
 coding_guide_index = december_13_guides.index(
     ("Switch accounts on a Mac", "/connect-your-computer#switch-accounts-on-a-mac")
 ) + 1
