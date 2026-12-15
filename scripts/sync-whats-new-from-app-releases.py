@@ -58,6 +58,7 @@ december_13_guides.insert(
     ("Voice message playback", "/how-to-receive-voice-messages#play-a-voice-message-with-an-avatar"),
 )
 december_13_guides.append(("Find a prompt", "/commands-and-shortcuts#find-a-prompt"))
+december_13_guides.append(("Community prompts", "/commands-and-shortcuts#community-prompts"))
 december_13_guides.insert(
     december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
     ("Task results", "/tasks#see-and-cancel-your-tasks"),
