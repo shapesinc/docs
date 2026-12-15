@@ -1,5 +1,19 @@
 # Documentation architecture
 
+## Engines stay current (December 14, 2026)
+
+An engine leaves shapes.inc three calendar months after its release, and chats
+set to it move to a current one. The canonical explanation is
+`faq/why-did-my-ai-engine-disappear.mdx`; other pages link to it. Give the
+reason plainly: AI moves fast, and people get the best experience from the
+best engines available now. **Formless**, the default, is the one exception.
+
+Don't write pages about one engine, and don't use one as the example when a
+description such as "a free engine" works, because it will leave. Check the
+engine names and the count in `faq/why-do-i-see-fewer-engines-in-agent-chats.mdx`
+whenever you edit that page. Always say that a free chat stays free and that a
+premium chat can cost more or fewer credits per reply after it moves.
+
 ## Offline Instagram saves picker (December 13, 2026)
 
 `connected-apps.mdx` links to a reviewed revision of `examples/instagram-saves.html`.

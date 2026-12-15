@@ -241,7 +241,7 @@
             "group": "Engines",
             "pages": [
               "faq/why-do-i-see-fewer-engines-in-agent-chats",
-              "faq/why-cant-i-pick-gemma-in-an-agent-chat",
+              "faq/why-did-my-ai-engine-disappear",
               "faq/why-did-an-engine-lose-its-reasoning-badge",
               "faq/what-does-it-mean-if-an-engine-is-labelled-unstable",
               "faq/what-temperature-should-i-use",
@@ -360,6 +360,11 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/faq/why-cant-i-pick-gemma-in-an-agent-chat",
+      "destination": "/faq/why-did-my-ai-engine-disappear",
+      "permanent": true
+    },
     {
       "source": "/branch-off",
       "destination": "/fork",
