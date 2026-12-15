@@ -24,7 +24,7 @@ Check that the computer can run the shapes.inc app:
 
 For a website where you already signed in, [connect your browser](/websites-and-purchases#connect-your-browser). The Chrome extension and the desktop app have separate connections.
 
-- **Your connected computer:** use files, apps, and tools on that machine. Coding tasks use your own Claude Code or Codex there by default; see [choose the account for local tasks](#choose-the-folder-and-account-for-local-tasks). The computer needs to stay online.
+- **Your connected computer** runs tasks with the files, apps and tools on that Mac or PC. It can be a remote computer you control. Keep it online and [sign in on that computer](#sign-in-to-codex-or-claude-code) to use your own account.
 - **Hosted Claude Code or Codex:** use coding agents run by shapes.inc. They do not use your computer or its local sign-in. See [hosted coding limits](/faq/how-do-free-coding-agent-limits-work) for allowances and billing.
 - **Code Projects:** connect a GitHub repository and its saved environment to coding work in a chat. This is separate from connecting a personal computer. A project starts private and has its own [sharing controls](#code-projects).
 
@@ -243,13 +243,11 @@ The shape never presses Subscribe, Rent or Buy buttons. If a title is offered on
 
 Shapes can hand parts of a task to Codex or Claude Code on your computer. Ask for one by name, or let the shape choose. The result comes back in the task card and the shape's summary.
 
-The shape starts the task as soon as you ask and gives your agent a brief it can act on by itself: what you asked for, with its meaning and details unchanged, plus what the chat knows that your agent can't see. Small talk around the request is left out. It doesn't read your files first, plan the work for it, or add limits you didn't ask for. Your agent runs the way it runs for you:
+When the agent is ready, the shape gives it your request and the details it needs from the chat, leaving out small talk. The shape doesn't read your files first, plan the work for the agent, or add limits you didn't ask for. Your agent uses your usual setup.
 
 - **Your settings:** your Claude Code or Codex sign-in, settings and permission mode. Claude Code asks in the chat only when those settings call for it.
 - **Your folders:** it edits where the task needs, including other folders and repositories on that computer.
 - **Your images:** images you attach to the request go to the agent with it.
-
-Claude Code has its own sign-in, separate from the Claude app, so being signed in to the Claude app isn't enough. If the shape says Claude Code is signed out, select **sign in to Claude Code** in its reply once on that computer, or run `claude auth login` in Terminal, then ask again. If you sign Claude Code or Codex in through your shell profile, for example an API key or token in `~/.zshrc`, the Mac app uses that too from its next update.
 
 To keep it from changing anything, say so in the request:
 
@@ -264,6 +262,27 @@ Ask a shape to remember a preference for this chat, then check that it confirms 
 ```text wrap
 Always use a thread and my local Codex for code changes in this chat.
 ```
+
+### Sign in to Codex or Claude Code
+
+If the agent you asked for is signed out, the shape can offer **sign in to Codex with ChatGPT** or **sign in to Claude Code** in its reply. You can also select **ChatGPT or Claude** on a task offer to check your accounts before you send it.
+
+1. Open the chat in the shapes.inc desktop app on the Mac or PC that will do the work. In a desktop browser, choose **Open in app** or **Get the desktop app**.
+2. [Allow the chat to use that computer](#allow-a-chat-to-use-it) if needed, then select the link in the reply or task offer.
+3. Select **Sign in** for **Codex with ChatGPT** or **Claude Code**. If you see **Not installed**, select **Install** first.
+4. Confirm on that computer and finish signing in with the provider. Keep passwords and sign-in codes out of the chat.
+5. Return to the app and check for **Signed in**. Select **Refresh** if the status hasn't changed.
+6. To save that account for local tasks in this chat, select **Use for tasks**. The row shows **Selected**.
+
+With **Use in all my chats** on, this also sets the default for chats that connect to this computer later, including older chats. Other chats keep their saved choices.
+
+Signing in or choosing an account doesn't start or resume a task. If the shape stopped to ask you to sign in, ask again. If you opened a task offer, return to it to send the task.
+
+Your provider's limits and charges apply. **Signed in** confirms the connection but doesn't guarantee that your plan covers the task or has usage left. [Hosted coding runs](/faq/how-do-free-coding-agent-limits-work) use separate allowances and Shape Credits.
+
+To sign in without a task offer, select the computer icon beside the message box, then **Personal accounts**. Set your preference under [Local task account](#choose-the-folder-and-account-for-local-tasks).
+
+Claude Code has its own sign-in, separate from the Claude app. You can also run `claude auth login` in Terminal on that computer. The Mac app checks your shell profile for an existing Claude Code or Codex sign-in.
 
 ### Hand off a task someone gave you
 
@@ -323,12 +342,16 @@ If Codex is set to an engine your ChatGPT account doesn't offer, the task uses y
 
 ### Choose the folder and account for local tasks
 
-In the desktop app, select **Use this Mac** (or **Use this PC**) beside the message box in a chat. Then:
+In the desktop app, select the computer icon beside the message box.
 
 - **Folder:** select **Choose** or **Change** to pick where local tasks work. Your chats reuse your last folder unless you picked another one there.
-- **Local task account:** choose **Use Claude account**, **Use Codex account**, or **Use shapes.inc credits**. Your own Claude or Codex account uses the sign-in already set up in Claude Code or Codex, not shapes.inc credits.
+- **Local task account** lets you choose **Use Claude account**, **Use Codex account**, or **Use shapes.inc credits**.
 
-If you haven't chosen, a coding task uses your own signed-in Claude Code first, then Codex, on your own accounts with no shapes.inc credits. If neither is ready, it uses the built-in agent on shapes.inc credits. A **Use shapes.inc credits** choice saved before November 10 now counts as not chosen, so choose it again if you want credits to pay.
+If you chose credits, [signing in](#sign-in-to-codex-or-claude-code) alone leaves that choice in place. To switch, select **choose a personal account** when the shape offers it, then **Use for tasks**, or change **Local task account** directly.
+
+If you haven't chosen an account or named an agent, the shape prefers your signed-in Claude Code, then Codex. Work on your own account uses your provider's plan or billing. If neither agent is ready, the built-in agent can run on eligible Shape Credits when available.
+
+If you ask for your own Codex or Claude Code by name and it needs sign-in, finish signing in and ask again. A **Use shapes.inc credits** choice saved before November 10 counts as unset, so choose it again if you want credits to pay.
 
 ### Use my coding instructions
 
