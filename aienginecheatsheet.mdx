@@ -2,10 +2,12 @@
 title: "AI engines"
 sidebarTitle: "AI engines"
 description: "Switch a chat's AI engine, pick an engine for the task, and read the live engine directory."
-keywords: ["AI engines", "Formless", "Formless v2.2", "Formless v2.1", "switch engine", "Best for", "Quick picks", "Agent engines", "reasoning effort", "Fable 5.2", "Max reasoning", "engine catalog", "premium engines", "free engines", "fallback engine", "Gemma 4 31B", "Upgrade to unlock", "retired engine", "own API key", "slow replies", "Formless v2.1 changed", "what happened to Formless v2.1", "replies feel different", "shape acts differently"]
+keywords: ["AI engines", "Formless", "Formless v2.2", "Formless v2.1", "switch engine", "Best for", "Quick picks", "Agent engines", "reasoning effort", "Fable 5.2", "Max reasoning", "engine catalog", "premium engines", "free engines", "fallback engine", "Upgrade to unlock", "retired engine", "engine disappeared", "latest engines", "own API key", "slow replies", "Formless v2.1 changed", "what happened to Formless v2.1", "replies feel different", "shape acts differently"]
 ---
 
 An AI engine writes a shape's replies. The [AI engine list](/ai-engine-list) shows every engine live: what a reply costs, what it can do, and why an engine is Unstable. [shapes.inc/engines](https://shapes.inc/engines) has each engine's page and reviews. The list changes often, so use those pages for both.
+
+Every engine on the list is recent. An engine leaves three months after its release, and chats set to it move to a current one on their own. See [why engines leave](#why-did-an-engine-disappear-from-the-list).
 
 ## Switch engines in a chat
 
@@ -83,7 +85,6 @@ The engine picker lists engines for work first. That list updates on its own: ev
   - **A premium engine whose family has no such engine:** the first line applies.
   - Scheduled tasks and other replies nobody sent a message for follow the first line too.
 - **Chatting replies.** When you're just chatting with a shape and no engine is picked for the chat, the reply uses the shapes.inc default. Shapes no longer have an engine of their own.
-- **Gemma 4 31B isn't an engine for work.** It's behind **Show more**, for chatting replies. See [Can I pick Gemma 4 31B?](/faq/why-cant-i-pick-gemma-in-an-agent-chat).
 - **If the sender can't pay for the chat's engine**, the reply continues on Formless v2.2 instead of stopping, and isn't charged. Anyone who can pay still gets the chosen engine. **Generation details** shows the switch.
 - **Your pick carries over.** An engine you pick for a chat you own, from the Home message box, inside the chat, or by asking a shape to change it, becomes your default for new chats you start, including 1:1 chats with a shape and groups. The image engine carries over the same way. Pick **shapes.inc default** to clear it. Chats that already started keep their engine.
 - **With fewer than 100 credits** and no engine picked for the chat, replies start on Formless v2.2. See [When you run out](/credits#when-you-run-out).
@@ -175,7 +176,9 @@ To use another engine, pick one in the chat's **Settings** → **Engines**. Prem
 
 ### Why did an engine disappear from the list?
 
-AI Engines can leave the list when they're retired. A shape set to a retired engine then replies on a replacement. **Generation details** on a reply shows which engine wrote it.
+AI moves fast, so we offer the best engines available now instead of keeping old ones running. An engine leaves the list three months after its release. **Formless**, our default, always stays and moves to newer engines as they come out.
+
+A chat set to an engine that left moves to a current one on its own: the newest version of the same engine, then a current engine from the same company, then **Formless**. A free chat stays free, and a premium chat can cost more or fewer credits per reply than before. **Generation details** on a reply shows which engine wrote it. See [Why did my AI engine disappear?](/faq/why-did-my-ai-engine-disappear)
 
 ### Can I use my own API key for an engine?
 

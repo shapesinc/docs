@@ -1,5 +1,19 @@
 # Documentation architecture
 
+## Engines stay current (December 14, 2026)
+
+An engine leaves shapes.inc three calendar months after its release, and chats
+set to it move to a current one. The canonical explanation is
+`faq/why-did-my-ai-engine-disappear.mdx`; other pages link to it. Give the
+reason plainly: AI moves fast, and people get the best experience from the
+best engines available now. **Formless**, the default, is the one exception.
+
+Don't write pages about one engine, and don't use one as the example when a
+description such as "a free engine" works, because it will leave. Check the
+engine names and the count in `faq/why-do-i-see-fewer-engines-in-agent-chats.mdx`
+whenever you edit that page. Always say that a free chat stays free and that a
+premium chat can cost more or fewer credits per reply after it moves.
+
 ## Offline Instagram saves picker (December 13, 2026)
 
 `connected-apps.mdx` links to a reviewed revision of `examples/instagram-saves.html`.
@@ -26,6 +40,15 @@ Check the owner controls and link revocation on shapes.inc. Use an isolated
 group with separate owner and member accounts to check a private question,
 the reply, cancellation and deletion without contacting other people.
 Verify the guide, its index links and Markdown exports after publication.
+
+## Personal file library (December 13, 2026)
+
+Keep the Library steps in `files-and-attachments.mdx`. Library lists generated
+files across chats the viewer belongs to. Media & Files searches one chat.
+Removing a file from Library hides its existing versions for that person only.
+Leaving a chat ends Library access to its files without revoking public links
+or deleting downloads. Keep the Library link after Search your chats in the
+weekly guide list. Regenerate the weekly page from the published release.
 
 ## One sidebar and personal folders (December 13, 2026)
 
