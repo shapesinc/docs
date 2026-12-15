@@ -463,7 +463,12 @@ while it is less than three months old, passes the action test, and scores at
 least 55% of the best Artificial Analysis Intelligence Index score; new engines
 need no score for two weeks. Formless v2.2 is exempt; Formless v2 is not offered. The numbers come
 from `engine_frontier_policy.py` in the app, so change both together. Keep exact
-counts out of the guides except the dated example in the engines-for-work FAQ.
+counts out of the guides except the dated example in
+`faq/why-do-i-see-fewer-engines-in-agent-chats.mdx`.
+
+There are no "engines for work" (retired December 15, 2026). The action test is part
+of being listed at all, so every engine people can pick can chat and do tasks. Don't
+bring back a "for work" or "chat only" group, label or filter.
 
 The picker shows one score for every engine and has no Ratings column or Most
 popular sort. `snippets/engine-list.jsx` follows it: same score, same sorts.
