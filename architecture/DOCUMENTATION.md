@@ -33,10 +33,8 @@ Keep the Library steps in `files-and-attachments.mdx`. Library lists generated
 files across chats the viewer belongs to. Media & Files searches one chat.
 Removing a file from Library hides its existing versions for that person only.
 Leaving a chat ends Library access to its files without revoking public links
-or deleting downloads. Publish these steps once Library is available on
-shapes.inc. Add the Library link after Search your chats in the weekly guide
-list when the published update includes Library. Regenerate the weekly page
-from that release. Record the checks and remaining gaps in the PR.
+or deleting downloads. Keep the Library link after Search your chats in the
+weekly guide list. Regenerate the weekly page from the published release.
 
 ## One sidebar and personal folders (December 13, 2026)
 
