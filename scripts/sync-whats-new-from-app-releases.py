@@ -54,6 +54,7 @@ GUIDES = {
 # Keep the AI Engine guides together as the weekly release gains other links.
 december_13_guides = GUIDES["2026-12-13-chat-folders"]
 december_13_guides.append(("Find a prompt", "/commands-and-shortcuts#find-a-prompt"))
+december_13_guides.append(("Community prompts", "/commands-and-shortcuts#community-prompts"))
 december_13_guides.insert(
     december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
     ("Task results", "/tasks#see-and-cancel-your-tasks"),
