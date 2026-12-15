@@ -1,7 +1,7 @@
 ---
 title: "Have a shape make a phone call"
 description: "Ask a shape in a chat to phone a restaurant, store, office, friend, or you, follow the call live, and read the recap."
-keywords: ["phone calls", "call a restaurant", "book by phone", "AI phone call", "call card", "call recording", "call transcript", "Agent chat", "call shapes.inc", "call me", "wake-up call", "scheduled call", "phone voice", "Do Not Disturb"]
+keywords: ["phone calls", "call a restaurant", "book by phone", "AI phone call", "call card", "call recording", "call transcript", "Agent chat", "call shapes.inc", "call me", "wake-up call", "scheduled call", "phone voice", "call intro", "Do Not Disturb"]
 sidebarTitle: "Phone calls"
 ---
 
@@ -168,12 +168,21 @@ Each shape has a phone voice, chosen to fit it until someone picks one. To chang
 
 ## What the other side hears
 
-The call comes from a shapes.inc number, not yours. The shape introduces itself by name and says it's an AI if asked. If nobody answers, it hangs up instead of leaving a voicemail. Calls are recorded.
+The call comes from a shapes.inc number. The shape waits for someone to speak first. Calls are recorded.
 
-- It waits for whoever picks up to speak first: "Hi, this is Tod, I'd like to book a table for two tonight around seven."
-- It asks one thing at a time and waits for the answer.
+In **Settings → General → More preferences → Call intro**, choose how a shape introduces itself when it calls someone for you.
+
+| Choice | Example |
+| --- | --- |
+| **By name** (default) | “Hi, this is Tod.” |
+| **As an assistant** | “Hi, I’m Tod, an assistant.” |
+| **As an AI assistant** | “Hi, I’m Tod, an AI assistant.” |
+
+Your choice applies to future calls you request, including in group chats. Calls to you and incoming calls stay the same. Your choice only changes the introduction. It can’t turn off recording or change the consent notice. Select **By name** to go back to the default.
+
+- The shape asks one thing at a time and waits for the answer.
 - The voice is the shape's [phone voice](#pick-the-callers-voice).
-- It doesn't bring up that it's an AI unless someone asks.
+- The shape always says it’s an AI if asked.
 - It agrees only to the times, prices, or options you named. Anything else comes back to you as a question.
 - A booking goes under the name in your Saved details, and it gives that name when booking. It never pretends to be you.
 - On a call to a friend, it says who asked it to call.

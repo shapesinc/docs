@@ -17,6 +17,16 @@ Use synthetic fixtures. The picker grants no access to private posts or
 messages. It leaves professional Instagram and Facebook Page connections
 unchanged.
 
+## Website chat and private requests (December 14, 2026)
+
+Keep the guide under Shared access in `sidebar-organization.mdx`. A website
+link opens a private chat for existing members of both the group and chat.
+It neither invites new members nor assigns requests to support staff.
+Check the owner controls and link revocation on shapes.inc. Use an isolated
+group with separate owner and member accounts to check a private question,
+the reply, cancellation and deletion without contacting other people.
+Verify the guide, its index links and Markdown exports after publication.
+
 ## Personal file library (December 13, 2026)
 
 Keep the Library steps in `files-and-attachments.mdx`. Library lists generated
@@ -24,7 +34,9 @@ files across chats the viewer belongs to. Media & Files searches one chat.
 Removing a file from Library hides its existing versions for that person only.
 Leaving a chat ends Library access to its files without revoking public links
 or deleting downloads. Publish these steps once Library is available on
-shapes.inc. Record the checks and remaining gaps in the PR.
+shapes.inc. Add the Library link after Search your chats in the weekly guide
+list when the published update includes Library. Regenerate the weekly page
+from that release. Record the checks and remaining gaps in the PR.
 
 ## One sidebar and personal folders (December 13, 2026)
 
