@@ -85,6 +85,14 @@ december_13_guides.insert(
     ("Reasoning effort", "/aienginecheatsheet#set-reasoning-effort"),
 )
 december_13_guides.insert(
+    december_13_guides.index(("AI engine list", "/ai-engine-list")) + 1,
+    ("Reply cost estimates", "/ai-engine-list#how-to-read-the-estimate"),
+)
+december_13_guides.insert(
+    december_13_guides.index(("Reply cost estimates", "/ai-engine-list#how-to-read-the-estimate")) + 1,
+    ("Shape Credits guide", "/credits-guide"),
+)
+december_13_guides.insert(
     december_13_guides.index(("Search your chats", "/sidebar-organization#search-your-chats")),
     ("Contacts", "/friends#find-a-friend-or-contact"),
 )
