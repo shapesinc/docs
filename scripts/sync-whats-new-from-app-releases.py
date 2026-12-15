@@ -64,6 +64,10 @@ december_13_guides.insert(
     ("Task results", "/tasks#see-and-cancel-your-tasks"),
 )
 december_13_guides.insert(
+    december_13_guides.index(("Task results", "/tasks#see-and-cancel-your-tasks")),
+    ("Jobs and goals", "/tasks#give-a-shape-a-job-or-a-goal"),
+)
+december_13_guides.insert(
     december_13_guides.index(("Pin a widget as an app", "/multiplayer-activities#pin-a-widget-as-an-app")) + 1,
     ("Share an activity page", "/multiplayer-activities#share-it-with-people-outside-the-chat"),
 )
