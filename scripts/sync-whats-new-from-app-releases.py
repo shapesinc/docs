@@ -80,6 +80,10 @@ december_13_guides.insert(
     ("Contacts", "/friends#find-a-friend-or-contact"),
 )
 december_13_guides.insert(
+    december_13_guides.index(("Search your chats", "/sidebar-organization#search-your-chats")) + 1,
+    ("Find files in Library", "/files-and-attachments#find-a-file-in-library"),
+)
+december_13_guides.insert(
     december_13_guides.index(("Contacts", "/friends#find-a-friend-or-contact")) + 1,
     ("Hangout cards", "/friends#share-a-hangout-card"),
 )
