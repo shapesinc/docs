@@ -1,7 +1,7 @@
 # Support source corrections
 
 The safety FAQ now distinguishes the provider's refusal message from the fallback
-also displayed by shapes.inc's reply check. An engine name is not proof of the
+also displayed by shapesSI's reply check. An engine name is not proof of the
 blocking layer. Harmless-content mistakes can be reported without posting private
 conversation text. The existing content policy remains unchanged.
 

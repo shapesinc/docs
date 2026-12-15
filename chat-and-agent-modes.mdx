@@ -23,7 +23,7 @@ Private one-to-one conversations are called **DMs**. See [DMs between people](#d
 
 ## Why the modes were removed
 
-**Chat**, **Agent**, and **Auto** were a step on the way to what shapes.inc does now: one kind of chat, where a shape can talk with you, search and take actions in any reply. Most people already used **Auto**, which went back and forth on its own, so there was little to change for them.
+**Chat**, **Agent**, and **Auto** were a step on the way to what shapesSI does now: one kind of chat, where a shape can talk with you, search and take actions in any reply. Most people already used **Auto**, which went back and forth on its own, so there was little to change for them.
 
 Three things follow from that:
 
@@ -72,9 +72,9 @@ A poll result is a group preference, not a restaurant reservation. App actions u
 
 ## What shapes do in a chat
 
-- **Shapes act, not just answer.** They search the web, run code, use your [connected apps](/connected-apps), set [reminders and scheduled checks](/tasks), find places near you, and, if you allow it, [work on your computer](/connect-your-computer). If a request needs your computer and none is connected, the shape shows a setup card for the shapes.inc desktop app, once per conversation. Built-in skills are included automatically; owners can add **MCP servers** under **AI settings**. See [Shape skills](/shapeskills).
+- **Shapes act, not just answer.** They search the web, run code, use your [connected apps](/connected-apps), set [reminders and scheduled checks](/tasks), find places near you, and, if you allow it, [work on your computer](/connect-your-computer). If a request needs your computer and none is connected, the shape shows a setup card for the shapesSI desktop app, once per conversation. Built-in skills are included automatically; owners can add **MCP servers** under **AI settings**. See [Shape skills](/shapeskills).
 - **Shapes join in when they can help.** In group chats, shapes reply when they can contribute and stay out of ordinary conversation between people.
-- **Your engine pick carries over.** The AI Engine you pick in a chat you own, from the box on Home, in the chat, or by asking a shape, becomes your default for new chats you start. Pick **shapes.inc default** to clear it. Existing chats keep their engine. See the [AI Engine guide](/aienginecheatsheet).
+- **Your engine pick carries over.** The AI Engine you pick in a chat you own, from the box on Home, in the chat, or by asking a shape, becomes your default for new chats you start. Pick **shapesSI default** to clear it. Existing chats keep their engine. See the [AI Engine guide](/aienginecheatsheet).
 - **You can see that work has started.** While a shape works on your request, it reacts 👍 to your message until the reply lands.
 - **Reply suggestions offer one next step.** Turn suggestions off under **Settings** → **Personalization** → **Chats & Shapes** → **Reply suggestions**.
 - **Keep the conversation going.** Select **+** → **Keep going** and the shapes take turns for 5 or 10 messages, or pick one shape to reply once. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
@@ -112,7 +112,7 @@ If **Always** or **Auto** failed to save, your approval still covers that reques
 
 1. In **Permissions**, open **Saved permissions** under **Your requests**. Check whether the OK covers **One chat** or **All chats**. For **One target**, check the note in **Personal memory** for details.
 2. Choose **Revoke** next to the OK you want to remove.
-3. Confirm with **Revoke**. **Permission revoked** means shapes.inc removed that OK from personal memory. Other saved OKs can still apply.
+3. Confirm with **Revoke**. **Permission revoked** means shapesSI removed that OK from personal memory. Other saved OKs can still apply.
 
 If the list fails to load, select **Retry**. If the permission changed or the app couldn't confirm removal, check the latest list before trying again.
 
@@ -120,15 +120,19 @@ Manage **Auto is off** exceptions in **Personal memory**. For app access or webs
 
 ### See what a shape did
 
-While a shape is answering, its work shows in the chat, where the reply will land. Each step appears as a line when it finishes, such as “Searched the web” or “Read support.apple.com,” and the step in progress shows under them with a timer. We moved this out of the bar above the message box so you can follow the work in the conversation itself. When the reply arrives, the steps fold into one line under it.
+While a shape is answering, its work shows in the chat, where the reply will land. We removed the bar above the message box that listed replies in progress because the chat already shows the work.
+
+Each step appears as a line when it finishes, such as “Searched the web” or “Read support.apple.com,” and the step in progress shows under them with a timer. When the reply arrives, the steps fold into one line under it.
 
 What the shape says along the way, such as “I'll check Best Buy next,” shows in the same list, right before the step it leads to, rather than as separate messages. The chat keeps one row for the shape's work, and its reply is the message.
 
 If you asked, your lines include the details, such as your search words or the command that ran. Everyone else in the chat sees only the kind of work, the app and the site.
 
-A shape answers one message at a time in each chat or thread. A request sent while it is working waits its turn, and its steps appear when the shape starts on it. We removed the bar above the message box that listed replies in progress, because the chat already shows the work. When a reply lands further down the chat, it quotes the message it answers.
+To change a detail while the shape works, [send a follow-up](/commands-and-shortcuts#send-a-follow-up-while-a-shape-works) in the same chat or thread. The shape can use it at the next step. If it has no steps left, it can answer separately. When a reply lands further down the chat, it quotes the message it answers.
 
 There's no setting to hide the steps; they fold away when the reply arrives.
+
+For a longer job, such as a deck or a list of places to compare, the shape writes its plan as a task list where the reply will land. Everyone in the chat sees the same list as it changes: the step the shape is on, the steps it finished, any it skipped and why, and who asked for it. A step someone else adds while it works shows their name. When the job is done, the list goes away and the shape's answer is the result. If the reply ends with steps left, the list stays so you can see what wasn't done.
 
 A quiet step can still be running. Check what finished before asking again, especially after a message, file change or purchase. Messages addressed to someone else don't interrupt a shape's work.
 
@@ -159,7 +163,7 @@ A shape uses websites in its cloud browser or [your connected Chrome](/websites-
 
 ## Check how a reply was made
 
-Open the ⋯ menu on any shape message and select **Generation details**. It shows the engine, why it was picked, how long the reply took, and the credits used. The free engine built by shapes.inc is **Formless 3.0**; see the [AI Engine guide](/aienginecheatsheet).
+Open the ⋯ menu on any shape message and select **Generation details**. It shows the engine, why it was picked, how long the reply took, and the credits used. The free engine built by shapesSI is **Formless 3.0**; see the [AI Engine guide](/aienginecheatsheet).
 
 Anyone in a chat can **Regenerate** a shape's reply, including replies that took actions. Credits come from whoever regenerates. See [Message regeneration](/regeneration).
 
@@ -260,4 +264,4 @@ If a reply is interrupted by an update or a brief outage on our side, it resumes
 - [Connected apps](/connected-apps): shapes use Gmail, Google Calendar, Notion, and more for your requests.
 - [Connect your computer](/connect-your-computer): approve tasks on your own computer and hand coding work to Codex or Claude Code.
 - [Tasks and reminders](/tasks): see and cancel reminders, watches, and work in progress.
-- [Commands and shortcuts](/commands-and-shortcuts): slash commands, message queueing, and keyboard shortcuts.
+- [Commands and shortcuts](/commands-and-shortcuts) covers slash commands, follow-ups and keyboard shortcuts.
