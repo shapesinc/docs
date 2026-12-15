@@ -17,15 +17,15 @@ Use synthetic fixtures. The picker grants no access to private posts or
 messages. It leaves professional Instagram and Facebook Page connections
 unchanged.
 
-## Website chat and private requests (December 13, 2026)
+## Website chat and private requests (December 14, 2026)
 
-Hold publication until the shapes-chat database migration, login return,
-existing group chat and private request flow are verified and released.
-The guide lives under Shared access in `sidebar-organization.mdx`. It describes
-a link for existing members, a named owner and a private note. Keep it separate
-from connected app permissions, invitations, customer service and staffed
-support. Check the page, its two index links and Markdown exports at release.
-Add release notes only after the feature ships.
+Keep the guide under Shared access in `sidebar-organization.mdx`. A website
+link opens a private chat for existing members of both the group and chat.
+It neither invites new members nor assigns requests to support staff.
+Check the owner controls and link revocation on shapes.inc. Use an isolated
+group with separate owner and member accounts to check a private question,
+the reply, cancellation and deletion without contacting other people.
+Verify the guide, its index links and Markdown exports after publication.
 
 ## One sidebar and personal folders (December 13, 2026)
 
