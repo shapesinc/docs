@@ -1,7 +1,7 @@
 ---
 title: "Files and attachments"
-description: "Share files in a chat, check upload and reading limits, and use Library to find and download versions of files a shape made."
-keywords: ["Library", "generated files", "file versions", "downloads", "attachments", "upload limits"]
+description: "Share files in a chat, check upload and reading limits, and use Library to keep private pages or find earlier versions of files a shape made."
+keywords: ["Library", "private pages", "GitHub search", "generated files", "file versions", "downloads", "attachments", "upload limits"]
 sidebarTitle: "Files and attachments"
 ---
 
@@ -149,7 +149,7 @@ Open the returned file and check its contents before treating the work as comple
 **Library** shows files that shapes made in your chats. Use it to find the first draft of a trip budget even if you forget which chat it came from.
 
 1. While signed in, select **Library** below **Search** in the sidebar. On a phone, open **Chats** first.
-2. In **Search files**, enter the file name or chat name.
+2. In **Search Library**, enter the file name or chat name.
 3. Select a file to preview it in the list. Images, videos, audio, PDFs, pages, tables and text files show right there. Other files, such as PowerPoint files, need a download.
 4. Select the preview to open the file in full view. Videos and audio play in the list.
 5. To see an earlier version, select it under the preview. If an older version is missing, select **Load more** at the bottom of the list when available.
@@ -169,6 +169,39 @@ When you leave a chat, its files disappear from your Library. This doesn't revok
 
 All current versions disappear from your Library. The file stays in the chat, and other people's libraries don't change. New versions appear in your Library while the old ones stay hidden.
 
+## Keep a private page in Library
+
+Save a trip itinerary or study notes to your account. Only you see your pages, and they stay in **Library** even if you leave or delete a chat. You can keep up to **50 pages**.
+
+1. Sign in and open **Library** in the sidebar. On a phone, open **Chats** first.
+2. Select **New page** and enter a title of up to **120 characters**.
+3. If you want, add up to **32,000 characters** of notes. You can use Markdown and links that start with `https://`.
+4. Select **Save**. Your page appears under **Pages**, above the files from your chats.
+
+Search **Library** by title and select a page to open it.
+
+- Choose **Copy link** to bookmark the page. The link only works when you're signed in to your account.
+- Choose **Edit** to change the page, then **Save**.
+- To remove it, choose **Delete page** and confirm. Deleting a page leaves your chats and files alone.
+
+### Add a GitHub search
+
+Save a search to check your team's bug queue or see which pull requests have merged. [Connect GitHub](/connected-apps#connect-an-app) with an account that can read the repositories you want. If you have several accounts, the search uses your [default GitHub account](/connected-apps#use-more-than-one-account).
+
+1. Start a new page or select **Edit** on an existing one.
+2. Select **Add GitHub search**.
+3. Enter a [GitHub search](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests) of up to **240 characters**. In the examples below, replace `your-org` with your organization's name.
+4. Select **Save**. Open the page to see the most recently updated matches first. Any excerpt comes from the author's description.
+
+- For open issues labeled `bug`, use `org:your-org is:issue is:open label:bug`.
+- For merged pull requests across repositories your organization hasn't archived, use `org:your-org is:pr is:merged archived:false`.
+
+The search runs when you open the page and every **5 minutes** while the first set of results is visible. Select **Refresh** to check now. **Load more** shows the next results and pauses automatic updates.
+
+[GitHub returns up to 1,000 matches per search](https://docs.github.com/en/rest/search/search). Narrow the search by repository or date if you reach that limit.
+
+To keep your notes and stop checking GitHub, select **Edit**, **Remove search**, then **Save**. Pages don't run in the background or send alerts. For updates in a chat, [ask a shape to watch GitHub](/connected-apps#let-a-shape-keep-an-eye-on-gmail-or-github).
+
 <span id="when-something-goes-wrong" />
 
 ## Troubleshooting
@@ -177,4 +210,6 @@ All current versions disappear from your Library. The file stays in the chat, an
 - **The preview fails:** try Download and open the file locally. Some formats can be shared without an in-app preview.
 - **The shape misses content:** ask which part it could read, then send a smaller excerpt or another supported format. For videos over 20 minutes, share a shorter clip. Do not assume a partial answer covers the entire file.
 - **A file is missing from Library.** Check that you still belong to the chat. If you removed the file from your Library, look for the original message in that chat.
+- **A GitHub search won't load.** Check your GitHub connection in **Settings → Connected apps** and your access to the repository. Reopen the page and select **Refresh**.
+- **A page changed while you were editing.** Copy your draft before reopening the page. Review the latest version and add the changes you want to keep.
 - **You cannot find a file:** check the correct chat and thread, use Media & Files or search, and confirm that the message was actually sent. A file left in a draft is not a shared message.
