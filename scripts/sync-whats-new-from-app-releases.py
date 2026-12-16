@@ -300,6 +300,13 @@ def to_mdx(body, release_id):
     return "\n".join(out)
 
 
+# Keep links to renamed sections next to the heading inside the update.
+PREVIOUS_SECTION_IDS = {
+    "2026-12-13-chat-folders-check-the-next-reply-with-evals":
+        "2026-12-13-chat-folders-evals-for-personal-superintelligence",
+}
+
+
 def release_body_to_mdx(body, release_id):
     """Give sections stable IDs without reusing historical page-wide anchors."""
     lines = []
@@ -314,7 +321,10 @@ def release_body_to_mdx(body, release_id):
             slug = re.sub(r"[^\w]+", "-", title.lower()).strip("-")
             counts[slug] = counts.get(slug, 0) + 1
             suffix = f"-{counts[slug]}" if counts[slug] > 1 else ""
-            line = f'<h{level} id="{release_id}-{slug}{suffix}">{title}</h{level}>'
+            section_id = f"{release_id}-{slug}{suffix}"
+            if section_id in PREVIOUS_SECTION_IDS:
+                lines.append(f'<span id="{PREVIOUS_SECTION_IDS[section_id]}" className="whats-new-anchor" />')
+            line = f'<h{level} id="{section_id}">{title}</h{level}>'
         lines.append(line)
     return "\n".join(lines)
 
