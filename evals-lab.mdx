@@ -1,0 +1,125 @@
+---
+title: "Improve a shape in the Evals lab"
+sidebarTitle: "Evals lab"
+description: "Mark replies that worked and ones that didn’t, train a judge on your marks, and test changes to a shape before you apply them."
+keywords: ["Evals lab", "Open the lab", "Your labs", "traces", "Add traces", "Train judge", "judge", "agreement", "Misses", "climb", "New climb", "Start climb", "hill climb", "Held back", "Credit cap", "Private instructions", "Soul", "Response style", "improve my shape", "test a soul", "compare AI Engines", "evals"]
+---
+
+In the Evals lab, a shape writes past replies again with changed instructions, and a judge you trained scores each version. Use it when the same problem keeps coming back. To fix a single reply, select [**Not right**](/evals#fix-a-reply-that-isnt-right) in the chat.
+
+Sign in to open a lab for any shape that has replied to you. Only you can see your lab, even when someone else owns the shape.
+
+## Open the lab
+
+- **From a chat:** under the shape’s latest reply to you, select **Evals** → **Open the lab**. If the chat has more than one shape, pick one under **Your labs** or enter its username.
+- **From the shape editor:** open **Settings** → **Your shapes**, select the shape, then select **Evals lab**.
+
+The lab has three parts: **Traces**, **Judge** and **Climb**. A trace is one message you sent and the reply the shape wrote to it.
+
+## Pick replies that worked and didn’t
+
+Suppose your shape plans evenings for your group and keeps listing five ideas when you ask for one.
+
+1. Under **Traces**, select **Add traces**.
+2. Beside each reply, select **Bad** or **Good**.
+3. For a bad reply, fill in **What went wrong**, like “Gave five ideas when I asked for one plan.”
+4. Select the **Add traces** button at the bottom. The replies appear under **Traces** with your marks.
+
+Mark at least 4 replies, and include some good ones. A judge that fails every reply would look perfect if you only marked bad ones.
+
+## Train the judge
+
+The judge writes yes or no rules from your marks, like “Gives one plan, not a list of options.” Then it grades the same replies without seeing your marks. This doesn’t retrain an AI Engine.
+
+1. Under **Judge**, select **Train judge**.
+2. Check the agreement number. **9/10 agrees with you** means the judge said what you said about 9 of 10 replies.
+3. Under **Misses**, open the replies where you and the judge differ. Change your mark if you see it differently now, or fix the rule that got it wrong.
+
+You can rewrite a rule, turn it off with its switch, delete it or select **Add rule**. Then select **Test rules** to see the new agreement. **Train again** rewrites the judge’s own rules and keeps yours.
+
+The judge scores every draft in a climb, so fix its misses before you start one.
+
+## Start a climb
+
+A climb looks for instructions that score higher. It scores the shape as it is now, then works in rounds. Each round reads what failed, tries a few changes and tests them on your traces. The score is the share of traces that pass.
+
+1. Under **New climb**, pick the **AI Engine** that writes the drafts. Your chats keep the one they have.
+2. Pick the **Fields to change**.
+3. Under **Control**, choose **Auto** or **Manual**.
+4. Set **Rounds**, **Candidates a round** and **Stop at a score of**.
+5. Select **Start climb**. On a paid AI Engine, you also [set a cap and select **Start**](#what-it-costs).
+
+| Field | Who can change it | Whose replies change |
+| --- | --- | --- |
+| **Soul** | People who can edit the shape | Everyone’s |
+| **Response style** | People who can edit the shape | Everyone’s |
+| **Private instructions** | Anyone | Only replies to you |
+
+- **Auto** keeps a change only when the score rises, or when as many replies pass and they break fewer rules.
+- **Manual** stops after every round. Compare the changes, then select **Keep** on one of them or **Keep none**.
+
+While it runs, select a trace to compare the reply **Before** and **Now**. Select **Write my own** to test your own wording as the next round. **Pause** keeps your place, and **Resume** goes on from there. A stopped climb can’t go on.
+
+## Check the held-back score
+
+With enough traces, the climb sets some aside as **Held back**. It never uses them to write or pick a change. It scores them at the start and again when it finds a better version.
+
+Instructions can fit the replies they were tested on and still miss on new ones. The held-back replies played no part in the climb, so trust that number more than the main score.
+
+- **It went up:** the change also helps with replies the climb didn’t work on.
+- **It didn’t:** the lab warns you that the version may only fit the traces it worked on. Mark more replies and climb again.
+- **It’s missing:** there were too few traces, or you stopped the climb early. The lab says so next to the result.
+
+## Apply or undo a change
+
+Your shape stays as it is until you select **Apply**.
+
+1. Read the change. Added text is underlined and removed text is struck through.
+2. Select **Apply**. The status changes to **Applied**.
+3. To go back to the version from before, select **Undo**.
+
+- A new **Soul** or **Response style** changes the shape for everyone who talks to it.
+- **Private instructions** change only how the shape replies to you. Each line is saved as one of your [evals](/evals) for that shape and counts toward your [eval limits](/evals#limits). Everyone in a group chat can read the replies it influences.
+
+## What it costs
+
+Marking replies and training the judge are free. A climb’s cost depends on the AI Engine you pick for it.
+
+| AI Engine | Cost to you |
+| --- | --- |
+| Free | Free |
+| Paid | Your [credits](/credits), up to the **Credit cap** you set. Nothing runs until you select **Start**. |
+
+On a paid AI Engine:
+
+- The lab shows an estimate, and you set the **Credit cap**. That’s the most the climb can use. Your balance has to cover it.
+- You pay for the starting score, each finished round and the final held-back check. The climb shows the credits used.
+- If you select **Stop**, you pay for drafts already started.
+- It uses your own account credits. Traces from chats where **Don’t use my credits** is on are left out.
+
+## Limits
+
+- **It tests writing only.** A climb tests how the shape writes its reply, using the search results and other information it already had. It doesn’t search again or redo other work, so nothing is sent, bought or changed. If a reply was bad because a search or an action failed, the lab can’t tell you whether that’s fixed.
+- A lab holds up to 40 traces and 12 rules.
+- A climb uses 4 to 24 traces and runs up to 10 rounds, with up to 4 candidates each.
+- You can run one climb at a time. There’s a daily limit on climbs and on training or testing the judge.
+
+## Troubleshooting
+
+### A trace says “Not in climbs”
+
+The shape was edited after that reply, or the reply’s original request wasn’t kept. Mark a newer reply instead.
+
+### No change raised the score
+
+Your shape stays as it was. Check the judge’s **Misses**, say more about what went wrong in the bad replies, or let the climb change another field. Then select **Climb again**.
+
+### You can’t apply a result
+
+Someone edited the shape after the climb started. Select **Climb again** to start from the shape as it is now.
+
+## Related
+
+- [Evals](/evals): set a goal in a chat and rate later replies.
+- [Write a shape](/write-a-shape): what goes in a soul and a response style.
+- [Credits](/credits): what paid AI Engines use and how to add more.
