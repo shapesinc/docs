@@ -2,7 +2,7 @@
 title: "Improve a shape in the Evals lab"
 sidebarTitle: "Evals lab"
 description: "Mark replies that worked and ones that didn’t, train a judge on your marks, and test changes to a shape before you apply them."
-keywords: ["Evals lab", "Open the lab", "Your labs", "traces", "Add traces", "Train judge", "judge", "agreement", "Misses", "climb", "New climb", "Start climb", "hill climb", "Held back", "Credit cap", "Private instructions", "Soul", "Response style", "improve my shape", "test a soul", "compare AI Engines", "evals"]
+keywords: ["Evals lab", "Open the lab", "Your labs", "traces", "Add traces", "Train judge", "judge", "agreement", "Misses", "climb", "New climb", "Start climb", "Review cost", "hill climb", "Held back", "Credit cap", "Private instructions", "Soul", "Response style", "improve my shape", "test a soul", "compare AI Engines", "evals"]
 ---
 
 In the Evals lab, a shape writes past replies again with changed instructions, and a judge you trained scores each version. Use it when the same problem keeps coming back. To fix a single reply, select [**Not right**](/evals#fix-a-reply-that-isnt-right) in the chat.
@@ -20,10 +20,12 @@ The lab has three parts: **Traces**, **Judge** and **Climb**. A trace is one mes
 
 Suppose your shape plans evenings for your group and keeps listing five ideas when you ask for one.
 
+Choose replies where the writing was the problem. A climb changes how the shape writes its replies. It doesn’t redo searches or other steps.
+
 1. Under **Traces**, select **Add traces**.
 2. Beside each reply, select **Bad** or **Good**.
 3. For a bad reply, fill in **What went wrong**, like “Gave five ideas when I asked for one plan.”
-4. Select the **Add traces** button at the bottom. The replies appear under **Traces** with your marks.
+4. Select the button at the bottom, which counts your marks, like **Add 5 traces**. The replies appear under **Traces**. Open one to change its mark.
 
 Mark at least 4 replies, and include some good ones. A judge that fails every reply would look perfect if you only marked bad ones.
 
@@ -47,7 +49,8 @@ A climb looks for instructions that score higher. It scores the shape as it is n
 2. Pick the **Fields to change**.
 3. Under **Control**, choose **Auto** or **Manual**.
 4. Set **Rounds**, **Candidates a round** and **Stop at a score of**.
-5. Select **Start climb**. On a paid AI Engine, you also [set a cap and select **Start**](#what-it-costs).
+5. To leave some replies out, select **Choose traces**.
+6. On a free AI Engine, select **Start climb**. The climb starts at once. On a paid one, select **Review cost**, check the estimate and your **Credit cap**, then select **Start**.
 
 | Field | Who can change it | Whose replies change |
 | --- | --- | --- |
@@ -55,10 +58,22 @@ A climb looks for instructions that score higher. It scores the shape as it is n
 | **Response style** | People who can edit the shape | Everyone’s |
 | **Private instructions** | Anyone | Only replies to you |
 
-- **Auto** keeps a change only when the score rises, or when as many replies pass and they break fewer rules.
-- **Manual** stops after every round. Compare the changes, then select **Keep** on one of them or **Keep none**.
+- **Auto** keeps a change only when the judge finds it better: more replies pass, or as many pass and they break fewer rules.
+- **Manual** stops after every round for your pick.
 
-While it runs, select a trace to compare the reply **Before** and **Now**. Select **Write my own** to test your own wording as the next round. **Pause** keeps your place, and **Resume** goes on from there. A stopped climb can’t go on.
+While it runs, select a trace to compare the reply **Before** and **Now**. Select **Write my own** to test your own wording as the next round.
+
+**Pause** keeps your place for 7 days, and **Resume** goes on from there. A stopped climb can’t go on, but you can still apply the best version it found.
+
+### Pick a change in Manual
+
+When a round waits for your pick, a trace is already open.
+
+1. Switch between **#1**, **#2** and the other ideas to read what each one wrote. **Now** shows the version so far.
+2. Open other traces to compare more replies.
+3. Under **Rounds**, select **Keep #1** or the one you want, or select **Keep none**. The climb goes on from there.
+
+You can also select **Write my own**. Your version is tested as the next round, and nothing from the waiting round is kept.
 
 ## Check the held-back score
 
@@ -88,14 +103,15 @@ Marking replies and training the judge are free. A climb’s cost depends on the
 | AI Engine | Cost to you |
 | --- | --- |
 | Free | Free |
-| Paid | Your [credits](/credits), up to the **Credit cap** you set. Nothing runs until you select **Start**. |
+| Paid | Your [credits](/credits), up to the **Credit cap** you set. Nothing runs or is charged until you select **Start**. |
 
 On a paid AI Engine:
 
-- The lab shows an estimate, and you set the **Credit cap**. That’s the most the climb can use. Your balance has to cover it.
-- You pay for the starting score, each finished round and the final held-back check. The climb shows the credits used.
+- **Review cost** shows an estimate and your **Credit cap**. The climb never uses more than the cap, and your balance has to cover it. If the cap is under the estimate, the climb may stop early or not start.
+- You’re charged for the starting score, each round and the final check. **Credits used** shows the total so far.
 - If you select **Stop**, you pay for drafts already started.
 - It uses your own account credits. Traces from chats where **Don’t use my credits** is on are left out.
+- Leave **Don’t use my credits** off in those chats until the climb ends. If you turn it on partway and part of the climb isn’t paid for, the result can’t be applied.
 
 ## Limits
 
@@ -108,15 +124,20 @@ On a paid AI Engine:
 
 ### A trace says “Not in climbs”
 
-The shape was edited after that reply, or the reply’s original request wasn’t kept. Mark a newer reply instead.
+The shape has changed since that reply in a way the lab can’t replay, or the reply’s original request wasn’t kept. Mark a newer reply instead.
 
 ### No change raised the score
 
 Your shape stays as it was. Check the judge’s **Misses**, say more about what went wrong in the bad replies, or let the climb change another field. Then select **Climb again**.
 
+### A paused or waiting climb can’t go on
+
+The shape was edited after the climb started. Select **Stop**, then **Climb again** to start from the shape as it is now.
+
 ### You can’t apply a result
 
-Someone edited the shape after the climb started. Select **Climb again** to start from the shape as it is now.
+- **The shape was edited after the climb started:** select **Climb again** to start from the shape as it is now.
+- **Part of a paid climb wasn’t paid for:** turn off **Don’t use my credits** in the chats your traces came from, then select **Climb again**.
 
 ## Related
 
