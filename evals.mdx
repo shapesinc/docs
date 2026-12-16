@@ -2,7 +2,7 @@
 title: "Run an eval on replies"
 sidebarTitle: "Evals"
 description: "Set a goal in a chat, check the next reply and see how often a shape gets it right."
-keywords: ["Evals", "All evals", "Use as eval", "Rate this reply", "Progress", "switch AI Engines", "New eval", "Writing strategy", "Auto-apply", "Forget strategy", "pass rate", "feedback", "reply length", "writing style", "tone", "pacing", "Review learning"]
+keywords: ["Evals", "All evals", "Use as eval", "Not right", "bad reply", "Rate this reply", "Progress", "switch AI Engines", "New eval", "Writing strategy", "Auto-apply", "Forget strategy", "pass rate", "feedback", "reply length", "writing style", "tone", "pacing", "Review learning"]
 ---
 
 A shape can use your feedback in its next reply. Set an **eval** to check how often later replies match what you asked for.
@@ -19,11 +19,44 @@ Sign in and open a chat with a shape. Suppose you and your friends have 90 minut
 
 On an older reply, select **⋯** → **New eval**. Either way, scoring starts with the next text reply to you after you save.
 
-- **Check** starts at **I’ll rate it**. For automatic scoring, choose a check such as **No emoji**. Open **Evals** under the new reply to see the result.
+- **Check** starts at **I’ll rate it**. With **Auto-apply** on, later replies are also scored for you, and your own rating always wins. For something exact, choose a check such as **No emoji**. Open **Evals** under the new reply to see the result.
 - **Applies to** starts at **This chat** or **This thread**. You can choose one shape across chats or **All chats**.
 - Under **More options** → **What went wrong?**, you can add one line of feedback (up to 240 characters), like “We ran out of time before the ending.”
 
 Only you see your evals, strategies and results. Everyone in a group chat can read the replies they influence. Leave private details out of your feedback and examples.
+
+## Fix a reply that isn’t right
+
+Suppose your group asks for a rainy-evening plan and the shape lists five vague ideas. You can have it work out a better way to answer.
+
+1. Under the shape’s latest reply to you, select **Not right**. On an older reply, select **⋯** → **Not right**.
+2. If the card asks **What was off?**, pick a suggestion or say it in your own words, like “It didn’t pick anything.”
+3. Watch the attempts in the card. Your shape writes the reply several ways on the same AI Engine, scores each one against what a good reply does, then tests the best one again.
+
+You can also say it in the chat. Reply with “That was too long. Learn from it and improve.”
+
+When one attempt is clearly better, the card shows **Before** and **After**, and later replies to you follow it. The original message stays as it was. If nothing beats the original, nothing changes, and you can say what was off and try again.
+
+- **Applies to** starts at **This chat** or **This thread**. You can choose that shape everywhere or all your chats.
+- **Undo** puts your replies back to how they were. **Edit** opens the goal.
+- **Details** shows every attempt, how it scored and which AI Engine wrote it.
+- **Stop** ends the attempts without saving anything.
+
+The result is an eval like the ones you create yourself, so it shows up in **All evals** and later replies are scored against it.
+
+Only you see the card. Everyone in a group chat can read the replies it influences. It doesn’t use your credits. There’s a daily limit on how many replies you can fix.
+
+### Choose when it acts
+
+Open **Evals** → **All evals** and find **When a reply isn’t right**.
+
+| Setting | What happens |
+| --- | --- |
+| Automatic | The better reply is used right away. You can undo it. |
+| Ask me first | You compare the two replies and select **Use it**. |
+| Off | Nothing starts from what you say in chat. **Not right** still works and asks before using anything. |
+
+Goals about links, payments, passwords or contacting someone always wait for your approval.
 
 ## Start with feedback
 
@@ -128,7 +161,7 @@ You can keep 12 evals in total. Up to 4 can apply to all chats. Each chat, threa
 | Avoid a phrase | Enter up to 80 characters on one line. Capitalization doesn't matter. |
 | No question marks | Any question mark counts, even in a quote. |
 | No emoji | Replies pass when they contain no emoji. |
-| I’ll rate it | Write up to 240 characters on one line. You decide whether a reply passes. |
+| I’ll rate it | Write up to 240 characters on one line. With **Auto-apply** on, replies get a score on their own. Your **Pass** or **Fail** replaces it. |
 
 For an exact count, set the minimum and maximum to the same number.
 
