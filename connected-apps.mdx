@@ -1,17 +1,21 @@
 ---
 title: "Connected apps"
-description: "Connect Gmail, Google Calendar, Notion, Google Drive, and more, then control what shapes can do with them for you and your teammates."
+description: "Let a shape read your email, calendar and files so it can find things, draft replies and keep watch. You choose what it can change."
 keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive", "multiple accounts", "read-only", "send email", "Shared access", "share with everyone", "Permissions", "Limits", "Computer files", "MCP", "Check before replying", "Agent chats"]
 sidebarTitle: "Connected apps"
 ---
 
 A shape reads and works in the apps you connect: the email from your kid's school, the calendar that says you're free Thursday, the doc with the numbers. It finds the thing, drafts the reply and sends it when you say so, and you don't copy anything into the chat.
 
+Connecting means you sign in to an app once and choose what shapes may do there. You can disconnect it any time.
+
 Connect your email first. It's the fastest way for a shape to see what's going on with you, at work and outside it, and you can make it [read-only](#make-an-app-read-only). If you use Outlook, search for it in **Connected apps**: a shape can search, read and draft your email and events there. [Keeping an eye on your inbox](#let-a-shape-keep-an-eye-on-gmail-calendar-or-github) reads Gmail, not Outlook.
 
 ```text wrap
-Go through my email from the last two weeks and tell me who I still owe an answer. Draft the replies. Don't send them.
+Go through my email from the last two weeks and find everyone I still owe an answer. Draft each reply in my voice so I only have to read it and send it.
 ```
+
+> **Sample answer:** You owe four people a reply. Priya has waited longest: she asked on the 3rd if the March dates work, and your calendar is clear. All four drafts are in your Gmail.
 
 Your connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), and for watches or tasks you set up. In a group chat, a shape can use your connected apps for a task someone else there asks for. It checks the request before it opens the app, and the answer before it posts. You can [limit that or turn it off](#review-or-change-shared-access).
 
@@ -24,10 +28,6 @@ A clear request is the go-ahead, such as "email Sam that I'm running late." The 
 - **In a chat:** select **+** beside the message box, then **Connected apps**.
 
 They all open the same page: a directory of every app you can connect.
-
-For personal WhatsApp, [ask a shape to check a conversation](/shapeskills#check-a-whatsapp-conversation) through your linked browser or computer. You won't find a personal WhatsApp sign-in in this directory.
-
-For a one-time check of Telegram, WhatsApp or Messages on Mac, [review selected messages in Tasks](/tasks#review-messages-for-missed-requests). This review stays on your device and doesn't connect an account or check for new messages.
 
 <Frame caption="Search Connected apps to find the service you need, then open it to review its capabilities and connect.">
   <img src="/images/october-2026/connected-app-search-20261027.jpg" alt="Connected apps search for Google showing Calendar, Drive, Docs, Sheets, Tasks, Photos, Classroom, Slides, and Meet with connection buttons" />
@@ -45,6 +45,12 @@ Before you connect a work account, check that your employer allows it.
 6. Select **Done**.
 
 Use **All apps** and **Connected** at the top to switch between the full directory and the apps you've connected. An app you've connected shows **Connected**, or **Connected · 2 accounts** when it has more than one. **Shared access** shows which teammates can have shapes use your apps, and whose apps you can use. See [Let teammates use your apps](#let-teammates-use-your-apps).
+
+### Use your personal messages
+
+For personal WhatsApp, [ask a shape to check a conversation](/shapeskills#check-a-whatsapp-conversation) through your linked browser or computer. You won't find a personal WhatsApp sign-in in this directory.
+
+For a one-time check of Telegram, WhatsApp or Messages on Mac, [review selected messages in Tasks](/tasks#review-messages-for-missed-requests). This review stays on your device and doesn't connect an account or check for new messages.
 
 ### Try an example
 
@@ -108,10 +114,11 @@ Shared connections appear under **Shared with chats** in Connected apps. The per
 
 <a id="share-devin-with-a-chat" />
 
-### Share Devin with a chat
+### Start Devin from a chat
 
-In a chat, ask a shape to connect Devin and choose **Connect for this chat**. The sign-in page asks for a Devin API key; use a service-user key for your Devin organization. Everyone in the chat can then ask shapes to start Devin sessions, follow them, and search past ones on that connection. A few things to know before you share it:
+Devin is an AI agent that writes code on its own computer. In a chat, ask a shape to connect Devin and choose **Connect for this chat**. The sign-in page asks for a Devin API key; use a service-user key for your Devin organization. Everyone in the chat can then ask shapes to start Devin sessions, follow them, and search past ones on that connection. A few things to know before you share it:
 
+- A session starts only when a person in the chat asks for one. A scheduled run can check on sessions, and it offers a card when it wants to start another.
 - Sessions run on the Devin plan of the person who shared it, with no separate limit per member or per chat.
 - Members can see and continue any session that key can reach, not only ones started from this chat.
 - Only the person who shared it can change Devin's knowledge, playbooks, schedules, and other admin settings through shapes.
@@ -140,7 +147,9 @@ A shape can compare the email with the plan already in the chat. If the room ope
 
 In a group, people can read the reply even if they can't open the email. Ask about sensitive mail in a private chat.
 
-### Find a time for a study group
+<span id="find-a-time-for-a-study-group" />
+
+### Find a time for a meeting
 
 1. Each person who wants their calendar checked connects their own calendar and asks the shape for their availability in the group chat. Others can type the times they are free.
 2. Ask the shape to compare the availability people have shared and suggest a time. Another member can't open your calendar, but a shape can use it for a task they ask for here. You can [limit that or turn it off](#review-or-change-shared-access).
@@ -154,7 +163,7 @@ Ask the shape to put the summary and a link to the updated page in the chat so e
 
 ## Have a shape send email
 
-In any [chat](/chat-and-agent-modes), a shape sends real email from its own address, such as tod@shapesmail.com. You don't need to connect anything.
+In any [chat](/chat-and-agent-modes), a shape sends real email from its own address, such as tod@shapesmail.com. You don't need to connect anything or set anything up.
 
 - **To an address:** "email the hotel at frontdesk@example.com and ask about late check-in."
 - **To someone on shapesSI:** "email Maya the itinerary." It goes to the address on their account; the shape never sees it. If they have no account email, the email in their [Saved details](/saved-details) is used, still hidden.

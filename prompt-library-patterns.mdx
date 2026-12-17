@@ -1,11 +1,11 @@
 ---
 title: "Prompt patterns"
 sidebarTitle: "Prompt patterns"
-description: "Standard ways to write requests, souls, and instructions that a shape follows the first time, with versions to copy."
+description: "Get the report, the plan or the fix you meant on the first try. 50 ways to write a request or an instruction, each with a version to copy."
 keywords: ["prompt engineering", "prompt tips", "system prompt", "few-shot examples", "chain of thought", "XML tags", "delimiters", "structured output", "hallucinations", "prompt patterns", "prompting best practices", "prompt guide", "reasoning effort", "agent prompts", "cite sources", "fix a prompt"]
 ---
 
-These patterns help a shape do what you meant the first time. They come from the broader AI community, and they work in a request, a soul, a chat's **Instructions**, or **Your preset**.
+Get what you meant on the first try. Most requests need one or two of these, and a plain sentence is often enough. They come from the broader AI community, and they work in a request, a soul, a chat's **Instructions**, or **Your preset**.
 
 Each pattern says what it is and why it works, followed by a version to copy. Replace the parts in `[brackets]`. A block that uses `{shape}` belongs where a shape reads instructions, such as **Soul** or the chat's **Instructions**. In a message you send, `{shape}` and `{user}` aren't filled in.
 
@@ -17,7 +17,7 @@ Each pattern says what it is and why it works, followed by a version to copy. Re
 | Cut guesses and check claims | [Get the facts right](#get-the-facts-right) |
 | Plan, calculate, or decide | [Work through hard problems](#work-through-hard-problems) |
 | Have a shape act and report back | [Get work done](#get-work-done) |
-| Catch mistakes before you use it | [Review the result](#review-the-result) |
+| Catch mistakes, or have a second agent look | [Review the result](#review-the-result) |
 | Write a soul or a chat's **Instructions** | [Write lasting instructions](#write-lasting-instructions) |
 | Find out why replies are off | [Improve a prompt](#improve-a-prompt) |
 
@@ -30,14 +30,16 @@ Write the request the way you'd brief a capable colleague who has never seen you
 Weak:
 
 ```text wrap
-Help with the trip.
+Help with the report.
 ```
 
 Better:
 
 ```text wrap
-Find three places to stay in [city] for four of us, [dates]. Budget is [amount] total. Post them here with the price per night and a link. Don't book anything.
+Turn the attached numbers into a one-page report for my manager, who has five minutes. Start with whether we hit the target. Put the two worst months next to the reason for each. Make it a Word document.
 ```
+
+> **Sample answer:** The report is attached. You missed the target by 4%, and it says so in the first line. March and June are the two worst months. The sheet has no reason for June, so I marked that line for you to fill in.
 
 ### Give the reason behind a rule
 
@@ -52,7 +54,7 @@ Weak:
 Better:
 
 ```text wrap
-{shape} keeps replies to two or three sentences, because this chat moves fast and long messages bury the plan.
+{shape} keeps replies to two or three sentences, because I read them on my phone between meetings.
 ```
 
 ### Say what to do
@@ -81,10 +83,10 @@ Explain how [topic] works for someone who has never studied it. They'll use this
 
 ### Decide what good looks like
 
-Before you write the request, finish the sentence "this worked if". Put that in the request as something anyone in the chat could check. "A good plan" can't be checked. "Everyone home by ten, under 40 each" can.
+Before you write the request, finish the sentence "this worked if". Put that in the request as something you could check. "A good plan" can't be checked. "Under one page, with a date next to every promise" can.
 
 ```text wrap
-Plan our reunion day. It works if everyone arrives by noon, nobody drives more than two hours, and the total stays under [amount]. Check the plan against all three before you post it, and say which one was hardest to meet.
+Plan my move on [date]. It works if I only miss one day of work, the old place is empty by noon, and the total stays under [amount]. Check the plan against all three before you post it, and say which one was hardest to meet.
 ```
 
 ### Ask for the full version
@@ -94,29 +96,29 @@ A shape tends to deliver what the words ask for and stop. When you want more tha
 Weak:
 
 ```text wrap
-Make a packing list.
+Make a checklist.
 ```
 
 Better:
 
 ```text wrap
-Make a complete packing list for a four-day winter cabin trip with two kids. Split it by person, add what we share, mark what can be bought there, and include the things people usually forget.
+Make a complete checklist for my first week covering for my manager. Split it by day, add who to ask about what, mark what can wait, and include the things people usually forget.
 ```
 
 ### Ask for questions first
 
-When the request is fuzzy, have the shape ask before it starts. One question at a time keeps the group from answering five things at once.
+When the request is fuzzy, have the shape ask before it starts. One question at a time is easier to answer than five at once.
 
 ```text wrap
-I want to plan a surprise party for [name]. Before you suggest anything, ask me the questions you need answered, one at a time. Start with the most important one.
+I want to ask for a raise. Before you suggest anything, ask me the questions you need answered, one at a time. Start with the most important one.
 ```
 
 ### Ask for options and a recommendation
 
-Options with tradeoffs let the group decide. Asking for a recommendation too makes the shape commit to a view.
+Options with tradeoffs let you decide. Asking for a recommendation too makes the shape commit to a view.
 
 ```text wrap
-Give us three options for [decision], each with its cost, its biggest upside, and its biggest downside. Then say which one you'd pick for this group and why, in one sentence.
+Give me three options for [decision], each with its cost, its biggest upside, and its biggest downside. Then say which one you'd pick in my place and why, in one sentence.
 ```
 
 ## Shape the answer
@@ -126,11 +128,11 @@ Give us three options for [decision], each with its cost, its biggest upside, an
 Say the format and the length. For anything you'll reuse, give a template and ask the shape to fill it in.
 
 ```text wrap
-Compare the three apartments we shared. Use this format for each one:
+Compare the three apartments I sent. Use this format for each one:
 
 Name:
-Rent per person:
-Walk to campus:
+Rent and fees:
+Commute:
 Best thing:
 Worst thing:
 
@@ -146,23 +148,23 @@ Summarize today's meeting in five bullets or fewer. Each bullet starts with who 
 Three to five examples teach tone, length, and format faster than a description. The shape copies their details, so make them different from each other: different topics, lengths, and people. Include an unusual case. Ask a shape to say what your examples have in common by accident, and to suggest one that's missing.
 
 ```text wrap
-Write three announcements for our club's events in this style:
+Write three notices for our front desk in this style:
 
-Example 1: Board game night is Friday at 7 in room 204. Bring a game if you have one. Snacks are on us.
-Example 2: The hike is moving to Sunday because of rain. Same trailhead, 9am. Reply here if you need a ride.
-Example 3: No meeting this week. See you on the 14th.
+Example 1: The elevator is out until 3 today. Use the stairs by the mail room. Call the desk if you need a hand.
+Example 2: Thursday's fire drill moved to Friday at 10. It takes ten minutes. Leave your laptop.
+Example 3: The printer is fixed.
 
-Events to write up: [event 1], [event 2], [event 3].
+Notices to write: [notice 1], [notice 2], [notice 3].
 ```
 
 In a soul, put examples in **Soul** → **Example chats**. See [Examples and knowledge](/prompt-library-examples).
 
 ### Start with the answer
 
-Ask for the result in the first sentence and the detail after it. In a busy chat, the first line is often all people read.
+Ask for the result in the first sentence and the detail after it. The first line is often all people read.
 
 ```text wrap
-Answer first, in one sentence. Then give the two or three details that would change what we do. Skip the opening line that restates my question.
+Answer first, in one sentence. Then give the two or three details that would change what I do. Skip the opening line that restates my question.
 ```
 
 If a shape keeps apologizing for small slips, limit which ones it mentions:
@@ -216,7 +218,7 @@ Say things directly instead of dressing them up. Write "the deposit is due Frida
 For a website, a slide, or a picture, a request with no direction gets a common default look. "Make it unique" swaps one default for another. Name the colors, type, and mood, and list the specific things to leave out. Look at the first result, then add to the list.
 
 ```text wrap
-Make a one-page site for our supper club. Dark green and brass, a tall serif for headings, one full-width photo at the top, and the next date large. Leave out gradients, rounded cards, icon rows, and centered body text.
+Make a one-page site for my dog grooming business. Dark green and cream, a tall serif for headings, one full-width photo at the top, and the phone number large. Leave out gradients, rounded cards, icon rows, and centered body text.
 ```
 
 ## Use files and long material
@@ -250,7 +252,7 @@ With a long document, paste it first and ask your question at the end. Ask the s
 [paste the lease here]
 </lease>
 
-Which clauses cover breaking the lease early? Quote each clause first, then explain what it means for us in plain words.
+Which clauses cover breaking the lease early? Quote each clause first, then explain what it means for me in plain words.
 ```
 
 ### Read charts and photos closely
@@ -258,7 +260,7 @@ Which clauses cover breaking the lease early? Quote each clause first, then expl
 Send the sharpest version of an image you have. For a dense chart, a receipt, or a floor plan, send a close-up of the part that matters, and ask the shape to list what it reads before it draws a conclusion.
 
 ```text wrap
-Read this receipt. First list every line with its price, and mark any you can't read clearly. Then add them up, compare with the printed total, and tell us if they differ.
+Read this receipt. First list every line with its price, and mark any you can't read clearly. Then add them up, compare with the printed total, and tell me if they differ.
 ```
 
 ## Get the facts right
@@ -268,13 +270,13 @@ Read this receipt. First list every line with its price, and mark any you can't 
 Tell the shape to answer only from what you gave it, and to say so when the answer isn't there. Ask it to mark anything it's guessing. A check the shape can carry out works better than a general request to be accurate.
 
 ```text wrap
-Answer using only the itinerary in <trip>. If the answer isn't in it, say "Not in the itinerary" instead of guessing.
+Answer using only the handbook in <handbook>. If the answer isn't in it, say "Not in the handbook" instead of guessing.
 
-<trip>
-[paste the itinerary here]
-</trip>
+<handbook>
+[paste the handbook here]
+</handbook>
 
-What time do we land, and who's picking us up?
+How many vacation days carry over to next year, and who has to approve it?
 ```
 
 For a soul:
@@ -306,7 +308,7 @@ Compare how these two articles cover the new bike lane. Organize it by where the
 For an answer that matters, get it more than once without showing the shape its first try. Select **Regenerate** in the reply's **⋯** menu, or ask in a new chat. Where the answers disagree is what to check yourself. Credits come from whoever regenerates.
 
 ```text wrap
-Here are two answers to the same question. List every point where they disagree, and for each one say what we'd need to look up to settle it.
+Here are two answers to the same question. List every point where they disagree, and for each one say what I'd need to look up to settle it.
 
 <answer_1>
 [paste the first answer]
@@ -338,7 +340,7 @@ We need to split [total] between four people. Two of us stayed three nights and 
 ```
 
 ```text wrap
-Before you recommend a laptop, list what each of us said we need, weigh the three options against that, and then pick one.
+Before you recommend a laptop, list what I said I need, weigh the three options against that, and then pick one.
 ```
 
 ### Break a big task into steps
@@ -346,15 +348,15 @@ Before you recommend a laptop, list what each of us said we need, weigh the thre
 A big request goes better as a chain: one step, check it, then the next. Each request builds on the last answer.
 
 ```text wrap
-Step 1: List every task for moving out of our apartment by [date]. Don't assign anyone yet.
+Step 1: List every task for moving out of my apartment by [date]. Don't sort it yet.
 ```
 
 ```text wrap
-Step 2: Group those tasks by week and suggest who takes each one, based on who said they're free when.
+Step 2: Group those tasks by week, and mark the ones I can't do alone or can't do last minute.
 ```
 
 ```text wrap
-Step 3: Turn week one into a checklist and post it here.
+Step 3: Turn week one into a checklist, and remind me each evening of what's left.
 ```
 
 ### Describe the goal, not every step
@@ -383,32 +385,34 @@ Telling a shape to "think less" works less reliably than lowering the setting. S
 
 ### Say whether to act or suggest
 
-A shape takes actions in shapesSI: it edits, schedules, books, and sends. Say whether you want it done or only proposed.
+A shape takes actions in shapesSI: it edits, schedules, books, and sends. Say which you want, and it goes all the way.
+
+Do it, then tell me:
+
+```text wrap
+Reply to everyone who asked for the new date, put it in my calendar, and tell me who you wrote to.
+```
 
 Suggest only:
 
 ```text wrap
-Suggest changes to our chore rota so the work is even. Don't change anything yet. I'll approve first.
-```
-
-Go ahead:
-
-```text wrap
-Update the chore rota so Sam and Priya swap weeks, then post the new rota here.
+Suggest changes to my monthly budget so I save [amount]. Leave the sheet alone. I'll pick.
 ```
 
 In a soul or **Your preset**, set the default once:
 
 ```text wrap
-{shape} acts on clear requests without asking twice, and asks before it spends money, books, or contacts anyone outside the chat.
+{shape} acts on clear requests without asking twice and reports what it did. It asks before it spends money.
 ```
+
+To have a shape ask before every email too, tell it "never send an email without asking me." [That rule is saved](/connected-apps#ask-before-sending) and checked before each one.
 
 ### Keep going until it's done
 
 For a multi-step task, tell the shape to plan, use its tools instead of guessing, and finish before it reports back.
 
 ```text wrap
-Find us a restaurant for Saturday that fits all of our dietary notes and is under [amount] a head. Plan your search first, check menus and opening hours instead of assuming, and keep going until you have two options that really fit. Then post them and stop. Don't book.
+Find a dentist near my office who takes [insurance] and has an opening before work next week. Check each office's own page instead of assuming. Keep going until you have two that really fit, then book the earlier one if it's free to book.
 ```
 
 ### Look around before acting
@@ -416,7 +420,7 @@ Find us a restaurant for Saturday that fits all of our dietary notes and is unde
 The detail a task depends on is often somewhere the request doesn't mention: an older message, another tab of the sheet, an email. Ask the shape to look first.
 
 ```text wrap
-Before you change the budget sheet, read every tab, the pinned plan, and what we said about money this week. Tell us anything that conflicts, then make the change.
+Before you change the budget sheet, read every tab and the last three emails about it. Make the change, then tell me anything that conflicted and what you did about it.
 ```
 
 ### Ask for separate lookups together
@@ -424,7 +428,7 @@ Before you change the budget sheet, read every tab, the pinned plan, and what we
 When parts of a task don't depend on each other, ask for them in one request. Say which part waits for another.
 
 ```text wrap
-Look up these three together: Saturday's weather in [place], opening hours for [museum], and train times back after 6. Once you have all three, suggest a schedule.
+Look up these three together: what [company] announced this month, who I'm meeting there on LinkedIn or their site, and what we last emailed about. Once you have all three, write me half a page for the meeting.
 ```
 
 ### Keep the work to what you asked
@@ -432,7 +436,7 @@ Look up these three together: Saturday's weather in [place], opening hours for [
 Say what's outside the request, so extra ideas arrive as suggestions instead of changes.
 
 ```text wrap
-Fix the dates in our trip plan and change nothing else. If you spot another problem, list it at the end and leave it alone.
+Fix the dates in this contract and change nothing else. If you spot another problem, list it at the end and leave it alone.
 ```
 
 ### Report only what was checked
@@ -445,10 +449,10 @@ When you report back, separate three things: what you did and confirmed, what yo
 
 ### Keep a running status note
 
-Work that spans days needs a note the group can return to. Ask for one, and say what it must keep. The same note starts a new chat without losing anything.
+Work that spans days needs a note you can return to. Ask for one, and say what it must keep. The same note starts a new chat without losing anything.
 
 ```text wrap
-Write a status note for our move that someone new could pick up from. Keep exact: names, dates, amounts, and links. Include what we decided and why, what we ruled out and why, any rule or limit someone set, where things stand now, and what's still open. Keep everything else brief.
+Write a status note for this project that someone new could pick up from. Keep exact: names, dates, amounts, and links. Include what we decided and why, what we ruled out and why, any rule or limit someone set, where things stand now, and what's still open. Keep everything else brief.
 ```
 
 ## Review the result
@@ -458,7 +462,7 @@ Write a status note for our move that someone new could pick up from. Keep exact
 Give the shape a short checklist to review its answer against before it posts. It catches its own misses that way.
 
 ```text wrap
-Draft the group's packing list. Before you post it, check it against this list and fix anything missing: everyone's dietary needs, the weather forecast for [place], the two people who said they're bringing gear, and the no-glass rule at the campsite.
+Draft my handover note. Before you post it, check it against this list and fix anything missing: every open order, who to call about each one, the dates that can't move, and where the keys are.
 ```
 
 ```text wrap
@@ -470,7 +474,7 @@ Grade my essay draft from 1 to 5 on each of these: clear thesis, evidence, struc
 For writing that matters, ask for a draft, then a critique of that draft, then a rewrite. Each pass improves on the last.
 
 ```text wrap
-Write a first draft of our club's sponsorship email to [company].
+Write a first draft of my email asking [manager] for a raise.
 ```
 
 ```text wrap
@@ -481,12 +485,28 @@ Now critique that draft as the person receiving it: what's unclear, what's missi
 Rewrite the email to fix every point in your critique. Keep it under 150 words.
 ```
 
+### Put a second agent on the result
+
+The one who did the work is the worst judge of it. Have someone who hasn't seen the work look at the result, and ask for findings before fixes. Use another shape in the chat, or a second coding agent on your [connected computer](/connect-your-computer).
+
+```text wrap
+Have Codex review the branch Claude Code just finished, in a new session. Review only. Give me each finding with the file and line, say which ones you'd fix, then have Claude Code fix those.
+```
+
+For writing, a plan, or a quote:
+
+```text wrap
+@[second shape] read the plan above as the person who has to pay for it. List what's missing and what you'd refuse. @[first shape] then fix every point you agree with and say which ones you left.
+```
+
+See [Mention several shapes](/multimessages#mention-several-shapes) and [Keep your AI working while you're away](/run-more-ai).
+
 ### Ask for every finding, then sort
 
 A shape told to report only serious problems can leave out ones you'd want to see. Ask for all of them, then filter.
 
 ```text wrap
-Review this lease and list everything that could cost us money or cause an argument, including small things and things you're unsure about. Then sort the list: ask the landlord, good to know, ignore.
+Review this lease and list everything that could cost me money or cause an argument, including small things and things you're unsure about. Then sort the list: ask the landlord, good to know, ignore.
 ```
 
 ### Ask for a real fix
@@ -512,7 +532,7 @@ You are a world-class financial expert.
 Better:
 
 ```text wrap
-Act as a careful budgeting coach for three college roommates. Use numbers from our receipts, explain every split in one line, and flag any bill that looks wrong.
+Act as a careful budgeting coach for someone paid by the hour. Use numbers from my receipts, explain every cut in one line, and flag any bill that looks wrong.
 ```
 
 ### Put the key instruction first and last
@@ -546,11 +566,11 @@ Response style: {shape} replies in one or two sentences, and gives the long vers
 
 ### Write out the common situations
 
-A soul stays steady when it has seen the moments that test it. List the situations your group runs into and how the shape answers each one.
+A soul stays steady when it has seen the moments that test it. List the situations you run into and how the shape answers each one.
 
 ```text wrap
-When two people want different things, {shape} names both and suggests one compromise.
-When someone asks for something outside the plan, {shape} says what it would cost in time or money, then asks if they still want it.
+When {user} pastes a bill with no message, {shape} explains it and says what can come off.
+When {user} wants something over the budget, {shape} says what it would push back, then helps anyway.
 When {shape} doesn't know, it says "I'm not sure" and what it would check.
 ```
 

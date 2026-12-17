@@ -1,15 +1,15 @@
 ---
-title: "Use your computer from a chat"
+title: "Use your computer from your phone"
 sidebarTitle: "Computer examples"
-description: "Ask from your phone. A shape finds the file, fixes the slow laptop or runs the coding agent on your Mac or PC, and tells you when it's done."
+description: "A shape finds the file, sorts the receipts or fixes the slow laptop on your Mac or PC while you're out, and tells you when it's done."
 keywords: ["Connect PC", "Connect your computer", "Windows", "Mac", "remote access", "use my computer from my phone", "local files", "find a file", "free up disk space", "slow laptop", "from my phone", "screenshots", "Claude Code", "Codex", "coding agent", "TV"]
 ---
 
-A shape works on your Mac or Windows PC while you're somewhere else. It opens the file, runs the command or starts the coding agent, and the answer lands in your chat, where you can read it on your phone.
+A shape works on your Mac or Windows PC while you're somewhere else. It finds the file, fixes the spreadsheet or clears up space, and the answer lands in your chat, where you can read it on your phone.
 
 If you sit at a computer all day, most of your work and half your paperwork is already on it. [Connect it once](/connect-your-computer#get-the-desktop-app), then ask from any device. A connected laptop [stays online with the lid closed](/connect-your-computer#keep-a-laptop-online-with-the-lid-closed) while it has Wi-Fi, so you can shut it and leave.
 
-Copy a request and change the details. The free AI Engine can use your computer too. For how far a shape goes by itself, see [what runs and what waits for you](#what-runs-and-what-waits-for-you).
+Copy a request and change the details. If you write software, skip to [Run your coding agent while you're out](#run-your-coding-agent-while-youre-out). The free AI Engine can use your computer too. For how far a shape goes by itself, see [what runs and what waits for you](#what-runs-and-what-waits-for-you).
 
 <span id="find-the-right-file-away-from-home" />
 <span id="find-the-file-you-left-at-home" />
@@ -19,8 +19,10 @@ Copy a request and change the details. The free AI Engine can use your computer 
 You're in the meeting and the numbers are on your laptop. If it's a work computer, check that your employer allows this first.
 
 ```text wrap
-Find the newest version of the Q3 budget on my laptop. Tell me what changed since last month's copy, in three lines. Don't attach the file.
+Find the newest version of the Q3 budget on my laptop. Tell me what changed since last month's copy, in three lines.
 ```
+
+> **Sample answer, made up:** The newest is from Tuesday. Travel went up $4,000, one hire moved to January, and the total is $2,300 over last month's copy.
 
 Or you're at the bank and they want your lease. It's on your laptop, in a folder you named in a hurry last spring.
 
@@ -32,7 +34,7 @@ Find my signed lease on my Mac. It's a PDF from around March. Tell me the end da
 
 A shape searches by what you remember, opens the likely files and checks the dates inside them, so you don't need the filename. If two versions disagree, it can show you the lines side by side.
 
-"Don't attach the file" keeps it out of the reply. If your computer can't read the file itself, a shape can still [copy it into chat storage](/connect-your-computer#bring-a-file-from-your-computer-into-chat) to open it there.
+To keep a file out of the reply, say "Don't attach the file." If your computer can't read the file itself, a shape can still [copy it into chat storage](/connect-your-computer#bring-a-file-from-your-computer-into-chat) to open it there.
 
 ```text wrap
 Open my W-2 from last year on my PC and tell me the number in box 1. Don't attach the file.
@@ -45,14 +47,16 @@ Open my W-2 from last year on my PC and tell me the number in box 1. Don't attac
 You don't have to describe the problem well. A shape can look.
 
 ```text wrap
-My laptop has been crawling all day. Find out what's using the memory and tell me in plain English. Don't close anything yet.
+My laptop has been crawling all day. Find out what's using the memory, quit the apps I haven't used today, and tell me in plain English what you did. If an app has unsaved work, leave it open.
 ```
 
-Then say what to close. The same goes for "your disk is almost full":
+The same goes for "your disk is almost full":
 
 ```text wrap
-What's taking up the most space on my Mac? List the ten biggest things with their sizes and tell me which ones are safe to lose. Don't delete anything.
+What's taking up the most space on my Mac? List the ten biggest things with their sizes and tell me which ones are safe to lose.
 ```
+
+Then say what goes:
 
 ```text wrap
 Delete 2, 3 and 7. Tell me how much space I got back.
@@ -75,43 +79,14 @@ You get a [spreadsheet](/files-and-attachments#ask-a-shape-to-make-a-file) you c
 It works on any pile. Photos to sort into folders by month, invoices that all need the same filename pattern, nine drafts of one resume:
 
 ```text wrap
-There are a lot of versions of my resume on my PC. Find them all, tell me which is newest, and list what the newest one is missing that older ones had. Don't change any of them.
+There are a lot of versions of my resume on my PC. Find them all, tell me which is newest, and make one new copy that adds back anything good the older ones had. Leave the originals alone.
 ```
 
-<span id="take-a-bug-from-a-call-to-a-tested-change" />
-<span id="run-your-coding-agent-while-youre-out" />
+<span id="you-dont-have-to-write-code" />
 
-## Run your coding agent while you're out
+## Get a small tool built for you
 
-A shape hands the job to [Claude Code or Codex](/coding-agents#hand-coding-work-to-codex-or-claude-code) on your computer, with your account, your settings and your folders. Send it from the train:
-
-```text wrap
-Use Claude Code on my Mac. On my portfolio site, the contact form loses the message when the page reloads. Fix it, add a test that fails without the fix, and run it. Leave the change local so I can look first.
-```
-
-A [task card](/coding-agents#follow-a-coding-task) shows what the agent is doing and how long it has run. It can work for hours. When it ends, the shape posts a short summary in the chat. Reply to send the next step to the same session:
-
-```text wrap
-Good. Now do the same for the newsletter form. Show me the test results.
-```
-
-- **For an answer only,** say so: "Find out why the page goes blank on my phone. Don't change anything."
-- **To stop it,** select **Stop** on the card.
-- **To check the work,** read past the status. **Done** can include a step you denied. Look at the test result and try the page. Publishing a local change takes a separate request.
-
-Local tasks use [the account you choose](/coding-agents#choose-the-folder-and-account-for-local-tasks). If the project is on GitHub and doesn't need your computer, use a [Code Project](/coding-agents#code-projects) and check the [hosted coding limits](/faq/how-do-free-coding-agent-limits-work).
-
-### Have it run every morning
-
-```text wrap
-/job Every weekday at 8 a.m., have Claude Code on my Mac run the tests in my side project and tell me here what broke. Don't change any files.
-```
-
-The computer has to be online with shapesSI running. See [Use a coding agent on your computer](/tasks#use-a-coding-agent-on-your-computer).
-
-### You don't have to write code
-
-Describe the small tool you wish you had. With your computer connected, the shape can build it there and open it in your browser.
+You don't have to write code. Describe the small tool you wish you had. With your computer connected, the shape can build it there and open it in your browser.
 
 ```text wrap
 Build me a job application tracker on my computer. I want the company, the role, the date I applied, who I talked to and what's next, with anything older than two weeks in red. Open it in my browser when it's ready.
@@ -132,7 +107,7 @@ Look in Apple Notes on my Mac for the note with the paint colors. What did I use
 To see the window yourself, ask for a screenshot:
 
 ```text wrap
-On my Mac, open the Q3 deck PDF in Preview and post a screenshot of page four. Don't edit the file.
+On my Mac, open the Q3 deck PDF in Preview and post a screenshot of page four.
 ```
 
 Only you can ask for a screenshot of your computer. A schedule or someone you share it with can't. Everyone in the chat sees the image, so check what's in the window first.
@@ -150,6 +125,41 @@ Put The Grinch on the living room TV. Use Netflix. If it needs a rental or a new
 ```
 
 [Pair the TV](/connect-your-computer#control-your-tv) the first time. A shape never presses Subscribe, Rent or Buy on it. Look at the screen if the shape says it can't confirm the movie started. TV control doesn't work from a Windows PC yet.
+
+<span id="take-a-bug-from-a-call-to-a-tested-change" />
+<span id="run-your-coding-agent-while-youre-out" />
+
+## Run your coding agent while you're out
+
+A shape hands the job to [Claude Code or Codex](/coding-agents#hand-coding-work-to-codex-or-claude-code) on your computer, with your account, your settings and your folders. Send it from the train:
+
+```text wrap
+Use Claude Code on my Mac. On my portfolio site, the contact form loses the message when the page reloads. Fix it on a new branch, add a test that fails without the fix, and run the tests. Show me the result.
+```
+
+A [task card](/coding-agents#follow-a-coding-task) shows what the agent is doing and how long it has run. It has no time limit, so it can work for hours. When it ends, the shape posts a short summary in the chat. Reply to send the next step to the same session:
+
+```text wrap
+Good. Now do the same for the newsletter form. Show me the test results.
+```
+
+- **For an answer only,** say so: "Find out why the page goes blank on my phone. Don't change anything."
+- **To stop it,** select **Stop** on the card.
+- **To check the work,** read past the status. **Done** can include a step you denied. Look at the test result and try the page. Publishing a local change takes a separate request.
+
+Local tasks use [the account you choose](/coding-agents#choose-the-folder-and-account-for-local-tasks). If the project is on GitHub and doesn't need your computer, use a [Code Project](/coding-agents#code-projects) and check the [hosted coding limits](/faq/how-do-free-coding-agent-limits-work).
+
+<span id="have-it-run-every-morning" />
+
+### Run your coding agent every morning
+
+```text wrap
+/job Every weekday at 8 a.m., have Claude Code on my Mac run the tests in my side project, fix what broke on a new branch, and tell me here what it changed.
+```
+
+The computer has to be online with shapesSI running. See [Use a coding agent on your computer](/tasks#use-a-coding-agent-on-your-computer).
+
+To run several agents at once, overnight or when a build fails, see [Keep your AI working while you're away](/run-more-ai).
 
 ## What runs and what waits for you
 

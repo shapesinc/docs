@@ -1,11 +1,13 @@
 ---
 title: "Run Codex or Claude Code"
-description: "Hand a coding job to Codex or Claude Code from a chat, on your own computer, online or on GitHub, and follow it until it's done."
-keywords: ["Codex", "Claude Code", "coding agent", "Code Projects", "GitHub", "Use my coding instructions", "Local task account", "Open in Claude", "Open in Codex", "Let Tod do it", "Ask Tod to do it", "Anything to add?", "Skip and send", "pull request", "CI", "coding session", "CLAUDE.md", "AGENTS.md"]
+description: "Start Codex or Claude Code from your phone, run several at once on your own plan, and read the results in your chat."
+keywords: ["Codex", "Claude Code", "coding agent", "Code Projects", "GitHub", "Use my coding instructions", "Local task account", "Open in Claude", "Open in Codex", "Let Tod do it", "Ask Tod to do it", "Anything to add?", "Skip and send", "pull request", "CI", "coding session", "CLAUDE.md", "AGENTS.md", "parallel", "overnight"]
 sidebarTitle: "Coding agents"
 ---
 
-A shape hands the coding work to Codex or Claude Code, keeps track of it and brings the result back to your chat. Codex and Claude Code are AI agents that write and test software. You can start one from your phone.
+Send a bug from your phone and come back to a fix with the tests run. A shape hands the work to Codex or Claude Code, follows it and brings the result back to your chat.
+
+Codex and Claude Code are AI agents that write and test software. On your own computer they use the plan you already pay for, you can run several at once, and a task has no time limit. It can work for hours or days while you do something else.
 
 | You want to | Use |
 | --- | --- |
@@ -16,15 +18,43 @@ A shape hands the coding work to Codex or Claude Code, keeps track of it and bri
 
 A repository is the folder that holds a project's code. A pull request is a proposed change that someone reviews before it goes in.
 
-To run your first task on your own computer:
+## Run your first task
 
 1. [Connect the computer](/connect-your-computer) and keep it on.
 2. [Sign in to Codex or Claude Code](#sign-in-to-codex-or-claude-code) on it.
-3. Send a request that doesn't change anything, such as this one. The [task card](#follow-a-coding-task) shows how it's going.
+3. Name the agent, the folder, the result and how to check it:
+
+   ```text wrap
+   Use Claude Code on my computer. In Documents/my-site, find the slowest page and make it faster. Work on a new branch, run the tests, and show me the load time before and after.
+   ```
+
+The [task card](#follow-a-coding-task) shows how it's going. When it ends, you get the branch name, the two load times and the test result in the chat. Reply there to send the next step to the same session.
+
+To look around first, ask for an answer only: "Read the project and tell me how to run it. Don't change anything."
+
+## Run several tasks at once
+
+Start as many as your computer and your provider's plan can handle:
 
 ```text wrap
-Use Claude Code on my computer. Read the project in Documents/my-site and tell me how to run it. Don't change anything.
+Start three separate coding tasks on my computer. Claude Code: fix the failing tests in Documents/api. Codex: update the dependencies in Documents/site. Claude Code, in a new session: write the missing docs in Documents/cli. Give me one card for each.
 ```
+
+- Say "new session" for new work, or a shape may continue the last one.
+- Give each task its own folder or branch. Two agents in one folder can overwrite each other.
+- One session takes one message at a time. While it's busy, start another session.
+
+### Have one agent check another
+
+Put the second step in the first message:
+
+```text wrap
+Have Codex add the export button in Documents/app on a new branch. When it finishes, start Claude Code in a new session to review that branch. Then give me both results and your pick of what to fix.
+```
+
+The shape starts the review when the first task ends. If it doesn't, reply "have Claude Code review that branch in a new session."
+
+To start work overnight, every morning or when a build fails, see [Keep your AI working while you're away](/run-more-ai).
 
 ## Hand coding work to Codex or Claude Code
 
@@ -68,7 +98,7 @@ With **Use in all my chats** on, this also sets the default for chats that conne
 
 Signing in or choosing an account doesn't start or resume a task. If the shape stopped to ask you to sign in, ask again. If you opened a task offer, return to it to send the task.
 
-You can run tasks on your computer with your own accounts as often as you like. Your provider’s limits and charges apply. **Signed in** confirms the connection but doesn't guarantee that your plan covers the task or has usage left. [Hosted coding runs](/faq/how-do-free-coding-agent-limits-work) use separate allowances and Shape Credits.
+You can run tasks on your computer with your own accounts as often as you like, and several at once. Your provider’s limits and charges apply. **Signed in** confirms the connection but doesn't guarantee that your plan covers the task or has usage left. [Hosted coding runs](/faq/how-do-free-coding-agent-limits-work) use separate allowances and Shape Credits.
 
 To sign in without a task offer, select the computer icon beside the message box, then **Personal accounts**. Set your preference under [Local task account](#choose-the-folder-and-account-for-local-tasks).
 
@@ -105,7 +135,7 @@ When a shape uses your own Claude Code or Codex, it replies as soon as the task 
 
 When the task ends, the card shows the result and the shape posts a short summary in the chat. A task that finishes its work shows **Done**, even if you denied a step along the way. Select **Details** to see what was denied.
 
-In the Mac app 1.24.50 or later and the Windows app 1.1.12 or later, a task has no time limit: it keeps working until it's done or you select **Stop**, even for hours or days, while the computer is on and shapesSI is running. If the computer sleeps, the card says it lost touch and picks up again when the computer wakes. Quitting or updating shapesSI on a Mac stops the task. The card says so, and when you ask, the shape continues in the same session.
+A task has no time limit. It keeps working until it's done or you select **Stop**, even for hours or days, while the computer is on and shapesSI is running. This needs the Mac app 1.24.50 or later, or the Windows app 1.1.12 or later. If the computer sleeps, the card says it lost touch and picks up again when the computer wakes. Quitting or updating shapesSI on a Mac stops the task. The card says so, and when you ask, the shape continues in the same session.
 
 <a id="open-a-shapes-coding-session" />
 
@@ -189,6 +219,7 @@ In a shared project, another member can ask a shape to investigate a failing tes
 
 ## Related
 
+- [Keep your AI working while you're away](/run-more-ai): run agents overnight, on a schedule or when something happens.
 - [Connect your computer](/connect-your-computer): install the app and choose which chats can use it.
 - [Computer examples](/use-your-computer#run-your-coding-agent-while-youre-out): coding requests to copy.
 - [Free Claude Code and Codex limits](/faq/how-do-free-coding-agent-limits-work): what a hosted run costs.

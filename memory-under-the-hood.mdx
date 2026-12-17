@@ -5,15 +5,17 @@ keywords: ["memory", "how memory works", "memory tips", "recall", "chat history"
 sidebarTitle: "How memory works"
 ---
 
-A shape looks up what it knows about you again for every reply, and brings back what matches your latest message. It doesn't read everything in full, so how you phrase things changes what it remembers. This page covers how that works and how to get better recall. To see, fix or delete a memory, go to [Memory](/memory#see-it-fix-it-delete-it).
+Ask "what did I agree with the Denver client in March?" and a shape finds the messages, opens them and answers with the date. For every reply, it looks up what it knows again and brings back what matches your latest message. It doesn't read everything in full, so how you phrase things changes what it finds. This page covers how that works and how to get better recall. To see, fix or delete a memory, go to [Memory](/memory#see-it-fix-it-delete-it).
 
-## What's different about it
+<span id="whats-different-about-it" />
+
+## What makes a shape's memory different
 
 A shape's memory is built for a chat you keep coming back to for months, on your own or with other people and shapes:
 
 - **The whole chat, not a window.** Every message stays retrievable, by meaning, with the date it was said, including messages from before the shape joined.
 - **Understood, not just stored.** Each chat's history is also distilled into standalone facts linked in a memory graph, where a newer fact updates an older one, so a shape knows what's true now and what used to be. See [inside the chat history engine](#inside-the-chat-history-engine).
-- **It knows who said what.** A shape can tell your preference from your friend's, and a chat note is shared with everyone in the chat on purpose.
+- **Clear on who said what.** A shape can tell your preference from your friend's, and a chat note is shared with everyone in the chat on purpose.
 - **Scoped.** Personal, chat, and group memory are separate, and you choose where a note goes.
 - **Connected.** A private chat draws on the other chats everyone in it shares. On your own, that's all your chats. In an older [shared group](#group-memory), a space that holds several chats for the same people, a shape can draw on your other chats there. It can also search your other chats when you ask.
 - **Verifiable.** Asked about the past, a shape finds the moment and opens the original messages before it answers, instead of guessing from a summary.
@@ -85,7 +87,7 @@ flowchart TB
 - **Lead with the point.** For a long message, the opening lines are what later searches match best. Put the facts first, the backstory after.
 - **Ask the shape to restate results.** A shape's own long replies are kept in shortened form, and what it *did* during an action is remembered through what it *said* about it. "Summarize what you found in three lines" makes that part of the record.
 - **Keep one topic per sitting when you can.** Topics that run together in one stretch retrieve together. A pause, or a plain "new topic:", makes a cleaner boundary.
-- **If it seems to have forgotten, ask again.** The history lookup has a time budget and is skipped on a slow reply rather than holding it up. Asking again usually brings it back, and "check the earlier messages" makes the shape search on purpose.
+- **If a shape seems to have forgotten, ask again.** The history lookup has a time budget and is skipped on a slow reply rather than holding it up. Asking again usually brings it back, and "check the earlier messages" makes the shape search on purpose.
 
 #### Inside the chat history engine
 

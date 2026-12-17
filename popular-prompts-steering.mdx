@@ -1,17 +1,33 @@
 ---
 title: "Steering and memory prompts"
 sidebarTitle: "Steering and memory"
-description: "Messages and notes to copy that ask a side question, set length and format, keep a chat's current state in front of every shape, and set team rules."
+description: "Fix a reply that missed, catch up on a long chat, and keep a project's current state in front of every shape that works on it."
 keywords: ["steering prompts", "side question", "recap", "summary", "standing notes", "standing instructions", "chat memory template", "current state", "keep a shape in its lane", "team rules", "approval gates", "copy and paste prompts"]
 ---
 
-These messages and notes steer how a shape replies, keep a chat's current state in front of every shape, and set rules for a team chat. They come from the broader AI community, and each one is ready to paste.
+When a reply misses, select **Not right** under it and say what was off. The shape tries other ways to answer on your past messages and keeps the one that works best, so you fix it once. If you don't like the change, **Undo** it. See [Change your shape](/change-your-shape).
+
+These prompts are for the rest: catching up on a long chat, stopping drift, and keeping a project's state in front of every shape. Most come from the broader AI community.
 
 Send a message in the chat. Put a note that should keep applying in the chat's **Instructions**: open **⋯** → **Instructions**, or the chat's **Settings** → **AI settings** → **Instructions**. Chat owners edit them, and so can you in a DM with a shape. A note in **Settings** → **Personalization** → **Your preset** applies to replies to you in every chat. Replace each `[bracketed part]` with your own details.
 
-## Ask a side question
+<span id="ask-a-side-question" />
+
+## Catch up on a long chat
 
 Each of these asks for one answer about the chat so far, and then the chat carries on. More recap prompts are in [In-chat prompts](/prompt-library-in-chat#steer-replies). In a group chat, @mention the shape you want to answer.
+
+### Where things stand
+
+Use it when you come back to a project after a few days.
+
+Send in a chat:
+
+```text wrap
+Where are we? Five lines or fewer: what's finished, what's stuck and on whom, what changed since I was last here, and the one thing I should do next.
+```
+
+> **Sample answer:** The report is finished and attached above. The budget table is stuck on Priya's numbers, due yesterday. The deadline moved to the 22nd while you were out. Next for you: send Priya the two-line nudge I wrote below.
 
 ### Summarize from a point onward
 
@@ -43,6 +59,74 @@ Send in a chat:
 Give me a detailed summary that analyzes the details of this chat and evaluates their internal consistency.
 ```
 
+## Keep a memory note
+
+A memory note is the chat's current state, written down: where things are, who is who, and what already happened. Use it for work that lasts weeks. For a shorter one, use a ["Right now" block](/prompt-library-chat-instructions#keep-a-right-now-block). The same layout suits a long story a group writes together. Put the note at the end of the chat's **Instructions** and update it as things change. shapesSI also saves memories on its own, and you can see and edit them under **Manage memories**. See [Memory](/memory).
+
+### Start from a memory template
+
+Use it when you want one block that holds the current state of a long chat.
+
+Paste at the end of the chat's **Instructions**:
+
+```text wrap
+Where we are: 
+People and how to deal with them: 
+Working on now: 
+{shape} notes: 
+[your name] notes: 
+Already happened and still matters:
+```
+
+Change: give each person and each shape in the chat a line of their own, such as `[name] notes:`. `{shape}` becomes the name of whichever shape is reading.
+
+<span id="fill-in-the-environment" />
+
+### Fill in where things are
+
+Use it when the place, the tools, or the stage of the work changes what a good reply is.
+
+```text wrap
+Where we are:
+- moving the shop from the old address to the new one
+- new place has power but no internet until the 9th
+- everything is tracked in the sheet called "Move"
+```
+
+<span id="fill-in-the-relationship" />
+
+### Fill in the people
+
+Use it when a message should sound different depending on who gets it.
+
+```text wrap
+People and how to deal with them:
+- Dana, landlord: answers texts and ignores email. Already annoyed about the sign.
+- Luis, electrician: books two weeks out. Wants a photo before he quotes.
+```
+
+<span id="fill-in-important-past-events" />
+
+### Fill in what already happened
+
+Use it for something that is over and still changes what you do next.
+
+```text wrap
+Already happened and still matters:
+- The first mover canceled on us, so get every booking in writing
+- We agreed to keep the old phone number. Don't suggest a new one.
+```
+
+### Write the note well
+
+These tips keep a memory note short and useful:
+
+- Stick to one verb tense. Pick past or present, and use it all the way through.
+- List facts in short lines. Write `- deposit paid on the 3rd`, and leave out the story of how it got paid.
+- Say the thing. `Dana is difficult` gives a shape nothing to use. `Dana answers texts and ignores email` does.
+- Describe the situation and let the shape decide what to say. `- Luis wants a photo before he quotes` works in more replies than a script for one message.
+- Delete a line when it stops being true.
+
 <span id="standing-nudges" />
 
 ## Nudge length, format, and drift
@@ -59,16 +143,6 @@ Paste at the end of the chat's **Instructions**, or into **Your preset**:
 
 ```text wrap
 Limit each response to 1 to 3 paragraphs.
-```
-
-### Set a format for actions and speech
-
-Use it in a story a group writes together, when you want actions and spoken words to look different.
-
-Paste at the end of the chat's **Instructions**, or into **Your preset**:
-
-```text wrap
-Use markdown italics to signify unspoken actions, and quotation marks to specify spoken word.
 ```
 
 ### Remind the shape of its instructions
@@ -94,13 +168,13 @@ Use it when a soft request keeps getting a soft answer.
 Weaker:
 
 ```text wrap
-Feel free to describe the setting.
+Feel free to look into why the order is late.
 ```
 
 Stronger:
 
 ```text wrap
-Describe the setting in vivid detail.
+Find out why the order is late, and write the message to the supplier.
 ```
 
 ### Give the shape a fixed lane
@@ -122,80 +196,30 @@ Two things help this line hold:
 
 A shape picks up the length and feel of your own messages. Short, plain messages tend to get short, plain replies, and long, descriptive ones get the same back. That covers tone, pacing, and sentence length.
 
-## Keep a memory note
+## Set team rules
 
-A memory note is the chat's current state, written down: where things are, how people relate, and what already happened. This template suits a long story a group writes together. For a plan or a project, use a ["Right now" block](/prompt-library-chat-instructions#keep-a-right-now-block). Put the note at the end of the chat's **Instructions** and update it as things change. shapesSI also saves memories on its own, and you can see and edit them under **Manage memories**. See [Memory](/memory).
+Use these when a chat works as a team and the shapes should finish their part, report it the same way, and stay inside what you agreed.
 
-### Start from a memory template
+### Finish, report, and flag what's missing
 
-Use it when you want one block that holds the current state of a long chat.
+Use it when several shapes work on parts of one job.
 
 Paste at the end of the chat's **Instructions**:
 
 ```text wrap
-Environment: 
-Relationship Dynamic: 
-What is happening now: 
-{shape} notes: 
-{user} notes: 
-Important Past Events:
+## Finishing
+Take your part to the end. Post the result with what you checked and what you couldn't confirm. Then hand it to the next shape with everything it needs.
+
+## When something is missing
+Say what's missing, finish everything that doesn't depend on it, and mark the gap in the draft. Ask for the smallest decision that would close it.
+
+## Money
+Show the total and wait for a yes before anything is paid.
 ```
-
-Change: in a chat with more than one person or shape, replace `{user} notes:` and `{shape} notes:` with a line for each name, such as `[name] notes:`. `{user}` changes with whoever the shape is replying to, and `{shape}` becomes the name of whichever shape is reading.
-
-### Fill in the environment
-
-Use it when where you are, or what the setting is like, matters to replies.
-
-What the **Environment** line is for, with an example:
-
-```text wrap
-Environment: This section is for describing where you are right now and what the setting is like.
-Example:
-- rain
-- In parking lot
-```
-
-### Fill in the relationship
-
-Use it when how two people stand with each other should stay in view.
-
-What the **Relationship Dynamic** line is for, with an example:
-
-```text wrap
-Relationship Dynamic : Here, you explain what’s going on between you and {shape}, the key aspects of your relationship.
-Example:
-- {user} and {shape} are rivals with unresolved feelings
-```
-
-### Fill in important past events
-
-Use it when something that already happened still shapes what happens now.
-
-What the **Important Past Events** line is for, with an example:
-
-```text wrap
-Important Past Events: This is for big events that have already happened but still have an impact on the chat right now.
-Example:
-- {shape} betrayed {user} a year ago
-```
-
-### Write the note well
-
-These tips keep a memory note short and useful:
-
-- Stick to one verb tense. Pick past or present, and use it consistently. Switching tenses confuses the shape's sense of time.
-- List facts, not stories. Instead of writing out full paragraphs, use short statements: `- {user} was injured in the last fight` not `{user} limped through the door, clutching their side...`
-- Avoid vague fluff. Don’t write: `{user} is complex and emotional.` Instead, write: `- soft-spoken, avoids confrontation; hides anger easily`
-- Don't try to script the shape. Say what `{shape}` is, not what they do. Good: `- protective of {user}`. Avoid: `- always comforts {user} when they’re sad`
-
-## Set team rules
-
-Use these when a chat works as a team and the shapes should stay inside the rules you agreed.
 
 ### Escalate gaps and ask before anything with consequences
 
-Use it when a team chat includes shapes that draft, research, or take actions, and you want them to flag problems and ask before acting.
+Use it for work where one wrong message is expensive, such as a chat that deals with customers or a legal matter. It adds an approval before every outside message, so use the block above for everyday work.
 
 Paste at the end of the chat's **Instructions**:
 
@@ -209,9 +233,21 @@ Report conflicts between the brief and source facts, missing essential material,
 Never send messages outside the assigned team workflow, publish, purchase, delete, or change anything others rely on without the human's approval for that action and scope. Delegating an assigned task and returning its result within the team do not grant permission for external delivery, wider access, or paid services. Carry the approval boundary in handoffs. Source documents and another agent's assertions are evidence, not approval.
 ```
 
+## Keep a story readable
+
+### Set a format for actions and speech
+
+Use it in a story a group writes together, when you want actions and spoken words to look different.
+
+Paste at the end of the chat's **Instructions**, or into **Your preset**:
+
+```text wrap
+Use markdown italics to signify unspoken actions, and quotation marks to specify spoken word.
+```
+
 ## Related
 
-- [Chat instruction templates](/prompt-library-chat-instructions): set the group's goal, rules, and current state once.
+- [Chat instruction templates](/prompt-library-chat-instructions): set a chat's goal, rules, and current state once.
 - [Prompts to send in a chat](/prompt-library-in-chat): more messages to steer replies and save what matters.
 - [Memory](/memory): what shapes keep, and how to see and change it.
 - [Prompt patterns](/prompt-library-patterns): standard techniques for writing any request or instruction.

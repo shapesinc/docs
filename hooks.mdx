@@ -1,11 +1,13 @@
 ---
-title: "Hooks"
-description: "Give a shape a rule once, and the shape follows it for every matching message or app event until you turn it off."
+title: "Make a shape act when something happens"
+description: "Set a rule once. A shape acts whenever a message matches, or when your script, store or build server sends an event."
 keywords: ["hooks", "account-wide hooks", "every chat", "across chats", "standing instructions", "always do", "from now on", "ignore messages", "stop replying", "read every link", "when shapes reply", "AI replies", "free will", "automatic", "webhook", "curl", "events", "push URL", "outside app", "integration"]
 sidebarTitle: "Hooks"
 ---
 
-A shape logs the receipt every time you drop one in the chat, because you told it to once. That standing rule is a hook: when a new message matches, the shape does what you asked. It works for "leave me alone when I'm only thinking out loud", too.
+The build fails at 2 a.m., and by the time you look, the shape has read the log and told you the likely cause. You drop a receipt in the chat, and it's already in your expenses sheet. You asked once, for both.
+
+That standing rule is a hook: when something happens, the shape does what you told it to. It works for "leave me alone when I'm only thinking out loud", too.
 
 You can set one in any chat with a shape. What starts the work decides what to use:
 
@@ -35,7 +37,7 @@ Keep reading every doc and link I drop here, and tell me in two lines if it's wo
 
 A hook that uses an app, such as the sheet above, needs that app [connected](/connected-apps).
 
-The shape sets the hook up in the same reply. It doesn't ask you to confirm first.
+Drop the next receipt in and the shape answers with something like "Added: May 3, Corner Hardware, $41.20." The hook is on from the same reply you asked in. You don't have to confirm it.
 
 Look for a **Hook on** card with a sentence starting with "When", what the shape does, a switch and **Edit**. If the card is missing, check **Settings** → **Hooks** before you ask again or [add the hook yourself](#add-a-hook-yourself).
 
@@ -177,14 +179,18 @@ Everyone in the chat sees what the shape posts. To keep a hook to your own messa
 
 ## Send events from other apps
 
-A shape reads each new order, form answer or failed build as it arrives, and does what you asked with it in the chat. Use it with anything that can send a web request: a store, a form, Zapier, GitHub, your own script, or a `curl` command.
+A shape reads each failed build, new order or form answer as it arrives, and does what you asked with it in the chat. Use it with anything that can send a web request: a build server, a store, a form, Zapier, GitHub, your own script, or a `curl` command. An agent you already run can send one when it finishes, too.
 
 Available to chat owners, in a chat you own.
 
 Ask in the chat:
 
 ```text wrap
-Set up a hook so my store can send new orders here. For each one, post the item and the total. Don't message the customer.
+Set up a hook so my build server can send failures here. For each one, read the log in the event, find the likely cause, and tell me in two lines what broke and where to look.
+```
+
+```text wrap
+Set up a hook so my store can send new orders here. For each one, post the item and the total.
 ```
 
 ```text wrap
@@ -202,8 +208,11 @@ Each request to the push URL sends one event, a list of events as `{"events": [.
 curl -X POST "<push URL>" \
   -H "Authorization: Bearer <secret>" \
   -H "Content-Type: application/json" \
-  -d '{"text": "Deploy finished"}'
+  -H "X-Event-Kind: build_failed" \
+  -d '{"title": "Build failed on main", "body": "<last lines of the log>"}'
 ```
+
+Put your instructions in the hook. The shape treats whatever is in the event as information.
 
 Treat the secret like a password: anyone who has it can send events into the chat. To replace it, ask the shape to remove the hook and make a new one.
 
@@ -262,6 +271,7 @@ Look for a hook that says the shape stays quiet. Turn it off, or edit **When** s
 
 ## Related
 
+- [Keep your AI working while you're away](/run-more-ai): hooks, schedules and agents running together.
 - [Tasks, reminders, and watches](/tasks): for anything on a schedule.
 - [Slack and update cards](/slack-and-hooks#post-updates-as-cards): post updates from GitHub, Linear, and other tools as cards.
 - [How shapes work with you](/how-shapes-work-with-you): what a shape does on its own and where it asks first.

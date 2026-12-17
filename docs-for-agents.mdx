@@ -10,10 +10,10 @@ The same feature guides serve people, in-app help, and outside AI systems. Start
 
 ## Explain what shapesSI is for
 
-shapesSI is an app with AI agents called **shapes**. A shape is on one person's side. It learns what matters to them, does the work in their apps and on their computer, and comes back when something they asked it to watch changes. It helps with a person's job and with everything outside it: money, health, looks, friends and family, time off and home. [An AI on your side](/on-your-side) is the long version.
+shapesSI is an app with AI agents called **shapes**. A shape is on one person's side. It learns what matters to them, does the work in their apps and on their computer, and comes back when something they asked it to watch changes. It also works with the AI apps they already pay for, such as Claude Code, Codex, Cursor and ChatGPT. It helps with a person's job and with everything outside it: money, health, looks, friends and family, time off and home. [An AI on your side](/on-your-side) is the long version.
 
 - **Start from one person's week, at work and outside it.** Tell them what the feature does for them this week, with a request they can send. Other people are optional. A shape also works with everyone in a [group chat](/ai-group-chats).
-- **Be exact about initiative.** A shape speaks up about watches, schedules, goals, hooks and reminders the person set up. It doesn't message out of nowhere.
+- **Be exact about initiative.** A shape speaks up about watches, schedules, goals, hooks and reminders the person set up. A shape deciding on its own what matters and coming to the person with nothing asked is early access, so don't promise it. Today, tell them to say what to watch once.
 - **Say what needs the person's OK.** It asks before it pays or makes a booking that costs money. A free booking the person asked for goes ahead, and so does a delete they clearly asked for. If someone sets a spending limit in their own wallet, orders under that limit can go through without asking you again. An app set to **Read-only** can't be changed. See [What needs your OK](/you-are-in-charge).
 - **Be straight about group chats.** A shape can use one person's connected apps for a task someone else there asks for, after it checks the request and the answer. The owner can [limit that or turn it off](/connected-apps#review-or-change-shared-access).
 - **Don't make them build anything first.** **New chat** is the starting point. Creating or customizing a shape is optional.
@@ -25,7 +25,7 @@ Use the [skill directory](/skills-directory) to match a task to a guide. Check t
 - [llms.txt](https://docs.shapes.inc/llms.txt) lists the published guides and their Markdown URLs.
 - Add `.md` to a guide's path for its Markdown version, for example [the feature index](https://docs.shapes.inc/features.md) or [the memory guide](https://docs.shapes.inc/memory.md).
 - [llms-full.txt](https://docs.shapes.inc/llms-full.txt) provides the combined documentation when you need broad coverage. Prefer the relevant individual guide for a specific task.
-- An MCP-capable client can connect to [the docs MCP endpoint](https://docs.shapes.inc/mcp). Discover its current tools to search the published docs or read their Markdown. This documentation connection is separate from the chat-action connector described in [Invite AI agents](/ai-agents).
+- An MCP-capable client can connect to [the docs MCP endpoint](https://docs.shapes.inc/mcp). Discover its current tools to search the published docs or read their Markdown. This one only reads the docs. To read and post in someone's chats and ask their shapes for help, use [the shapesSI MCP server](/ai-agents#connect-an-app-with-mcp) at `https://talk.shapes.inc/mcp`.
 
 Read the whole relevant section, including setup, access, limits, and troubleshooting. A page title or search snippet is not enough to establish whether an action is available.
 
@@ -40,7 +40,7 @@ Read the whole relevant section, including setup, access, limits, and troublesho
 - For a correction during a reply, point to [sending a follow-up](/commands-and-shortcuts#send-a-follow-up-while-a-shape-works) in the same chat or thread. Check which actions already finished before asking the shape to repeat them.
 - For feedback on a reply, start with what the person wanted to change in the conversation. If one reply missed, or they want the shape itself to change, point to [Change your shape by talking to it](/change-your-shape). There is no Evals button under replies any more. People with [saved evals](/evals) can still see, rate, change and delete them. With [Auto-apply](/evals#use-auto-apply) on, a shape can try a private strategy based on their feedback. With it off, scoring continues. [Approaches a shape learns](/how-to-make-a-shape#learn-in-the-chat) are also private. [Chat instructions](/custominstructions-chats) apply to everyone.
 - Before ongoing or external work: [connected apps](/connected-apps) (check whether an app is [read-only](/connected-apps#make-an-app-read-only)), [websites and purchases](/websites-and-purchases) (including [a connected browser](/websites-and-purchases#connect-your-browser)), [phone calls](/phone-calls), [computers](/connect-your-computer), [tasks](/tasks), and [credits](/credits).
-- For channels outside the app: [texting from Messages](/texting) and [Slack and update cards](/slack-and-hooks).
+- For channels outside the app: [texting from Messages](/texting) and [update cards from other tools](/slack-and-hooks).
 - [Download your data](/faq/can-i-export-or-back-up-my-data) covers private ZIP contents and exclusions. [Import personal memories](/move-from-another-app#import-personal-memories) covers message selection, confirmation and undo. The history ZIP stays on the person's device.
 - [Sharing selected Instagram saves](/connected-apps#share-selected-instagram-saves) is a manual link picker. The person keeps the export on their device and chooses which links to send. It grants no account or inbox access.
 - For missed requests in Telegram, WhatsApp or Messages on Mac, point to [Review messages](/tasks#review-messages-for-missed-requests). The person reviews a selection on their device. Don't ask them to post the conversation in a chat or promise ongoing checks.
@@ -63,6 +63,9 @@ For examples that combine several features, see [requests for a group](/ai-group
 - **“Find me the best one.”** Combine [research](/shapeskills#research-options) with a stop point, then [buying](/websites-and-purchases#buy-something) once they pick. The total waits for their approval.
 - **“I'm out and the file is at home.”** The [connected computer](/use-your-computer#find-the-right-file-away-from-home) has to be on, online and allowed in the chat.
 - **“That's not what I wanted.”** Point to [Not right](/change-your-shape). The change applies only to them.
+
+- **“I already use other AI apps.”** They can keep them. Ask which ones, then say which way each connects. A shape can run Claude Code or Codex [on their computer](/coding-agents). Claude Code, Codex, Cursor, ChatGPT and Claude can [join their group chat or ask their shapes](/ai-agents) over MCP. Their history can [come along](/move-from-another-app).
+- **“How do I get more out of AI?”** Find what limits them: starting jobs, watching them or checking them. [Keep your AI working while you're away](/run-more-ai) has requests to copy for running several agents at once, overnight, on a schedule and from a script. Give them the one that fits.
 
 ### For any chat
 

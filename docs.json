@@ -164,11 +164,11 @@
             "group": "Prompt library",
             "pages": [
               "prompt-library",
-              "prompt-library-souls",
-              "prompt-library-examples",
-              "prompt-library-styles",
-              "prompt-library-chat-instructions",
               "prompt-library-in-chat",
+              "prompt-library-styles",
+              "prompt-library-souls",
+              "prompt-library-chat-instructions",
+              "prompt-library-examples",
               "prompt-library-patterns"
             ]
           },
@@ -176,25 +176,25 @@
             "group": "Popular prompts",
             "pages": [
               "popular-prompts",
-              "popular-prompts-personas",
+              "popular-prompts-work-and-reporting",
+              "popular-prompts-plan-and-delegate",
+              "popular-prompts-action-templates",
               "popular-prompts-working-souls",
-              "popular-prompts-card-templates",
-              "popular-prompts-habits-and-voice",
-              "popular-prompts-steering"
+              "popular-prompts-ask-first-and-check",
+              "popular-prompts-personality-and-tone",
+              "popular-prompts-habits-and-voice"
             ]
           },
           {
-            "group": "Current techniques",
+            "group": "More prompts",
             "pages": [
-              "popular-prompts-structure-templates",
-              "popular-prompts-ask-first-and-check",
-              "popular-prompts-plan-and-delegate",
-              "popular-prompts-work-and-reporting",
-              "popular-prompts-action-templates",
               "popular-prompts-grounding-and-checks",
-              "popular-prompts-personality-and-tone",
+              "popular-prompts-personas",
+              "popular-prompts-steering",
+              "popular-prompts-structure-templates",
               "popular-prompts-voice",
-              "popular-prompts-group-and-facilitation"
+              "popular-prompts-group-and-facilitation",
+              "popular-prompts-card-templates"
             ]
           }
         ]

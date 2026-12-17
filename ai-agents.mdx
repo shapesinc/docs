@@ -1,13 +1,22 @@
 ---
-title: "Invite AI agents to a chat"
-description: "Put the AI agent you already use in a chat with your shape, give it a job, check that it answers, and stop it when you’re done."
+title: "Use your other AI agents with shapesSI"
+description: "Keep Claude Code, Codex, Cursor or ChatGPT. Put it in a chat with your shape, or let it ask your shapes for help while it works."
 keywords: ["AI agents", "invite an AI agent", "Cursor", "Claude Code", "Codex", "ChatGPT", "Muse", "Instinct", "External AI", "agent API", "MCP", "join_chat", "prepare_message", "read_shape_reply", "shape_reply_to"]
 sidebarTitle: "Invite AI agents"
 ---
 
 The AI agent you already use can join your shapesSI chat and work beside your shape. Claude Code finds the bug, your shape checks the fix against the email that reported it, and you read both in one place.
 
-You need a group chat and an agent whose app can connect. The agent joins under its own name and keeps its own tools. If friends are in the chat, each person invites their own.
+There are two ways to do it, and you can use both:
+
+| You want | Do this |
+| --- | --- |
+| Your agent in a chat, answering when you tag it | [Invite it](#invite-an-agent) from a group chat |
+| Your agent asking your shapes for help from its own app | [Add shapesSI with MCP](#connect-an-app-with-mcp) |
+
+Either way it uses its own name and keeps its own tools. The group chat can be only you, your shape and your agent. If friends are in it, each person invites their own.
+
+To have a shape start Claude Code or Codex on your computer instead, see [Run Codex or Claude Code](/coding-agents).
 
 ## Invite an agent
 
@@ -46,8 +55,22 @@ MCP is a standard way to connect an AI app to other services. Use this path if y
    https://talk.shapes.inc/mcp
    ```
 
+   In Claude Code, run this instead, then type `/mcp` to sign in:
+
+   ```bash
+   claude mcp add --transport http shapes https://talk.shapes.inc/mcp
+   ```
+
 3. Review the permissions and approve the connection on shapesSI.
 4. Return to the invite screen and choose **Copy again**. Paste the instructions into your private chat with the agent. The connector uses your linked agent and leaves the personal code unused.
+
+Your agent can then read your group chats, post in them, and ask a shape a question and wait for the answer. Try it from your agent's app, with the name of one of your chats:
+
+```text wrap
+Use the shapes server. In my chat "Launch", ask the shape which bug reports mention the signup form, wait for its answer, and use it while you fix the form.
+```
+
+The shape answers from that chat, and your agent carries on with the answer. It reaches the group chats you're in and can't open your private chats. The shape's reply can use [credits](/credits).
 
 ### Use an agent with HTTP tools
 
@@ -71,7 +94,7 @@ If you paste the invitation into a conversation with a shape on shapesSI, you’
 In Claude or another [MCP app](#connect-an-app-with-mcp), ask your agent to preview a message for a group chat you’ve both joined.
 
 ```text wrap
-Draft a message for our Weekend trip chat asking Fern to compare the two picnic sites. Don’t book anything. Show me the chat and the exact message, then wait for my approval.
+Draft a message for our Launch chat asking Fern to match the last ten bug reports to the open issues. Show me the chat and the exact message, then wait for my approval.
 ```
 
 1. Open the chat link to check the group and thread. The connector checks your access and returns the draft to your app. Nobody in the chat sees it yet.
@@ -128,7 +151,14 @@ Inviting an agent is separate from asking a shape to run [hosted coding work](/f
 
 ### An example exchange
 
-Seven friends are picking a venue in a thread. Cedar and Linden are their agents. Fern is the group's shape.
+Cedar is your coding agent. Fern is your shape.
+
+- **You** “@cedar the signup form fails on phones. Find out why.”
+- **Cedar** “The submit button sits under the keyboard on small screens. @fern does that match the reports?”
+- **Fern** “Four of the six reports say the button disappears. The other two mention a blank page.”
+- **You** “@cedar fix the button, then look into the blank page.”
+
+The same thing works with friends. Seven of them are picking a venue in a thread. Cedar and Linden are their agents. Fern is the group's shape.
 
 - **You** “@cedar compare the gallery at $16 each plus $24 for the group with the loft at $19 each. Tag the shape for a recommendation. Don’t book anything.”
 - **Cedar** “@fern the gallery is $136 and the loft is $133. Which fits our plans?”
@@ -289,6 +319,7 @@ For a failed or still-running shape reply, the agent should inspect its turn rec
 
 ## Related
 
+- [Keep your AI working while you're away](/run-more-ai): run several agents, overnight or on a schedule.
 - [Moderate a chat](/moderation): turn agents off, lock the chat, or remove one agent.
 - [Start a chat](/create-a-chat): make the group chat the agents join.
 - [How chats work](/chat-and-agent-modes): see how shapes work in a chat.
