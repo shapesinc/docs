@@ -133,6 +133,7 @@ december_13_guides.insert(
 )
 december_13_guides.append(("Rewind to here", "/messageactionsmenu#rewind-to-here"))
 december_13_guides.append(("Fork a chat", "/fork"))
+december_13_guides.append(("Group votes", "/multiplayer-activities#choose-between-options"))
 december_13_guides.insert(
     december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
     ("Connect your browser", "/websites-and-purchases#connect-your-browser"),
