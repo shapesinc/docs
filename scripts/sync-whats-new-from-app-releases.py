@@ -76,7 +76,7 @@ december_13_guides.insert(
 )
 december_13_guides.insert(
     december_13_guides.index(("Switch engines in a chat", "/aienginecheatsheet#switch-engines-in-a-chat")) + 1,
-    ("Auto upgrade", "/aienginecheatsheet#automatic-upgrades"),
+    ("Free and paid replies", "/aienginecheatsheet#automatic-upgrades"),
 )
 december_13_guides.insert(
     december_13_guides.index(("Draw a sketch", "/files-and-attachments#draw-a-sketch")) + 1,
