@@ -44,7 +44,8 @@ unchanged.
 
 ## Website chat and private requests (December 14, 2026)
 
-Keep the guide under Shared access in `sidebar-organization.mdx`. A website
+The guide in `sidebar-organization.mdx` links directly to the owner page.
+Keep Website chat out of the Settings lists and search instructions. A website
 link opens a private chat for existing members of both the group and chat.
 It neither invites new members nor assigns requests to support staff.
 Check the owner controls and link revocation on shapesSI. Use an isolated

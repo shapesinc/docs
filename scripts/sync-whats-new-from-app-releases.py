@@ -140,11 +140,6 @@ december_13_guides.insert(
 )
 
 december_13_guides.insert(
-    december_13_guides.index(("Who can read a chat", "/sidebar-organization#who-can-read-a-chat")) + 1,
-    ("Website chat", "/sidebar-organization#put-a-chat-link-on-your-website"),
-)
-
-december_13_guides.insert(
     december_13_guides.index(("Start a chat", "/create-a-chat")) + 1,
     ("Switch chats during a call", "/voicecalls#switch-chats-during-a-call"),
 )
