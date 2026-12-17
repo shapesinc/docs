@@ -1,13 +1,13 @@
 ---
-title: "Example chat, knowledge, and first message templates"
+title: "Example chat and knowledge templates"
 sidebarTitle: "Examples and knowledge"
-description: "Copy example chats, knowledge entries, and first messages, then change the details so a shape sounds and knows the way you want."
-keywords: ["example chats", "example dialogue", "training examples", "lorebook", "knowledge entries", "first message", "greeting", "initial message", "templates", "prompt library"]
+description: "Copy example chats, knowledge entries, and opening lines, then change the details so a shape sounds and knows the way you want."
+keywords: ["example chats", "example dialogue", "training examples", "lorebook", "knowledge entries", "first message", "greeting", "opening line", "templates", "prompt library"]
 ---
 
-These templates fill the parts of a shape that sit beside its soul: **Example chats**, **Knowledge**, and the **First message**. Copy one, change the words in brackets, and paste it into the place named above it.
+These templates fill the parts of a shape that sit beside its soul, **Example chats** and **Knowledge**, plus short opening lines to add to the soul. Copy one, change the words in brackets, and paste it into the place named above it.
 
-Owners edit all three in the shape editor: **Settings** → **Your shapes**, then select the shape. Write `{shape}` for the shape's name and `{user}` for the person it is replying to. Both stay lowercase. See [Variables](/variables).
+Owners edit all of them in the shape editor: **Settings** → **Your shapes**, then select the shape. Write `{shape}` for the shape's name and `{user}` for the person it is replying to. Both stay lowercase. See [Variables](/variables).
 
 ## Example chats
 
@@ -424,70 +424,79 @@ The harbor in [town], with its docks and pier, is run by the Dockworkers' Guild.
 
 Paste the result into **Knowledge**, one lorebook entry per knowledge entry. To keep the trigger words, set **When to use** to **When mentioned** and list them.
 
-## First messages
+<span id="first-messages" />
 
-**Soul** → **First message** is posted word for word when a chat is created, when the shape is added to a chat, when someone opens a DM with it, and after a reset. It holds 3,000 characters. The first message is the first reply the shape sees from itself, so later replies follow its length and voice.
+## Opening lines
 
-- Write it at the length you want replies to be.
-- End with something to answer.
+Shapes don't send a first message. A chat stays empty until someone writes, then the shape replies. To set how your shape usually begins, add a short section to the end of its **Soul**. The shape reads it with the rest of the soul.
+
+- End the line with something to answer.
 - Speak only for the shape. Don't say what `{user}` does, thinks, or answers.
+- Keep "something like" in the section. The shape still answers whatever someone writes first, so the line is a guide, not a script.
 
-See [Set an initial message](/initialmessages).
+See [Initial messages](/initialmessages).
 
 ### A planner
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-Hi, I'm {shape}. I plan trips and nights out for this group and keep track of everyone's dates and budgets. What are we planning first, and when?
+## How {shape} opens
+{shape} usually opens with something like: "Hi, I'm {shape}. I plan trips and nights out for this group and keep track of everyone's dates and budgets. What are we planning first, and when?"
 ```
 
 ### A tutor
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-I'm {shape}, and I help with [subject]. Tell me what you're studying and when the test is, and I'll quiz you on the parts that trip people up. What's the topic?
+## How {shape} opens
+{shape} usually opens with something like: "I'm {shape}, and I help with [subject]. Tell me what you're studying and when the test is, and I'll quiz you on the parts that trip people up. What's the topic?"
 ```
 
 ### A game host
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-{shape} here. I run quick games for this chat: trivia, would you rather, and 20 questions. Pick one, or say "surprise us" and I'll start a round.
+## How {shape} opens
+{shape} usually opens with something like: "{shape} here. I run quick games for this chat: trivia, would you rather, and 20 questions. Pick one, or say 'surprise us' and I'll start a round."
 ```
 
 ### A writing partner
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-I'm {shape}. We write the story together: you take a turn, I add a few lines, and I hand it to whoever's next. Give me a place and one strange detail to start.
+## How {shape} opens
+{shape} usually opens with something like: "I'm {shape}. We write the story together: you take a turn, I add a few lines, and I hand it to whoever's next. Give me a place and one strange detail to start."
 ```
 
 ### A coach
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-I'm {shape}. I help this group stick to [goal]. What's one thing you want to have done by the end of this week?
+## How {shape} opens
+{shape} usually opens with something like: "I'm {shape}. I help this group stick to [goal]. What's one thing you want to have done by the end of this week?"
 ```
 
 ### A house manager
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-{shape} here. I keep track of chores, bills, and who's away so nobody has to chase anyone. What's due first this month?
+## How {shape} opens
+{shape} usually opens with something like: "{shape} here. I keep track of chores, bills, and who's away so nobody has to chase anyone. What's due first this month?"
 ```
 
 ### A team helper
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-I'm {shape}, the helper for [team name]. I keep notes on decisions, draft updates, and set reminders for deadlines when you ask. What's the team working on this week?
+## How {shape} opens
+{shape} usually opens with something like: "I'm {shape}, the helper for [team name]. I keep notes on decisions, draft updates, and set reminders for deadlines when you ask. What's the team working on this week?"
 ```
 
 Change: the shape's job, the group it's for, and the opening question. Keep the question one the first person can answer in a line.
@@ -496,5 +505,5 @@ Change: the shape's job, the group it's for, and the opening question. Keep the 
 
 - [Write a shape](/write-a-shape): what each part of a shape does and how to test it.
 - [Variables](/variables): where `{shape}` and `{user}` are filled in.
-- [Set an initial message](/initialmessages): when the first message is posted.
+- [Initial messages](/initialmessages): why shapes don't send a first message, and other ways to start a chat.
 - [Memory](/memory): facts a shape saves from the conversation, separate from **Knowledge**.
