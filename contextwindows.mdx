@@ -5,7 +5,7 @@ description: "See what an AI engine reads for each reply, how the context window
 keywords: ["context window", "context size", "context length", "max tokens", "tokens", "working memory"]
 ---
 
-A shape keeps the whole chat searchable, so when it misses something you said early on, ask it to check the earlier messages. In a very long chat that can happen, and it can skip part of a long instruction. Saying it again, or starting a new chat for a new subject, fixes most of it.
+In a very long chat a shape can miss something you said early on, or skip part of a long instruction. Ask it to check the earlier messages: the whole chat stays searchable. Saying it again, or starting a new chat for a new subject, fixes most of it.
 
 That happens because a shape has a limited space to read from each time it replies, called the context window. It holds your message, recent chat, what the shape remembers and its instructions. The size depends on the AI Engine, the AI that writes the reply. Older content drops out when it fills.
 
@@ -19,7 +19,7 @@ shapesSI combines these inputs into the context window:
 
 **Response style:** The shape's **Response style** (in the shape editor under **Soul**) establishes its fundamental style and behavioral patterns. Options include **Human**, **Short creative**, and **Long creative**, or choose **Custom** and write your own **Instructions**.
 
-**Short-term memory:** The most recent messages from your chat history. Free and Pro share the same [limit of up to 200 messages](/memory#recent-messages-by-plan). It's the same for every shape, so there's nothing to set in the editor.
+**Short-term memory:** The most recent messages from your chat history. Free and Pro share the same [limit of up to 200 messages](/memory#recent-messages-by-plan). It's the same for every shape, with nothing to set in the editor.
 
 **Chat history:** The moments from the whole chat that relate to the current message, with their dates, including messages from before the shape joined. Only history older than the short-term messages is added, so nothing is included twice. See [Memory](/memory).
 
@@ -35,7 +35,7 @@ All of it is sent to the AI engine with every message you send.
 
 ## How AI engines affect context windows
 
-AI engines have different **context window sizes**, measured in tokens (small chunks of text). A larger context window holds more at once: more chat history, soul text, and knowledge entries. With a smaller one, the AI may lose track of older parts of the conversation sooner. Some premium AI Engines offer larger context windows; check the [live engine catalog](https://shapes.inc/engines) for current details. To fit more, pick an engine marked **128K+ context** in the engine picker. The AI Engine handles context size and max tokens, so there's no setting for either; see [Is there a max tokens or context size setting?](/faq/where-did-top-k-and-the-penalty-settings-go#is-there-a-max-tokens-or-context-size-setting)
+AI engines have different **context window sizes**, measured in tokens (small chunks of text). A larger context window holds more at once: more chat history, soul text, and knowledge entries. With a smaller one, the AI may lose track of older parts of the conversation sooner. Some premium AI Engines offer larger context windows; check the [live engine catalog](https://shapes.inc/engines) for current details. To fit more, pick an engine marked **128K+ context** in the engine picker. The AI Engine handles context size and max tokens for you; see [Is there a max tokens or context size setting?](/faq/where-did-top-k-and-the-penalty-settings-go#is-there-a-max-tokens-or-context-size-setting)
 
 <span id="what-happens-when-the-context-window-fills-up" />
 
@@ -69,7 +69,7 @@ More isn't always better. Too many knowledge entries, overly detailed instructio
 
 **Be selective with knowledge.** Include large amounts of knowledge only when your shape's purpose needs it.
 
-**Delete what's out of date.** Delete old notes and summaries under **Settings** → **Memories**, or ask a shape to forget one. Every shape remembers, so there's no memory setting on the shape to tune. See [Memory](/memory#see-it-fix-it-delete-it).
+**Delete what's out of date.** Delete old notes and summaries under **Settings** → **Memories**, or ask a shape to forget one. Every shape remembers, with no memory setting to tune. See [Memory](/memory#see-it-fix-it-delete-it).
 
 **Check the AI Engine.** Some engines can fit more text than others. Every plan has the same [recent message limit](/memory#recent-messages-by-plan).
 
