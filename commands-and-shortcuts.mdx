@@ -1,17 +1,17 @@
 ---
 title: "Commands and shortcuts"
-description: "Use slash commands, send a follow-up while a shape works, and find keyboard shortcuts and phone gestures on shapesSI."
+description: "Save a prompt you use every week as a command, correct a shape while it works, and find every shortcut and gesture."
 keywords: ["slash commands", "/job", "/goal", "saved prompts", "prompt library", "custom commands", "keyboard shortcuts", "follow-up messages", "composer commands", "mobile gestures", "remember command", "compact command", "shapesSI shortcuts"]
 sidebarTitle: "Commands and shortcuts"
 ---
 
-Use the message box to save a decision to memory, switch engines or add a detail while a shape works. Type **/** to see commands.
+Turn the request you type every Friday into one word. Save it once as a command such as `/weekly`, and pick it from the **/** menu next time. The same menu can save a note to memory or give a shape a job that repeats. While a shape works, you can [correct it or stop it](#send-a-follow-up-while-a-shape-works) from the same box.
 
 ## Slash commands
 
-Type **/** in the message box, or open the composer's **+** menu → **Commands**. Keep typing to filter the list, use the arrow keys to move, and press Enter or Tab to choose. Press Esc to close the menu.
+Type **/** in the message box. Keep typing to filter the list, use the arrow keys to move, and press Enter or Tab to choose. Press Esc to close the menu.
 
-You need to be signed in, and commands aren't available in DMs between people.
+You need to be signed in. In a DM between two people the menu is off, so say Tod's name and ask in plain words, such as “Tod, what did we agree on?” Most commands are also requests you can type.
 
 | Command | What it does |
 |---|---|
@@ -48,7 +48,7 @@ These commands show a **chat owner only** label and appear only for chat owners.
 | `/deactivate` | Deactivate a shape to stop auto-responding |
 | `/purge` | Delete recent messages from this chat; enter how many |
 
-`/activate` and `/deactivate` aren't offered in a DM with a single shape.
+`/activate` and `/deactivate` aren't offered in a DM with a single shape, where the shape already answers every message.
 
 ### Custom commands
 
@@ -95,11 +95,19 @@ Editing or deleting your private command leaves the submitted copy alone. In **M
 6. Write the **Instructions**: what the shape does when the command is attached.
 7. Select **Create command**. A confirmation shows the new command, such as **Saved /summarize**.
 
-Start with an [in-chat prompt](/prompt-library-in-chat) or write your own. For example, you could save this as `/summarize`.
+Start with an [in-chat prompt](/prompt-library-in-chat) or write your own. For example, you could save this as `/weekly`.
+
+```text wrap
+Go through my email, calendar and this chat since Monday. Write my weekly update for my manager in five lines: what's done, what's late and why, and what I need from her.
+```
+
+This one needs your email and calendar [connected](/connected-apps). Here's one that needs nothing, as `/summarize`.
 
 ```text wrap
 Summarize the last day of this chat in five bullets. List open questions and who owes what at the end.
 ```
+
+To have work happen without typing anything, give a shape a [job on a schedule](/tasks#give-a-shape-a-job-or-a-goal).
 
 #### Use a custom command
 
@@ -115,11 +123,11 @@ To drop a command before sending, select the remove button on its chip. A comman
 2. Select the command name to read its instructions, then **Save as custom command**. To save directly, select **+** on the command.
 3. Type **/** in the message box. Your copy appears under **Your custom commands**.
 
-Your copy is independent. Editing it leaves the original unchanged. If you already have a command with that name, the existing one stays in place. Older messages without the instructions have no **+** button.
+Your copy is independent. Editing it leaves the original unchanged. If you already have a command with that name, the existing one stays in place. Older messages without the instructions have no **+** button, so ask the sender to paste the text.
 
 #### Edit or delete a custom command
 
-Open the **Custom commands** list from **Manage custom commands →**. Select the command in **Saved**, then the pencil to edit it. Choose **Save changes**. Select the trash icon to delete one. Deleting takes effect right away, with no confirmation step.
+Open the **Custom commands** list from **Manage custom commands →**. Select the command in **Saved**, then the pencil to edit it. Choose **Save changes**. Select the trash icon to delete one. Deleting takes effect right away, with no confirmation step. Copy the instructions first if you might want them back.
 
 #### Custom command limits
 
@@ -135,7 +143,7 @@ Open the **Custom commands** list from **Manage custom commands →**. Select th
 
 ## Send a follow-up while a shape works
 
-Send a short text message to the same shape in the same chat or [thread](/threads). For example, while it looks for dinner spots, add “We need a place open after 9.” Your message posts right away.
+Send a short text message to the same shape in the same chat or [thread](/threads). For example, while it looks for a dentist, add “Only ones open on Saturday.” Your message posts right away.
 
 If your follow-up calls for a reply, a shape working on your request can use it at the [next step](/chat-and-agent-modes#see-what-a-shape-did), such as when a search finishes. If you’re just chatting or the shape has no steps left, it replies separately.
 
@@ -143,9 +151,9 @@ Other people’s requests, attachments and commands stay separate. Messages betw
 
 ### Ask a shape to stop
 
-If you asked for the work, send “Stop working” in the same chat or thread. In a group, mention the shape you asked.
+If you asked for the work, select **Stop** where **Send** usually is, or send “stop” in the same chat or thread. In a group, mention the shape you asked.
 
-The shape can stop before its next step. A step already underway can finish, and stopping won’t undo completed actions.
+The shape can stop before its next step. A step already underway can finish, and stopping won’t undo completed actions. To change or cancel one, ask: “Cancel the booking you just made.” The shape does what the booking allows.
 
 ### Find a message you queued
 
@@ -153,7 +161,7 @@ We removed **Queue** so you can send a correction while the shape still has time
 
 If you had messages waiting in a private DM with a shape, sign in to the same account in the same browser. Reopen the DM with an empty message box and no attachments. The saved messages appear together as one draft for you to review.
 
-The draft won’t send on its own. Group chats don’t restore queued messages.
+The draft won’t send on its own. In a group chat, where queued messages aren't restored, send the message again.
 
 ## Keyboard shortcuts
 
@@ -181,7 +189,7 @@ To open **Settings** in a new tab, Cmd-click (Mac) or Ctrl-click (Windows) it. L
 - **Reply:** swipe left on a message.
 - **Message actions:** tap ⋯ on the message. Press and hold a message for actions and reactions, then choose **Select text** to select its text.
 - **New line:** the Return key adds a new line. Tap Send to send.
-- **Take a photo:** open the composer's **+** menu → **Take photo**.
+- **Take a photo:** select **+** beside the message box → **Take photo**.
 - **Chat actions in the sidebar:** swipe a chat to reveal its ⋯ menu.
 - **Reactions:** use the quick reaction strip under a message, or **+** for the full picker.
 
