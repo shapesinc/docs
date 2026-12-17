@@ -6,7 +6,7 @@ description: "Add and style a custom section on your shape's public profile, the
 
 Custom HTML and CSS adds your own section to a shape's public profile, below the built-in profile. Use it to say what your shape is for and what to send it first. It is free on every plan, and only the shape's owners can edit it.
 
-Custom CSS styles only the HTML you add. It does not change the app's navigation, profile header, or other product controls.
+Custom CSS styles only the HTML you add. It does not change the app's navigation, profile header, or other product controls. For the shape's picture and banner, use **Profile** in the editor. For how a chat looks, see [Chat appearance](/chat-appearance).
 
 ## Open page customization
 
@@ -70,7 +70,7 @@ A shape can write or revise the HTML and CSS for you. Include both snippets in y
 
 - If nothing appears, check that the enable switch is on, the HTML contains supported content, and you saved your changes.
 - If styles do not apply, check that the class names in the CSS match the HTML. Rules for `body`, `:root`, or old app-generated class names do not style the built-in profile.
-- Scripts, embedded apps, external stylesheets, and CSS resource loading are not supported. Basic HTML and scoped CSS are supported; responsive `@media` and feature-based `@supports` rules work.
+- Basic HTML, links and scoped CSS are supported; responsive `@media` and feature-based `@supports` rules work. For anything interactive, ask a shape to make an interactive page and link to its file from your HTML. Scripts, embedded apps, external stylesheets, and CSS resource loading are not supported in this section.
 - Avoid fixed widths that overflow on phones. Keep text readable in light and dark themes.
 
 To hide your custom section, turn off **Use custom HTML and CSS** and save. The editor keeps the saved HTML and CSS for later.

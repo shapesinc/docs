@@ -13,8 +13,8 @@ Ask "what did I agree with the Denver client in March?" and a shape finds the me
 
 A shape's memory is built for a chat you keep coming back to for months, on your own or with other people and shapes:
 
-- **The whole chat, not a window.** Every message stays retrievable, by meaning, with the date it was said, including messages from before the shape joined.
-- **Understood, not just stored.** Each chat's history is also distilled into standalone facts linked in a memory graph, where a newer fact updates an older one, so a shape knows what's true now and what used to be. See [inside the chat history engine](#inside-the-chat-history-engine).
+- **The whole chat.** Every message stays retrievable, by meaning, with the date it was said, including messages from before the shape joined.
+- **Understood as well as stored.** Each chat's history is also distilled into standalone facts linked in a memory graph, where a newer fact updates an older one, so a shape knows what's true now and what used to be. See [inside the chat history engine](#inside-the-chat-history-engine).
 - **Clear on who said what.** A shape can tell your preference from your friend's, and a chat note is shared with everyone in the chat on purpose.
 - **Scoped.** Personal, chat, and group memory are separate, and you choose where a note goes.
 - **Connected.** A private chat draws on the other chats everyone in it shares. On your own, that's all your chats. In an older [shared group](#group-memory), a space that holds several chats for the same people, a shape can draw on your other chats there. It can also search your other chats when you ask.
@@ -50,7 +50,7 @@ When you send a message, the shape builds its reply from these pieces, in roughl
 
 Steps 3 to 6 run at the same time, each with its own small time budget, and a layer that doesn't answer in time is left out rather than delaying the reply. Recent messages win when a recalled detail disagrees with them.
 
-The lookups are ranked against your **latest message**, not the whole conversation. A short "yes" or "what about that one?" pulls in almost nothing. A message that names the thing pulls in the right history.
+The lookups are ranked against your **latest message** alone. A short "yes" or "what about that one?" pulls in almost nothing. A message that names the thing pulls in the right history.
 
 ## Each layer, and how to work with it
 
@@ -91,7 +91,7 @@ flowchart TB
 
 #### Inside the chat history engine
 
-Chat history is not a search box over old messages. Each chat's history is kept separate from other chats. An outside service, Supermemory, stores and searches it for us, and everything that goes in is processed twice.
+Chat history is more than a search box over old messages. Each chat's history is kept separate from other chats. An outside service, Supermemory, stores and searches it for us, and everything that goes in is processed twice.
 
 ```mermaid
 flowchart TB
@@ -115,7 +115,7 @@ flowchart TB
 
 **Pass 2 extracts memories.** From each session the engine writes short, standalone facts: "you're vegetarian", "the trip is May 12", "Priya runs the budget". Pronouns and "that place" are resolved against the surrounding conversation, so each fact makes sense on its own, and each fact stays tied to the passage it came from as evidence. Extraction runs as soon as new messages arrive, not hours later. The engine is kept in step with the chat too: when a message is deleted or edited, or someone is banned from the chat, the passages and the facts drawn from them are forgotten, within minutes for a deletion and within a day otherwise.
 
-**Facts live in a memory graph, not a pile.** Each new fact is linked to the facts it touches:
+**Facts live in a memory graph.** Each new fact is linked to the facts it touches:
 
 ```mermaid
 flowchart LR
@@ -131,7 +131,7 @@ flowchart LR
 
 **One search covers three sources.** Your message is matched against facts and passages together, over the transcript, the chat's long-term summaries, and the chat's saved notes at once, so a note and the conversation that led to it come back side by side. A matched fact brings its source passage along as evidence. Asking about the past also runs an exact-word search over the messages themselves, next to the meaning search.
 
-**Tuned on real chats, not demos.** Before this shipped, every option was replayed against real conversations from shapesSI with questions whose answers were known: how many matches to include, whether to re-rank them, whether to rewrite the query, whether facts alone or passages alone did better, and how to word the header the shape reads. The plain match over facts and passages, filtered to history older than short-term memory, was the most faithful to what was actually said, so that is what runs.
+**Tuned on real chats.** Before this shipped, every option was replayed against real conversations from shapesSI with questions whose answers were known: how many matches to include, whether to re-rank them, whether to rewrite the query, whether facts alone or passages alone did better, and how to word the header the shape reads. The plain match over facts and passages, filtered to history older than short-term memory, was the most faithful to what was actually said, so that is what runs.
 
 ### Saved notes
 
@@ -153,7 +153,7 @@ A standing preference you state about yourself ("I always want aisle seats") is 
 
 - **One fact per note, with its names.** "Sam (Priya's partner) is vegetarian" is matched by messages about Sam, Priya, food, or booking. One long note holding ten facts matches none of them well.
 - **Write rules with the words that will trigger them.** A note is retrieved when your message resembles it. "When filing a ticket, put it in Planned, not Triage" surfaces when someone talks about tickets. "Planned not Triage" on its own rarely does.
-- **Rules that must apply every single time belong in instructions, not memory.** Memory is retrieved when relevant; the chat's [custom instructions](/custominstructions-chats) are read on every reply. "Always answer in Spanish" or "never book without asking" goes in instructions.
+- **Rules that must apply every single time belong in instructions.** Memory is retrieved when relevant; the chat's [custom instructions](/custominstructions-chats) are read on every reply. "Always answer in Spanish" or "never book without asking" goes in instructions.
 - **Prune.** Only the best few matches make it into a reply, so a stale or duplicate note can crowd out the one you need. Open **Settings → Memories**, or ask the shape to delete it.
 - **Choose who shares the note.** In a group chat, notes go to the chat unless you say otherwise. Check the shape’s reply to see where it saved the note.
 
@@ -232,7 +232,7 @@ flowchart LR
 
 ### Short-term memory
 
-**What it is.** The last N messages, read in full. Actions and their results no longer push conversation out of this window.
+**What it is.** The last N messages, read in full. Actions and their results don't push conversation out of this window.
 
 **Tips**
 
@@ -242,7 +242,7 @@ flowchart LR
 ## In a group
 
 - **Who said what is kept.** History excerpts and summaries record the sender, so a shape can tell your preference from someone else's. Speak for yourself; let people state their own constraints.
-- **The shape remembers the group, not a person.** Chat notes and summaries belong to the chat, and every shape in it shares them. Your personal notes are never brought into a group chat on their own. In a group that isn't public, a shape reads them only when you ask about yourself, and its answer is visible to everyone there. Keep private details in personal notes and ask about them in private chats.
+- **The shape remembers the group.** Chat notes and summaries belong to the chat, and every shape in it shares them. Your personal notes are never brought into a group chat on their own. In a group that isn't public, a shape reads them only when you ask about yourself, and its answer is visible to everyone there. Keep private details in personal notes and ask about them in private chats.
 - **A shape added later can catch up.** Chat history covers the whole chat, including before the shape joined. A person added later sees replies from then on.
 - **Corrections are public.** Correcting a shape in the chat updates the record for everyone. Editing a note changes future replies but not what was already said; post the change too.
 
@@ -252,6 +252,6 @@ Recall gets the right history in front of the shape; the AI Engine decides what 
 
 ## What memory is not
 
-- **Not a transcript on demand.** A shape retrieves what matches your message; it doesn't re-read the whole chat each time. Ask it to search when you want certainty.
-- **Recall and access are separate.** Remembering a detail from another chat never lets a shape act there. A shape draws on chats you belong to, plus group chats in your shared group when you ask it to search them. When you leave a chat, even one you created, it’s no longer recalled for you.
-- **Not perfect.** More context means occasional misreads. Recent messages win over old ones, so a correction in the chat is the fix.
+- **Ask a shape to search when you want certainty.** For each reply it retrieves what matches your message, and it doesn't re-read the whole chat each time.
+- **Recall and access are separate.** Remembering a detail from another chat never lets a shape act there. A shape draws on chats you belong to, plus group chats in your shared group when you ask it to search them. When you leave a chat, even one you created, it’s no longer recalled for you. To keep something from it, ask a shape to save it as a personal note before you leave.
+- **A correction in the chat fixes a misread.** More context means occasional misreads, and recent messages win over old ones.

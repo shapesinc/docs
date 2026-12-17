@@ -37,7 +37,7 @@ If you set up only one, [have it keep an eye out](#keep-an-eye-out). If you keep
 
 ### How every task works
 
-- **You start it.** A shape schedules work because you asked, or said yes when it offered. See [Why doesn't my shape message me first?](/faq/why-doesnt-my-shape-message-me-first)
+- **You start it.** A shape schedules work because you asked, or said yes when it offered. A shape that works out what matters and comes to you first, with nothing asked, is in early access and not out to everyone yet. Today, say it once and it's scheduled. See [Why doesn't my shape message me first?](/faq/why-doesnt-my-shape-message-me-first)
 - **The result posts in the chat where you asked,** unless you name another chat you're in. Everyone who can read that chat can read the result, so ask in a private chat when it's private. Place reminders are the exception: they stay on your device.
 - **A task runs as you.** It uses your connected apps, your permissions and your credits. A scheduled run doesn't pay or book in a connected app. It waits for you in the chat. See [What a run does without you](#what-a-run-does-without-you).
 - **Reminder messages are free.** If a reminder also calls your phone, the call uses your [calling time](/phone-calls#cost-and-limits), or credits on Premium. Other runs are replies: free on a free AI Engine, [credits](/credits) on a paid one.
@@ -83,7 +83,7 @@ If **Place reminders** appears in **Settings** → **Tasks** on your iPhone, iPa
 
 Your device checks for arrival within 200 m, including when you're already there. It sends one generic alert that hides both the place and the message. Open **Place reminders** to read it. Your device discards the place after arrival.
 
-Select a pending reminder to edit it or choose **Cancel reminder**. You can keep up to 20 active reminders and 100 total on this device. Signing out or switching accounts deletes them. Shapes can't read or manage these reminders. Your location personalization setting stays the same.
+Select a pending reminder to edit it or choose **Cancel reminder**. You can keep up to 20 active reminders and 100 total on this device. Signing out or switching accounts deletes them. They stay on your device, so shapes can't read or manage them. For a reminder a shape manages, ask in a chat for one at a set time. Your location personalization setting stays the same.
 
 ### The reminder didn't go off
 
@@ -97,7 +97,7 @@ A watch checks one thing on a schedule and posts when there's news. Ask in the c
 Check this booking page every hour for an appointment before the 20th: [link]. Tell me the moment one opens, then stop.
 ```
 
-This works when the page shows open times without signing in.
+This works when the page shows open times without signing in. For a page behind a sign-in, [connect Chrome on a computer](/websites-and-purchases#connect-your-browser), open the site from this chat once, and keep Chrome open. Scheduled checks then run there, and you can still ask from your phone. If Chrome is closed when a check runs, it uses the cloud browser, which isn't signed in.
 
 ```text wrap
 Watch my email for a reply from the insurance company about my claim. Tell me what they said and stop watching.
@@ -111,7 +111,7 @@ A watch can read your connected Gmail or GitHub, or upcoming flights on your Goo
 
 - **How often:** hourly unless you ask for another pace. See [Limits](#limits).
 - **When nothing changed:** it usually stays quiet. A watch that runs often may send a brief still-watching note after about 12 quiet hours.
-- **What it won't do:** a watch for one thing on your Gmail, GitHub or calendar only tells you. It doesn't reply, book or change anything by itself. [Keep an eye out](#keep-an-eye-out) does a little more: it can save a draft reply and check you in for a flight.
+- **To have it act:** ask for the action on a schedule, called a [job](#set-up-an-ongoing-job), such as "every morning, reply to any new invoice email with the payment date." Keep the message that set it up: deleting it stops the sends. A watch for one thing on your Gmail, GitHub or calendar only tells you. It doesn't reply, book or change anything. [Keep an eye out](#keep-an-eye-out) does a little more: it can save a draft reply and check you in for a flight.
 - **In a group chat:** other members can read the updates. That doesn't give them access to your inbox or accounts, and they don't need to connect anything.
 
 In **Settings** → **Tasks**, watches are marked **Watching for updates**. To confirm one was set up, check there or ask the shape.
@@ -235,7 +235,7 @@ Most runs happen while you're asleep or busy. What you asked for when you set on
 | Searches, reads, writes and posts in the chat | Goes ahead |
 | Sends, replies, archives or deletes in a connected app | Only if your request asked for it |
 | Pays, buys, books, shares access or changes permissions in a connected app | Doesn't. It waits for you in the chat |
-| Touches an app set to [**Read-only**](/connected-apps#make-an-app-read-only) | Looks. Can't send, change or delete |
+| Touches an app set to [**Read-only**](/connected-apps#make-an-app-read-only) | Looks. Can't send, change or delete until you turn **Read-only** off |
 
 So "every Friday, draft my status update" writes a draft, and "every Friday, email my status update to Priya" sends it. Say "show me first" if you want to check it.
 
@@ -262,7 +262,7 @@ A shape writes each line when it finishes, from the steps that really worked. On
 
 ### Pause a routine
 
-A repeating schedule has **Pause** next to **Cancel**. While it's paused, the row shows **· Paused** and nothing runs. Select **Resume** to pick up at the next scheduled time; missed times aren't made up. You can also ask the shape: "pause my morning briefing." Its reminder card then reads **Reminder paused**. Watches can't be paused, only canceled.
+A repeating schedule has **Pause** next to **Cancel**. While it's paused, the row shows **· Paused** and nothing runs. Select **Resume** to pick up at the next scheduled time; missed times aren't made up. You can also ask the shape: "pause my morning briefing." Its reminder card then reads **Reminder paused**. To pause a watch, cancel it and ask for it again when you want it back: watches have **Cancel** only.
 
 A shape can also pause a routine itself when it keeps running and nobody has written in or opened its chat for a long stretch. It posts one message with what it found last. Say "resume" to start it again, or "cancel it" to stop it for good.
 
@@ -314,7 +314,7 @@ If you're the one emailing the venue, the shape can watch your connected Gmail a
 Check my email hourly for the venue's reply. Tell this chat when the venue answers, summarize the available dates and quoted price, then stop watching.
 ```
 
-Your friends read the update without a Gmail connection of their own and without access to your inbox. The watch does not send the venue a reply unless you ask for that separately and it's supported.
+Your friends read the update without a Gmail connection of their own and without access to your inbox. When the update arrives, tell the shape what to answer, and it sends the reply from your Gmail. The watch only reports.
 
 ## Review messages for missed requests
 
@@ -324,7 +324,7 @@ Choose the app and bring in only messages you have permission to use.
 
 | App | What to use |
 | --- | --- |
-| Telegram | In Telegram Desktop, open one private chat or private group and choose **Export chat history**. Select JSON and open the resulting `result.json`. Full account exports aren't supported. |
+| Telegram | In Telegram Desktop, open one private chat or private group and choose **Export chat history**. Select JSON and open the resulting `result.json`. Export one chat at a time: full account exports aren't supported. |
 | WhatsApp | Open the chat and choose **Export chat** → **Without media**. Extract the `.txt` file first if you get a ZIP. Use an Android or iPhone export with numeric dates. If the chat blocks exports, leave it out. |
 | Messages on Mac | Copy the text you want to review from one conversation and paste it into **Review messages**. |
 
@@ -339,7 +339,7 @@ The review uses question marks and common English phrases to suggest requests. *
 3. Choose a due time.
 4. Select **Save follow-up**. Your note, the app name and the due time appear in **Tasks** for your account only.
 
-Check **Tasks** to see what's due. A private follow-up doesn't send an alert, post in a chat or contact anyone.
+Check **Tasks** to see what's due. A private follow-up doesn't send an alert, post in a chat or contact anyone. For an alert, ask a shape for a reminder at the same time.
 
 Select **Clear review** to discard the local copy. To check newer messages, bring in a fresh export or selection. Clearing the review leaves saved follow-ups in **Tasks**. Select **Remove** on a follow-up to delete it.
 
@@ -370,14 +370,14 @@ A chat that moves to Archive on its own because it went quiet keeps its schedule
 **Watches**
 
 - Watches normally check hourly unless you ask for another cadence. A watch you set to run faster slows to hourly after two quiet hours, and to every two hours between 11 p.m. and 7 a.m. Daily, weekly, and monthly schedules keep their calendar cadence.
-- Watches are periodic checks, not a continuous live feed.
+- A watch checks at intervals. To have a shape act the moment something happens in another app, set up a rule called a [hook](/hooks#send-events-from-other-apps).
 
 **When a run can't finish**
 
 - Future runs still need the creator's chat membership, app access, and any required usage allowance or credits. A task being scheduled does not guarantee that every later run can complete.
 - If a run is blocked because today's free browser time or web searches ran out, it can try once more after the allowance renews at midnight UTC (7 p.m. Eastern in winter, 8 p.m. in summer). If that would be overnight for you, it waits until 7 a.m. your time.
 - A repeating schedule that fails 10 times in a row, over a day or more, stops. Fix what's missing and ask for it again.
-- A schedule set up before November 5, 2026 can't post in another chat or call you. Ask for it again.
+- To have a schedule from before November 5, 2026 post in another chat or call you, ask for it again. Older schedules do this less reliably.
 
 **Message reviews**
 

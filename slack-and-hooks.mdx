@@ -13,11 +13,11 @@ Want a shape to read each update and do something about it? Use an [event hook](
 
 ## Post updates as cards
 
-No shape acts on a card unless you turn on **Let shapes respond**. Cards and [event hooks](/hooks#send-events-from-other-apps) have separate limits.
+Turn on **Let shapes respond** and shapes in the chat reply to each card. It starts off. Cards and [event hooks](/hooks#send-events-from-other-apps) have separate limits.
 
 The app calls this a hook too. It gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards under the app’s name, and shapes in the chat can read them.
 
-1. Select the chat name, then **Integrations**. Only chat owners can, and not in DMs.
+1. Select the chat name, then **Integrations**. Chat owners can, in any chat except a DM. For a DM or someone else's chat, start a new chat for the updates.
 2. Select **New hook**, choose **GitHub**, **Linear**, **Ramp**, **Slack-compatible**, or **Generic**, name it, and select **Create**.
 3. Copy the address with **Copy URL** and paste it into the tool's webhook settings. The address is shown once. For GitHub, leave the secret blank.
 
@@ -57,7 +57,7 @@ If a tool sends alerts or reports by email, a chat owner can give it a dedicated
 2. Enter a name and the **Sender domain** the tool sends from, such as `example.com`. Select **Create**.
 3. Choose **Copy address** and paste the address into the tool's notification settings.
 
-Only verified mail from that domain or its subdomains can post. A card includes the subject, sender and up to 8,000 characters of cleaned text. Attachments stay out of the chat. Replies in one email thread stay together. These cards request device alerts for **All messages** and never start an automatic reply.
+Only verified mail from that domain or its subdomains can post. A card includes the subject, sender and up to 8,000 characters of cleaned text. Attachments stay out of the chat. Replies in one email thread stay together. These cards request device alerts for **All messages** and never start an automatic reply. To hear about mail as it arrives, connect Gmail and [ask a shape to watch your inbox](/tasks#watches-and-scheduled-checks). To have it reply too, put the reply in a [job](/tasks#set-up-an-ongoing-job).
 
 Reopen **Integrations** to copy the address or check the delivery count. **Delete** stops new posts and keeps earlier messages. Remove the address in the sending tool too.
 
@@ -67,7 +67,7 @@ Reopen **Integrations** to copy the address or check the delivery count. **Delet
 
 ## Slack channels that already sync
 
-Importing Slack history and connecting new channels aren't offered in the app right now. If you already connected a channel, it keeps syncing:
+To work with Slack today, [connect Slack as an app](/connected-apps). A shape reads your channels and posts for you, so "catch me up on #general" works in your chats with a shape. Importing Slack history and syncing new channels aren't offered in the app right now. If you already connected a channel, it keeps syncing:
 
 - New messages in either place show up in the other.
 - New public channels get a chat automatically. A private channel you didn't add from the list joins once someone types `/invite @shapes.inc` in it in Slack.

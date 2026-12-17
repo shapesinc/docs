@@ -38,11 +38,11 @@ shapesSI sends every engine short test replies on a schedule. An engine that fai
 - **The provider is returning errors:** its servers fail the test reply.
 - **The provider is rate-limiting:** it's turning away requests because it's busy.
 - **Not answering in time:** the test reply doesn't finish in time.
-- **The provider stopped serving it:** the engine is no longer offered.
+- **The provider stopped serving it:** the engine is no longer offered. When it leaves the list, chats set to it move to a current engine on their own.
 - **Doesn't answer a normal chat message:** the engine is built for another job, such as pulling data out of text.
 - **Failed only some test replies:** it answers some of the time. An engine has to pass every test reply.
 
-shapesSI can't fix an engine on the provider's side. Pick another engine while it's Unstable; your chat keeps its history.
+While an engine is Unstable, pick another one for the chat; your chat keeps its history. A reply that fails on its engine is [retried on another](/aienginecheatsheet#fallback-engine) that isn't pricier. The fix has to come from the provider's side, and the label clears on its own once the engine passes.
 
 ## Related
 
