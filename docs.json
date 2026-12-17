@@ -1,9 +1,9 @@
 {
   "seo": {
     "metatags": {
-      "og:title": "shapesSI Docs: Superintelligence for your life",
-      "og:description": "It figures you out, then makes the parts of your life that matter to you better. Start here.",
-      "og:image": "/images/shapessi-docs-share-image.png",
+      "og:title": "shapesSI Docs: Superintelligence for your work and life",
+      "og:description": "AI that figures you out, then makes your life better, at work and everywhere else.",
+      "og:image": "/images/shapessi-docs-work-and-life-share-image.png",
       "og:url": "https://docs.shapes.inc"
     }
   },
@@ -42,7 +42,7 @@
         ]
       },
       {
-        "group": "For your life",
+        "group": "What to ask for",
         "pages": [
           "get-the-most-out-of-shapes-inc",
           "ai-at-work",

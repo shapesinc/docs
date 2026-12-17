@@ -15,10 +15,12 @@
 
 # Product positioning
 
-- Use the current homepage language: **Superintelligence for your life.** **It figures you out, then makes your life better.** Do not invent replacement positioning.
-- Speak to one person: "you" and "your", with examples from a single life (job, money, health, people, time off). Other people are a supporting ability, never the headline.
+- Use this language: **Superintelligence for your work and life.** **AI that figures you out, then makes your life better, at work and everywhere else.** Do not invent replacement positioning.
+- "Life" alone reads as outside work. In a title, description, heading or link preview, name work too. Give examples from a job first, then money, health, people, time off and home. On Example requests, the job has the most requests of any part.
+- Never start a title, description, heading or bold lead-in with "It" unless the thing it means is named just before it on the same line. Read the line alone, out loud: if a friend would ask "what does?", name the shape.
+- Speak to one person: "you" and "your", with examples from one person's week (job, money, health, people, time off). Other people are a supporting ability, never the headline.
 - Say "a shape is an AI agent on your side". **Group assistant** stays only on pages about group chats.
-- The whole idea is explained once, on `on-your-side.mdx`. Link to it instead of repeating the story. Requests for each part of a life live on `get-the-most-out-of-shapes-inc.mdx` (`#your-job`, `#your-money`, `#your-health`, `#your-looks`, `#your-people`, `#your-time-off`, `#your-home`).
+- The whole idea is explained once, on `on-your-side.mdx`. Link to it instead of repeating the story. Requests for each part live on `get-the-most-out-of-shapes-inc.mdx` (`#your-job`, `#your-money`, `#your-health`, `#your-looks`, `#your-people`, `#your-time-off`, `#your-home`).
 - Be exact about initiative. A shape watches what someone asked it to watch, runs schedules and reacts to hooks. It doesn't message out of nowhere, so never promise "before you ask".
 - **New chat** is the primary starting action. Creating or customizing a shape is optional, and is never required before starting a chat.
 - Public Featured, tag, fandom, article-acquisition, and browse/search catalogs are gone and aren't coming back. Do not recommend them. Preserve direct shape links, existing chats, and the current owned/recent picker behavior.
@@ -134,7 +136,7 @@ Use the sections a page needs, in this order, with these names. Don't add an emp
 - Copy-paste templates live in the **Prompt library** (`prompt-library*.mdx`): souls, example chats and knowledge, styles and presets, chat instructions, and in-chat prompts. The two guides explain why; the library holds the templates.
 - **Popular prompts** (`popular-prompts*.mdx`) collects prompts from the broader AI community, adapted for shapesSI: `{shape}` and `{user}` as the only variables, and the terminology rules above. On these pages, never name other AI apps, labs, models, or the people and publications a prompt came from, and add no citations or footnotes: say a technique comes from the broader AI community, and keep all the information on our page (Anushk, December 6, 2026). Apps a shape connects to, such as Gmail or Slack, are still named where a feature needs them. Leave out explicit material and prompts that try to bypass a model's safety rules.
 - Keep prompt pages current. Review them against how the newest engines behave, and update the "Last reviewed" line on `popular-prompts.mdx`. Remove tricks written for older engines (capital-letter rules, forced "think step by step", expert-title openers, tipping or threats, long word-ban lists), or show one only beside what replaces it. Check every product claim on these pages (limits, labels, defaults) against the product before each review. A chat can use engines with and without **Reasoning**, so don't state what "engines" do as a blanket fact, and say where a prompt goes (**Soul**, **Response style**, **Your preset**, the chat's **Instructions**, or a message) for every template.
-- The Welcome page is a task chooser: one-sentence definition, requests to copy, three ways to start, the parts of a life, who's in charge, then topics. At most six cards in a grid, each titled with what the reader wants to do.
+- The Welcome page is a task chooser: one-sentence definition, requests to copy, three ways to start, what people want help with, who's in charge, then topics. At most six cards in a grid, each titled with what the reader wants to do.
 - Card grids use `<Columns cols={n}>`. Hub pages prefer a short list of links with reasons over cards.
 - FAQ answers open with the answer in the first sentence and end with one plain line pointing to Help Me. No closing `<Tip>`, no "Back to FAQ" link; the breadcrumb does that.
 - No "In this guide", "Overview" or "Introduction" headings, and no summary section that repeats the page.
