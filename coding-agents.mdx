@@ -16,13 +16,24 @@ A shape hands the coding work to Codex or Claude Code, keeps track of it and bri
 
 A repository is the folder that holds a project's code. A pull request is a proposed change that someone reviews before it goes in.
 
+To run your first task on your own computer:
+
+1. [Connect the computer](/connect-your-computer) and keep it on.
+2. [Sign in to Codex or Claude Code](#sign-in-to-codex-or-claude-code) on it.
+3. Send a request that only looks, such as this one. The [task card](#follow-a-coding-task) shows how it's going.
+
+```text wrap
+Use Claude Code on my computer. Read the project in Documents/my-site and tell me how to run it. Don't change anything.
+```
+
 ## Hand coding work to Codex or Claude Code
 
 Shapes can hand parts of a task to Codex or Claude Code on your computer. Ask for one by name, or let the shape choose. The result comes back in the task card and the shape's summary.
 
 When the agent is ready, the shape gives it your request and the details it needs from the chat, leaving out small talk. The shape doesn't read your files first, plan the work for the agent, or add limits you didn't ask for. Your agent uses your usual setup.
 
-- **Your settings:** your Claude Code or Codex sign-in, settings and permission mode. Claude Code asks in the chat only when [those settings call for it](#approve-what-the-agent-asks).
+- **Your settings:** your Claude Code or Codex sign-in, settings and permission mode. If you've never chosen a permission mode, Claude Code decides most steps itself, including changes outside the task's folder. It asks in the chat only when [your settings call for it](#approve-what-the-agent-asks).
+- **Who sees it:** everyone in the chat can read the result. Use a private chat for private code.
 - **Your folders:** it edits where the task needs, including other folders and repositories on that computer.
 - **Your images:** images you attach to the request go to the agent with it.
 

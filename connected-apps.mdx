@@ -7,13 +7,13 @@ sidebarTitle: "Connected apps"
 
 A shape reads and works in the apps you connect: the email from your kid's school, the calendar that says you're free Thursday, the doc with the numbers. It finds the thing, drafts the reply and sends it when you say so, and you don't copy anything into the chat.
 
-Connect your email first. It's the fastest way for a shape to see what's going on in your life, and you can make it [read-only](#make-an-app-read-only). If you use Outlook, search for it in **Connected apps**: a shape can search, read and draft your email and events there. [Watches](#let-a-shape-keep-an-eye-on-gmail-calendar-or-github) with built-in email checks work with Gmail.
+Connect your email first. It's the fastest way for a shape to see what's going on in your life, and you can make it [read-only](#make-an-app-read-only). If you use Outlook, search for it in **Connected apps**: a shape can search, read and draft your email and events there. [Keeping an eye on your inbox](#let-a-shape-keep-an-eye-on-gmail-calendar-or-github) reads Gmail, not Outlook.
 
 ```text wrap
 Go through my email from the last two weeks and tell me who I still owe an answer. Draft the replies. Don't send them.
 ```
 
-Your connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), and for watches or tasks you set up. In a group chat, a shape can use your connected apps for a task someone else there asks for, after it checks the request and the answer. You can [limit that or turn it off](#review-or-change-shared-access).
+Your connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), and for watches or tasks you set up. In a group chat, a shape can use your connected apps for a task someone else there asks for. It checks the request before it opens the app, and the answer before it posts. You can [limit that or turn it off](#review-or-change-shared-access).
 
 A clear request is the go-ahead, such as "email Sam that I'm running late." The shape asks when an important detail is missing or a service requires approval.
 
@@ -75,7 +75,7 @@ Turn on **Read-only** for an app when you want shapes to look but never change a
 1. Open **Settings** → **Connected apps** and open the app.
 2. Turn on **Read-only**, for example on Gmail: "Shapes can read and search Gmail, but can't send, create, change or delete anything."
 
-The app then shows **Read-only** next to **Connected**. Shapes can still read, search, and download from it, but every send, saved draft, create, change, and delete is refused before it runs, in every chat, including scheduled tasks and watches.
+The app then shows **Read-only** next to **Connected**. Shapes can still read, search, and download from it, but anything that would send, save a draft, create, change or delete is refused before it runs, in every chat, including scheduled tasks and watches.
 
 - It covers every account of that app, including accounts you add or reconnect later.
 - You can turn it on before you connect, so "connect my Gmail, but read-only" holds from the first sign-in.
@@ -143,7 +143,7 @@ In a group, people can read the reply even if they can't open the email. Ask abo
 ### Find a time for a study group
 
 1. Each person who wants their calendar checked connects their own calendar and asks the shape for their availability in the group chat. Others can type the times they are free.
-2. Ask the shape to compare the availability people have shared and suggest a time. Connecting your calendar does not let another member inspect it; the availability you post is visible in the chat.
+2. Ask the shape to compare the availability people have shared and suggest a time. Another member can't open your calendar, but a shape can use it for a task they ask for here. You can [limit that or turn it off](#review-or-change-shared-access).
 3. After the group chooses, one person can explicitly ask the shape to add the event to that person's connected calendar, naming the time and intended invitees. Check the created event and its details in the calendar; a suggested time or drafted invitation is not a saved event.
 
 ### Keep a project plan in a shared app
@@ -312,7 +312,7 @@ Asking a shape how to disconnect, or what happens if you do, gets an answer; it 
 
 ## Privacy and trust
 
-- **Personal accounts stay yours.** Your personal connection is used for your requests and authorized scheduled work. Other members don't gain it by joining the chat; routine help for a teammate follows your **Shared access** settings.
+- **Personal accounts stay yours.** Your personal connection is used for your requests and scheduled work, and for a task someone else in a group chat asks for if your **Shared access** settings allow it. Other members don't gain it by joining the chat; routine help for a teammate follows your **Shared access** settings.
 - **Say what action you want.** Examples open as drafts. Specify whether you want a draft or an action completed; an explicit request can authorize the action without a second confirmation. Check the returned result. To review every send first, set an [ask-first rule](#ask-before-sending).
 - **Limit an app to reading.** Turn on [Read-only](#make-an-app-read-only) and nothing in that app is sent, created, changed, or deleted, from any chat or scheduled task.
 - **Account details stay hidden.** Account emails show only when you open **Accounts**, and shapes refer to accounts by nickname.
