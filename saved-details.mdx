@@ -5,17 +5,9 @@ description: "Save, review, edit, or remove the private details that purchases, 
 keywords: ["Saved details", "passport", "passport number", "address", "travel details"]
 ---
 
-Saved details store your information so purchases, travel bookings, and supported forms can reuse it. They are optional: you can chat and buy Premium without saving them.
+Saved details are the things every form asks for: your name, address, phone, passport number. Save them once and shapes use them when they book or buy for you, so you're not hunting for your passport at checkout.
 
-## Plan together, fill in your own details
-
-For a family trip, everyone can discuss the itinerary in one chat while keeping travel-document details out of the conversation:
-
-1. Ask the shape to compare the group's travel options. Agree on the people travelling and the itinerary in the chat.
-2. When a supported booking asks for traveller details, each person reviews and supplies their own information in the private form. Saved details can fill supported fields; the payer fills in children or guests without an account.
-3. Check that the form accepted your details. The shared booking card can show which traveller slots are complete without putting those private details in the chat.
-
-Completing the details is one step in the booking. The payer still reviews the quote and completes the payment flow; check the booking result before treating the trip as booked. See [travel bookings](/websites-and-purchases) for the full flow and its limits.
+They're optional. You can chat and buy Premium without saving any.
 
 ## Add or edit your details
 
@@ -30,15 +22,33 @@ To remove everything, select **Remove saved details**, then **Remove all saved d
 
 ## How forms use them
 
-Supported private forms can fill in your saved details for you to review. Completing an eligible form with **Accept** or **Continue** can save the details you explicitly entered about yourself. Opening or cancelling a form does not submit or save it.
+Ask for the booking or the form, and the shape fills in what it can:
 
-For travel, each person enters their own traveller details; the payer fills in guests. Another person's details are not added to your own saved profile.
+```text wrap
+Find a flight to Boston on Friday morning, one adult, window seat. Fill in my saved details and show me the total before I pay.
+```
+
+Supported private forms can fill in your saved details for you to review. Completing an eligible form with **Accept** or **Continue** can save the details you explicitly entered about yourself. Opening or canceling a form does not submit or save it.
+
+For travel, each person enters their own traveler details; the payer fills in guests. Another person's details are not added to your own saved profile.
 
 The cloud browser can fill the email you saved under **Contact info** when a website asks you to sign in. The site receives your address without it appearing in the chat. See [website sign-ins](/websites-and-purchases#sign-in-to-a-website).
 
 When someone asks a shape in a chat to email you and your account has no email address, the shape sends it to the email in your **Contact info**. The address stays hidden from the shape and the chat. See [Have a shape send email](/connected-apps#have-a-shape-send-email).
 
 For shopping, a shipping address you type in your request is used for that order instead of your saved one. Your saved address's country tells a shape where an order ships when **Let shapes know your approximate location** is off. See [shopping where you are](/websites-and-purchases#shopping-where-you-are).
+
+<span id="plan-together-fill-in-your-own-details" />
+
+### Book a trip for several people
+
+Everyone can discuss the itinerary in one chat while keeping travel-document details out of the conversation:
+
+1. Ask the shape to compare the options. Agree on the people traveling and the itinerary in the chat.
+2. When a supported booking asks for traveler details, each person reviews and supplies their own information in the private form. Saved details can fill supported fields; the payer fills in children or guests without an account.
+3. Check that the form accepted your details. The shared booking card can show which traveler slots are complete without putting those private details in the chat.
+
+Completing the details is one step in the booking. The payer still reviews the quote and completes the payment flow; check the booking result before treating the trip as booked. See [travel bookings](/websites-and-purchases) for the full flow and its limits.
 
 ## What is and isn't saved
 
@@ -58,9 +68,9 @@ When you select **Send**, your answers go to **Saved details** and fill the form
 
 For your own shopping orders, your saved name, phone, and address go straight to the store or shopping service. If a store rejects your address, [correct it privately](/websites-and-purchases#the-store-rejects-your-delivery-address).
 
-A shape can also ask the person who started a task for other details in a question card inside the chat. Only that person gets the fields to fill in; everyone else sees that the shape is waiting. These question cards are separate from your account's **Saved details**, traveller forms, website sign-in cards, and payment cards.
+A shape can also ask the person who started a task for other details in a question card inside the chat. Only that person gets the fields to fill in; everyone else sees that the shape is waiting. These question cards are separate from your account's **Saved details**, traveler forms, website sign-in cards, and payment cards.
 
-- **Ordinary answers** go to the shape so it can continue the task. They can inform its reply to the group.
+- **Ordinary answers** go to the shape so it can continue the task. In a group chat, its reply can draw on them.
 - **Fields marked Private**, such as an API key, are saved encrypted for that shape in that chat for **30 days**. The shape does not see the value, but its **Run Code** work in that chat can use it. That includes work requested by other members of the same chat. This does not make the key available to hosted Codex or Claude Code runs.
 
 When you answer, the shape picks up the request the card was asked on. If you said to do something once you'd answered, such as "start the chats after I fill this in", your answer is the go-ahead; you don't need to ask again.

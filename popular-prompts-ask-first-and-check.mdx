@@ -1,58 +1,94 @@
 ---
-title: "Ask first, then check the work"
-sidebarTitle: "Ask first and check"
-description: "Prompts that make a shape ask questions before it works and check what it made, plus what to send in place of older prompt tricks."
-keywords: ["reverse prompting", "interview me first", "ask clarifying questions", "one question at a time", "rubric", "self-critique", "prompt techniques", "think step by step", "all caps prompts", "outdated prompts"]
+title: "Choose how much a shape asks"
+sidebarTitle: "How much it asks"
+description: "Have it done without a string of questions, or be asked everything first. Prompts for both, and checks for an answer you'll act on."
+keywords: ["do it then tell me", "stop asking questions", "autonomy", "reverse prompting", "interview me first", "ask clarifying questions", "one question at a time", "rubric", "self-critique", "prompt techniques", "think step by step", "all caps prompts", "outdated prompts"]
 ---
 
-These prompts make a shape ask before it starts and check the result before it posts. They come from the broader AI community, and each one is ready to paste.
+Ask for something, put the phone down, and come back to it finished. That's what a clear request gets you, and the first prompts here push it further. The ones after that do the opposite: the shape interviews you before it starts, for work where the details are in your head.
 
-In a group chat, ask everyone to answer in the chat, so the shape works from what the whole group said.
+Most of these come from the broader AI community, and each one is ready to paste.
 
-## Interview me first
+## Do it, then tell me
 
-A shape that asks first gets the details right the first time. Send these as a message, then answer the questions in the chat.
+### For one request
 
-### Restate the task, then wait
+Use it when you know what you want and don't want to be asked about the small parts.
 
-Use it when a request has a format that matters, and you want to catch a misreading before the shape does the work.
+Send in a chat, at the end of your request:
+
+```text wrap
+Do the whole thing without checking with me. Guess the small details, and at the end tell me what you did, what you guessed, and what you couldn't confirm.
+```
+
+Say you put that after "clean up this spreadsheet so my accountant can use it":
+
+> **Sample answer:** Done, it's attached. I merged 14 duplicate rows, fixed the dates, and added a total for each category. I guessed that "AMZ" is Amazon. Three receipts have no amount, and they're marked in yellow.
+
+### For everything you ask
+
+Use it when you'd rather fix one wrong guess than answer ten questions.
+
+Paste into **Your preset**:
+
+```text wrap
+A clear request is my go-ahead. Finish it, then report.
+Look in this chat, my files, my apps, and the web before asking me.
+Ask only when the answer would change the result and you can't find it. Then ask one question, and keep working on the rest.
+End with what you did, what you guessed, and what you couldn't confirm.
+Show me the total before you spend money.
+```
+
+For everyone in one chat, paste it into the chat's **Instructions** and change "me" to the group. For one shape in every chat, use its **Soul**: "`{shape}` treats a clear request as the go-ahead, finishes it, then reports."
+
+### For work that runs while you're gone
+
+Use it when nobody will be there to answer.
 
 Send in a chat:
 
 ```text wrap
-Before you do anything, restate the task in two lines: the job, and the exact format of the answer. Then wait for me to say go.
+I'm away until [time]. Keep going on this until it's done or you're stuck. If one part is stuck, finish the others. Leave me one message with what's finished, what isn't and why, and the decisions waiting for me.
 ```
 
-### Resubmit with a job and a format
+To run it on a schedule, toward a goal, or through coding agents on your computer, see [Keep your AI working while you're away](/run-more-ai).
 
-Use it when the restated plan is right and you are ready to send the real request.
+### What still waits for you
 
-Send in a chat:
+Paying and bookings that cost money wait for your yes, whatever your prompt says. See [What needs your OK](/you-are-in-charge).
+
+To be asked before emails and messages too, tell a shape once:
 
 ```text wrap
-Job: [what the shape should do, with the details that matter]
-Format: [exactly what the answer should look like]
-[your content]
+Never send an email without asking me first.
 ```
 
-### Ask for five clarifying questions
+That rule is saved and checked each time, so it holds better than a line in a soul or a preset. See [Ask before sending](/connected-apps#ask-before-sending).
 
-Use it when you are not sure what the shape needs to know.
+<span id="interview-me-first" />
 
-Send in a chat:
+## Have it ask you first
 
-```text wrap
-Ask me 5 clarifying questions first.
-```
+Some work needs what only you know: a toast, a hard email, a plan for your own week. Send one of these, then answer the questions in the chat. In a group chat, ask everyone to answer there, so the shape works from what the whole group said.
 
 ### Ask for three questions to define the assignment
 
-Use it for a shorter version of the same idea.
+Use it when you have the idea and not the details.
 
 Send in a chat:
 
 ```text wrap
 Ask me three questions to help define your assignment.
+```
+
+### Ask for five clarifying questions
+
+Use it when the job is bigger and you are not sure what the shape needs to know.
+
+Send in a chat:
+
+```text wrap
+Ask me 5 clarifying questions first.
 ```
 
 ### Ask one question at a time, then stop
@@ -63,7 +99,7 @@ Send in a chat:
 
 ```text wrap
 From now on, I would like you to ask me questions to
-[GOAL, for example: plan a trip / pick a restaurant / write a toast].
+[GOAL, for example: write my review / plan the move / write a toast].
 
 (P1 · role & goal) You are gathering requirements to [GOAL].
 (P2 · cadence) Ask me the questions one at a time and wait for my
@@ -87,12 +123,34 @@ Send in a chat:
 
 ```text wrap
 Before solving, confirm these constraints:
-- [constraint, for example: stay under our total budget]
-- [constraint, for example: nothing on the dates we can't do]
-- [constraint, for example: everyone can eat it]
+- [constraint, for example: stay under the total budget]
+- [constraint, for example: nothing on the days I work]
+- [constraint, for example: covered by my insurance]
 - [constraint, for example: booked by the deadline]
 
 If any constraint is incompatible, say so and ask which one can move.
+```
+
+### Restate the task, then wait
+
+Use it when a request has a format that matters, and you want to catch a misreading before the shape does the work.
+
+Send in a chat:
+
+```text wrap
+Before you do anything, restate the task in two lines: the job, and the exact format of the answer. Then wait for me to say go.
+```
+
+### Resubmit with a job and a format
+
+Use it when the restated plan is right and you are ready to send the real request.
+
+Send in a chat:
+
+```text wrap
+Job: [what the shape should do, with the details that matter]
+Format: [exactly what the answer should look like]
+[your content]
 ```
 
 ### Interview me about how I work
@@ -124,7 +182,7 @@ Start with research?
 ### 4. How I want to interact with you
 - Do I prefer typing or voice dictation?
 - Am I terse or verbose in my instructions?
-- Do I want you to be proactive or wait to be asked?
+- What should you do without asking, and what should wait for me?
 - How much should you challenge my thinking vs. just execute?
 - What tone do I want from you? (Formal, casual, blunt, etc.)
 ### 5. What I've tried before
@@ -145,37 +203,6 @@ you're suggesting what you're suggesting.
 
 To keep what the shape learns, ask it to save it: "Remember what you learned about how I work." The shape confirms once a note is saved and says where it went. See [Ask a shape to remember something](/memory#ask-a-shape-to-remember-something).
 
-## Prompt techniques that work now
-
-### Break a task into the dimensions that matter
-
-Use it when you want a strong prompt for a task you will repeat. The shape names the few variables that decide the quality of the result, then writes the prompt for you.
-
-Send in a chat:
-
-```text wrap
-I want to create a high-quality prompt for this task:
-[TASK]
-Before writing the prompt, identify the 5–7 high-leverage prompt dimensions for this task — the core variables, constraints, context, output requirements, or stylistic choices that will most determine the quality of the result.
-For each dimension, briefly explain:
-1. Why it matters
-2. What tradeoff or decision it controls
-3. How it should influence the final prompt
-Then turn those dimensions into a polished, copy-ready prompt.
-The final prompt should be clear, specific, and structured. It should include the necessary context, role, task instructions, constraints, output format, quality criteria, and guidance for handling ambiguity.
-```
-
-### Ask for tradeoffs, not a verdict
-
-Use it when a group is choosing between two options. Asking "which should I pick" tends to get one pick and a case for it. Asking for the pros, cons, and hidden downsides leaves the decision with the group.
-
-Send in a chat:
-
-```text wrap
-[option A] versus [option B]: give me the pros and cons
-along with hidden downsides
-```
-
 ## Check the work
 
 ### Ask what it is unsure about
@@ -187,6 +214,8 @@ Send in a chat:
 ```text wrap
 What are you unsure about right now?
 ```
+
+> **Sample answer:** The clinic's opening hours. Their page and the map disagree, and I went with the page. Call before you drive over.
 
 ### Add follow-up questions worth asking
 
@@ -418,6 +447,37 @@ the full output before returning. Return the final output, then the scores,
 then a one-sentence note on any remaining gap.
 ```
 
+## Prompt techniques that work now
+
+### Break a task into the dimensions that matter
+
+Use it when you want a strong prompt for a task you will repeat. The shape names the few variables that decide the quality of the result, then writes the prompt for you.
+
+Send in a chat:
+
+```text wrap
+I want to create a high-quality prompt for this task:
+[TASK]
+Before writing the prompt, identify the 5–7 high-leverage prompt dimensions for this task — the core variables, constraints, context, output requirements, or stylistic choices that will most determine the quality of the result.
+For each dimension, briefly explain:
+1. Why it matters
+2. What tradeoff or decision it controls
+3. How it should influence the final prompt
+Then turn those dimensions into a polished, copy-ready prompt.
+The final prompt should be clear, specific, and structured. It should include the necessary context, role, task instructions, constraints, output format, quality criteria, and guidance for handling ambiguity.
+```
+
+### Ask for tradeoffs, not a verdict
+
+Use it when you are choosing between two options and want to make the call yourself. Asking "which should I pick" tends to get one pick and a case for it. Asking for the pros, cons, and hidden downsides leaves the decision with you.
+
+Send in a chat:
+
+```text wrap
+[option A] versus [option B]: give me the pros and cons
+along with hidden downsides
+```
+
 ## Replace an old trick
 
 Newer AI Engines follow plain, specific requests well, so several older habits add little and can get in the way. Each pair shows the older version and what to send now. The older version is shown so you can recognize it. It is not advice. Results differ between engines, so test a change with the engine your chat uses.
@@ -429,16 +489,16 @@ An expert title says little about what you want, and it can pull the tone toward
 **Older**
 
 ```text wrap
-You are a world-class travel writer with 20 years of experience. Your prose is concise, clear, and engaging.
-Think step by step about the audience, then write the trip summary for our group chat.
+You are a world-class business writer with 20 years of experience. Your prose is concise, clear, and engaging.
+Think step by step about the audience, then write the project summary for my manager.
 ```
 
 **Now**
 
 ```text wrap
-Write the trip summary for our group chat, for friends who weren't on the planning calls. 200 words.
+Write the project summary for my manager, who missed the last two meetings. 200 words.
 Plain tone, no marketing language, no exclamation points.
-Group by: Booked, Still open, Decisions needed. Each bullet starts with a verb.
+Group by: Done, Still open, Decisions needed. Each bullet starts with a verb.
 ```
 
 ### "Never hallucinate"

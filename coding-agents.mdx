@@ -1,0 +1,227 @@
+---
+title: "Run Codex or Claude Code"
+description: "Start Codex or Claude Code from your phone, run several at once on your own plan, and read the results in your chat."
+keywords: ["Codex", "Claude Code", "coding agent", "Code Projects", "GitHub", "Use my coding instructions", "Local task account", "Open in Claude", "Open in Codex", "Let Tod do it", "Ask Tod to do it", "Anything to add?", "Skip and send", "pull request", "CI", "coding session", "CLAUDE.md", "AGENTS.md", "parallel", "overnight"]
+sidebarTitle: "Coding agents"
+---
+
+Send a bug from your phone and come back to a fix with the tests run. A shape hands the work to Codex or Claude Code, follows it and brings the result back to your chat.
+
+Codex and Claude Code are AI agents that write and test software. On your own computer they use the plan you already pay for, you can run several at once, and a task has no time limit. It can work for hours or days while you do something else.
+
+| You want to | Use |
+| --- | --- |
+| Run it on your own Mac or PC, with your account and files | [Your connected computer](#hand-coding-work-to-codex-or-claude-code). [Connect it](/connect-your-computer) first |
+| Work with no computer connected | [Codex or Claude Code online](#use-codex-or-claude-code-online), in your provider's account |
+| Run it on a computer shapesSI provides | A hosted run, with [daily limits and credits](/faq/how-do-free-coding-agent-limits-work) |
+| Work in a GitHub repository from a chat | A [Code Project](#code-projects) |
+
+A repository is the folder that holds a project's code. A pull request is a proposed change that someone reviews before it goes in.
+
+## Run your first task
+
+1. [Connect the computer](/connect-your-computer) and keep it on.
+2. [Sign in to Codex or Claude Code](#sign-in-to-codex-or-claude-code) on it.
+3. Name the agent, the folder, the result and how to check it:
+
+   ```text wrap
+   Use Claude Code on my computer. In Documents/my-site, find the slowest page and make it faster. Work on a new branch, run the tests, and show me the load time before and after.
+   ```
+
+The [task card](#follow-a-coding-task) shows how it's going. When it ends, you get the branch name, the two load times and the test result in the chat. Reply there to send the next step to the same session.
+
+To look around first, ask for an answer only: "Read the project and tell me how to run it. Don't change anything." That makes the run read-only. Claude Code can then read and search files but can't run commands, so leave the line out when you want tests run.
+
+## Run several tasks at once
+
+Start as many as your computer and your provider's plan can handle:
+
+```text wrap
+Start three separate coding tasks on my computer. Claude Code: fix the failing tests in Documents/api. Codex: update the dependencies in Documents/site. Claude Code, in a new session: write the missing docs in Documents/cli. Use a new branch for each and commit there. Give me one card for each.
+```
+
+- Say "new session" for new work, or a shape may continue the last one.
+- Give each task its own folder or branch. Two agents in one folder can overwrite each other.
+- One session takes one message at a time. While it's busy, start another session.
+
+### Have one agent check another
+
+Put the second step in the first message:
+
+```text wrap
+Have Codex add the export button in Documents/app on a new branch. When it finishes, start Claude Code in a new session to review that branch. Then give me both results and your pick of what to fix.
+```
+
+The shape starts the review when the first task ends. If it doesn't, reply "have Claude Code review that branch in a new session."
+
+To start work overnight, every morning or when a build fails, see [Keep your AI working while you're away](/run-more-ai).
+
+## Hand coding work to Codex or Claude Code
+
+Shapes can hand parts of a task to Codex or Claude Code on your computer. Ask for one by name, or let the shape choose. The result comes back in the task card and the shape's summary.
+
+When the agent is ready, the shape gives it your request and the details it needs from the chat, leaving out small talk. The shape doesn't read your files first, plan the work for the agent, or add limits you didn't ask for. Your agent uses your usual setup.
+
+- **Your settings:** your own sign-in and setup. Claude Code also keeps your permission mode and rules, and asks in the chat only when [they call for it](#approve-what-the-agent-asks). If you've never chosen a mode, it decides most steps itself, including changes outside the task's folder.
+- **Codex doesn't stop to ask.** When a task can make changes, Codex runs with full access to the computer and no approval prompts, whatever your Codex settings say. Say "Don't change anything" to keep it read-only.
+- **Who sees it:** everyone in the chat can read the result. Use a private chat for private code.
+- **Your folders:** it edits where the task needs, including other folders and repositories on that computer.
+- **Your images:** images you attach to the request go to the agent with it.
+
+To keep it from changing anything, say so in the request:
+
+```text wrap
+Have my Claude Code find why the page goes blank when I scroll on my phone. Don't change anything.
+```
+
+With Mac app 1.24.46 or Windows app 1.1.9 and earlier, your agent edits only inside a Git worktree, so the shape creates one first, and it gets links to your images instead of the images.
+
+Ask a shape to remember a preference for this chat, then check that it confirms saving it. You can review saved preferences in [Memory](/memory):
+
+```text wrap
+Always use a thread and my local Codex for code changes in this chat.
+```
+
+### Sign in to Codex or Claude Code
+
+If the local agent you asked for is signed out, the shape can offer **sign in to Codex with ChatGPT** or **sign in to Claude Code** in its reply. You can also select **ChatGPT or Claude** on a task offer.
+
+On a phone or in a browser, the link opens [online options](#use-codex-or-claude-code-online). To let a shape run the task on your Mac or PC, sign in on that computer.
+
+1. Open the chat in the shapesSI desktop app on the Mac or PC that will do the work. In a desktop browser, choose **Open in app** or **Get the desktop app**.
+2. [Allow the chat to use that computer](/connect-your-computer#allow-a-chat-to-use-it) if needed, then select the link in the reply or task offer.
+3. Select **Sign in** for **Codex with ChatGPT** or **Claude Code**. If you see **Not installed**, select **Install** first.
+4. Confirm on that computer and finish signing in with the provider. Keep passwords and sign-in codes out of the chat.
+5. Return to the app and check for **Signed in**. Select **Refresh** if the status hasn't changed.
+6. To save that account for local tasks in this chat, select **Use for tasks**. The row shows **Selected**.
+
+With **Use in all my chats** on, this also sets the default for chats that connect to this computer later, including older chats. Other chats keep their saved choices.
+
+Signing in or choosing an account doesn't start or resume a task. If the shape stopped to ask you to sign in, ask again. If you opened a task offer, return to it to send the task.
+
+You can run tasks on your computer with your own accounts as often as you like, and several at once. Your provider’s limits and charges apply. **Signed in** confirms the connection but doesn't guarantee that your plan covers the task or has usage left. [Hosted coding runs](/faq/how-do-free-coding-agent-limits-work) use separate allowances and Shape Credits.
+
+To sign in without a task offer, select the computer icon beside the message box, then **Personal accounts**. Set your preference under [Local task account](#choose-the-folder-and-account-for-local-tasks).
+
+Claude Code has its own sign-in, separate from the Claude app. You can also run `claude auth login` in Terminal on that computer. The Mac app checks your shell profile for an existing Claude Code or Codex sign-in.
+
+### Hand off a task someone gave you
+
+When someone in a group chat asks you to do something you'd do at your computer, such as fixing a bug, updating a page or reviewing a pull request, or you say you'll take something on, you may see a card under that message that says **Let Tod do it**. Only you see it. It can appear in the chat or in a thread, the side conversation under one message. Tod is shapesSI's own shape. In a chat without Tod, the chat's own shape offers instead.
+
+Select **What Tod will send** to read the brief first. Select **Let Tod do it** and the card asks **Anything to add?** Type what Tod should pass on, such as which repo to use or what to leave alone, or select **Skip and send**. Tod then starts a thread under the message (for a message in a thread, it carries on in that thread), where your note and the task show as your message, and hands the task to Claude Code or Codex on your connected computer: what to do and where, worked out from the chat, with your note first. If the agent doesn't start in the right project, it looks for it on your computer.
+
+Nothing starts until you send it. Tod passes the request straight to your agent. Claude Code uses your usual permission settings. Codex [runs without asking](#hand-coding-work-to-codex-or-claude-code). [Follow the task](#follow-a-coding-task) on the card under Tod's reply. Select **✕** to dismiss the card.
+
+If the card says your computer is offline or asks you to connect one, select **ChatGPT or Claude** to [continue online](#use-codex-or-claude-code-online). To keep the task on your computer, reconnect it and ask the shape again in the thread.
+
+It works on calls with people too. When someone on the call asks you to do something at your computer, or you say you'll take it on, the same card shows on the call screen, only to you, so you can hand it over without leaving the call. If you minimize the call, it's at the end of the chat. Tod spots it in the call's live transcript. After the call, it's under **Your to-dos from this call** on the call summary. Selecting it posts a "From the call" message as you, with what was said, and Tod's thread goes under it.
+
+One message or stretch of a call can give several people a card each, such as "you fix the bug, and you update the docs". If people bring up the same task again, you don't get a second card.
+
+### Approve what the agent asks
+
+On your connected computer, when the agent needs an answer, the question appears in the chat. Only you can answer it.
+
+In the Mac app 1.24.45 or later and the Windows app 1.1.8 or later, Claude Code uses your own permission settings: your allow, ask and deny rules and your permission mode. It asks in the chat when those settings call for it, for example a command that matches one of your ask rules, or a permission mode that asks before it acts. In auto mode, which it uses when you haven't chosen a mode, Claude Code decides most actions itself without asking, and that can include changing files outside the task's folder. When it does ask, the request shows the exact command or file and its folder, with **Approve once** and **Deny**. Approve once and the same session continues. Deny and it carries on without that step; the result lists what was denied.
+
+### Follow a coding task
+
+When a shape uses your own Claude Code or Codex, it replies as soon as the task starts, with a task card. The card shows:
+
+- the session name, and for you, **Open in Claude** or **Open in Codex** in the shapesSI app on the computer that runs it
+- what the agent is doing now, and how long it has run
+- any request waiting for your approval
+- **Stop**, for you as the computer's owner. A task that is ending shows **Stopping…**
+
+When the task ends, the card shows the result and the shape posts a short summary in the chat. A task that finishes its work shows **Done**, even if you denied a step along the way. Select **Details** to see what was denied.
+
+A task has no time limit. It keeps working until it's done or you select **Stop**, even for hours or days, while the computer is on and shapesSI is running. This needs the Mac app 1.24.50 or later, or the Windows app 1.1.12 or later. If the computer sleeps, the card says it lost touch and picks up again when the computer wakes. Quitting or updating shapesSI on a Mac stops the task. The card says so, and when you ask, the shape continues in the same session.
+
+<a id="open-a-shapes-coding-session" />
+
+### Open a shape's coding session
+
+When a shape uses your own Claude Code or Codex, it works in a session named for the shape and the task, for example "Tod: Release checklist TODO.md". You can open that session on the computer that runs it.
+
+In the shapesSI app on that computer (Mac app 1.24.46 or later, Windows app 1.1.9 or later):
+
+- Select **Open in Claude** or **Open in Codex** on the task card.
+- Or select a link to the session in a message.
+- The session opens in the Claude app's Code tab or in the Codex app.
+- From there you can follow along or take over.
+
+If you don't see the button, update the app.
+
+You can't open the session from your phone or another computer. It stays on the computer that runs it:
+
+- The card shows that your computer runs the task.
+- Session links in messages show as plain text.
+
+You can also open the session yourself on that computer:
+
+- **Codex:** find it in the Codex app's thread list.
+- **Claude Code:** run `claude --resume` in a terminal and pick the session by its name.
+
+Only one of you writes to a Claude Code session at a time. A session you opened from the card counts as open in the Claude app. In the Mac app 1.24.52 or later and the Windows app 1.1.13 or later, if you follow up while it's open there but not working, the shape continues in a copy of the session with the same history. The card says so, and **Open in Claude** opens the copy. If it's working there, the shape waits: let it finish or stop it there, then say "send it". You never need to quit the Claude app. With earlier app versions, the shape asks you to close that session there first.
+
+The shape can send follow-ups to the same session, read it, check whether it's still working, and stop it. Feedback, corrections, additions and the next step toward the same goal go to the same session, even after it has finished or when the next step is in another folder or repository. A new task gets its own session. If the session is still working when you add something, the shape tells you; say "send it" once the card shows it finished.
+
+If Codex is set to an engine your ChatGPT account doesn't offer, the task uses your account's default engine and the shape's reply says so.
+
+### Choose the folder and account for local tasks
+
+In the desktop app, select the computer icon beside the message box.
+
+- **Folder:** select **Choose** or **Change** to pick where local tasks work. Your chats reuse your last folder unless you picked another one there.
+- **Local task account** lets you choose **Use Claude account**, **Use Codex account**, or **Use shapesSI credits**.
+
+If you chose credits, [signing in](#sign-in-to-codex-or-claude-code) alone leaves that choice in place. To switch, select **choose a personal account** when the shape offers it, then **Use for tasks**, or change **Local task account** directly.
+
+If you haven't chosen an account or named an agent, the shape prefers your signed-in Claude Code, then Codex. Work on your own account uses your provider's plan or billing. If neither agent is ready, the built-in agent can run on eligible Shape Credits when available.
+
+If you ask for your own Codex or Claude Code by name and it needs sign-in, finish signing in and ask again. A **Use shapesSI credits** choice saved before November 10 counts as unset, so choose it again if you want credits to pay.
+
+### Use my coding instructions
+
+**Use my coding instructions** is on by default in the **Connect your computer** dialog when the chat has your computer. It reads `~/.claude/CLAUDE.md` and `~/.codex/AGENTS.md` from that computer, the same files Claude Code and Codex use, so coding tasks follow your repositories and rules. The files are read when a task runs. The dialog lists each file it found with its size and full text. Turn it off anytime.
+
+## Use Codex or Claude Code online
+
+Use your own account from a phone or browser. You decide what to send and what to bring back to the chat.
+
+1. Select **ChatGPT or Claude** on a task offer or the sign-in link in a shape's reply. In the desktop app, select **Continue online**.
+2. Review the task text. Edit it or write your request if the box is empty. Remove anything you don't want to share with the provider.
+3. Select **Copy task**. Look for **Copied**. If the browser blocks copying, copy the selected text yourself.
+4. Select **Codex with ChatGPT** or **Claude Code**. A sign-in link for one of them shows only that option.
+5. Sign in on the provider's site and set up the project there if needed. Paste the task and send it.
+6. Review the result there. Paste the part you want to share or a pull request link back into the chat.
+
+Opening the site doesn't send the task, your chat history or any files. Your provider controls access, usage limits and charges. Track or stop the task on the provider's site.
+
+## Code Projects
+
+Code Projects connect GitHub repositories for code tasks in a chat. They're under **AI settings**, which chat owners can open; in a DM with a shape, you can open it yourself.
+
+1. Open the chat's **Settings** → **AI settings** → **Code Projects**.
+2. Select **Connect GitHub**, or **Add Org** to install the shapes.inc GitHub App on another account or organization.
+3. Select **New Project**, choose the **GitHub account** and **Repository**, and add optional **Workflow steps** and **Project instructions**.
+4. Select **Create Project**.
+
+New projects are private: only you can use them. To let the chat use one, open the project's editor and select **Share with members**. Read what members will be able to do, check the box to authorize them, and select **Share with members** again. Current and future chat members can then run code and publish changes using the project's repositories and saved environment, including secrets, and can edit its environment and instructions. Your personal GitHub connection stays private. **Stop sharing** removes future access but doesn't undo changes already published or files already downloaded.
+
+Projects keep going after the first step. Shapes can continue in the same repository, keep results from background runs, and push a branch without opening a pull request when you ask. To change an open pull request, paste its link and ask for the follow-up edits; they're pushed to that pull request. This doesn't work for closed pull requests, pull requests from forks, or a branch that has moved on.
+
+Shapes can also read a pull request's CI: its named checks, workflow runs, jobs, and job logs. Ask “why is CI failing on this PR?” with the link.
+
+Ask for the changed files and test result in the chat. If you request publication, check the returned branch or pull-request link in GitHub.
+
+In a shared project, another member can ask a shape to investigate a failing test, and everyone can review the explanation before someone requests a fix. Sharing the project permits those actions; it does not mean a task has already run or a change has been published.
+
+## Related
+
+- [Keep your AI working while you're away](/run-more-ai): run agents overnight, on a schedule or when something happens.
+- [Connect your computer](/connect-your-computer): install the app and choose which chats can use it.
+- [Computer examples](/use-your-computer#run-your-coding-agent-while-youre-out): coding requests to copy.
+- [Free Claude Code and Codex limits](/faq/how-do-free-coding-agent-limits-work): what a hosted run costs.
+- [Tasks and reminders](/tasks#use-a-coding-agent-on-your-computer): run an agent on a schedule.

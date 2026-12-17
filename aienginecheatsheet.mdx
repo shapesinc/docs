@@ -5,17 +5,27 @@ description: "Switch a chat's AI engine, pick an engine for the task, and read t
 keywords: ["AI engines", "Formless", "Formless 3.0", "Formless v3", "Formless v2.2", "Formless v2.1", "switch engine", "Best for", "Quick picks", "Agent engines", "reasoning effort", "Fable 5.2", "Max reasoning", "engine catalog", "premium engines", "free engines", "fallback engine", "Upgrade to unlock", "retired engine", "engine disappeared", "latest engines", "own API key", "slow replies", "Formless v2.1 changed", "what happened to Formless v2.1", "replies feel different", "shape acts differently"]
 ---
 
-An AI engine writes a shape's replies. The [AI engine list](/ai-engine-list) shows every engine live: what a reply costs, what it can do, and why an engine is Unstable. [shapes.inc/engines](https://shapes.inc/engines) has each engine's page and reviews. The list changes often, so use those pages for both.
+You can leave the AI engine on its default and never think about it. The engine is the AI that writes your shape's replies. Switch when a task is hard, a reply is slow or you want it free.
 
-We only offer engines at the frontier, so your shapes always run on the best AI. Each one is less than three months old, passes our test of real tasks, and scores at least 55% as high as the best engine. Chats set to an engine that leaves move to a current one on their own. See [why engines leave](#why-did-an-engine-disappear-from-the-list).
+To find out which is best for your own work, have a shape test them on real requests:
+
+```text wrap
+Try three engines on the kind of requests I usually send. Use five of my past requests, send the same ones to each engine, and tell me which did better on each and why.
+```
+
+You get a comparison with links to the test chats. Each test reply [is charged like your own message](/shapeskills#try-shapes-and-compare-engines) on that engine.
+
+The [AI engine list](/ai-engine-list) shows every engine live: what a reply costs, what it can do, and why an engine is Unstable. [shapes.inc/engines](https://shapes.inc/engines) has each engine's page and reviews. The list changes often, so use those pages for both.
+
+We only offer recent engines that pass our tests, so you don't have to keep track of new ones. Each one is less than three months old, passes our test of real tasks, and scores at least 55% as high as the best engine. Chats set to an engine that leaves move to a current one on their own. See [why engines leave](#why-did-an-engine-disappear-from-the-list).
 
 ## Switch engines in a chat
 
 In a DM with a shape, or in a chat you own, change the engine the chat uses in any of these ways:
 
-- The button beside Send shows the expected engine and effort, for example **Formless 3.0 · High**. Select it to pick a favorite or search by name, even before the first message. **Free** engines don’t use credits for replies. Engines marked **Credits** can spend credits.
-- Open **+** → **AI Engine** in the composer.
-- Type `/model` in the composer.
+- The button beside Send shows the expected engine and effort, for example **Formless 3.0 · High**. Select it to pick a favorite or search by name, even before your first message. **Free** engines don’t use credits for replies. Engines marked **Credits** can spend credits.
+- Select **+** beside the message box, then **AI Engine**.
+- Type `/model` in the message box.
 - Open the chat's **Settings** (select the chat's name at the top of the chat) → **Engines**.
 
 **Engines** opens **AI Engine**, with two tabs:
@@ -129,12 +139,15 @@ Each engine card shows the provider, how new the engine is, the engine name, and
 - **New:** recently added to the catalog.
 - **Unstable:** failing or temporarily unavailable. Choose another engine until it recovers. See [the Unstable label](/faq/what-does-it-mean-if-an-engine-is-labelled-unstable).
 
-## Choose for the group's task
+<span id="choose-for-the-groups-task" />
+<span id="choose-for-the-group-s-task" />
 
-Start with the work you want the assistant to do. In the chat's **Engines** page, pick that task under **Best for**, or use the live catalog's descriptions and capability badges to narrow your options, then try the same small task with your candidates.
+## Choose for the task
 
-- **Compare options or plan:** ask the shape to explain tradeoffs using everyone's constraints. Check whether it distinguishes facts, preferences, and unanswered questions.
-- **Draft or study together:** provide the group's brief or study material. Check clarity, accuracy, and how well the response follows your instructions.
+Start with what you want done. In the chat's **Engines** page, pick that task under **Best for**, or use the live catalog's descriptions and capability badges to narrow your options, then try the same small task with your candidates.
+
+- **Compare options or plan:** give it your budget, dates and dealbreakers, and ask for the tradeoffs. Check whether it separates facts from guesses and says what it still needs to know.
+- **Draft or study:** share your notes, the job post or the study guide. Check clarity, accuracy, and how well the response follows your instructions.
 - **Use external actions:** look for **Actions** support, then check that the required [skills](/shapeskills) are enabled and configured.
 - **Discuss images:** look for **Native Vision** and verify that the chat supports the image input you need.
 - **Control costs:** use the **Free** filter or review premium credit requirements. Other features, such as image generation, voice, or higher **Reasoning effort**, can have their own costs.
@@ -143,13 +156,13 @@ An engine family name alone does not tell you which capabilities a particular en
 
 ## Quick picks
 
-For a first chat, start from **Quick picks** on the chat's **Engines** page, or choose a stable engine with the capabilities your task requires. Keep the instructions and example task the same when comparing engines so the group can judge the results.
+For a first chat, start from **Quick picks** on the chat's **Engines** page, or choose a stable engine with the capabilities your task requires. Keep the instructions and example task the same when comparing engines so you're judging the engine and not the question.
 
 If something goes wrong:
 
 - Check the [Unstable label](/faq/what-does-it-mean-if-an-engine-is-labelled-unstable) if an engine is failing or unavailable.
 - Review [skills setup](/shapeskills) if an expected action does not run.
-- Review [memory](/memory) and [context windows](/contextwindows) if the assistant is missing earlier information.
+- Review [memory](/memory) and [context windows](/contextwindows) if the shape is missing earlier information.
 - Check [unexpected credit usage](/faq/why-is-a-free-engine-costing-credits) before assuming every feature is free with a free text engine.
 
 ## A few naming hints

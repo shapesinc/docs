@@ -5,7 +5,9 @@ description: "See what an AI engine reads for each reply, how the context window
 keywords: ["context window", "context size", "context length", "max tokens", "tokens", "working memory"]
 ---
 
-The context window is the AI's working memory: the space that holds everything the AI engine reads for each reply. Its size depends on the engine, and older content drops out when it fills.
+In a very long chat, a shape can miss something you said early on or skip part of a long instruction. The fix is usually to say it again, or to start a new chat for a new subject.
+
+That happens because a shape has a limited space to read from each time it replies, called the context window. It holds your message, recent chat, what the shape remembers and its instructions. The size depends on the AI Engine, the AI that writes the reply. Older content drops out when it fills.
 
 <span id="whats-included-in-the-context-window" />
 
@@ -13,21 +15,21 @@ The context window is the AI's working memory: the space that holds everything t
 
 shapesSI combines these inputs into the context window:
 
-**Soul** – Your shape's name and soul are included to maintain consistent tone and behavior throughout the conversation.
+**Soul:** Your shape's name and soul are included to maintain consistent tone and behavior throughout the conversation.
 
-**Response style** – The shape's **Response style** (in the shape editor under **Soul**) establishes its fundamental style and behavioral patterns. Options include **Human**, **Short creative**, and **Long creative**, or choose **Custom** and write your own **Instructions**.
+**Response style:** The shape's **Response style** (in the shape editor under **Soul**) establishes its fundamental style and behavioral patterns. Options include **Human**, **Short creative**, and **Long creative**, or choose **Custom** and write your own **Instructions**.
 
-**Short-Term Memory** – The most recent messages from your chat history. Free and Pro share the same [limit of up to 200 messages](/memory#recent-messages-by-plan). The editor has no setting for this window.
+**Short-term memory:** The most recent messages from your chat history. Free and Pro share the same [limit of up to 200 messages](/memory#recent-messages-by-plan). The editor has no setting for this window.
 
-**Chat History** – The moments from the whole chat that relate to the current message, with their dates, including messages from before the shape joined. Only history older than the short-term messages is added, so nothing is included twice. See the [Memory](/memory).
+**Chat history:** The moments from the whole chat that relate to the current message, with their dates, including messages from before the shape joined. Only history older than the short-term messages is added, so nothing is included twice. See [Memory](/memory).
 
-**Long-Term Memory** – Your shape draws on facts, events, and details from previous conversations, plus notes people asked it to remember. Shape owners can see and edit a shape's memories under **Memory** in the shape editor. In a shared group, chats also receive relevant memories from your other chats in that group. See [Memory](/memory).
+**Long-term memory:** Facts, events, and details from previous conversations, plus notes you asked it to remember. You can see, fix or delete yours under **Settings** → **Memories**. Shape owners can also see and edit a shape's memories under **Memory** in the shape editor. A private chat also gets relevant summaries [from your other chats](/memory-under-the-hood#your-other-chats). See [Memory](/memory).
 
-**Knowledge & example chats** – Example chats, lore, facts, and other knowledge entries you've provided to guide your shape's responses and expertise.
+**Knowledge and example chats:** Example chats, lore, facts, and other knowledge entries you've provided to guide your shape's responses and expertise.
 
-**Your Profile and Preset** – The details in your Profile (such as **About you**) and your personal preset from **Settings** → **Personalization** are sent with your messages. Long Profile details take up space, so keep them focused.
+**Your profile and preset:** The details in your Profile (such as **About you**) and your personal preset from **Settings** → **Personalization** are sent with your messages. Long Profile details take up space, so keep them focused.
 
-**Chat Instructions** – Anything in the chat's **Instructions** (in the chat's **Settings** → **AI settings**) is also sent to the shape and included in the context window for each message.
+**Chat instructions:** Anything in the chat's **Instructions** (in the chat's **Settings** → **AI settings**) is also sent to the shape and included in the context window for each message.
 
 All of it is sent to the AI engine with every message you send.
 
@@ -45,25 +47,27 @@ When the context window is full, the system drops older content to make space fo
 - Loss of important details like names, events, or user preferences
 - Responses that feel disconnected from the broader conversation context
 
-## The performance impact of information overload
+<span id="the-performance-impact-of-information-overload" />
 
-More information is not always better. Too many knowledge entries, overly detailed instructions, or very long conversations can cause the AI to:
+## When there's too much in it
+
+More isn't always better. Too many knowledge entries, overly detailed instructions, or very long conversations can cause the AI to:
 
 - Become confused and mix up details
 - Generate shorter or lower-quality responses
-- Hallucinate facts or ignore parts of its instructions
+- Make things up or ignore parts of its instructions
 
 <span id="best-practices-for-optimal-performance" />
 
 ## Keep the context window focused
 
-To get the best results from your shape:
+**Start a new chat for a new subject.** A private chat still gets relevant summaries from your other chats, so you don't lose the background.
 
-**Keep it focused** – Write concise, targeted custom instructions and a focused soul rather than lengthy descriptions.
+**Write less.** Short custom instructions and a focused soul work better than long descriptions.
 
-**Be selective with knowledge** – Include large amounts of knowledge only when your shape's purpose needs it.
+**Be selective with knowledge.** Include large amounts of knowledge only when your shape's purpose needs it.
 
-**Manage memory** – Every shape remembers, and there's no memory setting on the shape to tune. Delete memories you no longer need in the shape editor's **Memory** section. See [Memory](/memory).
+**Delete what's out of date.** Every shape remembers, and there's no memory setting on the shape to tune. Delete old notes and summaries under **Settings** → **Memories**. See [Memory](/memory#see-it-fix-it-delete-it).
 
 **Check the AI Engine.** Some engines can fit more text than others. Every plan has the same [recent message limit](/memory#recent-messages-by-plan).
 
