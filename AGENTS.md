@@ -131,7 +131,7 @@ Use the sections a page needs, in this order, with these names. Don't add an emp
   ```
   ````
 
-- Write it in the reader's voice with the constraint or stop point in it. Keep short inline examples in quotes inside the sentence.
+- Write it in the reader's voice with the constraints in it. Add a stop point only where "Show a real request" calls for one. Keep short inline examples in quotes inside the sentence.
 - Never put a request in a `<Tip>`. Preset, prompt and instruction examples written for an AI keep their existing formatting.
 
 ## Home, hubs and endings

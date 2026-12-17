@@ -28,7 +28,7 @@ Whenever I send a photo of a receipt here, add the date, store and total to my e
 ```
 
 ```text wrap
-From now on, when I paste a job listing, tell me how well it fits me and what I'm missing. Don't write an application.
+From now on, when I paste a job listing, tell me how well it fits me and what I'm missing. If it's a good fit, write the note I'd send with my resume.
 ```
 
 ```text wrap
@@ -205,12 +205,15 @@ I want my script to send events into this chat with curl. Whenever one comes in,
 Each request to the push URL sends one event, a list of events as `{"events": [...]}`, or any JSON. Send the secret as `Authorization: Bearer <secret>`. Add an `X-Event-Kind` header, such as `order_paid`, to name the kind of event.
 
 ```bash
-curl -X POST "<push URL>" \
-  -H "Authorization: Bearer <secret>" \
-  -H "Content-Type: application/json" \
-  -H "X-Event-Kind: build_failed" \
-  -d '{"title": "Build failed on main", "body": "<last lines of the log>"}'
+jq -n --arg log "$(tail -n 50 build.log)" '{title: "Build failed on main", body: $log}' |
+  curl -X POST "<push URL>" \
+    -H "Authorization: Bearer <secret>" \
+    -H "Content-Type: application/json" \
+    -H "X-Event-Kind: build_failed" \
+    -d @-
 ```
+
+`jq` turns the log into valid JSON. A request that isn't JSON gets a `400`.
 
 Put your instructions in the hook. The shape treats whatever is in the event as information.
 

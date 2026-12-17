@@ -94,8 +94,10 @@ Check notification and location permissions. Enable Background App Refresh on iO
 A watch checks one thing on a schedule and posts when there's news. Ask in the chat where you want to hear about it, and say when to stop:
 
 ```text wrap
-Check my doctor's booking page every hour for an appointment before the 20th. Tell me the moment one opens, then stop.
+Check this booking page every hour for an appointment before the 20th: [link]. Tell me the moment one opens, then stop.
 ```
+
+This works when the page shows open times without signing in.
 
 ```text wrap
 Watch my email for a reply from the insurance company about my claim. Tell me what they said and stop watching.
@@ -109,7 +111,7 @@ A watch can read your connected Gmail or GitHub, or upcoming flights on your Goo
 
 - **How often:** hourly unless you ask for another pace. See [Limits](#limits).
 - **When nothing changed:** it usually stays quiet. A watch that runs often may send a brief still-watching note after about 12 quiet hours.
-- **What it won't do:** a watch on your Gmail, GitHub or calendar tells you. It doesn't reply, book or change anything by itself.
+- **What it won't do:** a watch for one thing on your Gmail, GitHub or calendar only tells you. It doesn't reply, book or change anything by itself. [Keep an eye out](#keep-an-eye-out) does a little more: it can save a draft reply and check you in for a flight.
 - **In a group chat:** other members can read the updates. That doesn't give them access to your inbox or accounts, and they don't need to connect anything.
 
 In **Settings** → **Tasks**, watches are marked **Watching for updates**. To confirm one was set up, check there or ask the shape.
@@ -212,10 +214,10 @@ If you want one attempt, say “Check once. Don't schedule a follow-up.” If th
 
 ### Run a coding agent on a schedule
 
-This one is for people who write software. [Connect your computer](/connect-your-computer), sign in to [Codex or Claude Code](/coding-agents#hand-coding-work-to-codex-or-claude-code) and name the agent in the job. Keep the computer online with shapesSI running. The agent uses your own account and permissions.
+This one is for people who write software. [Connect your computer](/connect-your-computer), sign in to [Codex or Claude Code](/coding-agents#hand-coding-work-to-codex-or-claude-code) and name the agent in the job. Keep the computer online with shapesSI running. The agent uses your own account. Claude Code keeps your permission settings. Codex runs without asking.
 
 ```text wrap
-/job Every weekday at 9 a.m., have Codex on my computer run the tests in my website project. Report failures in this thread. Don't change any files.
+/job Every weekday at 9 a.m., have Codex on my computer run the tests in my website project. Report failures in this thread. Don't commit or push anything.
 ```
 
 Check the [task card](/coding-agents#follow-a-coding-task) to see whether the agent started. If you want a different agent to take over on a later run, name it and say when to switch.

@@ -65,7 +65,7 @@ GUIDES = {
 # Keep the AI Engine guides together as the weekly release gains other links.
 december_13_guides = GUIDES["2026-12-13-chat-folders"]
 december_13_guides.extend([("Premium", "/premium-subscriptions"), ("Sponsored recommendations", "/sponsored-recommendations")])
-december_13_guides.append(("Shapes wait for you to start", "/initialmessages"))
+december_13_guides.append(("Start without a greeting", "/initialmessages"))
 december_13_guides.append(("Phone navigation", "/navigation#sidebar-and-bottom-tabs"))
 december_13_guides.append(("Active chats", "/sidebar-organization#see-which-chats-are-active"))
 december_13_guides.append(("Share your apps with a chat", "/connected-apps#let-everyone-in-a-chat-use-your-apps"))
@@ -342,6 +342,14 @@ def to_mdx(body, release_id):
 
 # Keep links to renamed sections next to the heading inside the update.
 PREVIOUS_SECTION_IDS = {
+    "2026-12-13-chat-folders-start-with-what-you-need-without-a-greeting-first":
+        "2026-12-13-chat-folders-shapes-wait-for-you-to-start",
+    "2026-12-13-chat-folders-describe-how-you-want-the-app-to-look":
+        "2026-12-13-chat-folders-start-with-a-feeling",
+    "2026-12-13-chat-folders-preview-a-design-before-you-keep-it":
+        "2026-12-13-chat-folders-try-it-on",
+    "2026-12-13-chat-folders-ask-the-group-is-gone-from-personal-cards":
+        "2026-12-13-chat-folders-choose-together",
     "2026-12-13-account-hooks-set-a-rule-once-for-every-chat":
         "2026-12-13-account-hooks-use-a-hook-across-chats",
     "2026-12-13-chat-folders-say-who-can-see-what":

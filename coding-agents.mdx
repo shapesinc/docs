@@ -30,14 +30,14 @@ A repository is the folder that holds a project's code. A pull request is a prop
 
 The [task card](#follow-a-coding-task) shows how it's going. When it ends, you get the branch name, the two load times and the test result in the chat. Reply there to send the next step to the same session.
 
-To look around first, ask for an answer only: "Read the project and tell me how to run it. Don't change anything."
+To look around first, ask for an answer only: "Read the project and tell me how to run it. Don't change anything." That makes the run read-only. Claude Code can then read and search files but can't run commands, so leave the line out when you want tests run.
 
 ## Run several tasks at once
 
 Start as many as your computer and your provider's plan can handle:
 
 ```text wrap
-Start three separate coding tasks on my computer. Claude Code: fix the failing tests in Documents/api. Codex: update the dependencies in Documents/site. Claude Code, in a new session: write the missing docs in Documents/cli. Give me one card for each.
+Start three separate coding tasks on my computer. Claude Code: fix the failing tests in Documents/api. Codex: update the dependencies in Documents/site. Claude Code, in a new session: write the missing docs in Documents/cli. Use a new branch for each and commit there. Give me one card for each.
 ```
 
 - Say "new session" for new work, or a shape may continue the last one.
@@ -62,7 +62,8 @@ Shapes can hand parts of a task to Codex or Claude Code on your computer. Ask fo
 
 When the agent is ready, the shape gives it your request and the details it needs from the chat, leaving out small talk. The shape doesn't read your files first, plan the work for the agent, or add limits you didn't ask for. Your agent uses your usual setup.
 
-- **Your settings:** your Claude Code or Codex sign-in, settings and permission mode. If you've never chosen a permission mode, Claude Code decides most steps itself, including changes outside the task's folder. It asks in the chat only when [your settings call for it](#approve-what-the-agent-asks).
+- **Your settings:** your own sign-in and setup. Claude Code also keeps your permission mode and rules, and asks in the chat only when [they call for it](#approve-what-the-agent-asks). If you've never chosen a mode, it decides most steps itself, including changes outside the task's folder.
+- **Codex doesn't stop to ask.** When a task can make changes, Codex runs with full access to the computer and no approval prompts, whatever your Codex settings say. Say "Don't change anything" to keep it read-only.
 - **Who sees it:** everyone in the chat can read the result. Use a private chat for private code.
 - **Your folders:** it edits where the task needs, including other folders and repositories on that computer.
 - **Your images:** images you attach to the request go to the agent with it.
@@ -110,7 +111,7 @@ When someone in a group chat asks you to do something you'd do at your computer,
 
 Select **What Tod will send** to read the brief first. Select **Let Tod do it** and the card asks **Anything to add?** Type what Tod should pass on, such as which repo to use or what to leave alone, or select **Skip and send**. Tod then starts a thread under the message (for a message in a thread, it carries on in that thread), where your note and the task show as your message, and hands the task to Claude Code or Codex on your connected computer: what to do and where, worked out from the chat, with your note first. If the agent doesn't start in the right project, it looks for it on your computer.
 
-Nothing starts until you send it. Tod passes the request straight to your agent, which uses your usual permission settings. [Follow the task](#follow-a-coding-task) on the card under Tod's reply. Select **✕** to dismiss the card.
+Nothing starts until you send it. Tod passes the request straight to your agent. Claude Code uses your usual permission settings. Codex [runs without asking](#hand-coding-work-to-codex-or-claude-code). [Follow the task](#follow-a-coding-task) on the card under Tod's reply. Select **✕** to dismiss the card.
 
 If the card says your computer is offline or asks you to connect one, select **ChatGPT or Claude** to [continue online](#use-codex-or-claude-code-online). To keep the task on your computer, reconnect it and ask the shape again in the thread.
 
