@@ -161,6 +161,7 @@ december_13_guides[coding_guide_index:coding_guide_index] = [
 ]
 
 december_13_guides.extend([
+    ("Manage memory files", "/memory#manage-memories"),
     ("Download your data", "/faq/can-i-export-or-back-up-my-data"),
     ("Import personal memories", "/move-from-another-app#import-personal-memories"),
 ])
