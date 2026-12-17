@@ -65,6 +65,7 @@ GUIDES = {
 # Keep the AI Engine guides together as the weekly release gains other links.
 december_13_guides = GUIDES["2026-12-13-chat-folders"]
 december_13_guides.extend([("Premium", "/premium-subscriptions"), ("Sponsored recommendations", "/sponsored-recommendations")])
+december_13_guides.append(("Phone navigation", "/navigation#sidebar-and-bottom-tabs"))
 december_13_guides.append(("Active chats", "/sidebar-organization#see-which-chats-are-active"))
 december_13_guides.append(("Crop your banner", "/faq/how-do-i-edit-my-profile#crop-your-banner"))
 december_13_guides.insert(
