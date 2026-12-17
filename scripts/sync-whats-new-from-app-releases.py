@@ -65,7 +65,10 @@ GUIDES = {
 # Keep the AI Engine guides together as the weekly release gains other links.
 december_13_guides = GUIDES["2026-12-13-chat-folders"]
 december_13_guides.extend([("Premium", "/premium-subscriptions"), ("Sponsored recommendations", "/sponsored-recommendations")])
+december_13_guides.append(("Shapes wait for you to start", "/initialmessages"))
+december_13_guides.append(("Phone navigation", "/navigation#sidebar-and-bottom-tabs"))
 december_13_guides.append(("Active chats", "/sidebar-organization#see-which-chats-are-active"))
+december_13_guides.append(("Share your apps with a chat", "/connected-apps#let-everyone-in-a-chat-use-your-apps"))
 december_13_guides.append(("Crop your banner", "/faq/how-do-i-edit-my-profile#crop-your-banner"))
 december_13_guides.insert(
     december_13_guides.index(("Review what a shape learned", "/how-to-make-a-shape#learn-in-the-chat")),
@@ -73,7 +76,7 @@ december_13_guides.insert(
 )
 december_13_guides.insert(
     december_13_guides.index(("Switch engines in a chat", "/aienginecheatsheet#switch-engines-in-a-chat")) + 1,
-    ("Auto upgrade", "/aienginecheatsheet#automatic-upgrades"),
+    ("Free and paid replies", "/aienginecheatsheet#automatic-upgrades"),
 )
 december_13_guides.insert(
     december_13_guides.index(("Draw a sketch", "/files-and-attachments#draw-a-sketch")) + 1,
@@ -161,7 +164,7 @@ december_13_guides[coding_guide_index:coding_guide_index] = [
 ]
 
 december_13_guides.extend([
-    ("Manage memory files", "/memory#manage-memories"),
+    ("Manage memories", "/memory#manage-memories"),
     ("Download your data", "/faq/can-i-export-or-back-up-my-data"),
     ("Import personal memories", "/move-from-another-app#import-personal-memories"),
 ])
@@ -322,6 +325,8 @@ def to_mdx(body, release_id):
 
 # Keep links to renamed sections next to the heading inside the update.
 PREVIOUS_SECTION_IDS = {
+    "2026-12-13-chat-folders-find-a-memory-in-one-list":
+        "2026-12-13-chat-folders-browse-memories-as-files",
     "2026-12-13-chat-folders-more-time-for-research":
         "2026-12-13-chat-folders-more-time-for-a-long-document-comparison",
     "2026-12-13-chat-folders-check-the-next-reply-with-evals":

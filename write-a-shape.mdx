@@ -129,7 +129,7 @@ When someone says: where should we eat saturday
 
 People who write AI personas lean on examples more than on description, and their habits carry over:
 
-- **Examples set the length.** The shape matches the length and layout of its examples and its first message. Write them at the size you want replies to be.
+- **Examples set the length.** The shape matches the length and layout of its examples. Write them at the size you want replies to be.
 - **Show a trait in a line instead of naming it.** "`{shape}: Two of you said under 50 and one said whatever, so I'm treating it as under 50.`" shows a shape that keeps budgets straight, without the word "organized".
 - **Keep the other side short.** A short message on the left of an example chat keeps the shape's reply the thing it learns from.
 - **Cover different moments.** A question it answers, a request it pushes back on, and a time it stays brief teach more than three of the same.
@@ -163,17 +163,11 @@ Two placeholders work, and they must be lowercase:
 - `{shape}` becomes the shape's **Name**.
 - `{user}` becomes the name of the person the shape is replying to. In a group it changes from reply to reply.
 
-They are replaced everywhere the shape reads instructions: the soul, **Response style**, **First message**, **Image instructions**, **Knowledge**, **Example chats**, chat instructions, and **Your preset**. In the soul, the editor highlights both placeholders, and buttons above the text insert them. In **Your preset**, `{user}` always means you. There are no placeholders for the date, the time, or the chat's name. See [Variables](/variables).
+They are replaced everywhere the shape reads instructions: the soul, **Response style**, **Image instructions**, **Knowledge**, **Example chats**, chat instructions, and **Your preset**. In the soul, the editor highlights both placeholders, and buttons above the text insert them. In **Your preset**, `{user}` always means you. There are no placeholders for the date, the time, or the chat's name. See [Variables](/variables).
 
-## Set the first message
+## How a chat starts
 
-**Soul** → **First message** is posted word for word, with variables filled in. No engine rewrites it. The shape posts it when a chat is created, when the shape is added to a chat, when someone opens a DM with it, and after a reset.
-
-The first message then counts as something the shape said, so it sets the voice for the replies that follow. Write it in the voice you described, and keep it short. It holds 3,000 characters. Leave it empty and the shape opens each chat its own way. See [Set an initial message](/initialmessages).
-
-- **Write it at the length you want replies to be.** It is the first reply the shape sees from itself, and the next ones tend to follow its length and layout.
-- **Speak only for the shape.** A first message that says what `{user}` does, thinks, or answers teaches the shape to speak for people.
-- **End with something to answer,** such as a question, so the first person to reply has somewhere to start.
+Shapes don't send a first message. A chat stays empty until someone writes, then the shape replies. To change how your shape usually begins, describe it in the soul, for example "Opens by asking what the other person is working on." See [Initial messages](/initialmessages).
 
 ## Bring a soul from another app
 
@@ -185,14 +179,14 @@ When you only have the text, or the shape already exists, copy each part into th
 | --- | --- |
 | Description, personality, or a soul or persona file | **Soul** |
 | Scenario | The chat's **Instructions** when it describes one situation, or the **Soul** when it is always true |
-| First message or greeting | **Soul** → **First message**. A shape has one, so pick your favorite of any alternate greetings |
+| First message or greeting | Shapes don't send one. Describe in the **Soul** how the shape usually begins |
 | Example dialogue, often in blocks that start with `<START>` | **Example chats**, one pair per exchange |
 | System prompt or post-history instructions | **Response style** → **Custom**, keeping only what sets length and format |
 | Lorebook or world info entries | **Knowledge**, one entry per lorebook entry. Set each entry's **When to use**: **Always** for an always-on entry, **When mentioned** for one with keywords |
 | Creator's notes, tagline, or bio | **Bio** |
 | Name, avatar, and a one-line vibe | **Name**, the picture, and the first line of the soul |
 | Your own persona or user profile | **Settings** → **Personalization** → **Profiles** → **About you** |
-| Saved memories or a memory file | Import the memory file with the agent's other files and each fact is saved to your own memories. By hand, add them under **Settings** → **Memories** → **Personal**. See [Move to shapesSI from another app](/move-from-another-app#import-the-file) |
+| Saved memories or a memory file | Import the memory file with the agent's other files and each fact is saved to your own memories. By hand, add them under **Settings** → **Memories**. See [Move from another app](/move-from-another-app#import-the-file) |
 
 Then clean it up:
 
