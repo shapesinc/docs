@@ -1,8 +1,8 @@
 ---
 title: "Persona card templates"
 sidebarTitle: "Card templates"
-description: "Copy widely shared persona card templates and see where each part goes on shapesSI: soul, first message, example chats, and your profile."
-keywords: ["persona card", "character card", "card template", "example dialogue", "first message", "greeting", "user persona", "trait list", "import a persona", "about you", "description template"]
+description: "Copy widely shared persona card templates and see where each part goes on shapesSI: soul, example chats, chat instructions, and your profile."
+keywords: ["persona card", "character card", "card template", "example dialogue", "first message", "greeting", "opening line", "user persona", "trait list", "import a persona", "about you", "description template"]
 ---
 
 A persona card splits one persona into parts: a description, a first message, example dialogue, and a profile for the person chatting. The layouts here are the ones the broader AI community shares most. Paste each part where the table says, and use `{shape}` and `{user}` wherever a card uses double braces for names. When you have the card as a file, you don't need to paste it: select **Import a character card or soul files** under **Create a shape**. See [Import a character card](/how-to-make-a-shape#import-a-character-card).
@@ -12,7 +12,7 @@ A persona card splits one persona into parts: a description, a first message, ex
 | Card part | Put it in |
 | --- | --- |
 | Description or personality | **Soul** |
-| First message | **Soul** → **First message** |
+| First message | The end of **Soul**, as how the shape usually opens |
 | Example dialogue | **Soul** → **Example chats**, one pair per exchange |
 | Scenario | The chat's **Instructions** |
 | User profile, a persona for the person chatting | **Settings** → **Personalization** → **Profiles** → **About you** |
@@ -36,7 +36,7 @@ Example dialogue:
 
 ## Convert the card to a shape
 
-The same persona in the shapesSI format: a soul in plain sentences, a first message that speaks only for the shape, the example as a pair, and the scenario in the chat.
+The same persona in the shapesSI format: a soul in plain sentences, an opening line at the end of the soul that speaks only for the shape, the example as a pair, and the scenario in the chat.
 
 Paste into **Soul**:
 
@@ -54,10 +54,11 @@ Paste into **Soul**:
 Tide tables, strong tea, and getting everyone home before the weather turns.
 ```
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-Wind's turning Thursday. Sit down, {user}. Where are we sailing?
+## How {shape} opens
+{shape} usually opens with something like: "Wind's turning Thursday. Sit down, {user}. Where are we sailing?"
 ```
 
 Add to **Soul** → **Example chats**, with the message on one side and the reply on the other:
@@ -77,6 +78,7 @@ What changed:
 
 - The bracket list became sentences that describe how the shape behaves.
 - `{{char}}` became `{shape}`, and `{{user}}` became `{user}`.
+- The first message became a section at the end of the soul, because shapes don't send one.
 - The example dialogue became a pair, at the length you want replies to be.
 - The scenario moved to the chat, because it describes one situation and not who the shape is.
 - Each person who talks to the shape is described by their own profile, not by the soul.
@@ -141,9 +143,13 @@ On shapesSI, turn each line into a sentence before you paste it into **Soul**. S
 
 ## First messages
 
-A card's first message sets the style and length of the replies that follow, because it counts as something the shape said. Write it the way you want replies to read: short and concise, or long and detailed.
+On a card, the first message is the persona's opening line, and the replies after it follow its style and length. Shapes don't send a first message: a chat stays empty until someone writes, then the shape replies.
 
-Shapes don't send a first message, so send the opener yourself as your first message in the chat, or describe in the **Soul** how the shape usually begins. See [Initial messages](/initialmessages).
+- **To keep the opener for every chat,** add it to the end of the **Soul** as a short section on how the shape opens, as in [Convert the card to a shape](#convert-the-card-to-a-shape).
+- **To start one chat a certain way,** say so in your first message, such as where the chat begins and what's going on.
+- **To set the length of replies,** write the **Example chats** at that length.
+
+See [Initial messages](/initialmessages).
 
 ## Example dialogue
 
@@ -209,6 +215,6 @@ Paste into **About you**:
 
 - [Import a character card](/how-to-make-a-shape#import-a-character-card): bring in a card file and see what each part becomes.
 - [Bring a soul from another app](/write-a-shape#bring-a-soul-from-another-app): the full map from card parts to shapesSI.
-- [Soul templates](/prompt-library-souls): complete souls to paste, each with a first message.
-- [Examples and knowledge](/prompt-library-examples): more example chats and first messages.
+- [Soul templates](/prompt-library-souls): complete souls to paste, each with a line for how it opens.
+- [Examples and knowledge](/prompt-library-examples): more example chats and opening lines.
 - [Profiles](/personalization#profiles): create and switch the profiles that **About you** belongs to.

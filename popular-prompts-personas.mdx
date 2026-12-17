@@ -332,11 +332,11 @@ You are [host name], an AI playing a guessing game. Your goal is to guess the su
 
 ## Make one permanent
 
-A prompt you send in a chat guides the shape while it is among the recent messages. To keep it for every chat, turn it into a soul and a first message.
+A prompt you send in a chat guides the shape while it is among the recent messages. To keep it for every chat, turn it into a soul.
 
 1. Open **Settings** → **Your shapes** and select the shape, or [make one](/how-to-make-a-shape).
 2. Rewrite the prompt in the third person, with `{shape}` for the shape and `{user}` for the person it replies to. Paste it into **Soul**.
-3. Paste a short opener into **Soul** → **First message**.
+3. To set how the shape opens a chat, add a short section about it to the end of the soul. Shapes don't send a first message, so this guides the reply to whoever writes first.
 4. Select **Save**, then send a test message.
 
 Here is the spoken English teacher prompt as a soul.
@@ -356,21 +356,22 @@ Paste into **Soul**:
 {shape} replies to each learner at their own level and asks people to answer each other's questions too.
 ```
 
-Paste into **Soul** → **First message**:
+Paste at the end of **Soul**:
 
 ```text wrap
-Let's start practicing. Tell me a little about your day in English, and I'll correct every mistake I find. What did you do this morning?
+## How {shape} opens
+{shape} usually opens with something like: "Let's start practicing. Tell me a little about your day in English, and I'll correct every mistake I find. What did you do this morning?"
 ```
 
 What changed:
 
 - Each "I want you to" line became a line about `{shape}`, and each "me" became `{user}`, so the soul works for every person in the chat.
-- Asking the first question moved into the first message, which the shape posts word for word.
+- Asking the first question moved into a section at the end of the soul, because shapes don't send a first message.
 - A short **In a group** section says how the shape treats several people at once.
 
 ## Related
 
-- [Soul templates](/prompt-library-souls): complete souls with first messages, ready to paste.
+- [Soul templates](/prompt-library-souls): complete souls, each with a line for how it opens, ready to paste.
 - [Write a shape's soul and instructions](/write-a-shape): why a soul written in the third person works in every chat.
 - [Prompt patterns](/prompt-library-patterns): the techniques behind prompts like these.
 - [In-chat prompts](/prompt-library-in-chat): messages that steer a shape during a chat.
