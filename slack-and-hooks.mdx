@@ -82,11 +82,24 @@ Use a **Generic** hook as the webhook URL for a [Sentry internal integration](ht
 
 Triggered issue alerts request device alerts automatically. Later events for the same issue appear in its thread. Open the issue in Sentry to assign or resolve it. Everyone in the chat can see the alert summary, including its title and location. Keep the hook URL private.
 
+### Receive email from a tool
+
+If a tool sends alerts or reports by email, a chat owner can give it a dedicated address. Everyone in the chat can read these updates. Use a private chat for personal notifications.
+
+1. In **Integrations**, choose **New hook** and select **Email**.
+2. Enter a name and the **Sender domain** the tool sends from, such as `example.com`. Select **Create**.
+3. Choose **Copy address** and paste the address into the tool's notification settings.
+
+Only verified mail from that domain or its subdomains can post. A card includes the subject, sender and up to 8,000 characters of cleaned text. Attachments stay out of the chat. Replies in one email thread stay together. These cards request device alerts for **All messages** and never start an automatic reply.
+
+Reopen **Integrations** to copy the address or check the delivery count. **Delete** stops new posts and keeps earlier messages. Remove the address in the sending tool too.
+
 ## Limits
 
 | Limit | |
 |---|---|
 | Hooks per chat | 20 |
+| New email addresses per person | 20 per UTC day |
 | Updates per chat | 120 a minute |
 | Update size | 1MB; long text is shortened |
 
