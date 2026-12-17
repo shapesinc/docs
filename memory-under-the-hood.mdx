@@ -15,7 +15,7 @@ A shape's memory is built for a chat you keep coming back to for months, on your
 - **Understood, not just stored.** Each chat's history is also distilled into standalone facts linked in a memory graph, where a newer fact updates an older one, so a shape knows what's true now and what used to be. See [inside the chat history engine](#inside-the-chat-history-engine).
 - **It knows who said what.** A shape can tell your preference from your friend's, and a chat note is shared with everyone in the chat on purpose.
 - **Scoped.** Personal, chat, and group memory are separate, and you choose where a note goes.
-- **Connected.** A private chat draws on the other chats everyone in it shares. On your own, that's all your chats. In an existing shared group, a shape can draw on your other chats there. It can also search your other chats when you ask.
+- **Connected.** A private chat draws on the other chats everyone in it shares. On your own, that's all your chats. In an older [shared group](#group-memory), a space that holds several chats for the same people, a shape can draw on your other chats there. It can also search your other chats when you ask.
 - **Verifiable.** Asked about the past, a shape finds the moment and opens the original messages before it answers, instead of guessing from a summary.
 - **Bounded.** Automatic recall only draws on chats you've joined. In a shared group, you can also ask a shape to search group chats there you haven't joined. Recall never grants permission to act anywhere.
 
@@ -81,7 +81,7 @@ flowchart TB
 **Tips**
 
 - **Name things.** "The Lisbon hotel", "my March budget", "the job at the clinic". Names, places, and specific nouns are what matching keys on. Pronouns and "that thing" retrieve poorly.
-- **State decisions in one clear message.** "Decided: I'm taking the two-bedroom on Pine, 2,300 a month, moving March 1." A decision spread across ten half-messages comes back in pieces.
+- **State decisions in one clear message.** "Decided: I'm taking the two-bedroom on Pine, $2,300 a month, moving March 1." A decision spread across ten half-messages comes back in pieces.
 - **Lead with the point.** For a long message, the opening lines are what later searches match best. Put the facts first, the backstory after.
 - **Ask the shape to restate results.** A shape's own long replies are kept in shortened form, and what it *did* during an action is remembered through what it *said* about it. "Summarize what you found in three lines" makes that part of the record.
 - **Keep one topic per sitting when you can.** Topics that run together in one stretch retrieve together. A pause, or a plain "new topic:", makes a cleaner boundary.
@@ -89,7 +89,7 @@ flowchart TB
 
 #### Inside the chat history engine
 
-Chat history is not a search box over old messages. Each chat gets its own sealed memory engine, and everything that goes in is processed twice.
+Chat history is not a search box over old messages. Each chat's history is kept separate from other chats. An outside service, Supermemory, stores and searches it for us, and everything that goes in is processed twice.
 
 ```mermaid
 flowchart TB
@@ -167,7 +167,7 @@ flowchart LR
 
 **What they are.** Every so often, a shape writes a summary of the latest stretch of conversation in a chat: who said what, what was decided, what mattered. The summaries are written from the conversation text, not from the details of actions, with one exception: a purchase is recorded only when it actually went through.
 
-**How they are retrieved.** The summaries that best match your message are included. They belong to the chat. In a group chat, every shape in it writes to and reads the same summaries, labelled by speaker. Summaries from one chat show up in another only as [background from your other chats](#your-other-chats).
+**How they are retrieved.** The summaries that best match your message are included. They belong to the chat. In a group chat, every shape in it writes to and reads the same summaries, labeled by speaker. Summaries from one chat show up in another only as [background from your other chats](#your-other-chats).
 
 **Tips for everyone**
 
@@ -178,7 +178,7 @@ flowchart LR
 
 ### Your other chats
 
-**What it is.** In a private chat, the shape gets a few summaries from other chats, matched to your message and labelled with the chat and date. They come from chats that everyone present is in. When it's only you and your shapes, that's every chat you're in. This is off in public chats and in chats with more than 25 people. Older shared groups follow the rules in the next section.
+**What it is.** In a private chat, the shape gets a few summaries from other chats, matched to your message and labeled with the chat and date. They come from chats that everyone present is in. When it's only you and your shapes, that's every chat you're in. This is off in public chats and in chats with more than 25 people. Older shared groups follow the rules in the next section.
 
 **Tips**
 
@@ -197,8 +197,8 @@ flowchart LR
     Cc["Design chat<br/>you're not in it"]
     D["Your new chat"]
   end
-  A -- "relevant summaries,<br/>labelled with the chat" --> D
-  B -- "relevant summaries,<br/>labelled with the chat" --> D
+  A -- "relevant summaries,<br/>labeled with the chat" --> D
+  B -- "relevant summaries,<br/>labeled with the chat" --> D
   Cc -. "only when you ask<br/>a group chat" .-> D
 ```
 

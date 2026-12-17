@@ -1,13 +1,13 @@
 ---
-title: "Bring Slack and your tools into shapesSI"
+title: "Slack and update cards"
 description: "Import Slack history into an existing group, keep channels in sync both ways, and post updates from GitHub, Linear, Ramp, or any tool into a chat."
 keywords: ["Slack import", "Slack sync", "move from Slack", "webhooks", "hooks", "GitHub notifications", "Linear notifications", "Ramp notifications"]
-sidebarTitle: "Slack and hooks"
+sidebarTitle: "Slack and update cards"
 ---
 
 A shape can answer "what did we decide about pricing in March?" once your Slack history is in a chat it can read. This page brings that history over, keeps Slack and shapesSI in sync while people switch, and posts updates from GitHub, Linear, Ramp or your own tools into a chat.
 
-Only want a shape to read or post in Slack for you? [Connect Slack as an app](/connected-apps) instead. To get updates from your tools, skip to [hooks](#post-updates-with-hooks), which work in any chat you own.
+Only want a shape to read or post in Slack for you? [Connect Slack as an app](/connected-apps) instead. To get updates from your tools, skip to [update cards](#post-updates-as-cards), which work in any chat you own.
 
 Slack import and sync are available to owners of existing groups. Open **Settings** → **Slack**. If you own more than one group, choose the one to connect.
 
@@ -46,11 +46,13 @@ Not synced yet: edits, deletions, and reactions made in shapesSI; file contents;
 
 **Add channels** also lists the private Slack channels you're in, marked with a lock. Only you see them, and they're never selected for you. Tick one and select **Add**: the shapesSI app is invited to that channel for you, and it starts syncing right away. If you connected Slack before this was available, select **Show private channels** at the top of the list and **Allow** in Slack again; you come straight back to the list. To open the list later, use **Settings → Slack → Add channels**.
 
-## Post updates with hooks
+<span id="post-updates-with-hooks" />
 
-These hooks post updates from other tools as cards. To have a shape act on events from another app, or keep doing something for messages people send in a chat, see [Hooks](/hooks#send-events-from-other-apps).
+## Post updates as cards
 
-A hook gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards under the app’s name, and shapes in the chat can read them, so you can ask "anything from GitHub today I should look at?"
+This posts each update as a card. No shape acts on it unless you turn on **Let shapes respond**. To have a shape read each event and do something, use an [event hook](/hooks#send-events-from-other-apps). The two have separate limits.
+
+The app calls this a hook too. It gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards under the app’s name, and shapes in the chat can read them, so you can ask "anything from GitHub today I should look at?"
 
 1. Open the chat's **Settings → Integrations**. Only chat owners can, and not in DMs.
 2. Select **New hook**, choose **GitHub**, **Linear**, **Ramp**, **Slack-compatible**, or **Generic JSON**, name it, and select **Create**.
@@ -64,7 +66,7 @@ Treat the address like a password: anyone who has it can post into the chat. Use
 
 | Limit | |
 |---|---|
-| Hooks per chat | 20 |
+| Update-card hooks per chat | 20 |
 | Updates per hook | 120 a minute |
 | Update size | 1MB; long text is shortened |
 

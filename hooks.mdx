@@ -15,7 +15,7 @@ You can set one in any chat with a shape. What starts the work decides what to u
 | Something you say in any chat | [A hook across chats](#use-a-hook-across-chats) |
 | A store, a form or a script | [An event hook](#send-events-from-other-apps) |
 | A time, or a change to look for | [Tasks and watches](/tasks) |
-| GitHub, Linear or Ramp, as cards only | [Slack and hooks](/slack-and-hooks#post-updates-with-hooks) |
+| GitHub, Linear or Ramp, as cards only | [Update cards](/slack-and-hooks#post-updates-as-cards) |
 
 ## Ask a shape for a hook
 
@@ -78,7 +78,7 @@ When the card is available, only you see the checks. Open **Instructions** below
 When you want the shape to make the changes, send a real update in a new chat:
 
 ```text wrap
-Friday's study group moved to 4 pm.
+Friday's study group moved to 4 p.m.
 ```
 
 If the reply includes a card, **This time** shows each result separately.
@@ -106,12 +106,12 @@ To undo it, turn the hook off on its card or in the chat's settings, or ask: "st
 
 ## Keep replies in threads
 
-This hook puts one shape's replies under your new messages in this chat. It never triggers a reply on its own. If you write in an existing thread, the shape replies there.
+This hook puts one shape's replies to your new messages here in a [thread](/threads), a side conversation under the message. It never triggers a reply on its own. If you write in an existing thread, the shape replies there.
 
 1. Open the chat's **Settings** → **Hooks**.
 2. Select **Add**, or **Add a hook** if the list is empty.
 3. If the chat has several shapes, choose one under **Shape**.
-4. Under **What happens**, choose the option with the shape's name, such as **Tod replies in threads**.
+4. Under **What happens**, choose the option with the shape's name, such as **Tod replies in threads** for Tod, the shape that shapesSI runs.
 5. Select **Add hook**. The next time the shape answers you, open the reply count under your message to read it.
 
 If you already have a personal hook for threaded replies in this chat, select **Edit**, choose the same option under **What happens**, then select **Save**. You don't need a **When** condition.
@@ -222,7 +222,9 @@ A subreddit can't be connected by everyone yet, because Reddit closed its public
 
 ## What a hook uses
 
-A hook that has the shape do something counts as a reply each time it runs, the same as if someone had asked: free on a free AI Engine, credits on a paid one. For an event from another app, that reply is charged to the person who set up the hook. A hook that keeps the shape quiet uses nothing. See [Credits](/credits).
+A hook that has the shape do something counts as a reply each time it runs, the same as if someone had asked: free on a free AI Engine, credits on a paid one. When the hook starts a reply nobody asked for, that reply is charged to the person who set up the hook. That covers events from other apps and messages from other people in the chat. A hook that keeps the shape quiet uses nothing. See [Credits](/credits).
+
+A hook doesn't skip approvals. Paying still waits for you, and an app set to [**Read-only**](/connected-apps#make-an-app-read-only) still can't be changed.
 
 ## Limits
 
@@ -259,5 +261,5 @@ Look for a hook that says the shape stays quiet. Turn it off, or edit **When** s
 ## Related
 
 - [Tasks, reminders, and watches](/tasks): for anything on a schedule.
-- [Slack and hooks](/slack-and-hooks#post-updates-with-hooks): post updates from GitHub, Linear, and other tools as cards.
+- [Slack and update cards](/slack-and-hooks#post-updates-as-cards): post updates from GitHub, Linear, and other tools as cards.
 - [How shapes work with you](/how-shapes-work-with-you): what a shape does on its own and where it asks first.

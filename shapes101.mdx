@@ -1,8 +1,8 @@
 ---
-title: "Get started"
-description: "Find the settings for your chats and your shapes: what each one changes, where it lives and who can change it."
+title: "Settings for chats and shapes"
+description: "What each setting changes, where it lives and who can change it."
 keywords: ["shapesSI 101", "chat settings", "shape settings", "shape editor", "soul", "knowledge", "AI memory", "shapesSI"]
-sidebarTitle: "Shapes 101"
+sidebarTitle: "Chat and shape settings"
 ---
 
 <span id="start-with-a-shared-goal" />
@@ -12,14 +12,14 @@ A shape works without any setup: open a [new chat](/create-a-chat), leave the pi
 Depending on the engine and available capabilities, shapes can:
 
 - Answer you, remember what you told them and tell you what they'd do.
-- Work on a [computer you connect](/connect-your-computer), make [phone calls](/phone-calls), and [buy or book](/websites-and-purchases) after you approve.
+- Work on a [computer you connect](/connect-your-computer), make [phone calls](/phone-calls), and [buy or book](/websites-and-purchases). It asks before it pays, or books something that costs money.
 - Come back to you with a [reminder, routine or watch](/tasks) you asked for.
 - Generate images and work with images you send.
 - Send [voice responses](/how-to-give-your-shape-a-voice) or respond to voice messages.
 - In [any chat](/chat-and-agent-modes), use available [skills](/shapeskills) for research and other actions, including apps you've [connected](/connected-apps).
 - Set up [live polls, games, and forms](/multiplayer-activities) when other people are in the chat.
 
-Tell a shape what you care about and correct it when it guesses wrong. Built-in skills are included automatically. Apps need to be connected first, and external services may require adding and authenticating an MCP server.
+Tell a shape what you care about and correct it when it guesses wrong. Built-in skills are included automatically. Apps need to be connected first, and an app that isn't listed may need an MCP server, which most people never use.
 
 <a id="unique-customization" />
 
@@ -38,7 +38,7 @@ Start with the ones about you:
 
 A chat is one conversation, with a shape and anyone you invite. On a phone, tap **Home**. On a computer, select **New chat** in the sidebar. Choose a shape or keep **Auto**, and send your first message. Select **Invite** if someone else should be in it. See the [walkthrough](/faq/how-do-i-start-a-new-chat).
 
-In every chat, shapes can search the web, run code, use connected apps, and take other actions. When you're just chatting with a shape, it replies in its own voice. There's nothing to pick or switch. See [How chats work](/chat-and-agent-modes).
+In every chat, shapes can search the web, run code, use connected apps, and take other actions. See [How chats work](/chat-and-agent-modes).
 
 <span id="adding-shapes" />
 
@@ -68,7 +68,7 @@ Open the chat's **Settings** → **Chat Appearance** (chat owners, or anyone in 
 
 ### Keep the conversation going
 
-**Skip turn** is now **Keep going**, in the **+** menu: the shapes take turns for 5 or 10 messages. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
+Select **Keep going** in the **+** menu and the shapes take turns for 5 or 10 messages. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
 
 ### AI configuration
 
@@ -77,7 +77,7 @@ In the chat's **Settings**, owners choose **AI settings** for:
 - **Instructions:** record the chat's goal, limits, and working style. Owners can also open **Instructions** directly from **More actions**. See [chat instructions](/custominstructions-chats).
 - **Skills:** built-in skills are included automatically and cannot be disabled.
 - **MCP servers:** select **Add MCP server** to connect an external service and complete its authentication. See [Skills and MCP servers](/shapeskills).
-- **Code Projects:** connect repositories for code tasks in this chat. See [Connect your computer](/connect-your-computer).
+- **Code Projects:** connect repositories for code tasks in this chat. See [Code Projects](/coding-agents#code-projects).
 
 ### Moderation
 
@@ -138,7 +138,7 @@ Update this material when circumstances change. Use [memory controls](/memory) t
 
 #### Example chats
 
-Use **Example chats** in **Soul** for examples of useful responses. Each one is a message and the reply you'd want. This used to be the **Training** section. For instance, show how to ask for a missing preference or explain a tradeoff. Examples guide the shape; they do not force exact wording or guarantee that it will handle every similar situation correctly.
+Use **Example chats** in **Soul** for examples of useful responses. Each one is a message and the reply you'd want. For instance, show how to ask for a missing preference or explain a tradeoff. Examples guide the shape; they do not force exact wording or guarantee that it will handle every similar situation correctly.
 
 <span id="image-engine" />
 
@@ -160,19 +160,25 @@ Use the editor's **Advanced** section for owner controls, **Privacy**, **Duplica
 
 ### AI Engine
 
-The AI Engine belongs to the chat, not the shape. The shape editor has no **AI Engine** section. Pick the engine in the chat's engine picker: the composer's **+** menu → **Engine**, or the chat's **Settings** → **Engines**. A chat with no pick uses the shapesSI default. If the engine can't reply, the reply recovers on a free engine (see [the engine guide](/aienginecheatsheet#fallback-engine)). The free engine built by shapesSI is **Formless 3.0**. Choose based on the work, the capabilities it needs, and your [credits](/credits). See [the engine guide](/aienginecheatsheet) and [presets](/presets) for more detail.
+The AI Engine is the AI that writes the replies. It belongs to the chat, not the shape. Pick it with **+** beside the message box → **Engine**, or the chat's **Settings** → **Engines**. A chat with no pick uses the shapesSI default. If the engine can't reply, the reply recovers on a free engine (see [the engine guide](/aienginecheatsheet#fallback-engine)). The free engine built by shapesSI is **Formless 3.0**. Choose based on the work, the capabilities it needs, and your [credits](/credits). See [the engine guide](/aienginecheatsheet) and [presets](/presets) for more detail.
 
 #### Advanced engine parameters
 
-**Reasoning effort**, **Temperature**, and **Top P** are in the chat's **Settings** → **Engines** → **Engine settings**, and the reasoning levels vary by engine. Higher reasoning effort can take longer and use more credits. Change one setting at a time and compare responses to the same brief. These controls do not restore the [former thinking panel](/faq/where-did-the-thinking-panel-go).
+**Reasoning effort**, **Temperature**, and **Top P** are in the chat's **Settings** → **Engines** → **Engine settings**, and the reasoning levels vary by engine. Higher reasoning effort can take longer and use more credits. Change one setting at a time and compare responses to the same brief.
 
-#### Timezone
+<span id="timezone" />
 
-Shapes no longer have their own **Timezone** or **Knows the current date** settings, and the editor has no **Time** card. In chats, shapes use your own time, so "9am tomorrow" means 9am where you are. When a plan involves people in other places, name the time zone and check the shape's reading before acting on a schedule.
+#### Time
 
-#### Short-term memory (STM)
+Shapes use your own time, so "9 a.m. tomorrow" means 9 a.m. where you are. When a plan involves people in other places, name the time zone and check the shape's reading before acting on a schedule.
 
-Short-term memory is no longer a shape setting. The separate **Memory** section holds the shape's memories. Recent messages provide context for a response, subject to the engine's [context window](/contextwindows). If an older constraint is missing, restate the current brief instead of assuming every previous message is still available.
+<span id="short-term-memory-stm" />
+
+#### Recent messages
+
+A shape reads recent messages before it replies, up to what fits in the engine's [context window](/contextwindows). If it misses something you said a while ago, say it again instead of assuming every earlier message is still in view.
+
+For settings that were retired, see [What was retired](/october-2026-update#retired).
 
 #### Long-term memory
 

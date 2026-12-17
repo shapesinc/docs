@@ -29,9 +29,9 @@ See [Start a chat](/create-a-chat) for the steps and [AI group chats](/ai-group-
 
 In every chat, a shape can search the web, run code, use connected apps, and take other actions. While a shape works, its steps show in the chat as they finish. See [See what a shape did](/chat-and-agent-modes#see-what-a-shape-did).
 
-When you're just chatting with a shape, it replies in its own voice. Ask for something in the same message and it can do it in that reply. There's nothing to pick or switch. See [Just chat with a shape](/chat-and-agent-modes#just-chat-with-a-shape).
+You can talk something over and ask for something in the same message, and the shape can do it in that reply. See [Just chat with a shape](/chat-and-agent-modes#just-chat-with-a-shape).
 
-Private one-to-one conversations are called **DMs**. Every DM between two people includes Tod, which stays quiet until one of you addresses it; see [DMs between people](/chat-and-agent-modes#dms-between-people). See [How chats work](/chat-and-agent-modes).
+Private one-to-one conversations are called **DMs**. Every DM between two people includes Tod, the shape that shapesSI runs. It stays quiet until one of you addresses it; see [DMs between people](/chat-and-agent-modes#dms-between-people). See [How chats work](/chat-and-agent-modes).
 
 <span id="2-shapes-are-the-participants" />
 <span id="shapes-are-the-participants" />
@@ -40,7 +40,7 @@ Private one-to-one conversations are called **DMs**. Every DM between two people
 
 A **shape** is an AI agent on your side. It is its soul, knowledge, voice, and profile. One shape might talk you through a hard week; another might pick your writing apart.
 
-A shape tells you what it thinks, including when your plan has a hole in it, and takes your correction when it's wrong. In a group, only its owners can edit it, and that doesn't make the owner's opinion the group's answer.
+A shape tells you what it thinks, including when it disagrees with you, and takes your correction when it's wrong. In a group, only its owners can edit it, and that doesn't make the owner's opinion the group's answer.
 
 Start with **New chat**. To use a specific shape, [choose an existing shape](/how-to-talk-to-shapes) or [make your own](/how-to-make-a-shape); customization is optional. See [What are shapes?](/what-are-shapes).
 
@@ -51,7 +51,7 @@ Start with **New chat**. To use a specific shape, [choose an existing shape](/ho
 
 The **AI Engine** is the model behind a reply. It belongs to the chat, not the shape, so a shape stays itself when you switch engines. The soul says who the shape is. The engine affects reasoning, writing, supported inputs, and skill use. The free AI Engine built by shapesSI is **Formless 3.0**.
 
-You can leave the engine alone. Some AI Engines are free; premium AI Engines use [Shape Credits](/credits). Features and availability vary by AI Engine. To switch in a chat, use the composer's **+** menu → **Engine**. To see which AI Engine wrote a reply and what it cost, open **Generation details** from the reply's ⋯ menu.
+You can leave the engine alone. Some AI Engines are free; premium AI Engines use [Shape Credits](/credits). Features and availability vary by AI Engine. To switch in a chat, select **+** beside the message box → **Engine**. To see which AI Engine wrote a reply and what it cost, open **Generation details** from the reply's ⋯ menu.
 
 Use the [AI Engine guide](/aienginecheatsheet) and the [live engine list](https://shapes.inc/engines). If a response uses credits unexpectedly, check the selected engine, fallback behavior, and [credit settings](/faq/why-is-a-free-engine-costing-credits).
 
@@ -64,7 +64,7 @@ Tell a shape something once and it can use it later. It draws on several kinds o
 - **Short-term memory (STM):** recent messages included in the current context.
 - **Chat history:** the moments from the whole chat that relate to the current message, including what happened before the shape joined.
 - **Long-term memory (LTM):** summaries shapes write about a conversation, recalled when relevant. In a group chat, every shape in it shares the same summaries.
-- **Saved notes:** things you asked a shape to remember, for yourself, a chat, or a shared group. A standing preference you state about yourself, like "I can't do mornings", is saved as a personal note on its own.
+- **Saved notes:** things you asked a shape to remember, for yourself, a chat, or a shared group (an older space that holds several chats for the same people). A standing preference you state about yourself, like "I can't do mornings", is saved as a personal note on its own.
 - **Group memory** draws on relevant background from other chats you belong to in the same [shared group](/sidebar-organization#who-can-read-a-chat). Your personal folders have no effect on memory.
 
 Memory is selective, and context windows have limits. Save anything critical as a note, and check what's remembered when your plans change. You can read, edit and delete it.
@@ -85,9 +85,9 @@ See [Shape behavior](/designing-social-intelligence) for the controls and sugges
 
 ## Skills let shapes take action
 
-**Shape Skills** let a shape do the thing instead of describing it. Depending on the available skill and the engine, it can research a page, make a phone call, buy something, run code, generate an image, or use a connected service. Built-in skills are included automatically. It asks before it pays or books.
+**Shape Skills** let a shape do the thing instead of describing it. Depending on the available skill and the engine, it can research a page, make a phone call, buy something, run code, generate an image, or use a connected service. Built-in skills are included automatically. It asks before it pays, or books something that costs money. A free booking you asked for goes ahead. See [Where it stops](/you-are-in-charge).
 
-To let shapes use apps like Gmail, Google Calendar, or Notion in your chats, connect them under **Settings** → **Connected apps**; see [Connected apps](/connected-apps). Shapes can also work on a computer you link; see [Connect your computer](/connect-your-computer). External MCP servers require setup, supported authentication, and access to the outside service. Connecting one service does not give a shape access to other people's private accounts. Review the skill's permissions and what it can change before using it in a shared chat.
+To let shapes use apps like Gmail, Google Calendar, or Notion in your chats, connect them under **Settings** → **Connected apps**; see [Connected apps](/connected-apps). Shapes can also work on a computer you link; see [Connect your computer](/connect-your-computer). An MCP server is a way to add an app that isn't listed. Most people never need one. It requires setup, supported authentication, and access to the outside service. Connecting one service does not give a shape access to other people's private accounts. In a group chat, a shape can use your connected apps for a task someone else there asks for, after it checks the request and the answer. You can [limit that or turn it off](/connected-apps#review-or-change-shared-access). Review the skill's permissions and what it can change before using it in a shared chat.
 
 Follow [Shape skills](/shapeskills) for setup and troubleshooting. If an action fails, check whether the skill is available, whether the engine supports it, and whether the connection still has the required access.
 
@@ -101,5 +101,5 @@ Then your partner wants a say in the move. You invite them to a new chat, and th
 
 - [An AI on your side](/on-your-side): how a shape learns what matters and keeps watch.
 - [Example requests](/get-the-most-out-of-shapes-inc): requests for every part of your life.
-- [Use it at work](/ai-at-work): bring a shape into a team decision or project.
+- [Use a shape for your job](/ai-at-work): meetings, reviews and work with a team.
 - [Troubleshoot](/faq): find help with accounts, chats, engines, and credits.

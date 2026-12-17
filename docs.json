@@ -32,47 +32,55 @@
         "pages": [
           "introduction",
           "on-your-side",
-          "what-are-shapes",
           "create-a-chat",
-          "how-to-talk-to-shapes",
           "ask-a-shape-for-work",
+          "chat-and-agent-modes",
+          "what-are-shapes",
           "apps",
           "make-or-recover-account",
           "whats-new"
         ]
       },
       {
-        "group": "What shapes do for you",
+        "group": "For your life",
         "pages": [
-          "features",
           "get-the-most-out-of-shapes-inc",
           "ai-at-work",
           "fun-and-friends",
-          "plan-and-build-together",
+          "plan-and-build-together"
+        ]
+      },
+      {
+        "group": "What shapes do",
+        "pages": [
           "connected-apps",
-          "connect-your-computer",
-          "use-your-computer",
+          "tasks",
+          "hooks",
           "websites-and-purchases",
           "phone-calls",
-          "tasks",
-          "hooks"
+          "connect-your-computer",
+          "use-your-computer",
+          "coding-agents",
+          "shapeskills",
+          "skills-directory",
+          "features"
         ]
       },
       {
         "group": "You're the boss",
         "pages": [
           "you-are-in-charge",
-          "memory",
-          "personalization",
-          "saved-details",
           "how-shapes-work-with-you",
+          "memory",
+          "saved-details",
+          "personalization",
           "notifications"
         ]
       },
       {
         "group": "Chats",
         "pages": [
-          "chat-and-agent-modes",
+          "how-to-talk-to-shapes",
           "chats-101",
           "navigation",
           "custominstructions-chats",
@@ -130,10 +138,8 @@
         ]
       },
       {
-        "group": "Skills and engines",
+        "group": "Engines and tuning",
         "pages": [
-          "shapeskills",
-          "skills-directory",
           "aienginecheatsheet",
           "formless",
           "ai-engine-list",

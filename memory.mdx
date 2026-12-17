@@ -5,7 +5,7 @@ description: "What a shape remembers about you, and how to see it, fix it or del
 keywords: ["memory", "memories", "what does it know about me", "delete memory", "fix a memory", "Manage memories", "memory files", "Markdown", "version history", "Supermemory", "remember", "chat history", "long-term memory", "short-term memory", "group memory", "cross-chat memory", "/remember", "/compact", "/clear"]
 ---
 
-A shape remembers what you tell it: the budget, the allergy, the thing your landlord promised in October. You don't have to explain your life again each time you open a chat.
+A shape remembers what you tell it: the budget, the allergy, the name of your kid's teacher. You don't have to explain your life again each time you open a chat.
 
 Memory is selective, not a perfect record. Check important details and correct anything a shape gets wrong.
 
@@ -20,7 +20,7 @@ You can open what a shape saved, in plain words, and change it or get rid of it.
 | Delete it | Say "Forget the note about green tea." Or open the memory, delete it and confirm. |
 | See what it learned from your feedback | [Review what a shape learned](/how-to-make-a-shape#review-what-a-shape-learned). You can edit or delete each lesson. |
 
-Deleting a memory leaves the original messages in the chat, and a shape can still find them there. To take those back too, [delete the messages](/messageactionsmenu#delete).
+Deleting a memory leaves the original messages in the chat, and a shape can still find them there. To take those back too, [delete the messages](/messageactionsmenu#delete). It works the other way as well: deleting a chat or a shape leaves the memories made from it. [Delete those separately](#when-you-delete-a-chat-or-a-shape).
 
 The full steps, with version history and downloads, are in [Manage memories](#manage-memories).
 
@@ -31,10 +31,10 @@ The full steps, with version history and downloads, are in [Manage memories](#ma
 Over three weeks you gave a shape your budget, ruled out two apartments and said one of them smelled like smoke. Tonight a new listing shows up. You don't start over:
 
 ```text wrap
-Here's a new one. Compare it with the two I ruled out and tell me if I'm about to make the same mistake. Don't message the landlord.
+Here's a new one. Does it have any of the problems that made me rule out the other two? Don't message the landlord.
 ```
 
-The shape can look up your original messages, not only its own summary of them. If it uses an old number, point to the correction or ask which message it used. [More examples](/get-the-most-out-of-shapes-inc#ask-without-repeating-the-story) show how this works with files and connected apps too.
+The shape can look up your original messages, not only its own summary of them. If it uses an old number, point to the correction or ask which message it used. The same works with [files](/files-and-attachments) you shared and [apps](/connected-apps) you connected.
 
 ## How memory works
 
@@ -61,7 +61,7 @@ flowchart LR
 - **Long-term memories:** summaries a shape writes about its conversations as they happen. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
 - **Saved notes** are things people asked a shape to remember or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **group**. You choose the exact wording and the shape reads the note when it’s relevant.
 - **Your other chats:** in a private chat, a shape also brings in a few matching summaries from the other chats everyone there is in. When it's only you and your shapes, that's all your chats, so the trip chat can know the budget you set in the money chat. Each summary names the chat it came from. Filing chats in a folder changes nothing here.
-- **Group memory** does the same across chats you belong to in an older [shared group](/sidebar-organization#who-can-read-a-chat).
+- **Group memory** does the same across chats you belong to in an older [shared group](/sidebar-organization#who-can-read-a-chat), a space that holds several chats for the same people. If you've never joined one, skip the parts of this page about groups like that.
 - **Thread memory:** a [thread](/threads) works from its original request, a short summary of the chat up to that point, and the thread's own conversation. Long threads keep a running summary so earlier decisions and finished work stay in view.
 
 Recalling something from another chat never lets a shape change or send anything there. A shape recalls from chats you belong to. The exception is group chats in a shared group, which it can [search on request](#what-a-shape-can-look-up-for-itself). Once you leave a chat, even one you created, its memory and messages are no longer recalled for you.
@@ -152,7 +152,7 @@ The shape confirms the note only once it’s saved and tells you whether it’s 
 
 <a id="standing-preferences" />
 
-You don't have to say "remember" for a standing preference about yourself. "I always want aisle seats", "never send an email or spend money without asking me first", or "from now on, keep it short" is saved to your **Personal** notes on its own. A preference you state in a group chat applies in your later private chats; it isn't brought into group chats by itself. A reply mentions a saved preference only when it changed what the shape did.
+You don't have to say "remember" for a standing preference about yourself. "I always want aisle seats", "never send an email or spend money without asking me first", or "from now on, keep it short" is saved to your **Personal** notes on its own. A preference you state in a group chat applies in your later private chats; it isn't brought into group chats by itself. A reply mentions a saved preference only when it changed what the shape did, so look under **Settings** → **Memories** → **All memories** → **Personal** to see, change or delete what it picked up.
 
 You can also type `/remember` followed by the note to save it to the chat's memory.
 
@@ -172,7 +172,7 @@ Before planning the next dinner, check what has changed. Someone allowed to mana
 
 ## Memory commands
 
-Type these in the composer:
+Type these in the message box:
 
 | Command | What it does |
 | --- | --- |
@@ -220,7 +220,7 @@ A note saved by an [AI agent](/ai-agents) you invited stays on your account and 
 
 ### Check sync status for a chat note
 
-In a chat’s notes, filter by **Sync** to see whether Supermemory received the latest version of a note.
+In a chat’s notes, filter by **Sync** to see whether Supermemory, the outside service that stores and searches chat memory for us, received the latest version of a note.
 
 - **Pending** means the update is waiting for confirmation. Refresh to check again.
 - **Accepted** means Supermemory received the update. It can take time to show up in search.
@@ -253,7 +253,7 @@ The October 2026 update didn't remove memories. If a memory seems missing, check
 ## Types of conversations
 
 - **Chats:** chats you can invite more people and shapes to.
-- **DMs:** private one-to-one conversations with a shape or another person. Every DM between two people includes Tod, which answers from the DM's history when one of you asks; see [DMs between people](/chat-and-agent-modes#dms-between-people).
+- **DMs:** private one-to-one conversations with a shape or another person. Every DM between two people includes Tod, the shape that shapesSI runs. It answers from the DM's history when one of you asks; see [DMs between people](/chat-and-agent-modes#dms-between-people).
 
 Long-term memory can be used in both DMs and chats. Short-term memory follows the current conversation or thread, as described above. Personal notes come up on their own in private chats with shapes, where there are no other people and no shared group. In other chats that aren't public, they're read only when you ask about yourself.
 

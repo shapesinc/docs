@@ -33,7 +33,7 @@ Use these details when you start from scratch. Leave out anything the shape alre
 |---|---|---|
 | Outcome | The result you want, not the steps | "Three one-bedrooms I can see this weekend" |
 | Context | What the shape can't see: who, when, where, what's decided | "I have a cat and I start on June 1, near Union Station" |
-| Limits | Budget, sources, what to leave alone | "Under 1,900. Skip anything without photos" |
+| Limits | Budget, sources, what to leave alone | "Under $1,900. Skip anything without photos" |
 | Done | What a finished answer contains | "Links, the cost to move in, and your pick" |
 | Stop point | Where it hands back to you | "Don't contact anyone" |
 
@@ -50,7 +50,7 @@ Find me somewhere to stay while I look for a place.
 For a new chat, include the missing details.
 
 ```text wrap
-Find me a place to stay near Union Station in Chicago, May 8 to 15, while I look for an apartment. 900 total for the week, a real desk, and cats allowed. Post the best three with the total price, cancellation terms and links, then tell me which one you'd take. Don't book anything.
+Find me a place to stay near Union Station in Chicago, May 8 to 15, while I look for an apartment. $900 total for the week, a real desk, and cats allowed. Post the best three with the total price, cancellation terms and links, then tell me which one you'd take. Don't book anything.
 ```
 
 The shape searches, posts three options with its pick, and stops. Booking starts when you ask for the one you chose, and the shape pauses again for you to review the total before you pay.
@@ -66,12 +66,13 @@ A shape does this without asking:
 - Searches, reads, compares, and drafts.
 - Sends a message you asked for directly. "Email Sam that I'm running late" is sent.
 - Places a call when the request is clear. On the call it agrees only to the times, prices, or options you named.
+- Deletes what you told it to. Say "show me the list first" to check.
 
-A shape asks before deleting. For purchases and bookings, check how your payment method handles approval. To compare prices only, say "Don't buy or book anything." See [Websites and purchases](/websites-and-purchases#buy-something).
+It asks before it pays, or books something that costs money. A free booking you asked for, like a table, goes ahead. To compare prices only, say "Don't buy or book anything." See [Where it stops](/you-are-in-charge) for everything that goes ahead or waits.
 
 To see the words first, ask for a draft. To review every email, tell a shape "never send an email without asking me." The rule is saved. See [Ask before sending](/connected-apps#ask-before-sending).
 
-When a shape asks you in the chat, restate the action instead of replying "go":
+When a shape asks you in the chat, "yes" is enough. If more than one thing is waiting, name the one you mean:
 
 ```text wrap
 Yes, book the movers for Saturday at 9 under my name.
@@ -83,7 +84,7 @@ A new request sent while an order is waiting counts as a new request, not as an 
 
 Point the shape at the source instead of retyping it.
 
-- **Files.** Attach the lease, the quote, or the photo. See [Files and attachments](/files-and-attachments).
+- **Files.** Anyone with an uploaded file's link can open it, so crop out your name, date of birth and account numbers first. Then attach the lease, the quote, or the photo. See [Files and attachments](/files-and-attachments).
 - **Links.** Share a public Google Docs, Sheets, Slides, or Drive link and the shape reads it.
 - **Connected apps.** Connect your calendar, inbox, or docs and the shape checks them for your requests. See [Connected apps](/connected-apps).
 - **Your computer.** Connect your Mac or PC and the shape finds the file there, even when you're out. See [Connect your computer](/connect-your-computer).
@@ -93,7 +94,7 @@ Point the shape at the source instead of retyping it.
 
 ## Requests that run later
 
-A request with a time becomes a reminder, a routine, or a watch. Say what to do, when, and when to stop.
+A request with a time becomes a reminder, a routine, or a watch. Say what to do, when, and when to stop. A routine repeats on a schedule. A watch keeps checking something and tells you when it changes.
 
 ```text wrap
 Check my Gmail hourly for a reply from the landlord. Tell me here when it comes, with the viewing times and the deposit, then stop watching.
@@ -103,12 +104,39 @@ Check the shape's reply to confirm it was scheduled. Cancel it, or pause a routi
 
 ## Fix a reply that missed
 
-- **Say what was wrong and what to keep.** "Keep the first two options. Replace the third with one under 150 a night."
+- **Say what was wrong and what to keep.** "Keep the first two options. Replace the third with one under $150 a night."
 - **Teach it for next time.** Select **Not right** under the reply and say what was off. The shape tests other ways to answer on your past messages and keeps the best one. See [Change your shape](/change-your-shape).
 - **Try the original request again.** Open the **⋯** menu on the reply and select **Regenerate**. The person who asks for the new version pays any credits it uses. If you want the shape to use new instructions, send a follow-up. See [Regenerate a reply](/regeneration).
 - **Move focused work into a thread.** Ask for a thread, or type `/thread` followed by your message. See [Threads](/threads).
 - **Fork.** In a group chat, open the ⋯ menu on a message and choose **Fork** to continue in a new private chat. See [Fork](/fork).
 - **Start a new chat.** When the conversation has drifted, type `/new` and state the request in full.
+
+<span id="habits-that-get-better-results" />
+
+### Get a better reply next time
+
+- **Add what's new.** If the shape already knows the plan, "I'm bringing two more. Does it still work?" can be enough.
+- **Ask for one answer.** "Pick one and say why" turns a list into a decision.
+- **Ask for sources** for anything you'll act on, and check prices, hours and availability before you commit.
+- **Correct it once.** Fix a wrong memory in **Manage memories** so it stays fixed. See [Memory](/memory).
+
+<span id="power-moves" />
+
+## Shortcuts
+
+| To do this | Do this |
+|---|---|
+| Ask a side question without derailing the chat | `/btw is it open late` opens it in a [thread](/threads), a side conversation under one message. |
+| Keep every long task tidy | Owners can turn on **Automatic threads**. |
+| Change a detail while a shape works | [Send a follow-up](/commands-and-shortcuts#send-a-follow-up-while-a-shape-works) to that shape in the same chat or thread. |
+| Save something for later | `/remember Sam is vegetarian`, or say "remember that…". |
+| Change the engine for one chat | `/model`, or **Best for** a task in the chat's **Engines** page. See [AI Engines](/aienginecheatsheet#find-the-right-engine). |
+| Split work between shapes | Mention several shapes in one message and give each a job. |
+| Have two shapes build on each other | [Ask Tod to give them turns in order](/multimessages#ask-shapes-to-work-in-order). Tod is the shape that shapesSI runs. |
+| See and cancel schedules and watches | **Settings** → **Tasks**, or type `/tasks`. |
+| Check a reply that seems stuck | [Review the steps in the chat](/chat-and-agent-modes#see-what-a-shape-did) before asking again. |
+| Find a setting | **Search settings** at the top of Settings, or ask a shape "how do I turn off streaming text?" |
+| Move around faster | `Cmd/Ctrl+K` searches chats, `Cmd/Ctrl+Shift+O` starts a new chat. See [Keyboard shortcuts](/commands-and-shortcuts#keyboard-shortcuts). |
 
 <span id="steer-a-shape" />
 
@@ -164,11 +192,11 @@ Every Monday at 9 a.m. Eastern, post what's still open on my move-out checklist.
 **Buying and booking**
 
 ```text wrap
-Compare three standing desks under 400 that deliver by the 20th, with links. Wait for me to choose one before you start checkout.
+Compare three standing desks under $400 that deliver by the 20th, with links. Wait for me to choose one before you start checkout.
 ```
 
 ```text wrap
-Reorder the coffee I bought last month. My budget is 30 all-in, so tell me if the total is higher before I approve.
+Reorder the coffee I bought last month. My budget is $30 all-in, so tell me if the total is higher before I approve.
 ```
 
 ```text wrap
@@ -191,6 +219,42 @@ Call the hardware store on Main Street and ask if they have the 12-foot extensio
 Draft a reply to the landlord from my email and show it here first. Don't send it until I approve the wording.
 ```
 
+A shape also has [its own email address](/connected-apps#have-a-shape-send-email), and replies come back to the chat that sent the email:
+
+```text wrap
+Draft an email to the museum asking about a private tour for 12 on May 8, including wheelchair access and the full price. Show me the draft here. Don't send it yet.
+```
+
+Select **Send** on the draft card when the words are right. In a group chat, anyone there can select it. To send from your own address, [connect Gmail](/connected-apps#connect-an-app) and say so.
+
+**Making and learning**
+
+Describe a picture, or send a photo and say what to change. See [Images](/shapes101#image-engine).
+
+```text wrap
+Make a birthday invitation for Priya's 30th, Saturday at 8, rooftop at my place. Keep it simple, gold and black.
+```
+
+```text wrap
+Teach me Lua for game scripting from zero. One concept at a time, a short exercise after each, and check my answer before moving on.
+```
+
+For an idea that won't click, ask for an [interactive explanation](/chat-and-agent-modes#interactive-answers), like a graph with a slider for the slope. Predict where the line will go, then move it.
+
+```text wrap
+Build me a personal guitar practice log. Let me add a song and minutes, show today's total and save entries in my browser. If this chat can use my computer, open it there. Otherwise, attach a standalone HTML app here. Test adding an entry and reopening the app.
+```
+
+Log 10 minutes, then reopen the same copy in the same browser. If the entry is missing, ask the shape to fix saving. Entries saved in the chat's preview stay in that browser and don't travel with the download. Keep private information out of the HTML, because anyone with the file can read it. For something bigger, see [Build an app or a website](/plan-and-build-together#build-an-app-or-a-website).
+
+**Deciding**
+
+```text wrap
+I want to lease a car instead of buying one. Make the best case for it, then argue against it, and tell me which side won.
+```
+
+For a view from someone who knows the subject, [ask for a shape](/chat-and-agent-modes#ask-for-a-shape) or add one you already have.
+
 For requests about the rest of your life, see [Example requests](/get-the-most-out-of-shapes-inc).
 
 ## Ask in a group
@@ -202,10 +266,10 @@ In a group chat, shapes stay out of ordinary conversation. Mention the shape by 
 - **Say whose constraints count.** Each person states their own dates, budget, and needs in the chat.
 - **Name who pays.** The person who asks for a purchase or booking is the payer and approves it. Other members can't approve for them.
 
-The same goes for [phone calls](/phone-calls#in-a-group-chat): the person who asks answers the call's questions and pays for it. A shape uses your connected apps for your own requests, and for a teammate's only as [**Shared access**](/connected-apps#let-teammates-use-your-apps) allows.
+The same goes for [phone calls](/phone-calls#in-a-group-chat): the person who asks answers the call's questions and pays for it. In a group chat, a shape can use your connected apps for a task someone else there asks for, after it checks the request and the answer. You can [limit that or turn it off](/connected-apps#review-or-change-shared-access).
 
 ```text wrap
-Find three dinner options near the station for Friday for 6 people, one vegan, under 40 each. Compare them with links, then make a poll so we can choose. Don't book anything.
+Find three dinner options near the station for Friday for 6 people, one vegan, under $40 each. Compare them with links, then make a poll so we can choose. Don't book anything.
 ```
 
 ```text wrap

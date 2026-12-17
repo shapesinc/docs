@@ -5,22 +5,25 @@ keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive
 sidebarTitle: "Connected apps"
 ---
 
-A shape reads and works in the apps you connect: the email from your landlord, the calendar that says you're free Thursday, the doc with the numbers. It finds the thing, drafts the reply and sends it when you say so, and you don't copy anything into the chat.
+A shape reads and works in the apps you connect: the email from your kid's school, the calendar that says you're free Thursday, the doc with the numbers. It finds the thing, drafts the reply and sends it when you say so, and you don't copy anything into the chat.
 
-Connect your email first. It's the fastest way for a shape to see what's going on in your life, and you can make it [read-only](#make-an-app-read-only).
+Connect your email first. It's the fastest way for a shape to see what's going on in your life, and you can make it [read-only](#make-an-app-read-only). If you use Outlook, search for it in **Connected apps**: a shape can search, read and draft your email and events there. [Watches](#let-a-shape-keep-an-eye-on-gmail-calendar-or-github) with built-in email checks work with Gmail.
 
 ```text wrap
 Go through my email from the last two weeks and tell me who I still owe an answer. Draft the replies. Don't send them.
 ```
 
-Your connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), and for watches or tasks you set up. A clear request is the go-ahead, such as "email Sam that I'm running late." The shape asks when an important detail is missing or a service requires approval.
+Your connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), and for watches or tasks you set up. In a group chat, a shape can use your connected apps for a task someone else there asks for, after it checks the request and the answer. You can [limit that or turn it off](#review-or-change-shared-access).
+
+A clear request is the go-ahead, such as "email Sam that I'm running late." The shape asks when an important detail is missing or a service requires approval.
 
 ## Open Connected apps
 
-- Open **Settings** → **Connected apps**, or
-- In a chat, open the composer's **+** menu → **Connected apps**.
+- **On a phone:** tap the **Settings** tab, then **Connected apps**.
+- **On a computer:** select **Settings** in the sidebar, then **Connected apps**.
+- **In a chat:** select **+** beside the message box, then **Connected apps**.
 
-Both open the same page: a directory of every app you can connect.
+They all open the same page: a directory of every app you can connect.
 
 For personal WhatsApp, [ask a shape to check a conversation](/shapeskills#check-a-whatsapp-conversation) through your linked browser or computer. You won't find a personal WhatsApp sign-in in this directory.
 
@@ -32,11 +35,14 @@ For a one-time check of Telegram, WhatsApp or Messages on Mac, [review selected 
 
 ## Connect an app
 
+Before you connect a work account, check that your employer allows it.
+
 1. Search for an app, or browse the sections: **Popular**, then categories such as Email & calendar, Docs & files, Tasks & projects, and Developers. Select **See all** to open a whole section.
 2. Select an app to see what shapes can do with it. Open **Examples** for sample requests.
-3. Select **Connect** followed by the app's name, for example **Connect Gmail**.
-4. Sign in to the app and allow every permission it asks for.
-5. Select **Done**.
+3. If you want shapes to look and never change anything, turn on **Read-only** now.
+4. Select **Connect** followed by the app's name, for example **Connect Gmail**.
+5. Sign in to the app and allow the permissions on its list. If you leave one out, the app shows **Needs permission**. With **Read-only** on, shapes can't send, create, change or delete anything, even though you allowed it here.
+6. Select **Done**.
 
 Use **All apps** and **Connected** at the top to switch between the full directory and the apps you've connected. An app you've connected shows **Connected**, or **Connected · 2 accounts** when it has more than one. **Shared access** shows which teammates can have shapes use your apps, and whose apps you can use. See [Let teammates use your apps](#let-teammates-use-your-apps).
 
@@ -69,14 +75,14 @@ Turn on **Read-only** for an app when you want shapes to look but never change a
 1. Open **Settings** → **Connected apps** and open the app.
 2. Turn on **Read-only**, for example on Gmail: "Shapes can read and search Gmail, but can't send, create, change or delete anything."
 
-The app then shows **Read-only** next to **Connected**. Shapes can still read, search, and download from it, but every send, create, change, and delete is refused before it runs, in every chat, including scheduled tasks and watches.
+The app then shows **Read-only** next to **Connected**. Shapes can still read, search, and download from it, but every send, saved draft, create, change, and delete is refused before it runs, in every chat, including scheduled tasks and watches.
 
 - It covers every account of that app, including accounts you add or reconnect later.
 - You can turn it on before you connect, so "connect my Gmail, but read-only" holds from the first sign-in.
 - Each Google app has its own switch, so Drive can be read-only while Calendar can still add events.
 - You can ask a shape instead: "make my Gmail and Calendar read-only." Only your own request turns it off again; a request it blocks, such as "email Sam", doesn't.
 - An app you [share with a chat](#share-an-app-with-a-chat) follows your setting for everyone using it there.
-- MCP servers, and apps connected through them, aren't covered.
+- [MCP servers](#find-more-apps) (a way to add an app that isn't listed), and apps connected through them, aren't covered.
 
 ## Use apps in a chat
 
@@ -120,7 +126,7 @@ The answer is often half in your email and half in your calendar.
 Find my Denver flight in my email and check it against my calendar. What do I have to move? Don't change anything yet.
 ```
 
-Then say which ones to move. The shape changes the events in your connected calendar. Check the events in the calendar afterwards.
+Then say which ones to move. The shape changes the events in your connected calendar. Check the events in the calendar afterward.
 
 ### Check what changed since you made the plan
 
@@ -183,7 +189,7 @@ Reply to Sam from my email and say Thursday at 3 works. Open with "Dear Sam" and
 
 ### Ask before sending
 
-A direct request like "email Sam that I'm running late" is the go-ahead, and the shape sends it. Paying, booking, and deleting still ask first.
+A direct request like "email Sam that I'm running late" is the go-ahead, and the shape sends it. Paying, or booking something that costs money, still asks first. Asking it to delete something is also the go-ahead, so say "show me the list first" to check.
 
 To always review first, tell a shape something like "never send an email without asking me." That rule is saved, and every email or message is held until you approve it:
 
@@ -212,7 +218,7 @@ Everyone in the chat can see links you send. A link doesn't give anyone access t
 
 ## Find more apps
 
-Search Connected apps first, or ask a shape whether it can use the app you need. If it isn't listed, a chat owner can add the service's MCP server for that chat under the chat's **Settings** → **AI settings** → **MCP servers**. In a chat you started, that's you. See [Shape skills](/shapeskills#connect-an-outside-service).
+Search Connected apps first, or ask a shape whether it can use the app you need. If it isn't listed, a chat owner can add the service's MCP server, the address that lets a shape use it, for that chat under the chat's **Settings** → **AI settings** → **MCP servers**. In a chat you started, that's you. See [Shape skills](/shapeskills#connect-an-outside-service).
 
 <a id="check-before-replying" />
 
@@ -254,7 +260,9 @@ A shape can use your connected app for a teammate in the same group chat. Ask yo
 What's the launch date on the checklist in Maya's Google Docs?
 ```
 
-On **Automatic**, the shape considers the task, how you've worked together in this chat and who can see the answer. It checks the request before using the app and checks the result before sharing it. If the result includes unrelated private details, the shape holds it back.
+**Automatic** is the default, and the shape doesn't ask you first. It considers the task, how you've worked together in this chat and who can see the answer. It checks the request before using the app and checks the result before sharing it. If the result includes unrelated private details, the shape holds it back.
+
+To stop this before a person is listed under **Shared access**, say in the chat, "Don't use my apps for anyone else here."
 
 To save permission for later requests, name the person, app and limits in that chat.
 
@@ -267,7 +275,7 @@ Check **Shared access** for the saved permission. The shape also records access 
 ### Review or change shared access
 
 1. Open **Settings** → **Permissions**.
-2. Under **Shared access**, find the person and chat. Select the app to see how the permission was set and when the shape last used it.
+2. Under **Shared access**, find the person and chat. They're listed after a shape first uses your app for them, or after you save a permission. Select the app to see how the permission was set and when the shape last used it.
 3. Choose an **Access** option. To stop future use for this person here, choose **Off**.
 4. In **Limits**, describe what the shape can use in up to 400 characters, such as “Launch checklist only. Exclude costs.” Limits can narrow access. Clearing them leaves the selected access level in effect.
 5. Select **Save**. The row shows your updated choice.
