@@ -42,7 +42,7 @@ For meeting notes, search for **Granola**. For audiences or ad spending, search 
 
 ## Use more than one account
 
-Connect up to 10 accounts per app, for example a personal and a work Gmail.
+For apps that support multiple accounts, connect up to 10 accounts per app, for example a personal and a work Gmail.
 
 1. Open the app, find **Accounts**, and select **Show**.
 2. Select **Add another** followed by the app's name, for example **Add another Gmail account**, and sign in.
@@ -82,9 +82,25 @@ Ask in plain words ("Check my calendar for Saturday and suggest two times"), or 
 
 App mentions are available in chats when you're signed in. They aren't offered in threads or in DMs between people.
 
+### Check your Eight Sleep data
+
+If **Eight Sleep** appears in **Connected apps**, open it and select **Connect Eight Sleep**. Sign in and review the read permissions. Once the app shows **Connected**, ask in a private chat where you're the only person.
+
+```text wrap
+How long did I sleep last night compared with the night before? Use my Eight Sleep data and tell me if either night is missing.
+```
+
+Depending on the permissions you grant, a shape can read your sleep records, Pod status, temperature settings, and alarms. Reading alarms requires an Eight Sleep membership.
+
+You can connect one Eight Sleep account. It stays read-only and you can’t share it with a group. To change settings or alarms, use the Eight Sleep app.
+
+To stop future access, [disconnect Eight Sleep](#disconnect-an-app) in **Connected apps**. You can also revoke access in **Data Sharing** in the Eight Sleep app. [Eight Sleep](https://public-api.8slp.net/connectors) says revocation there can take up to five minutes.
+
 ### Connect cards
 
-When a shape needs an app you haven't connected, a **Connect** card for that app appears in the chat. For a personal connection, only the person asked to connect can sign in for their account. Select **Connect** and sign in. The shape picks the task back up after you connect, without you sending another message. If a request needs two apps, it carries on once both are connected, without asking again or redoing what it already did.
+Some apps offer a **Connect** card in the chat when a shape needs access. Connect Eight Sleep from [Connected apps](#check-your-eight-sleep-data) in Settings.
+
+For a personal connection on a card, only the person asked to connect can sign in for their account. Select **Connect** and sign in. The shape picks the task back up after you connect, without you sending another message. If a request needs two apps, it carries on once both are connected, without asking again or redoing what it already did.
 
 If an app is missing a permission, the card says the app needs permission and shows **Reconnect**. Reconnect and allow every permission it asks for.
 
@@ -196,7 +212,7 @@ Everyone in the chat can see links you send. A link doesn't give anyone access t
 
 ## Find more apps
 
-- **From marketplaces**, on the Connected apps page, lists apps from public app directories. Select one to see its directory and service, then select **Connect**.
+- Search for the app by name in **Connected apps**. Open its details to check what you can do with it before connecting.
 - In any chat, shapes can find and connect more apps from the public MCP directory and WebMCP. A Connect card appears in the chat, and the task continues after you connect.
 - Chat owners can add an MCP server for a whole chat under the chat's **Settings** → **AI settings** → **MCP servers**. See [Shape skills](/shapeskills#connect-an-outside-service).
 
