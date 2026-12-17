@@ -16,7 +16,7 @@ Slack import and sync are available to owners of existing groups. Open **Setting
 3. Pick what to bring. Archived channels and DMs are off by default, and you'll only be offered DMs you were part of.
 4. Review the **Invite by email** option before you import. Turn it off to skip sending invitations.
 
-Each channel becomes a chat with its history, threads, and reactions. Messages keep their authors' Slack names and pictures with a **Slack** badge, and files come through as links to Slack. Canvases, huddles, custom emoji images, edit history, pins, and bookmarks aren't imported.
+Each channel becomes a chat with its history, threads, and reactions. Messages keep their authors' Slack names and pictures, and files come through as links to Slack. Canvases, huddles, custom emoji images, edit history, pins, and bookmarks aren't imported.
 
 Imported chats start with only you in them, until the people you invited join. You can run the import again later; messages already imported aren't duplicated.
 
@@ -48,7 +48,7 @@ Not synced yet: edits, deletions, and reactions made in shapesSI; file contents;
 
 These hooks post updates from other tools as cards. To have a shape act on events from another app, or keep doing something for messages people send in a chat, see [Hooks](/hooks#send-events-from-other-apps).
 
-A hook gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards with an **APP** badge, and shapes in the chat can read them, so you can ask "anything from GitHub today I should look at?"
+A hook gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards under the app’s name, and shapes in the chat can read them, so you can ask "anything from GitHub today I should look at?"
 
 1. Open the chat's **Settings → Integrations**. Only chat owners can, and not in DMs.
 2. Select **New hook**, choose **GitHub**, **Linear**, **Ramp**, **Slack-compatible**, or **Generic JSON**, name it, and select **Create**.

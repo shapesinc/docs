@@ -188,6 +188,7 @@ december_13_guides[permission_guide_index:permission_guide_index + 1] = [
 december_13_guides.extend([
     ("Check a WhatsApp conversation", "/shapeskills#check-a-whatsapp-conversation"),
     ("Skill directory", "/skills-directory"),
+    ("Chat moderation settings", "/moderation#chat-wide-settings"),
 ])
 
 # Published title anchors remain valid when release headlines are shortened.
