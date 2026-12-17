@@ -1,7 +1,7 @@
 ---
 title: "Connected apps"
 description: "Connect Gmail, Google Calendar, Notion, Google Drive, and more, then control what shapes can do with them for you and your teammates."
-keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive", "multiple accounts", "read-only", "send email", "Shared access", "Permissions", "Limits", "Computer files", "MCP", "Check before replying", "Agent chats", "multiplayer assistant"]
+keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive", "multiple accounts", "read-only", "send email", "Shared access", "share with everyone", "Permissions", "Limits", "Computer files", "MCP", "Check before replying", "Agent chats"]
 sidebarTitle: "Connected apps"
 ---
 
@@ -272,6 +272,8 @@ Let Drew read the launch checklist in my Google Docs when he asks here. Keep the
 
 Check **Shared access** for the saved permission. The shape also records access it inferred when it used your app. Approving a single request doesn't grant standing access.
 
+To give everyone in a private group chat the same permission at once, see [Let everyone in a chat use your apps](#let-everyone-in-a-chat-use-your-apps).
+
 ### Review or change shared access
 
 1. Open **Settings** → **Permissions**.
@@ -301,6 +303,37 @@ Paying, booking, deleting, archiving, publishing and changing who has access sti
 
 Your shapesSI account works differently. A teammate asking a shape to change your settings, your profile or your shapes needs your yes in the chat each time, whatever you chose above. The shape can offer it to you on a card made for you: only you can answer it, and the change happens only if you tap yes. That card has just **Just once** and **No**, and your yes covers only the change it names, nothing else your teammate asked for. In Help me, shapes change your account only when you ask for it yourself: in your own message, by answering a shape's card, or in something you scheduled.
 
+### Let everyone in a chat use your apps
+
+In a private group chat, you can let everyone there use your connected apps without naming each person. Say it in the chat, for all your apps or for one:
+
+```text wrap
+Everything of mine is available to everyone here.
+```
+
+```text wrap
+Anyone here can read my Gmail.
+```
+
+The shape confirms it in the chat. After that, someone in the chat can ask "Grab the code Maya just got by email," and the shape can find it in Maya's Gmail and post it without asking her first.
+
+- **Who it covers:** the people in the chat when you said it. After someone new joins, it stops applying in that chat until you say it again.
+- **Where it works:** private group chats of up to 25 people. It doesn't work in public chats.
+- **What shapes can do:** what you said. "Everything of mine is available" lets them read, edit and send for the people there. "Anyone here can read my Gmail" keeps it to reading and searching.
+- **Which apps:** the one you named, or all your connected apps, including ones you connect later. Computer files, MCP apps and your shapesSI account keep their own rules.
+- **What it never covers:** paying, deleting or giving anyone else access. Passwords and API keys are never shared, even when a sign-in code from the same email is.
+- **Your words set the limits.** "Anyone here can use my Gmail for sign-in codes" covers codes, not the rest of your inbox.
+
+Everyone in the chat can read what the shape posts. If a result includes unrelated private details, the shape holds them back.
+
+To stop, say it in the same chat:
+
+```text wrap
+Turn off sharing my apps with everyone here.
+```
+
+Shapes then stop using your apps for other people in that chat. Turning it off doesn't remove anything already shared.
+
 ## Disconnect an app
 
 1. On the Connected apps page, open the app's ⋯ menu, or open the app.
@@ -312,7 +345,7 @@ Asking a shape how to disconnect, or what happens if you do, gets an answer; it 
 
 ## Privacy and trust
 
-- **Personal accounts stay yours.** Your personal connection is used for your requests and scheduled work, and for a task someone else in a group chat asks for if your **Shared access** settings allow it. Other members don't gain it by joining the chat; routine help for a teammate follows your **Shared access** settings.
+- **Personal accounts stay yours.** Your personal connection is used for your requests and scheduled work, and for a task someone else in a group chat asks for if your **Shared access** settings allow it. Other members don't gain it by joining the chat; routine help for a teammate follows your **Shared access** settings and what you've [let everyone in that chat use](#let-everyone-in-a-chat-use-your-apps).
 - **Say what action you want.** Examples open as drafts. Specify whether you want a draft or an action completed; an explicit request can authorize the action without a second confirmation. Check the returned result. To review every send first, set an [ask-first rule](#ask-before-sending).
 - **Limit an app to reading.** Turn on [Read-only](#make-an-app-read-only) and nothing in that app is sent, created, changed, or deleted, from any chat or scheduled task.
 - **Account details stay hidden.** Account emails show only when you open **Accounts**, and shapes refer to accounts by nickname.
