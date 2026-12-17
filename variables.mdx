@@ -17,7 +17,7 @@ A shape fills in two placeholders each time it replies: its own name and the nam
 
 Use these variables in shape editor fields to guide your shape's responses and write presets. To open the editor, go to **Settings** → **Your shapes** and choose your shape.
 
-`{shape}` converts into the shape's name. `{user}` converts into the name of the person the shape is talking to.
+`{shape}` converts into the shape's name. `{user}` converts into the name of the person the shape is talking to. The date and time need no variable: a shape gets the current ones with every reply.
 
 ## Where to use variables
 
@@ -48,9 +48,9 @@ Use these variables in shape editor fields to guide your shape's responses and w
 ### Soul
 
 - Use `{shape}` and `{user}` in the shape's **Soul** to describe who it is and who it's talking to. The editor highlights both, and buttons above the text insert them.
-- Put example exchanges in **Example chats**, not in the soul. On an older shape with example lines in its soul, **Move to Example chats** moves them. See [Make a shape](/how-to-make-a-shape#edit-your-shape).
+- Put example exchanges in **Example chats**, where the shape reads them as examples. On an older shape with example lines in its soul, **Move to Example chats** moves them. See [Make a shape](/how-to-make-a-shape#edit-your-shape).
 - Use both in **Example chats**, in the message and in the reply.
-- Shapes don't send a first message. To set how a shape usually opens a chat, describe it in the soul with the variables, for example `{shape} usually opens by asking {user} what they're working on.`
+- To set how a shape usually opens a chat, describe it in the soul with the variables, for example `{shape} usually opens by asking {user} what they're working on.` The shape replies after someone writes. To have it write first, see [Initial messages](/initialmessages).
 
 <span id="3-personality-→-response-style" />
 

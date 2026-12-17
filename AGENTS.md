@@ -15,19 +15,22 @@
 
 # Product positioning
 
-- Use this language: **Superintelligence for your work and life.** **AI that figures you out, then makes your life better, at work and everywhere else.** Do not invent replacement positioning.
+- Use this language: **Your proactive superintelligence.** **AI that figures you out, then makes your life better, at work and everywhere else.** Do not invent replacement positioning.
+- Proactive comes first. Say what a shape goes and does once it's been told, then where the product is headed, then where it stops.
+- Never leave the reader at a no. When something can't be done a certain way, was removed or has no button, the same sentence or the next one says how to get it done today: a request to copy, another route, or a shape building it. Put the way first and the limit second. Prices, limits, safety and legal boundaries stay exact.
+- Everything people did on the old shapes.inc still works. When a page mentions something that moved or was retired, say how to do it now.
 - "Life" alone reads as outside work. In a title, description, heading or link preview, name work too. Give examples from a job first, then money, health, people, time off and home. On Example requests, the job has the most requests of any part.
 - Every entry page serves two readers: someone who has never had AI do a job for them, and someone who already runs Claude Code, Codex, ChatGPT or Claude every day and wants more done at once. The first needs an outcome, the request to copy and what comes back, with the least setup. The second needs what runs in parallel, on a schedule and with the tools they have. Don't name these groups on a page.
 - Explain developer words (MCP, repository, hook, engine) the first time they appear, or keep them on pages for people who build software.
 - Say that people can keep the AI apps they already use. `run-more-ai.mdx` lists what connects and in which direction.
-- A shape coming to someone with nothing asked isn't on for everyone yet. Mark that promise with the words "early access" in plain text and say what works today. Watches, reminders, schedules and hooks someone asked for are live and get no label.
+- A shape coming to someone with nothing asked isn't out to everyone yet. Mark that promise with the words "early access" in plain text, use the one sentence from `introduction.mdx` ("A shape that works out what matters and comes to you first, with nothing asked, is in early access and not out to everyone yet."), and follow it with what works today. Watches, reminders, schedules and hooks someone asked for are live and get no label.
 - Never start a title, description, heading or bold lead-in with "It" unless the thing it means is named just before it on the same line. Read the line alone, out loud: if a friend would ask "what does?", name the shape.
 - Speak to one person: "you" and "your", with examples from one person's week (job, money, health, people, time off). Other people are a supporting ability, never the headline.
 - Say "a shape is an AI agent on your side". **Group assistant** stays only on pages about group chats.
 - The whole idea is explained once, on `on-your-side.mdx`. Link to it instead of repeating the story. Requests for each part live on `get-the-most-out-of-shapes-inc.mdx` (`#your-job`, `#your-money`, `#your-health`, `#your-looks`, `#your-people`, `#your-time-off`, `#your-home`).
 - Be exact about initiative. A shape watches what someone asked it to watch, runs schedules and reacts to hooks. It doesn't message out of nowhere, so never promise "before you ask".
 - **New chat** is the primary starting action. Creating or customizing a shape is optional, and is never required before starting a chat.
-- Public Featured, tag, fandom, article-acquisition, and browse/search catalogs are gone and aren't coming back. Do not recommend them. Preserve direct shape links, existing chats, and the current owned/recent picker behavior.
+- Public Featured, tag, fandom, article-acquisition, and browse/search catalogs are retired. Say "retired" on a page, and say how to find a shape now. Do not recommend them. Preserve direct shape links, existing chats, and the current owned/recent picker behavior.
 - The guiding principles are earning the person's trust, having its own perspective, and proactively adding useful work. Do not equate proactivity with more messages.
 - Personality and creative or social uses can support collaboration; entertainment, companionship, and “talk to AI with friends” are not the primary product promise. Order prompt pages the same way: one person's job, money, health and home first, then groups, with personas and character cards last.
 - Keep feature steps and troubleshooting concrete. Verify interface labels and capabilities; distinguish product direction from available behavior. Do not promise automatic app access, perfect memory, unlimited usage, or actions that depend on unconfigured skills.

@@ -15,7 +15,7 @@ Match these invoices to the payments in my bank export. Make a spreadsheet of wh
 
 You get a spreadsheet you can open and an email ready for each late invoice. A shape has skills for jobs like this, and you never have to pick one. Say what you want done.
 
-Built-in skills are included automatically in every chat and can't be turned off. For work in your own accounts, [connect the app](/connected-apps) first. You can also [share supported work apps with a chat](/connected-apps#share-an-app-with-a-chat), which uses a separate connection from your personal sign-in. If a service isn't in the app list, a chat owner can [add it with an MCP server](#connect-an-outside-service).
+Built-in skills are included automatically in every chat and can't be turned off. To keep a shape from using one, say so in the request: "don't search the web for this." For work in your own accounts, [connect the app](/connected-apps) first. You can also [share supported work apps with a chat](/connected-apps#share-an-app-with-a-chat), which uses a separate connection from your personal sign-in. If a service isn't in the app list, a chat owner can [add it with an MCP server](#connect-an-outside-service).
 
 Browse the [skill directory](/skills-directory) for each guide, the work it covers and the access it needs.
 
@@ -82,7 +82,7 @@ In the WhatsApp app on Mac, use a single line under 80 characters. If the shape 
 
 For recurring replies, specify the conversation, which new questions the shape can answer, what facts it can share, how often to check and when to stop.
 
-[Scheduled checks](/tasks#limits) run at intervals and need an online device. They don't run the instant a message arrives. Confirm the next run in **Settings** → **Tasks**, where you can [pause or cancel the routine](/tasks#pause-a-routine).
+[Scheduled checks](/tasks#limits) run at intervals and need an online device. A job can repeat as often as every 15 minutes, and a watch that stays quiet for two hours slows to hourly. They don't run the instant a message arrives. Confirm the next run in **Settings** → **Tasks**, where you can [pause or cancel the routine](/tasks#pause-a-routine).
 
 <span id="what-you-can-work-on-together" />
 
@@ -103,7 +103,7 @@ Ask in the chat:
 Read these two gym contracts and compare the monthly cost, the sign-up fee and how I'd cancel. Link to the details you used and flag anything I should ask before I join. Don't sign up.
 ```
 
-Check the returned sources before making a decision. A page may be unavailable, require sign-in, or omit the detail you need.
+Check the returned sources before making a decision. A page may be unavailable, require sign-in, or omit the detail you need. For a page behind a sign-in, [connect your Chrome](/websites-and-purchases#connect-your-browser).
 
 Reading public pages doesn't need a connected account. Private sources need the relevant access. In a group chat, other people can add their links and limits, and the shape puts them into one comparison. Ask for a [poll or shortlist](/multiplayer-activities) when you're ready to choose.
 
@@ -133,7 +133,7 @@ Reply with corrections and ask for a revised image in the same conversation. Che
 
 A shape also edits an image when you ask, including making lettering such as a card title bigger or smaller. If it can't make the change, it says so. After an edit, the shape compares the result with the original and says the change was made only when it's clearly visible; otherwise it says what did and didn't change. Edits count toward the [10 free images a day](/credits#how-many-free-images-do-i-get).
 
-To mark up an image that already exists, a shape uses **Image Annotation**. It draws arrows, circles, rectangles, text labels, and highlights on the image, up to 50 marks, and replies with the marked-up copy. Give it a link to the image. An image attached to a message isn't supported yet.
+To mark up an image that already exists, a shape uses **Image Annotation**. It draws arrows, circles, rectangles, text labels, and highlights on the image, up to 50 marks, and replies with the marked-up copy. Give it a link to the image. For a picture you attached, ask the shape for an edited copy, such as "make a copy of this photo with a red arrow on the front door," and check the result. An edit makes a new picture, so look for other changes. Markup straight from an attachment isn't supported yet.
 
 Ask in the chat:
 
@@ -143,7 +143,7 @@ Mark up this floor plan: https://example.com/floor-plan.png. Circle the two fire
 
 ### Post a GIF
 
-A shape searches for a GIF that fits the moment and posts one in its reply. It picks a single GIF, not a list of options.
+A shape searches for a GIF that fits the moment and posts one in its reply. It picks one GIF and posts it.
 
 Ask in the chat:
 
@@ -167,9 +167,9 @@ Ask in the chat:
 Here are my two job offers. Compare take-home pay after rent and commuting for each, and show the totals and your assumptions so I can check them.
 ```
 
-Check the inputs, totals, and any missing costs in the returned result. A calculation in the chat does not update the source spreadsheet unless you also request and complete a supported edit.
+Check the inputs, totals, and any missing costs in the returned result. To put the result into the source spreadsheet, ask for that too, such as "update the totals in my Google Sheet" with Google Sheets [connected](/connected-apps). A calculation in the chat alone leaves the source as it was.
 
-For a coding task, describe the bug and what should happen instead. The shape investigates or makes the change. Ask it to report what changed, which checks ran, and where to review the output. A started coding run is not a completed fix, and a local edit is not a published branch or pull request. Access to a repository or outside service may require a connection.
+For a coding task, describe the bug and what should happen instead. The shape investigates or makes the change. Ask it to report what changed, which checks ran, and where to review the output. A started coding run is not a completed fix, and a local edit is not a published branch or pull request. Ask for the push or the pull request when you want one. Access to a repository or outside service may require a connection.
 
 **AI settings** also has **Code Projects** for connecting GitHub repositories to code tasks in the chat. New projects are private; you can share one with the chat after creating it. To let shapes hand work to Codex or Claude Code on your own machine, see [Run Codex or Claude Code](/coding-agents).
 
@@ -232,7 +232,7 @@ Turn my notes above into a one-page PDF for my doctor: symptoms by date first, t
 
 Specify the format you need and check that the returned file opens correctly. For voice settings and calls, see [Voice calls](/voicecalls).
 
-The shape puts the file in its reply. Open it, check the details, and share it where you need it. Creating a file or spoken clip does not send it to anyone outside the chat.
+The shape puts the file in its reply. Open it, check the details, and share it where you need it. To send it on, ask: "email this PDF to my doctor at frontdesk@example.com." It goes from the shape's own address, with attachments up to 10 MB in all. Creating a file or spoken clip alone sends it to no one outside the chat.
 
 Shapes can also read a public Google Docs, Sheets, Slides, or Drive link you share. See [Connected apps](/connected-apps).
 
@@ -313,7 +313,7 @@ See [AI Engine guide](/aienginecheatsheet) for engine selection and [Credits](/c
 
 ### I cannot enable or disable a built-in skill
 
-Built-in skills are included automatically in every chat and can't be turned off. Ask the shape for the task you want completed.
+Built-in skills are included automatically in every chat and can't be turned off. Ask the shape for the task you want completed. To skip one for a request, say so: "answer from what you know, don't search."
 
 MCP connections are managed separately under **MCP servers**.
 
@@ -333,7 +333,7 @@ If you have already connected, check whether the service needs you to reconnect 
 
 Check that the required app is connected or MCP server has been added, that you have connected your account when required, and that your account has permission to use the resource.
 
-Be specific about the document or action. A connection may support only some of the features available on the service's website.
+Be specific about the document or action. A connection may support only some of the features available on the service's website. For the rest, a shape can use the website in your [connected Chrome](/websites-and-purchases#connect-your-browser).
 
 ### A skill fails or the result is incomplete
 

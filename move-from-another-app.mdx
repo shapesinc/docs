@@ -5,7 +5,7 @@ keywords: ["ChatGPT", "Claude", "history ZIP", "personal memories", "import", "m
 sidebarTitle: "Bring your AI history"
 ---
 
-You can keep using the other app. This copies what it knows about you, so you don't type it again.
+A shape starts with what your other AI apps already know about you, so you don't type it again. Keep using those apps too.
 
 Pick the messages that matter from your ChatGPT or Claude history, such as "I work nights", "keep emails short" or "I'm up for a promotion in June." From the next request, a shape already knows them.
 
@@ -24,7 +24,7 @@ To use your other AI apps together with shapesSI every day, see [Use your other 
 | SillyTavern, Chub, RisuAI, Agnai, or any app that saves character cards | A character card: PNG, JSON, or CHARX (versions 1 to 3) | [Import the file](#import-the-file) |
 | OpenClaw | The agent's `SOUL.md` and `IDENTITY.md`, plus `USER.md` and `MEMORY.md` if you want them | [Import the file](#import-the-file) |
 | Meta Muse | The text of **Soul**, **Identity**, and **Memory**, saved as files | [Import the file](#import-the-file) |
-| Janitor AI, Character.AI, Backyard AI | Nothing to export | [Copy it by hand](#copy-it-by-hand) |
+| Janitor AI, Character.AI, Backyard AI | The text on its edit screen | [Copy it by hand](#copy-it-by-hand) |
 
 Steps inside other apps were checked in December 2026. Their menus can change.
 
@@ -37,7 +37,7 @@ For example, you can bring over “I work nights and sleep until two” without 
 3. Search your messages and select up to 20. Nothing starts selected. Choose **Review** and read each message carefully. Leave out passwords, private details about other people and instructions you don't want a shape to follow.
 4. Choose **Save to personal memories**. Each selected message becomes a separate note. You can stop after the current note. Notes already saved stay in **Personal**.
 
-The ZIP stays on your device. Only the messages you confirm are sent to shapesSI. Replies from the other assistant and attachments are skipped. The import doesn't create chats or change a shape's Soul.
+The ZIP stays on your device. Only the messages you confirm are sent to shapesSI. Replies from the other assistant and attachments are skipped. The import doesn't create chats or change a shape's Soul. To carry on an old conversation, attach or paste it in a chat and ask a shape to pick it up from there.
 
 These notes work like [other personal memories](/memory#personal-notes-in-group-chats). If you ask about yourself in a group chat that isn't public, a shape can use a note in its answer. Everyone there can read that answer.
 
@@ -105,7 +105,7 @@ A plain text file works: `Soul.txt` is read the same way as `Soul.md`.
 3. Review the form. A note above it lists what will be added, what changed on the way in, and what isn't carried over.
 4. Select **Create and chat**.
 
-Your private chat with the shape opens. It stays empty until you write: shapes don't send a first message.
+Your private chat with the shape opens. Send the first message, or paste one of the card's greetings from **Knowledge** → **Other greetings** to start where the card did.
 
 ### What a character card becomes
 
@@ -121,7 +121,7 @@ Your private chat with the shape opens. It stays empty until you write: shapes d
 
 `{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. Creator notes and tags aren't carried over, and the note says so.
 
-Shapes don't send a first message, so the greetings wait in **Knowledge** → **Other greetings**, where you can copy one into a chat. The entry is set to **When mentioned**, so it stays out of replies unless someone asks for the other greetings by name. See [Initial messages](/initialmessages).
+The greetings wait in **Knowledge** → **Other greetings**: copy one into a chat to open the way the card did. A shape replies after someone writes, so none is sent for you. The entry is set to **When mentioned**, so it stays out of replies unless someone asks for the other greetings by name. See [Initial messages](/initialmessages).
 
 Example messages are read by speaker. Lines that start with `{{user}}:` are the person, and lines that start with `{{char}}:` or the card's name are the shape. In a conversation written without those, `You:`, `User:`, or `Human:` is the person and `Bot:`, `Assistant:`, `Char:`, or `AI:` is the shape. A conversation of several turns becomes that many example chats in a row. A line with no reply after it, or no message before it, stays in the soul under **Example messages**.
 
@@ -136,12 +136,12 @@ Each lorebook entry becomes one **Knowledge** entry with a **When to use**. The 
 | Constant (always on) | **Always** |
 | Has keywords | **When mentioned**, with those keywords |
 | No keywords | **Auto**, looked up when a chat needs it |
-| Turned off | Not added. The note names it. |
+| Turned off | Not added, and the note names it. To bring it, turn it on in the other app and export again, or add it by hand in **Knowledge**. |
 | A second keyword list that must also match | The first keyword list alone. The entry comes up every time it did before, and sometimes more. |
 | Case-sensitive keywords | Keywords ignore capital letters. |
 | A pattern as a keyword, such as `/dragons?/` | Written out as the words it matches (`dragon`, `dragons`). A pattern that can't be written as a short list of words sets the entry to **Auto**. |
 | Order | Entries are added in the lorebook's order. Always entries go first, highest priority first when the file has priorities. |
-| Position, depth, probability, and recursion | Not carried over. They place text in another app's prompt. |
+| Position, depth, probability, and recursion | Not carried over, because they place text in another app's prompt. Here, **When to use** decides when an entry comes up. |
 
 Three things to check in the note:
 
@@ -202,25 +202,25 @@ Some apps don't export a file. Open what you made there and paste each part into
 | Name | **Name** |
 | Personality, description, or definition | **Soul** |
 | Scenario | **Soul**, under its own heading |
-| Initial message or greeting | Shapes don't send one. Send it yourself as your first message, or describe in the **Soul** how the shape usually begins |
+| Initial message or greeting | Send it yourself as your first message, or describe in the **Soul** how the shape usually begins. A shape replies after someone writes |
 | Example dialogue | **Example chats**, in the shape editor's **Soul** section after you create the shape |
 | Lorebook or world info | **Knowledge**, in the shape editor |
 
 `{{char}}` and `{{user}}` work as pasted: `{{char}}` is read as the shape's name, the same as `{shape}`, and `{{user}}` as the person's, the same as `{user}`.
 
-- **Janitor AI** has no export. Copy **Character Name**, **Personality**, **Scenario**, and **Initial Message** from its edit form. Example dialogue sits inside **Personality**.
-- **Character.AI** exports your account data, not one character. Copy **Name**, **Description**, **Greeting**, and **Character Definition** from its edit screen.
-- **Backyard AI** saves its own `.byaf` files, which aren't character cards. Copy the persona, first message, and examples.
+- **Janitor AI:** copy **Character Name**, **Personality**, **Scenario**, and **Initial Message** from its edit form. It has no export file. Example dialogue sits inside **Personality**.
+- **Character.AI:** copy **Name**, **Description**, **Greeting**, and **Character Definition** from its edit screen. Its export covers your whole account, with no file for one character.
+- **Backyard AI:** copy the persona, first message, and examples. Its `.byaf` files are its own format and aren't read as character cards.
 
 ## Limits
 
-- One import is one shape. Files up to 50 MB.
+- One import makes one shape, so import again for the next one. Files up to 50 MB.
 - The soul holds 64,000 characters and a custom **Response style** 8,000. Longer imported text stays whole, and **Create** waits until you shorten it.
 - An imported soul over its limit can move its scenario, or what doesn't fit, into **Knowledge**. See [A soul over the limit](#a-soul-over-the-limit).
 - One import adds up to 50 example chats and 50 knowledge entries. A longer lorebook is combined several entries to one, so nothing is dropped. See [What a lorebook becomes](#what-a-lorebook-becomes).
 - An entry holds up to 25 keywords. The note names an entry that had more.
 - One import saves up to 50 memories. A longer `MEMORY.md` is grouped by section.
-- Nothing is fetched from a link. A picture that an agent's file points to on the web isn't downloaded.
+- Include the picture file in the import, or upload it in the editor afterward. Nothing is fetched from a link, so a picture that an agent's file points to on the web isn't downloaded.
 
 You're responsible for what you import. Only import what you have the right to use.
 
@@ -246,7 +246,7 @@ A lorebook has no character to make a shape from. Create the shape first, then o
 
 ### The shape replies differently than it did before
 
-The engine belongs to the chat on shapesSI, not to the shape. Pick one in the chat's engine picker. See [Switch engines in a chat](/aienginecheatsheet#switch-engines-in-a-chat).
+On shapesSI the engine belongs to the chat, and each engine writes a little differently. Pick one in the chat's engine picker; see [Switch engines in a chat](/aienginecheatsheet#switch-engines-in-a-chat). To match the old voice, send a reply you liked and have shapes [write like it](/formless#write-like-a-reply-you-loved).
 
 ## Related
 
