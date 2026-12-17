@@ -83,7 +83,7 @@ december_13_guides.append(("Find a prompt", "/commands-and-shortcuts#find-a-prom
 december_13_guides.append(("Community prompts", "/commands-and-shortcuts#community-prompts"))
 december_13_guides.append(("Find updates in the app", "/feedback#see-whats-new"))
 december_13_guides.append(("Running out of credits", "/credits#when-you-run-out"))
-december_13_guides.append(("Task lists", "/chat-and-agent-modes#see-what-a-shape-did"))
+december_13_guides.append(("Task lists and extra time for replies", "/chat-and-agent-modes#see-what-a-shape-did"))
 december_13_guides.append(("Send a follow-up", "/commands-and-shortcuts#send-a-follow-up-while-a-shape-works"))
 december_13_guides.insert(
     december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
