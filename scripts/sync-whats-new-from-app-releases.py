@@ -31,6 +31,7 @@ KEEP_OLD_NAME = re.compile("|".join((
     r"enable \*\*shapes\.inc\*\* under", r"and \*\*shapes\.inc\*\* under Screen", r"Mac app’s shapes\.inc menu",
     r"“Logging into shapes\.inc”", r"shapes\.inc Browser", r"Set up shapes\.inc", r"Move shapes\.inc to",
     r"links now use \*\*shapes\.inc\*\*", r"Open chats at shapes\.inc", r"now open at \*\*shapes\.inc\*\*", r"chats moved to shapes\.inc",
+    r"Signed out on shapes\.inc, the homepage",
 )))
 # Releases created on or before this day keep the links they were published with,
 # so re-running this script never rewrites past release notes.
@@ -185,6 +186,14 @@ december_13_guides.extend([
     ("Check a WhatsApp conversation", "/shapeskills#check-a-whatsapp-conversation"),
     ("Skill directory", "/skills-directory"),
     ("Chat moderation settings", "/moderation#chat-wide-settings"),
+])
+december_13_guides.extend([
+    ("Use shapesSI offline", "/apps#use-shapessi-offline"),
+    ("Watches", "/tasks#keep-an-eye-out"),
+    ("Build an app", "/get-the-most-out-of-shapes-inc#build-an-app-or-a-website"),
+    ("Sign up with a code", "/make-or-recover-account"),
+    ("Assign a browser task", "/websites-and-purchases#assign-a-browser-task"),
+    ("Filter the chat list", "/sidebar-organization#filter-the-list"),
 ])
 
 # Published title anchors remain valid when release headlines are shortened.
