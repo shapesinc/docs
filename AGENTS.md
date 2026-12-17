@@ -18,6 +18,7 @@
 - Use the current homepage language: **Superintelligence for your life.** **It figures you out, then makes your life better.** Do not invent replacement positioning.
 - Speak to one person: "you" and "your", with examples from a single life (job, money, health, people, time off). Other people are a supporting ability, never the headline.
 - Say "a shape is an AI agent on your side". **Group assistant** stays only on pages about group chats.
+- The whole idea is explained once, on `on-your-side.mdx`. Link to it instead of repeating the story. Requests for each part of a life live on `get-the-most-out-of-shapes-inc.mdx` (`#your-job`, `#your-money`, `#your-health`, `#your-looks`, `#your-people`, `#your-time-off`, `#your-home`).
 - Be exact about initiative. A shape watches what someone asked it to watch, runs schedules and reacts to hooks. It doesn't message out of nowhere, so never promise "before you ask".
 - **New chat** is the primary starting action. Creating or customizing a shape is optional, and is never required before starting a chat.
 - Public Featured, tag, fandom, article-acquisition, and browse/search catalogs are gone and aren't coming back. Do not recommend them. Preserve direct shape links, existing chats, and the current owned/recent picker behavior.
@@ -53,7 +54,7 @@ shapesSI docs read like the docs of a frontier agent product: Claude Code, Codex
 
 - **Second person, present tense.** "You approve the total. The shape places the order."
 - **The shape is the subject of its own verbs:** searches, reads, opens, drafts, sends, books, calls, runs, checks, waits, asks, stops, resumes, posts, saves. Not "can help you with", "is able to", "allows you to".
-- **Describe autonomy as mechanics.** Who can start it, what it does without asking, where it pauses for approval, who sees the result, who pays. "It asks before it pays, books, or deletes."
+- **Describe autonomy as mechanics.** Who can start it, what it does without asking, where it pauses for approval, who sees the result, who pays. "It asks before it pays." Free bookings someone asked for go ahead, so don't write that it asks before every booking.
 - **State the default first,** then how to change it. "On by default. Turn it off in the same dialog."
 - **Pair every capability with its boundary** in the same sentence or the next. "The shape uses your signed-in Chrome tabs until you select **Stop control**. Only your requests can use it."
 - **Limits are exact:** numbers, units, reset times, who is covered. If you don't know the number, link the page that has it.

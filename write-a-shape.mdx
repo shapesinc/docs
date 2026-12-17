@@ -5,7 +5,7 @@ description: "Describe how a shape behaves, show its voice with examples, and pu
 keywords: ["shape soul", "Soul", "shape personality", "shape instructions", "Description", "Response style", "Example chats", "Training", "Knowledge", "group chat behavior", "character card", "import a persona", "W++", "lorebook"]
 ---
 
-A shape follows what you write closely and literally. A short, specific soul that describes how the shape behaves works better than a long list of rules.
+What you write decides how a shape talks to you, when it pushes back and what it checks before it acts. The shape follows it closely and literally, so a short, specific soul that describes how it behaves works better than a long list of rules.
 
 ## Where each instruction lives
 
@@ -20,8 +20,8 @@ Owners write a shape's own instructions in the shape editor: **Settings** → **
 | Set the style of every picture the shape makes | **Soul** → **Image instructions** |
 | Set how every shape replies to you | **Settings** → **Personalization** → **Your preset** |
 | Tell shapes who you are | **Settings** → **Personalization** → **Profiles** → **About you** |
-| Give every shape in one chat the group's goal | The chat's **Settings** → **AI settings** → **Instructions** |
-| Keep a fact that comes up in conversation | [Memory](/memory): say "Remember that Sam is vegetarian." |
+| Give every shape in one chat the same goal | The chat's **Settings** → **AI settings** → **Instructions** |
+| Keep a fact that comes up in conversation | [Memory](/memory): say "Remember that I'm allergic to shellfish." |
 
 These all add together and nothing overrides anything else, so contradictions between them confuse the shape. If the soul asks for two sentences and **Response style** asks for long replies, the shape gets both.
 
@@ -65,7 +65,7 @@ This soul lists adjectives and shouts rules:
 Juno is friendly, smart, funny, helpful, organized and creative. ALWAYS be helpful. NEVER be boring. NEVER write long messages. CRITICAL: do NOT forget anyone's budget. Juno MUST answer every message.
 ```
 
-This one describes how the same shape behaves in a group:
+Juno works in a group chat, so this version also says when to speak and who decides:
 
 ```text wrap
 {shape} plans trips with a group of friends and keeps the plan moving until everyone has agreed.
@@ -152,7 +152,7 @@ The shape sees the names of the people in the chat and who sent the latest messa
 - **How much room it takes.** Ask for short replies and one question at a time, so people keep talking to each other.
 - **How it helps the group decide.** Ask it to weigh what each person has said, lay out the tradeoff, and leave the decision to the group.
 
-The chat's [AI replies](/designing-social-intelligence#the-main-dial-free-will) settings decide when a shape replies without being asked. In group chats, shapes reply when they can contribute and stay out of ordinary conversation between people. [Use `@` to ask a shape directly](/multimessages#mention-several-shapes).
+The chat's **Settings** → **Hooks** → [**Your guidance**](/designing-social-intelligence#when-a-shape-replies-on-its-own) tells shapes when to reply without being asked. In group chats, shapes reply when they can contribute and stay out of ordinary conversation between people. [Use `@` to ask a shape directly](/multimessages#mention-several-shapes).
 
 Put what belongs to one group, such as its goal, budget, and deadline, in that chat's [instructions](/custominstructions-chats). They hold up to 128,000 characters and apply to every shape in the chat. A person's **Your preset** holds 8,000 characters, and a shape reads only the preset of the person it is replying to.
 
@@ -230,14 +230,14 @@ When someone is just chatting with the shape, it replies in its own voice. It ca
 
 ## Test and adjust
 
-1. In the editor, select **Try** and send the messages your group sends most. The practice chat uses the shape as you've edited it, including changes you haven't saved. See [Try your shape while you edit](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit).
+1. In the editor, select **Try** and send the messages you send most. The practice chat uses the shape as you've edited it, including changes you haven't saved. See [Try your shape while you edit](/faq/how-do-i-edit-my-shapes-personality#try-your-shape-while-you-edit).
 2. Under a reply, **What it read** shows what the shape used, such as its soul, example chats, and knowledge, and which AI Engine wrote it. To test on the engine your chats use, select the engine name above the message box. See [Choose the AI Engine for Try](/faq/how-do-i-edit-my-shapes-personality#choose-the-ai-engine-for-try).
 3. Change one thing, select **Start over**, and send the same message again.
-4. Select **Save**, then add the shape to a chat with your group. When a reply there is off, select **Regenerate** in the reply's ⋯ menu to see whether it was a one-off. Credits come from whoever regenerates. **Generation details** in the same menu shows which engine wrote the reply.
+4. Select **Save**, then use the shape in a real chat. When a reply there is off, select **Regenerate** in the reply's ⋯ menu to see whether it was a one-off. Credits come from whoever regenerates. **Generation details** in the same menu shows which engine wrote the reply.
 
 Add a line only for a problem you have seen, and remove any line that isn't improving replies.
 
-- **Keep a test script.** Write ten or so messages your group really sends: a question, a request, a joke, a disagreement. Send the same ones after each change and compare.
+- **Keep a test script.** Write ten or so messages you really send: a question, a request, a joke, a disagreement. Send the same ones after each change and compare.
 - **Test a big change from a clean start.** In a chat, the shape's earlier replies pull it toward the old voice. Use **Start over** in the editor's practice chat, start a new chat, or type `/wack` in a chat you own to reset the shape's short-term memory. See [Memory commands](/memory#memory-commands).
 - **Undo a change that made replies worse.** Right after you save, select **Undo**. For an older version, select **History** at the top right of the soul. See [undo a change or go back to an earlier soul](/faq/how-do-i-edit-my-shapes-personality#can-i-undo-a-change-or-go-back-to-an-earlier-soul).
 - **Ask for the change in your own words.** In the editor, the **Help** tab takes a request such as "make him gruffer" or "write 3 example chats" and shows the suggestion with **Accept** and **Discard**. Nothing changes until you accept it. From a chat, you can also ask a shape to add **Knowledge** or an example chat to a shape you own ([How chats work](/chat-and-agent-modes)).
@@ -248,4 +248,4 @@ Add a line only for a problem you have seen, and remove any line that isn't impr
 - [Make a shape](/how-to-make-a-shape): create a shape and find each editor section.
 - [Presets](/presets): choose where reusable instructions apply.
 - [Shape behavior in group chats](/designing-social-intelligence): control when a shape speaks.
-- [Custom chat instructions](/custominstructions-chats): give every shape in a chat the group's goal.
+- [Custom chat instructions](/custominstructions-chats): give every shape in a chat the same goal.

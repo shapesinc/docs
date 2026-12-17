@@ -1,18 +1,34 @@
 ---
 title: "Websites, sign-ins, purchases, and travel"
-description: "A shape browses in its cloud browser or your own Chrome, shows private sign-in cards, and helps you buy or book."
+description: "A shape uses websites for you: compares the options, fills in the forms, then buys or books once you approve the total."
 sidebarTitle: "Websites and purchases"
 ---
 
-In a chat, a shape compares options on websites, fills forms, and can buy or book for you. Put the requirements in the conversation so everyone can help decide: dates, location, preferences, and budget.
+A shape opens websites and does the work there: it reads the fine print, compares the options, fills in the form, and buys or books after you approve the total. Give it your dates, your budget and the one thing you won't compromise on.
 
-Ask in the chat:
+You'd stop at the second tab. A shape can open the rest.
 
 ```text wrap
-Compare these three options for our trip. Show us the total and cancellation terms before booking.
+I need a desk chair under $250 that won't wreck my back. Compare at least eight, check the return policy on each, and tell me which one to get and why. Don't buy anything yet.
 ```
-
 The shape uses its cloud browser, or [your own Chrome](#connect-your-browser) if you connect it. Cloud browser time uses your shared daily computer allowance, then eligible credits; see [computer and browser usage limits](/faq/how-do-free-coding-agent-limits-work). To work in apps and files on your own machine instead, [connect your computer](/connect-your-computer).
+
+## What waits for your yes
+
+Asking is the go-ahead for everything up to the money. The payment is yours to approve.
+
+| A shape | What happens |
+| --- | --- |
+| Searches, compares, fills a cart or a form | Goes ahead |
+| Submits a form you asked it to submit | Goes ahead. Say "stop before you submit" to check it first |
+| Signs you up for a free account the order needs | Goes ahead. Say "guest checkout only" if you don't want one |
+| Pays | Waits on a purchase card until you approve |
+| Reserves something you pay for later, such as a room paid at the hotel | Waits on a purchase card until you approve |
+| Finds the total is over your budget | Stops and tells you first |
+
+One exception: if you set a spending limit in your own wallet, an order inside that limit can go through without another tap. See [Payment options](#payment-options).
+
+Only the person paying can approve. Nobody else in a chat can do it for them.
 
 ## Sign in to a website
 
@@ -64,6 +80,12 @@ An account has one connected browser. Connecting another one replaces it.
 
 For most browser tasks, the shape opens task tabs in your Chrome. This includes group chats, scheduled tasks, check-ins, and follow-ups. [Shopping](#buy-something) usually starts in the cloud browser unless Chrome is already in use for that chat.
 
+Use it for the sites that only know you on your own computer: the insurer, the benefits portal, the landlord's payment page. In your Chrome, a shape can also attach a file from the chat to a website, up to 20 MB. The cloud browser can't attach files.
+
+```text wrap
+Use my connected Chrome. File the dental claim on my insurer's site and attach the receipt I just sent here. Stop before you submit and show me what you filled in.
+```
+
 ### Use Chrome in several chats at once
 
 Your chats can all use your Chrome at the same time. Each chat works in its own tabs, in a tab group with the chat's name, and can't see another chat's tabs. Up to 50 chats stay connected. Past that, the one unused the longest disconnects and connects again when you next ask there.
@@ -105,10 +127,10 @@ If the assignment is unclear, clarify it in the same chat or thread. **Stop** en
 
 ### Check a signed-in site from your phone
 
-For example, a teammate who manages the club's bookings can check the facility's site on the way to practice.
+You're on the way to the gym and can't remember what you booked. The site only knows you on your computer.
 
 ```text wrap
-Use my connected Chrome to check our next court booking. Post just the court number, date and start time here. Leave the booking unchanged.
+Use my connected Chrome to check my next court booking. Tell me the court number, date and start time. Leave the booking unchanged.
 ```
 
 On your phone, open **+** → **Connect your browser** in the chat to check which tabs the shape is using. If Chrome is offline, [reconnect it](#the-shape-says-your-browser-is-offline). If you need a file saved on the computer or an app outside Chrome, [use the desktop app](/use-your-computer).
@@ -117,10 +139,14 @@ On your phone, open **+** → **Connect your browser** in the chat to check whic
 
 To check prices without ordering, ask for a comparison and say "Don't buy anything." Skip **Buy for me**.
 
-For example, housemates can compare a table for their shared kitchen. Each person adds constraints such as measurements, delivery dates, and budget; the shape brings the options back into the chat.
+If you know what you want, ask for it in one message:
 
-1. Ask the shape to compare suitable items and show the details the group needs to decide.
-2. Once you have chosen, the person paying asks to buy the specific item. You don't need to say yes again in the chat.
+```text wrap
+Order me Brooks Ghost running shoes, men's 10, in any dark color. Under $120 with shipping. Show me the total first.
+```
+
+1. If you're still deciding, ask the shape to compare suitable items and show what matters to you: size, delivery date, return policy.
+2. Once you've chosen, ask it to buy the specific item. You don't need to say yes again in the chat.
 3. The shape checks out with the store or a shopping service. It uses your [Saved details](/saved-details) when available and asks privately for missing contact or delivery details. If the site needs you to sign in, use the sign-in card or the **Browser** button. Subscriptions, memberships, and rentals in your own streaming or app-store account are bought on that site.
 4. Review the store, items, and total. The purchase card doesn't always show the payment method. Check the [payment option](#payment-options) at checkout. If asked to approve, do so only if everything matches.
 5. Follow the final order status and receipt in the purchase card. Approval or a submitted checkout alone does not confirm the store placed the order.
@@ -150,7 +176,7 @@ For a browser checkout, the shape checks the store's total with delivery, tax, a
 
 If the price exceeds your budget, the shape tells you before asking for approval. It checks "\$60 per person before tax and tip" against the subtotal and an all-in or plain budget against the total or estimate with tax, tip, and fees. Asking for something else while an order is still waiting counts as a new request, not as an answer to that order.
 
-The person making the request is the payer. Other chat members can see the shared purchase summary and status, but cannot use the payer's private payment controls or card details.
+In a group chat, the person making the request is the payer. People can add measurements, delivery dates and a budget before that person asks for the order. Other chat members can see the shared purchase summary and status, but cannot use the payer's private payment controls or card details.
 
 If you reply to a shape while it's buying something for you, your reply counts as part of your request. You don't need to tag the shape again.
 
@@ -207,13 +233,19 @@ If a total changes, check the updated amount and any renewed approval request. I
 
 Shapes book flights, hotels, and rental cars the same way they [buy anything else](#buy-something): on the airline's, hotel's, or rental company's own website. The same [payment permissions](#payment-options) apply.
 
-For a family trip, keep the dates, budget, and must-haves in one chat so the people travelling can compare the same options.
+```text wrap
+Find me a flight from Chicago to Denver on Friday after 5pm, back Sunday night, under $300 with a carry-on. Nonstop if it's within $60 of the cheapest. Show me the best two. Don't book yet.
+```
 
-1. One person asks the shape to search with the group's dates, destination, party size, and requirements. Other members add or correct their preferences in the chat.
-2. Review the total and the fare or cancellation rules together, then have the person paying ask the shape to book the chosen one for the named travellers.
-3. The shape opens the seller's website. If it needs the payer's account there, a private sign-in card appears. Details the booking form needs are asked for in a private form and can come from [Saved details](/saved-details). Share preferences in the conversation; use the private forms for personal details.
-4. If checkout asks for approval, the payer checks the final details and approves. Other chat members cannot approve payment on the payer's behalf.
+1. Give the dates, the destination, the budget and what you won't accept.
+2. Check the total and the fare or cancellation rules, then ask the shape to book the one you chose. It books for you unless you name someone else.
+3. The shape opens the seller's website. If it needs your account there, a private sign-in card appears. Details the booking form needs are asked for in a private form and can come from [Saved details](/saved-details). Keep preferences in the chat and personal details in the private forms.
+4. When the purchase card asks for approval, check the final details and approve.
 5. Check the confirmation from the airline, hotel, or rental company for every item. Do not treat one confirmed item as confirmation of the whole trip.
+
+Say "check me in when it opens" and the shape schedules it for 24 hours before departure, checks in on the airline's site and sends you the boarding pass. Confirm it's saved in **Settings** → **Tasks**.
+
+For a group trip, keep everyone's dates and must-haves in one chat so the shape works from the same list. One person asks for the booking, names the travellers, pays and approves.
 
 Changes, cancellations, and refunds follow the seller's rules for the fare or rate you booked.
 
@@ -259,7 +291,6 @@ The purchase card says why, and so does the shape.
 
 - No approval came from your phone within 15 minutes, so the payment lapsed. Nothing was charged; ask the shape to try again and approve right away.
 - The payment was declined, with the reason when there is one. Nothing was charged.
-
 - The store's checkout can't take the saved card yet. Nothing was charged.
 - The result couldn't be read. It may or may not have gone through, so check the store for an order before paying again.
 

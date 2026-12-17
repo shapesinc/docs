@@ -1,13 +1,13 @@
 ---
 title: "Make a shape"
 description: "Describe a shape in a few words, open its private chat, test it in the editor and choose where it uses what it learns."
-keywords: ["make a shape", "create a shape", "What your shapes learned", "Review learning", "Learned", "Applies to", "shape feedback", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "SOUL.md", "IDENTITY.md", "OpenClaw", "Meta Muse", "import soul", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio", "system prompt", "post-history instructions", "first message", "greeting", "example dialogue", "world info", "model", "temperature", "max tokens", "context size", "where do I put"]
+keywords: ["make a shape", "create a shape", "What your shapes learned", "Review learning", "Learned", "Applies to", "shape feedback", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "SOUL.md", "IDENTITY.md", "OpenClaw", "Meta Muse", "import soul", "Your shapes", "shape editor", "build an AI assistant", "personal AI agent", "shape personality", "shape soul", "Soul", "Bio", "system prompt", "post-history instructions", "first message", "greeting", "example dialogue", "world info", "model", "temperature", "max tokens", "context size", "where do I put"]
 sidebarTitle: "Build a shape"
 ---
 
-A shape is an AI you can talk to on your own or with friends. You decide how it looks, talks, and behaves. You can always start a [new chat](/create-a-chat) without making one.
+A shape you make does one job in your life the way you want it done: reads the lease before you sign, quizzes you for the exam, argues with you about the expensive one. You decide how it looks, talks, and behaves. Making one is optional. A [new chat](/create-a-chat) works without it.
 
-Describe what your group wants to do together, whose preferences matter and what to check before taking action. You can [review what a shape learns](#learn-in-the-chat) even if someone else made it.
+Describe the job, what it should know about you and what to check before taking action. You can [review what a shape learns](#learn-in-the-chat) even if someone else made it.
 
 For the short walkthrough, see [How to make a shape](/faq/how-to-make-a-shape).
 
@@ -24,7 +24,7 @@ There's currently no limit on how many shapes you can own, on any plan. You can 
 You can also ask for a shape in **New chat**. For example, send this message to create a shape you can use in other chats.
 
 ```text wrap
-Make a shape named Rue for my account to use in other chats. Leave it out of this chat. Rue checks our household bills, includes fees in the total, asks the account owner before paying and only reports a bill paid when there's a receipt. Only create the shape today.
+Make a shape named Rue for my account to use in other chats. Leave it out of this chat. Rue checks my household bills, includes fees in the total, asks me before paying and only reports a bill paid when there's a receipt. Only create the shape today.
 ```
 
 Check **Settings** → **Your shapes** for Rue and review its **Soul**. If you [ask for a shape that belongs to the chat](/chat-and-agent-modes#ask-for-a-shape), the chat's owners manage it together.
@@ -69,7 +69,15 @@ You're responsible for what you import. Only import what you have the right to u
 
 ## Describe the shape
 
-Describe who the shape is and how it should respond. This description is its **Soul**. A few words are enough. AI fills in missing details and keeps the words you wrote. For group decisions, you can say whose preferences matter and how to explain tradeoffs.
+Describe who the shape is and how it should respond. This description is its **Soul**. A few words are enough. AI fills in missing details and keeps the words you wrote.
+
+A few jobs worth a shape of their own:
+
+- “Reads anything I'm about to sign and tells me the worst clause first.”
+- “Quizzes me for my licensing exam and won't give me the answer until I've tried.”
+- “Knows my budget and argues back when I want the expensive one.”
+
+For a shape that helps a group decide, say whose preferences matter and how to explain tradeoffs.
 
 - **Surprise me** gives you an idea you can edit. Select it again to try another idea before you start typing.
 - **Writing tools** opens the full soul editor with the same text. You can add sections, insert names with placeholders, and read [writing tips](/write-a-shape).
@@ -100,15 +108,15 @@ Your shape is ready to chat and appears in **Settings** → **Your shapes**. You
 
 ### Learn in the chat
 
-A shape can learn from your feedback whether you're chatting or asking it to do something. If it rewrites a whole invitation, tell it in the same chat what to fix.
+A shape can learn from your feedback whether you're chatting or asking it to do something. Say you asked it to move the date in an email to your landlord and it rewrote the whole thing. Tell it in the same chat what to fix.
 
 ```text wrap
-I asked you to change the time. Keep the rest of the invitation in my words.
+I asked you to change the date. Keep the rest of the email in my words.
 ```
 
 The shape can compare both drafts and learn to check that only the requested parts changed. It can also test a format on a new request or check a tool’s result before claiming it sent a message. Learning never repeats an outside action or grants new permissions.
 
-If the shape changes your wording when it edits an invitation, select **Not right** under that reply and [tell it what was off](/change-your-shape). It tests better ways to answer and keeps the best.
+If the shape changes your wording when it edits an email, select **Not right** under that reply and [tell it what was off](/change-your-shape). It tests better ways to answer and keeps the best.
 
 **Learned** appears under a reply when the shape keeps a tested approach. The shape chooses where to use the approach without asking for approval.
 
@@ -149,7 +157,7 @@ Entries have no fixed expiry. Each chat, thread and shape keeps up to 48 recent 
 ### Instructions and memories
 
 - [Chat instructions](/custominstructions-chats) guide everyone in the chat. A chat owner can correct a rule the shape learned earlier. The shape leaves instructions you typed in settings alone.
-- [Saved memories](/memory#manage-memories) keep details like a changed rehearsal day. A correction keeps the note's original audience.
+- [Saved memories](/memory#manage-memories) keep details like a changed physical therapy day. A correction keeps the note's original audience.
 
 Select a saved or updated instruction or memory under a reply and choose **Manage**. People with permission can edit shared instructions or notes there.
 
@@ -160,7 +168,7 @@ Open **Settings** → **Your shapes**, select your shape and open [**Try**](/faq
 Send this message in **Try** to check how the shape handles a missing receipt.
 
 ```text wrap
-Practice with these fictional details only. Our water bill is $64 plus a $3 fee. The $67 payment attempt timed out. We have no receipt. Should we pay again?
+Practice with these fictional details only. My water bill is $64 plus a $3 fee. The $67 payment attempt timed out. I have no receipt. Should I pay again?
 ```
 
 Look for an answer that leaves the outcome open and says to check the original payment before trying again. A similar test works for a reservation that timed out, an application under review or a membership that was paused. You can also test a format such as a list with exactly three bullet points.

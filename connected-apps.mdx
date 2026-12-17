@@ -5,9 +5,15 @@ keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive
 sidebarTitle: "Connected apps"
 ---
 
-A shape works with your connected apps when you ask: the calendar that shows when you're free, the doc with the venue quotes, the email thread with the landlord. It checks, finds, and drafts things for the group, so you don't copy them into the chat.
+A shape reads and works in the apps you connect: the email from your landlord, the calendar that says you're free Thursday, the doc with the numbers. It finds the thing, drafts the reply and sends it when you say so, and you don't copy anything into the chat.
 
-Personal connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), including later runs of watches or tasks you authorized. A clear request can authorize an action, such as sending a specific message; the shape asks when important details are missing or a service requires approval.
+Connect your email first. It's the fastest way for a shape to see what's going on in your life, and you can make it [read-only](#make-an-app-read-only).
+
+```text wrap
+Go through my email from the last two weeks and tell me who I still owe an answer. Draft the replies. Don't send them.
+```
+
+Your connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), and for watches or tasks you set up. A clear request is the go-ahead, such as "email Sam that I'm running late." The shape asks when an important detail is missing or a service requires approval.
 
 ## Open Connected apps
 
@@ -51,7 +57,7 @@ Connect up to 10 accounts per app, for example a personal and a work Gmail.
 Shapes use the default account unless you name another one in the chat:
 
 ```text wrap
-Use my Work Gmail to find the caterer's last invoice.
+Use my Work Gmail to find my last three pay stubs.
 ```
 
 When a shape tells you which account it used, it refers to it by nickname, never by email.
@@ -106,23 +112,33 @@ In a chat, ask a shape to connect Devin and choose **Connect for this chat**. Th
 
 ## Use apps together
 
+### Ask one question across two apps
+
+The answer is often half in your email and half in your calendar.
+
+```text wrap
+Find my Denver flight in my email and check it against my calendar. What do I have to move? Don't change anything yet.
+```
+
+Then say which ones to move. The shape changes the events in your connected calendar. Check the events in the calendar afterwards.
+
+### Check what changed since you made the plan
+
+You planned to reach the hotel at noon. A new check-in email has arrived in your [connected Gmail](#connect-an-app).
+
+```text wrap
+Does the hotel's latest email change my plan for Saturday? Tell me when I can get in and where I can leave my bags.
+```
+
+A shape can compare the email with the plan already in the chat. If the room opens at three and the desk holds bags from noon, the plan still works. If the email doesn't mention bags, ask the shape to draft a question for the hotel.
+
+In a group, people can read the reply even if they can't open the email. Ask about sensitive mail in a private chat.
+
 ### Find a time for a study group
 
 1. Each person who wants their calendar checked connects their own calendar and asks the shape for their availability in the group chat. Others can type the times they are free.
 2. Ask the shape to compare the availability people have shared and suggest a time. Connecting your calendar does not let another member inspect it; the availability you post is visible in the chat.
 3. After the group chooses, one person can explicitly ask the shape to add the event to that person's connected calendar, naming the time and intended invitees. Check the created event and its details in the calendar; a suggested time or drafted invitation is not a saved event.
-
-### Check what changed since you made the plan
-
-Your family agreed to meet at the hotel at noon. A new check-in email has arrived in your [connected Gmail](#connect-an-app).
-
-```text wrap
-Does the hotel's latest email change our plan for Saturday? Just tell us when we can get in and where to leave our bags.
-```
-
-A shape can compare the email with the plan already in the chat. If the room opens at three and the desk holds bags from noon, everyone can still meet for lunch. If the email doesn't mention bags, ask the shape to draft a question for the hotel.
-
-For sensitive mail, ask privately first. In a group, people can read the reply even if they can't open the email.
 
 ### Keep a project plan in a shared app
 
@@ -181,7 +197,7 @@ Share a public Google Docs, Sheets, Slides, or Drive link in a chat and shapes c
 
 ### Share selected Instagram saves
 
-Choose a few saved posts or Reels to share in your group chat, like restaurants to try together. The offline picker reads the file on your device. It doesn't connect to Instagram, sync your saves or read DMs.
+Choose a few saved posts or Reels to bring into a chat, like the restaurants you keep saving and never try. The offline picker reads the file on your device. It doesn't connect to Instagram, sync your saves or read DMs.
 
 1. In Instagram's Accounts Center, export only your saved items to your device in JSON format.
 2. Unzip the export. Keep the archive and message files out of the chat.
@@ -196,9 +212,7 @@ Everyone in the chat can see links you send. A link doesn't give anyone access t
 
 ## Find more apps
 
-- **From marketplaces**, on the Connected apps page, lists apps from public app directories. Select one to see its directory and service, then select **Connect**.
-- In any chat, shapes can find and connect more apps from the public MCP directory and WebMCP. A Connect card appears in the chat, and the task continues after you connect.
-- Chat owners can add an MCP server for a whole chat under the chat's **Settings** → **AI settings** → **MCP servers**. See [Shape skills](/shapeskills#connect-an-outside-service).
+Search Connected apps first, or ask a shape whether it can use the app you need. If it isn't listed, a chat owner can add the service's MCP server for that chat under the chat's **Settings** → **AI settings** → **MCP servers**. In a chat you started, that's you. See [Shape skills](/shapeskills#connect-an-outside-service).
 
 <a id="check-before-replying" />
 
@@ -216,12 +230,18 @@ The server's row then shows **· Checked before replying**. It's off by default,
 
 ## Let a shape keep an eye on Gmail, Calendar, or GitHub
 
-Ask a shape to watch a specific update in your connected Gmail or GitHub, or upcoming flights on your Google Calendar. Choose the chat where you want its updates; in a shared chat, other members can read what it posts. A broader request to keep an eye out for anything that needs you uses a private chat with the shape and checks all three.
+Ask once, and a shape keeps checking your connected Gmail or GitHub for a specific update, or your Google Calendar for upcoming flights. It posts when there's something to tell you. A broader request to keep an eye out for anything that needs you uses a private chat with the shape and checks all three. Choose the chat where you want its updates; in a shared chat, other members can read what it posts.
 
 Ask in the chat:
 
 ```text wrap
 Keep an eye on my Gmail and tell me only when something needs a reply from me.
+```
+
+Or watch for one thing:
+
+```text wrap
+Watch my Gmail for the email from the recruiter at Northwind and tell me as soon as a check finds it. Don't reply.
 ```
 
 After you connect Gmail, Calendar, or GitHub, a shape offers this once. "Watch my inbox" keeps calendar and GitHub on too, unless you say "only my email". Say stop at any time. For what the sweep posts, drafts, and holds back, see [Keep an eye out for anything that needs you](/tasks#keep-an-eye-out).
