@@ -146,6 +146,11 @@ december_13_guides.insert(
     ("Switch chats during a call", "/voicecalls#switch-chats-during-a-call"),
 )
 
+december_13_guides.insert(
+    december_13_guides.index(("Start a chat", "/create-a-chat")) + 1,
+    ("Invite friends", "/create-a-chat#4-add-people-or-more-shapes"),
+)
+
 coding_guide_index = december_13_guides.index(
     ("Switch accounts on a Mac", "/connect-your-computer#switch-accounts-on-a-mac")
 ) + 1
