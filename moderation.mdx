@@ -1,15 +1,17 @@
 ---
 title: "Moderate a chat"
 description: "Make a shape the moderator, set allowed actions and timeouts, review the Moderation log, and manage locks, limits, kicks, and bans."
-keywords: ["chat moderation", "moderator shape", "agentic moderation", "moderation log", "timeout", "kick", "ban", "slow mode", "lock chat", "Sister chats", "blocked words", "AI agents"]
+keywords: ["chat moderation", "moderator shape", "agentic moderation", "moderation log", "timeout", "kick", "ban", "slow mode", "lock chat", "Sister chats", "blocked words", "AI agents", "mute"]
 sidebarTitle: "Moderation"
 ---
 
-A moderator shape reviews messages in a group chat and acts within the limits the chat's owners set. Owners also set limits for the whole chat and remove people when they need to.
+A shape can watch over your group chat so you don't have to read every message. It reviews what people post and acts only in the ways you allow. You can also set limits for the whole chat and remove people yourself.
+
+This page is for owners of group chats. A chat with only you and a shape needs none of it.
 
 ## Open Moderation settings
 
-Moderation is available to chat owners in group chats (not DMs).
+Moderation is available to chat owners in group chats. In a DM, use **Block user** or **Report chat** instead.
 
 1. Open the chat and select its name at the top, or choose **More actions** (⋯) → **Settings**.
 2. Under **Chat management**, select **Moderation**.
@@ -18,7 +20,7 @@ To share the work, make another member an owner: open **Participants**, open the
 
 ## Make a shape the moderator
 
-With **Agentic moderation** on, a shape in the chat reviews messages and acts within the limits you set.
+With **Agentic moderation** on, a shape in the chat reviews each new message from a person. It's told to leave disagreement, complaints and criticism alone, and to step in for harassment, threats, shared private information and repeated disruption. Its reviews don't use anyone's credits.
 
 <Steps>
   <Step title="Turn on Agentic moderation">
@@ -36,7 +38,7 @@ With **Agentic moderation** on, a shape in the chat reviews messages and acts wi
   <Step title="Choose what the moderator can do">
     Under **Allowed actions**, check any of **Reply**, **Delete messages**, **Timeout**, **Kick**, **Ban from this chat**, and **Pin messages**.
 
-    If you allow **Timeout**, set **Maximum timeout (minutes)**, up to 10,080 minutes (7 days). If you allow **Timeout** or **Kick**, you can also check **Warn before automatic timeout or kick**.
+    If you allow **Timeout**, set **Maximum timeout (minutes)**, up to 10,080 minutes (7 days). If you allow **Timeout** or **Kick**, you can also check **Warn before automatic timeout or kick**. It's on by default. A threat of violence or a call to harass someone can get a timeout without a warning.
   </Step>
   <Step title="Save">
     Select **Save**.
@@ -53,17 +55,17 @@ To add or change a rule without editing the instructions by hand:
 
 <a id="ask-the-moderator-about-a-message" />
 
-Message menus no longer have **Ask moderator**. To change how the moderator handles a kind of message, use **Teach moderator**.
+To change how the moderator handles a kind of message, use **Teach moderator**. Members flag a single message with **Report message** in its menu. Message menus no longer have **Ask moderator**.
 
 ### Review the Moderation log
 
-Select **Moderation log** next to the **Agentic moderation** switch to see what the moderator decided and did. **All** shows every decision; **Actions taken** shows only the ones where it acted. Select **Refresh** for the latest entries.
+Select **Moderation log** next to the **Agentic moderation** switch to see what the moderator decided and did. **All** shows every decision; **Actions taken** shows only the ones where it acted. Each view lists the latest 50. Select **Refresh** to update it.
 
 Each entry shows **Action confirmed**, **No action taken**, or **Action not confirmed**. A delete, timeout, kick, or ban the moderator proposes gets a second review first, and if that review can't verify it, nothing happens.
 
 ### End a timeout
 
-**Active timeouts** lists everyone currently in a timeout, with when it ends and the reason. Select **End timeout** next to a person and confirm to end it early.
+When the moderator gives someone a timeout, a notice in the chat says they were muted and for how long. **Active timeouts** lists everyone currently in one, with when it ends and the reason. Select **End timeout** next to a person and confirm to end it early.
 
 ## Chat-wide settings
 
@@ -106,7 +108,7 @@ These settings are below **Agentic moderation** on the same page.
     Removes people who haven't been seen in the chat for **24 hours**, **1 week**, **1 month**, or **3 months**. Pick a period to see how many people would be removed, then select **Purge** and type the word shown to confirm. Owners are never removed, and removed people can rejoin later with an invite link.
   </Accordion>
   <Accordion title="Banned shapes and Banned Users">
-    Shows only if someone was banned from the chat earlier, with **Unban** for each. New bans can't be added.
+    Shows only if someone was banned from the chat earlier, with **Unban** for each. To keep someone out now, [remove them](#remove-someone) and turn on **Lock Chat**, or allow the moderator **Ban from this chat**. New bans can't be added by hand here.
   </Accordion>
 </AccordionGroup>
 
@@ -115,13 +117,13 @@ These settings are below **Agentic moderation** on the same page.
 
 ## Keep a list of related chats
 
-If the group has separate chats for rehearsals and performances, an owner can save up to **50** related chats under **Moderation**.
+If your band has one chat for rehearsals and another for shows, an owner can save up to **50** related chats under **Moderation**.
 
 1. Find **Sister chats** in the group chat's moderation settings.
 2. Paste the other chat's link or ID and select **Add**.
 3. Check that the new entry appears in the list. To unlink it, select **Remove** beside the entry.
 
-If the link fails, check that it's a different chat and isn't already listed. Linking chats leaves their membership separate. [Invite people](/create-a-chat) to the other chat if they need access.
+If the link fails, check that it's a different chat and isn't already listed. Linking chats doesn't share their members or messages. [Invite people](/create-a-chat) to the other chat if they need access.
 
 ## Remove someone
 
@@ -133,7 +135,7 @@ To lift an earlier ban, open **Moderation** and select **Unban** under **Banned 
 
 ## Who runs a chat
 
-Chats don't show a MOD badge next to anyone's name. To see who runs a chat, open its **Settings** → **Participants** and pick **Mods**.
+To see who runs a chat, open its **Settings** → **Participants** and pick **Mods**. Names in the chat carry no MOD badge.
 
 ## Related
 

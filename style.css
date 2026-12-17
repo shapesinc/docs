@@ -481,6 +481,12 @@ pre,
   transform: translateY(-1px);
 }
 
+/* A card title is an h2, so it would pick up the section spacing above it. */
+#content-area .card h2[data-component-part="card-title"] {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
 #content-area .card h2,
 #content-area .card [class*="font-semibold"] {
   font-size: 15px !important;
