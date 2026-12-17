@@ -31,12 +31,6 @@ Use these variables in shape editor fields to guide your shape's responses and w
 
 <span id="profile--basics" />
 
-### Soul
-
-- Use `{shape}` and `{user}` in the shape's **Soul** to describe who it is and who it's talking to. The editor highlights both, and buttons above the text insert them.
-- Put example exchanges in **Example chats**, not in the soul. On an older shape with example lines in its soul, **Move to Example chats** moves them. See [Make a shape](/how-to-make-a-shape#edit-your-shape).
-- Use both in **Example chats**, in the message and in the reply.
-
 <span id="2-personality-→-traits-story-&amp;-taste-and-conversation" />
 
 <span id="2-profile-→-personality-and-behavior" />
@@ -47,9 +41,16 @@ Use these variables in shape editor fields to guide your shape's responses and w
 
 <span id="profile--greeting-personality-and-conversation" />
 
-### Soul → First message
+<span id="soul--first-message" />
 
-- Use `{shape}` and/or `{user}` in the shape's **First message** to make the first message feel more natural.
+<span id="soul-→-first-message" />
+
+### Soul
+
+- Use `{shape}` and `{user}` in the shape's **Soul** to describe who it is and who it's talking to. The editor highlights both, and buttons above the text insert them.
+- Put example exchanges in **Example chats**, not in the soul. On an older shape with example lines in its soul, **Move to Example chats** moves them. See [Make a shape](/how-to-make-a-shape#edit-your-shape).
+- Use both in **Example chats**, in the message and in the reply.
+- Shapes don't send a first message. To set how a shape usually opens a chat, describe it in the soul with the variables, for example `{shape} usually opens by asking {user} what they're working on.`
 
 <span id="3-personality-→-response-style" />
 
@@ -82,4 +83,4 @@ Use these variables in shape editor fields to guide your shape's responses and w
 
 - Use `{shape}` in **Image instructions** to define custom image generation rules and styles.
 
-Variables in souls, presets, and first messages resolve to the right names in each chat.
+Variables in souls, presets, and example chats resolve to the right names in each chat.
