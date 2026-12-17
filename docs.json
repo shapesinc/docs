@@ -1,10 +1,12 @@
 {
   "seo": {
+    "indexing": "navigable",
     "metatags": {
-      "og:title": "shapesSI Docs: Superintelligence for your work and life",
-      "og:description": "AI that figures you out, then makes your life better, at work and everywhere else.",
+      "og:site_name": "shapesSI Docs",
       "og:image": "/images/shapessi-docs-work-and-life-share-image.png",
-      "og:url": "https://docs.shapes.inc"
+      "og:image:alt": "A chat in shapesSI: someone asks what they got done before their review, and a shape answers with the list.",
+      "twitter:card": "summary_large_image",
+      "twitter:image:alt": "A chat in shapesSI: someone asks what they got done before their review, and a shape answers with the list."
     }
   },
   "$schema": "https://mintlify.com/docs.json",
