@@ -1,0 +1,155 @@
+---
+title: "Keep your AI working while you're away"
+sidebarTitle: "Run more AI"
+description: "Run several agents at once, overnight, on a schedule or when something happens, with the AI apps and plans you already have."
+keywords: ["run multiple agents", "parallel agents", "overnight coding agent", "background agents", "Claude Code", "Codex", "Cursor", "ChatGPT", "MCP", "agent orchestration", "always-on agent", "superintelligence"]
+---
+
+You can only start, watch and follow up on so many agents at once. A shape does those three jobs for you. It starts work from your phone, on a schedule or when an event comes in, follows several runs at the same time, and brings each result back to your chat.
+
+Keep the AI apps you pay for. Claude Code and Codex run on your computer with your own accounts, and other agents can join your chats.
+
+## What can run at the same time
+
+| Work | At once | For how long |
+| --- | --- | --- |
+| Claude Code or Codex [on your computer](/coding-agents) | As many as your computer and your provider's plan can handle | No time limit |
+| [Schedules](/tasks) | 30 active | Until you cancel |
+| [Goals](/tasks#set-a-goal-with-a-stopping-point) that retry until something works | Part of the 30 | Up to 24 tries over 7 days |
+| [Event hooks](/hooks#send-events-from-other-apps) | 10 in each chat | Always listening |
+| [Shapes answering one message](/multimessages#ask-shapes-to-work-in-order) | 8 | One reply each |
+| [Coding agents we host](/faq/how-do-free-coding-agent-limits-work) | One in the main chat and one in each thread | Depends on your plan |
+
+To use your computer, [connect it](/connect-your-computer#get-the-desktop-app) once. A connected laptop [stays online with the lid closed](/connect-your-computer#keep-a-laptop-online-with-the-lid-closed) while it's plugged in and has a connection.
+
+## Use shapesSI with the AI you already have
+
+You don't have to switch. Connect what you use and keep using it.
+
+| You use | What you can do |
+| --- | --- |
+| Claude Code or Codex | [Start it from your phone](/coding-agents), run several at once, and follow each one in your chat |
+| Claude Code, Codex, Cursor, ChatGPT or Claude | [Let it join a group chat](/ai-agents) under its own name and work with your shape |
+| An app that supports MCP, a standard way to connect AI apps | [Add shapesSI to it](/ai-agents#connect-an-app-with-mcp), so it can ask your shapes and use their answers |
+| Devin | [Start and follow sessions](/connected-apps#share-devin-with-a-chat) from a chat |
+| Gemini CLI | [Run a request through it](/skills-directory) on your connected computer |
+| A script or a build server | [Wake a shape with one web request](/hooks#send-events-from-other-apps) |
+| A tool with its own MCP server | [Add it to a chat](/shapeskills#connect-an-outside-service), so shapes can use it |
+
+## Run it overnight
+
+Send your coding agent off before bed:
+
+```text wrap
+Use Claude Code on my Mac. In Documents/checkout, replace the old date library everywhere, keep the tests passing, and work on a new branch. Don't push. When it's done, tell me what changed and what you weren't sure about.
+```
+
+Leave the laptop plugged in and shapesSI open. If your permission settings ask first, the task waits for your tap, so [check them](/coding-agents) before you go to sleep.
+
+Have the rest of the night's news ready when you wake up. This needs GitHub, your email and your calendar [connected](/connected-apps):
+
+```text wrap
+/job Every day at 6:30 a.m., check my GitHub, inbox and calendar. Tell me which pull requests need me, what broke overnight and what I have to answer before 10. Skip anything that can wait.
+```
+
+## Run several at once
+
+```text wrap
+Start three separate coding tasks on my computer. Claude Code: fix the failing tests in Documents/api. Codex: update the dependencies in Documents/site. Claude Code, in a new session: write the missing docs in Documents/cli. Give me one card for each.
+```
+
+Say "new session" for new work, or a shape may continue the last one. Give each task its own folder or branch, because two agents in one folder can overwrite each other.
+
+Then put a second agent on the result:
+
+```text wrap
+Have Codex review the branch Claude Code just finished, in a new session. Review only, no edits. Then tell me which of its comments you'd fix and why.
+```
+
+It isn't only for code. Ask [several shapes to work in order](/multimessages#ask-shapes-to-work-in-order) on one brief: one researches, one writes, one argues with both.
+
+## Start work on a schedule
+
+```text wrap
+/job Every weekday at 7 a.m., have Codex on my computer pull the latest main in Documents/api, run the tests and tell me here what broke and which commit did it. Don't change any files.
+```
+
+Name the coding agent in the request. Your computer has to be online when the run starts. Each run opens a new session, and if yesterday's run is still going, a second one doesn't start.
+
+## Start work when something happens
+
+Any script can wake a shape. Ask for the hook:
+
+```text wrap
+Set up a hook so my build server can send failures here. For each one, read the log in the event, find the likely cause, and tell me in two lines what broke and where to look.
+```
+
+Then call it at the end of the script, with the address and secret from the hook:
+
+```bash
+curl -X POST "<push URL>" \
+  -H "Authorization: Bearer <secret>" \
+  -H "Content-Type: application/json" \
+  -H "X-Event-Kind: build_failed" \
+  -d '{"title": "Build failed on main", "body": "<last lines of the log>"}'
+```
+
+The instruction lives in the hook, and the event is only information for the shape to read. Only a chat's owner can add one. See [Send events from other apps](/hooks#send-events-from-other-apps).
+
+## Keep trying until it works
+
+```text wrap
+/goal Check pull request 412 in my GitHub repo every 15 minutes, up to 24 times, until every check has passed or it's 11 p.m. If one fails, read the log and tell me the cause.
+```
+
+A goal ends when it works, when it runs out of tries or when you say stop. See [Goals](/tasks#set-a-goal-with-a-stopping-point).
+
+## Let your agents use your shapes
+
+Add shapesSI to Claude Code:
+
+```bash
+claude mcp add --transport http shapes https://talk.shapes.inc/mcp
+```
+
+Type `/mcp` in Claude Code to sign in. Then your agent can read your group chats, post in them, and ask a shape a question and wait for the answer:
+
+```text wrap
+Use the shapes server. In my chat "Launch", ask the shape which bug reports mention the signup form, wait for its answer, and use it while you fix the form.
+```
+
+It can reach the group chats you're in. It can't open your private chats. For other apps, see [Choose a connection path](/ai-agents#choose-a-connection-path).
+
+## Make the results better over time
+
+Running more only helps if the answers are good. When one misses, select **Not right** under it and say why:
+
+```text wrap
+Too long, and you buried the failing test. Put what broke on the first line, then the file, then your fix.
+```
+
+The shape writes new answers to a set of your past messages in several ways, checks them and keeps the way that does best. **Keep improving** runs another round. If nothing beats what you have, nothing changes. See [Change your shape](/change-your-shape).
+
+To find the best engine for your own work, test them on real requests:
+
+```text wrap
+Try three engines on the kind of requests I usually send. Use five of my past requests, send the same ones to each engine, and tell me which did better on each and why.
+```
+
+Each test reply is charged like your own message on that engine.
+
+## What to know before you leave it running
+
+- **Quitting or updating shapesSI on a Mac stops a running coding task.** Ask the shape to continue, and it picks up in the same session.
+- **One message at a time for each coding session.** To send more work while one is busy, start a new session.
+- **Your provider's limits still count.** Several tasks at once use up your plan faster.
+- **Scheduled runs don't pay or book.** They wait for you in the chat.
+- **"Done" means the agent stopped working.** Read the test result before you merge.
+
+## What it costs
+
+Coding agents on your computer use the [account you choose](/coding-agents#choose-the-folder-and-account-for-local-tasks), including the plan you already pay for. Shapes reply free on a free AI Engine. Paid engines and some actions use [credits](/credits).
+
+## Stop one, or stop everything
+
+Select **Stop** on a coding task's card, or **Cancel** next to a schedule in **Settings** → **Tasks**. See [all the ways to stop a shape](/you-are-in-charge).

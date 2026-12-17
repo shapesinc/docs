@@ -31,6 +31,7 @@
         "group": "Get started",
         "pages": [
           "introduction",
+          "first-result",
           "on-your-side",
           "create-a-chat",
           "ask-a-shape-for-work",
@@ -60,10 +61,17 @@
           "phone-calls",
           "connect-your-computer",
           "use-your-computer",
-          "coding-agents",
           "shapeskills",
           "skills-directory",
           "features"
+        ]
+      },
+      {
+        "group": "With your other AI",
+        "pages": [
+          "run-more-ai",
+          "coding-agents",
+          "ai-agents"
         ]
       },
       {
@@ -119,8 +127,7 @@
           "multiplayer-activities",
           "games",
           "friends",
-          "moderation",
-          "ai-agents"
+          "moderation"
         ]
       },
       {
