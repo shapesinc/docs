@@ -98,10 +98,9 @@ A plain text file works: `Soul.txt` is read the same way as `Soul.md`.
 1. On shapesSI, open **Settings** → **Your shapes** → **New shape**.
 2. Select **Import a card or soul files**, or drop the files onto the page. Pick several files at once for an agent.
 3. Review the form. A note above it lists what will be added, what changed on the way in, and what isn't carried over.
-4. A card with several greetings shows a **First message** list in that note. Pick the one the shape opens with.
-5. Select **Create and chat**.
+4. Select **Create and chat**.
 
-Your private chat with the shape opens. If you picked a greeting, you’ll see it there.
+Your private chat with the shape opens. It stays empty until you write: shapes don't send a first message.
 
 ### What a character card becomes
 
@@ -111,14 +110,13 @@ Your private chat with the shape opens. If you picked a greeting, you’ll see i
 | Card picture | The shape's picture. A card without one gets a picture made for it. |
 | Description, personality, and scenario | The **Soul**, under short headings |
 | System prompt and post-history instructions | A custom **Response style** |
-| First message | **First message** |
-| Alternate greetings and group-only greetings | You pick which greeting is the **First message**. The others are kept in **Knowledge** as one entry named **Other greetings**. |
+| First message, alternate greetings and group-only greetings | **Knowledge**, as one entry named **Other greetings** |
 | Example messages | **Example chats**, one per exchange, in the order they were written |
 | Lorebook entries that are turned on | **Knowledge**, one entry each. See [What a lorebook becomes](#what-a-lorebook-becomes). |
 
 `{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. Creator notes and tags aren't carried over, and the note says so.
 
-A shape has one first message for every chat. To swap it later, open the shape's **Knowledge**, open **Other greetings**, and copy the greeting you want into **Soul** → **Greeting** → **First message**. The entry is set to **When mentioned**, so it stays out of replies unless someone asks for the other greetings by name.
+Shapes don't send a first message, so the greetings wait in **Knowledge** → **Other greetings**, where you can copy one into a chat. The entry is set to **When mentioned**, so it stays out of replies unless someone asks for the other greetings by name. See [Initial messages](/initialmessages).
 
 Example messages are read by speaker. Lines that start with `{{user}}:` are the person, and lines that start with `{{char}}:` or the card's name are the shape. In a conversation written without those, `You:`, `User:`, or `Human:` is the person and `Bot:`, `Assistant:`, `Char:`, or `AI:` is the shape. A conversation of several turns becomes that many example chats in a row. A line with no reply after it, or no message before it, stays in the soul under **Example messages**.
 
@@ -172,10 +170,10 @@ Entries the shape already has are skipped. When an entry has the same title as o
 
 1. Open **Soul** and select the import button at the top of the soul, beside **History**.
 2. Pick the card.
-3. The dialog shows each part that differs, with the change marked: **Soul**, **Response style**, and **First message**. Turn off any part you want to keep as it is.
+3. The dialog shows each part that differs, with the change marked: **Soul** and **Response style**. Turn off any part you want to keep as it is.
 4. Select **Import**.
 
-The soul, response style, and first message go into the editor unsaved. Select **Save** to keep them or **Reset** to put them back. **History** keeps the version from before. Example chats and knowledge entries the shape doesn't have yet are added when you select **Import**. The name and picture don't change.
+The soul and response style go into the editor unsaved. Select **Save** to keep them or **Reset** to put them back. **History** keeps the version from before. Example chats and knowledge entries the shape doesn't have yet are added when you select **Import**. The name and picture don't change.
 
 ### What an agent's files become
 
@@ -199,7 +197,7 @@ Some apps don't export a file. Open what you made there and paste each part into
 | Name | **Name** |
 | Personality, description, or definition | **Soul** |
 | Scenario | **Soul**, under its own heading |
-| Initial message or greeting | **Advanced** → **First message** |
+| Initial message or greeting | Shapes don't send one. Send it yourself as your first message, or describe in the **Soul** how the shape usually begins |
 | Example dialogue | **Example chats**, in the shape editor's **Soul** section after you create the shape |
 | Lorebook or world info | **Knowledge**, in the shape editor |
 
@@ -212,7 +210,7 @@ Some apps don't export a file. Open what you made there and paste each part into
 ## Limits
 
 - One import is one shape. Files up to 50 MB.
-- The soul holds 64,000 characters, **First message** 3,000, and a custom **Response style** 8,000. Longer imported text stays whole, and **Create** waits until you shorten it.
+- The soul holds 64,000 characters and a custom **Response style** 8,000. Longer imported text stays whole, and **Create** waits until you shorten it.
 - An imported soul over its limit can move its scenario, or what doesn't fit, into **Knowledge**. See [A soul over the limit](#a-soul-over-the-limit).
 - One import adds up to 50 example chats and 50 knowledge entries. A longer lorebook is combined several entries to one, so nothing is dropped. See [What a lorebook becomes](#what-a-lorebook-becomes).
 - An entry holds up to 25 keywords. The note names an entry that had more.
