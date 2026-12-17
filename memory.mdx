@@ -7,7 +7,7 @@ keywords: ["memory", "memories", "what does it know about me", "delete memory", 
 
 A shape remembers what you tell it: the budget, the allergy, what the mechanic quoted you in October. You don't have to explain your life again each time you open a chat.
 
-Memory is selective, not a perfect record. Check important details and correct anything a shape gets wrong.
+Memory keeps what matters and can miss a detail. For something that has to be exact, say "remember this" and the shape saves your wording as a note. Correct anything it gets wrong and the newer fact wins.
 
 ## See it, fix it, delete it
 
@@ -59,14 +59,14 @@ flowchart LR
 ```
 
 - **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. Free and Pro share the same [recent message limit](#recent-messages-by-plan).
-- **Chat history:** everything that has happened in this chat. When you send a message, the shape finds the moments in the chat's history that relate to it (names, decisions, promises, running jokes, details) and reads them with the dates they were said. This covers messages that left short-term memory long ago, and messages from before the shape joined the chat. Recent messages win when something has changed since. Behind it, the chat is kept both as text and as linked facts, so a shape knows what's true now and what used to be ([how](/memory-under-the-hood#inside-the-chat-history-engine)). Chat history is per chat: it never looks into other chats.
+- **Chat history:** everything that has happened in this chat. When you send a message, the shape finds the moments in the chat's history that relate to it (names, decisions, promises, running jokes, details) and reads them with the dates they were said. This covers messages that left short-term memory long ago, and messages from before the shape joined the chat. Recent messages win when something has changed since. Behind it, the chat is kept both as text and as linked facts, so a shape knows what's true now and what used to be ([how](/memory-under-the-hood#inside-the-chat-history-engine)). Chat history is per chat. To pull from another one, ask: "check the trip chat for the dates."
 - **Long-term memories:** summaries a shape writes about its conversations as they happen. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
 - **Saved notes** are things people asked a shape to remember or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **group**. You choose the exact wording and the shape reads the note when it’s relevant.
 - **Your other chats:** in a private chat, a shape also brings in a few matching summaries from the other chats everyone there is in. When it's only you and your shapes, that's all your chats, so the trip chat can know the budget you set in the money chat. Each summary names the chat it came from. Filing chats in a folder changes nothing here.
 - **Group memory** does the same across chats you belong to in an older [shared group](/sidebar-organization#who-can-read-a-chat), a space that holds several chats for the same people. If you've never joined one, skip the parts of this page about groups like that.
 - **Thread memory:** a [thread](/threads) works from its original request, a short summary of the chat up to that point, and the thread's own conversation. Long threads keep a running summary so earlier decisions and finished work stay in view.
 
-Recalling something from another chat never lets a shape change or send anything there. A shape recalls from chats you belong to. The exception is group chats in a shared group, which it can [search on request](#what-a-shape-can-look-up-for-itself). Once you leave a chat, even one you created, its memory and messages are no longer recalled for you.
+Recalling something from another chat never lets a shape change or send anything there. A shape recalls from chats you belong to. The exception is group chats in a shared group, which it can [search on request](#what-a-shape-can-look-up-for-itself). Once you leave a chat, even one you created, its memory and messages are no longer recalled for you. To keep something from it, save it first: "remember this across my chats."
 
 <a id="memories-are-dated" />
 
@@ -86,7 +86,7 @@ When you're [just chatting with a shape](/chat-and-agent-modes#just-chat-with-a-
 
 ## Recent messages by plan
 
-Free and Pro have the same memory limits. A shape can read **up to 200 recent messages** for a reply. The actual number depends on the shape’s existing window and how much fits in the AI Engine. There’s no window setting in the editor.
+Free and Pro have the same memory limits. A shape can read **up to 200 recent messages** for a reply. The actual number depends on the shape’s existing window and how much fits in the AI Engine. The window sets itself, with no setting in the editor. For anything older, ask, and the shape searches the chat's [full history](#full-chat-history).
 
 If you run out of credits, your saved memories stay, and a shape still reads as many recent messages. A switch to a different AI Engine can change how much text fits in a reply.
 
@@ -94,7 +94,7 @@ If you run out of credits, your saved memories stay, and a shape still reads as 
 
 ## Full chat history
 
-In any chat, shapes search the chat's whole history, not only summaries. Ask "what did I say I'd spend on the hotel?" or "find the address Sam sent" and the shape searches earlier messages by meaning, along with the chat's summaries and saved notes. This covers the most recent 20,000 messages of the chat you're in; it doesn't reach into other chats.
+In any chat, shapes search the chat's whole history, not only summaries. Ask "what did I say I'd spend on the hotel?" or "find the address Sam sent" and the shape searches earlier messages by meaning, along with the chat's summaries and saved notes. This covers the most recent 20,000 messages of the chat you're in. For another chat, [name it in your request](#what-a-shape-can-look-up-for-itself).
 
 - Deleted messages stop being recalled within a few minutes. Edited and removed messages, and deleted chats, drop out within a day.
 - Messages from people banned from the chat are never recalled.
@@ -160,7 +160,7 @@ You can also type `/remember` followed by the note to save it to the chat's memo
 
 A shape can also manage memories for you when you ask: "forget the note about green tea", or "update the dinner note to Friday". A correction replaces the old note, so you're left with one current note instead of two that disagree.
 
-In a private chat, ask "what do you know about me?" and the shape lists your saved notes and preferences. It won't list them in a group chat.
+In a private chat, ask "what do you know about me?" and the shape lists your saved notes and preferences. In a group chat that isn't public, ask about one thing, such as "what's my seat preference?", and it answers from your notes. The full list stays in private chats.
 
 ### Personal notes in group chats
 
@@ -209,7 +209,7 @@ Under **Data controls**, you can [download your own data](/faq/can-i-export-or-b
 
 Check the **Private** or **Shared** label before saving. Only you can change your personal notes. Changes to a shared note apply to everyone with access.
 
-**How this memory works** shows who can change a note and where a shape can use it. If you have view-only access, you can read the note but can’t edit or delete it.
+**How this memory works** shows who can change a note and where a shape can use it. If you have view-only access, you can read the note but can’t edit or delete it. To get it changed, post the correction in the chat or ask someone who manages the note.
 
 - Choose **Add memory** to write a note. On a phone, tap **+** beside the search field.
 - Open a note and choose **Version history**. Select a date to read that version. **Show older versions** lets you go back up to 100 versions.
@@ -228,7 +228,7 @@ In a chat’s notes, filter by **Sync** to see whether Supermemory, the outside 
 - **Accepted** means Supermemory received the update. It can take time to show up in search.
 - **Unverified** means there’s no confirmation on record.
 
-Conversation summaries can also sync with Supermemory. You can’t check the status of an individual summary.
+Conversation summaries can also sync with Supermemory. To see what a summary holds, open it under **All memories** → **Summaries**. Sync status shows for notes only.
 
 ### Edit a conversation summary
 
@@ -265,7 +265,7 @@ Long-term memory can be used in both DMs and chats. Short-term memory follows th
 
 If you own a shape, open **Settings** → **Your shapes**, choose the shape, and open **Memory**.
 
-The editor no longer has a switch to turn long-term memory off: memory belongs to the chat, so every shape remembers. It also no longer has settings for the short-term memory window, how often memories are written, how many memories come up in a reply, or how strict the match is. The **Recall** sliders in **Knowledge** and **Training** are gone too. Knowledge entries and example chats stay; example chats are now in **Soul**.
+To have a shape forget something, delete the summary here or tell it in the chat to forget a note. A chat owner can run `/reset` to clear the chat's long-term memories. The editor no longer has a switch to turn long-term memory off: memory belongs to the chat, so every shape remembers. It also no longer has settings for the short-term memory window, how often memories are written, how many memories come up in a reply, or how strict the match is. The **Recall** sliders in **Knowledge** and **Training** are gone too. Knowledge entries and example chats stay; example chats are now in **Soul**. To steer recall now, save what matters as a note and say where to look.
 
 The **Memory** section lists the shape's conversation summaries. Edit or delete one there; each summary has its own save control.
 
@@ -281,4 +281,4 @@ Memory is shaped by what people say and how the shape summarizes it. If a memory
 
 If a shape recalls an old detail, correct it in the chat. Try “Dinner moved to Friday. Update the saved note.” Open the note to check the new date, then see whether the shape uses Friday the next time you ask.
 
-You can [download one memory as a Markdown file](#manage-memories) or [export your own data](/faq/can-i-export-or-back-up-my-data). Neither option backs up every memory a shape can use.
+You can [download one memory as a Markdown file](#manage-memories) or [export your own data](/faq/can-i-export-or-back-up-my-data). For one file of what a shape knows about you, ask in a private chat: "List everything you know about me and save it as a file." No single download holds every memory a shape can use.

@@ -88,7 +88,7 @@ An account has one connected browser. Connecting another one replaces it.
 
 For most browser tasks, the shape opens task tabs in your Chrome. This includes group chats, scheduled tasks, check-ins, and follow-ups. [Shopping](#buy-something) usually starts in the cloud browser unless Chrome is already in use for that chat.
 
-Use it for the sites that only know you on your own computer: the insurer, the benefits portal, the landlord's payment page. In your Chrome, a shape can also sign in with a password you've saved, and attach a file from the chat to a website, up to 20 MB. The cloud browser can't attach files.
+Use it for the sites that only know you on your own computer: the insurer, the benefits portal, the landlord's payment page. In your Chrome, a shape can also sign in with a password you've saved, and attach a file from the chat to a website, up to 20 MB. When a site needs an upload, ask for your Chrome: the cloud browser can't attach files.
 
 ```text wrap
 Use my connected Chrome. File the dental claim on my insurer's site and attach the receipt I just sent here. Show me the confirmation when it's in.
@@ -127,11 +127,11 @@ In a private group chat, @mention a teammate and give them a specific task, such
 
 Keep Chrome open and signed in to the site, with task tabs active and access allowed in this chat. If another chat has control and no action is running, control can move here. The shape opens one new tab and checks what it can share with the group. Sam can't see your tab list or control your account or computer.
 
-For up to 24 hours after your message, the shape checks each step against your assignment and limits. It can take necessary steps without asking you again. If Sam needs access and asks for an invite, the shape can send one to Sam's verified email with only the project permissions needed. It can't grant admin or organization-wide access.
+For up to 24 hours after your message, the shape checks each step against your assignment and limits. It can take necessary steps without asking you again. If Sam needs access and asks for an invite, the shape can send one to Sam's verified email with only the project permissions needed. It can't grant admin or organization-wide access. Grant those yourself on the site.
 
 After the first successful use, open **Settings** → **Permissions** → **Shared access**. Find Sam and the chat, then select **Connected browser**. Keep **Automatic** and [set limits](/connected-apps#review-or-change-shared-access), or choose **Off** to stop access for Sam in this chat. Select **Save**.
 
-If the assignment is unclear, clarify it in the same chat or thread. **Stop** ends the shape's current control. It doesn't undo changes or cancel an invite already sent.
+If the assignment is unclear, clarify it in the same chat or thread. **Stop** ends the shape's current control. It doesn't undo changes or cancel an invite already sent. To reverse one, ask the shape to change it back or withdraw the invite.
 
 ### Check a signed-in site from your phone
 
@@ -167,7 +167,7 @@ To buy something again, say so:
 Reorder the coffee I bought last month.
 ```
 
-The shape reads the order confirmation emails in your [connected Gmail](/connected-apps#connect-an-app) and finds your newest order that has the item. It tells you which order it is buying again, by store and date, picks the same item and variant at that store, and starts a new checkout with your usual payment permissions. This works for gifts shipped to someone else too. Amazon orders are skipped.
+The shape reads the order confirmation emails in your [connected Gmail](/connected-apps#connect-an-app) and finds your newest order that has the item. It tells you which order it is buying again, by store and date, picks the same item and variant at that store, and starts a new checkout with your usual payment permissions. This works for gifts shipped to someone else too. Amazon order emails are skipped, so for Amazon name the item: "order the same AA batteries from Amazon."
 
 - **What it needs:** Gmail connected to your account, and the store's order confirmation in that mailbox. It reads your mailbox only, for your own request.
 - **Which order it picks:** the newest one that matches. Name a store, a date, or the item to pick another. It asks which one only when the newest matching order has two items that fit, or two matching orders were placed the same day.
@@ -235,7 +235,7 @@ Other options depend on the store.
 
 If your wallet lacks an email or phone number, the shape can fill those fields from [Saved details](/saved-details) in the cloud browser. Your selected wallet address stays the same. If a field is still missing, enter it on the private **Your details for this form** card.
 
-If a total changes, check the updated amount and any renewed approval request. If status is pending or uncertain, ask the shape to check the existing purchase before starting another one. Canceling an unfinished purchase attempt does not cancel an order the store has already placed.
+If a total changes, check the updated amount and any renewed approval request. If status is pending or uncertain, ask the shape to check the existing purchase before starting another one. Canceling an unfinished purchase attempt does not cancel an order the store has already placed. For a placed order, ask the shape to cancel it with the store, under the store's rules.
 
 ## Book travel
 
@@ -255,15 +255,15 @@ Say "check me in when it opens" and the shape schedules it for 24 hours before d
 
 For a group trip, keep everyone's dates and must-haves in one chat so the shape works from the same list. One person asks for the booking, names the travelers, pays and approves.
 
-Changes, cancellations, and refunds follow the seller's rules for the fare or rate you booked.
+To change or cancel a booking, ask the shape. It works on the seller's site, and changes, cancellations, and refunds follow the seller's rules for the fare or rate you booked.
 
 ## Limits
 
-- Each chat, and each thread, works on one purchase at a time.
+- Each chat, and each thread, works on one purchase at a time. For a second order at the same time, ask in another chat or thread.
 - Payment methods are separate from Shape Credits. Credits pay for eligible AI features; they are not your shopping wallet.
 - Connecting a payment method or saving an address can resume a waiting checkout. If you don't want to proceed, leave that step unfinished.
 - Availability does not guarantee that a particular store will accept a transaction.
-- Prices and availability can change before booking. Fares aren't held: an option shown earlier is not a reservation.
+- Prices and availability can change before booking. Fares aren't held: an option shown earlier is not a reservation. Give a budget, and the shape checks the current price against it before it asks you to approve.
 
 <span id="when-something-doesnt-work" />
 
@@ -299,7 +299,7 @@ The purchase card says why, and so does the shape.
 
 - No approval came from your phone within 15 minutes, so the payment lapsed. Nothing was charged; ask the shape to try again and approve right away.
 - The payment was declined, with the reason when there is one. Nothing was charged.
-- The store's checkout can't take the saved card yet. Nothing was charged.
+- The store's checkout can't take the saved card yet. Nothing was charged. Ask the shape to pay another way, such as your account at that store.
 - The result couldn't be read. It may or may not have gone through, so check the store for an order before paying again.
 
 ### A purchase card says it expired
@@ -312,7 +312,7 @@ Nothing is charged. The shape says so and offers what to do next.
 
 ### Connect your browser doesn't pair
 
-If the shapesSI page says the link has expired, open the extension and select **Start again**. You need Chrome on a computer.
+If the shapesSI page says the link has expired, open the extension and select **Start again**. Pairing needs Chrome on a computer. With no computer, shapes use the cloud browser, which needs nothing installed.
 
 ### The shape says your browser is offline
 
@@ -332,4 +332,4 @@ Check the existing status and receipt before retrying. Do not treat the shape's 
 
 ### You need to change saved information
 
-Update [Saved details](/saved-details), then review the form again. Changes do not rewrite an already-submitted order or booking.
+Update [Saved details](/saved-details), then review the form again. Changes do not rewrite an already-submitted order or booking. To fix one already submitted, ask the shape to change it with the seller.

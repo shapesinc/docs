@@ -15,7 +15,10 @@
 
 # Product positioning
 
-- Use this language: **Superintelligence for your work and life.** **AI that figures you out, then makes your life better, at work and everywhere else.** Do not invent replacement positioning.
+- Use this language: **Your proactive superintelligence.** **AI that figures you out, then makes your life better, at work and everywhere else.** Do not invent replacement positioning.
+- Proactive comes first. Say what a shape goes and does once it's been told, then where the product is headed, then where it stops.
+- Never leave the reader at a no. When something can't be done a certain way, was removed or has no button, the same sentence or the next one says how to get it done today: a request to copy, another route, or a shape building it. Put the way first and the limit second. Prices, limits, safety and legal boundaries stay exact.
+- Everything people did on the old shapes.inc still works. When a page mentions something that moved or was retired, say how to do it now.
 - "Life" alone reads as outside work. In a title, description, heading or link preview, name work too. Give examples from a job first, then money, health, people, time off and home. On Example requests, the job has the most requests of any part.
 - Every entry page serves two readers: someone who has never had AI do a job for them, and someone who already runs Claude Code, Codex, ChatGPT or Claude every day and wants more done at once. The first needs an outcome, the request to copy and what comes back, with the least setup. The second needs what runs in parallel, on a schedule and with the tools they have. Don't name these groups on a page.
 - Explain developer words (MCP, repository, hook, engine) the first time they appear, or keep them on pages for people who build software.

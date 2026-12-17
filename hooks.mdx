@@ -150,7 +150,7 @@ Each hook with a **When** condition shows whether that message would set it off.
 - **This chat** covers everyone's messages by default if you own the chat. Other members can set and manage their own hooks. Owners can manage all hooks set for this chat.
 - **Every chat** covers only your messages in chats with a shape. Other members, including chat owners, can't change these hooks.
 - [Threaded replies](#keep-replies-in-threads) apply only to your own messages in one chat.
-- Only new messages from people trigger message hooks. Shape replies and scheduled reminders never trigger them, and a hook doesn't change what your [scheduled tasks](/tasks) do.
+- Only new messages from people trigger message hooks. Shape replies and scheduled reminders never trigger them, and a hook doesn't change what your [scheduled tasks](/tasks) do. To chain work after a scheduled run, put the next step in the task's own request.
 
 ## When shapes reply without a hook
 
@@ -181,7 +181,7 @@ Everyone in the chat sees what the shape posts. To keep a hook to your own messa
 
 A shape reads each failed build, new order or form answer as it arrives, and does what you asked with it in the chat. Use it with anything that can send a web request: a build server, a store, a form, Zapier, GitHub, your own script, or a `curl` command. An agent you already run can send one when it finishes, too.
 
-Available to chat owners, in a chat you own.
+Available to chat owners, in a chat you own. In someone else's chat, start a [new chat](/create-a-chat) for the events. You own any chat you start.
 
 Ask in the chat:
 
@@ -232,7 +232,7 @@ Open the chat's **Settings** → **Integrations**. Under **Shape hooks**, each h
 
 ### Subreddits
 
-A subreddit can't be connected by everyone yet, because Reddit closed its public API to new apps. See [Why can't I connect Reddit?](/faq/why-cant-i-connect-reddit)
+To keep up with a subreddit today, ask a shape to check it on a schedule in your [connected Chrome](/websites-and-purchases#connect-your-browser), where you're signed in. A subreddit can't be connected as an event source by everyone yet, because Reddit closed its public API to new apps. See [Why can't I connect Reddit?](/faq/why-cant-i-connect-reddit)
 
 ## What a hook uses
 
@@ -243,9 +243,9 @@ A hook doesn't skip approvals. The [same payment rules](/you-are-in-charge) appl
 ## Limits
 
 - The shape reads **When** for meaning. A loosely worded hook, such as "anything about money", catches more than you expect or misses some. Use **Try a message** and tighten the wording.
-- A hook looks at each new message and what it carries: links, files, and pictures. It doesn't go back over earlier messages.
+- A hook looks at each new message and what it carries: links, files, and pictures. For messages already in the chat, ask once: "do the same for every receipt above."
 - You can save up to 12 hooks across chats.
-- A hook isn't a schedule. "Every Monday at 9" is a [task](/tasks#ask-a-shape-for-a-reminder).
+- For work at a set time, such as "every Monday at 9", use a [task](/tasks#ask-a-shape-for-a-reminder). A hook starts on a message or an event.
 - Events from other apps: each request can be up to 512 KB, a chat can have up to 10 of these hooks, and one hook wakes the shape at most 500 times a day.
 
 ## Troubleshooting
