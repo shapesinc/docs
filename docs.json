@@ -1,8 +1,8 @@
 {
   "seo": {
     "metatags": {
-      "og:title": "shapesSI Docs — Do Things With Your Friends",
-      "og:description": "Make a chat, invite your friends, and get things done together. Learn how to use shapesSI and its group assistants.",
+      "og:title": "shapesSI Docs: Superintelligence for your life",
+      "og:description": "It figures you out, then makes the parts of your life that matter to you better. Start here.",
       "og:image": "/images/shapessi-docs-share-image.png",
       "og:url": "https://docs.shapes.inc"
     }
@@ -31,67 +31,52 @@
         "group": "Get started",
         "pages": [
           "introduction",
-          "features",
+          "what-are-shapes",
           "create-a-chat",
           "how-to-talk-to-shapes",
           "ask-a-shape-for-work",
-          "shapes101",
-          "shapes-search",
-          "make-or-recover-account",
           "apps",
-          "october-2026-update",
+          "make-or-recover-account",
           "whats-new"
         ]
       },
       {
-        "group": "Concepts",
+        "group": "What shapes do for you",
         "pages": [
-          "what-are-shapes",
-          "how-shapes-work-with-you",
-          "ai-group-chats",
-          "core-concepts",
-          "chat-and-agent-modes",
-          "docs-for-agents"
-        ]
-      },
-      {
-        "group": "Do things together",
-        "pages": [
+          "features",
           "get-the-most-out-of-shapes-inc",
-          "use-your-computer",
-          "fun-and-friends",
-          "plan-and-build-together",
-          "ai-at-work",
-          "multiplayer-activities",
-          "games"
-        ]
-      },
-      {
-        "group": "Agent actions",
-        "pages": [
-          "shapeskills",
-          "skills-directory",
           "connected-apps",
+          "connect-your-computer",
+          "use-your-computer",
           "websites-and-purchases",
           "phone-calls",
           "tasks",
-          "hooks",
+          "hooks"
+        ]
+      },
+      {
+        "group": "You're the boss",
+        "pages": [
+          "you-are-in-charge",
+          "memory",
+          "personalization",
           "saved-details",
-          "connect-your-computer"
+          "how-shapes-work-with-you",
+          "notifications"
         ]
       },
       {
         "group": "Chats",
         "pages": [
+          "chat-and-agent-modes",
           "chats-101",
           "navigation",
           "custominstructions-chats",
           "change-your-shape",
-          "evals",
           "chat-appearance",
           "sidebar-organization",
           "archive",
-          "notifications"
+          "shapes-search"
         ]
       },
       {
@@ -108,14 +93,25 @@
         ]
       },
       {
-        "group": "People and channels",
+        "group": "Calls, texts and Slack",
         "pages": [
-          "friends",
-          "moderation",
-          "ai-agents",
           "voicecalls",
           "texting",
           "slack-and-hooks"
+        ]
+      },
+      {
+        "group": "With other people",
+        "pages": [
+          "ai-group-chats",
+          "fun-and-friends",
+          "plan-and-build-together",
+          "ai-at-work",
+          "multiplayer-activities",
+          "games",
+          "friends",
+          "moderation",
+          "ai-agents"
         ]
       },
       {
@@ -133,53 +129,60 @@
         ]
       },
       {
-        "group": "Prompt library",
+        "group": "Skills and engines",
         "pages": [
-          "prompt-library",
-          "prompt-library-souls",
-          "prompt-library-examples",
-          "prompt-library-styles",
-          "prompt-library-chat-instructions",
-          "prompt-library-in-chat",
-          "prompt-library-patterns"
-        ]
-      },
-      {
-        "group": "Popular prompts",
-        "pages": [
-          "popular-prompts",
-          "popular-prompts-personas",
-          "popular-prompts-working-souls",
-          "popular-prompts-card-templates",
-          "popular-prompts-habits-and-voice",
-          "popular-prompts-steering"
-        ]
-      },
-      {
-        "group": "Current prompt techniques",
-        "pages": [
-          "popular-prompts-structure-templates",
-          "popular-prompts-ask-first-and-check",
-          "popular-prompts-plan-and-delegate",
-          "popular-prompts-work-and-reporting",
-          "popular-prompts-action-templates",
-          "popular-prompts-grounding-and-checks",
-          "popular-prompts-personality-and-tone",
-          "popular-prompts-voice",
-          "popular-prompts-group-and-facilitation"
-        ]
-      },
-      {
-        "group": "Engines, prompts and memory",
-        "pages": [
+          "shapeskills",
+          "skills-directory",
           "aienginecheatsheet",
           "formless",
           "ai-engine-list",
           "contextwindows",
-          "memory",
           "memory-under-the-hood",
           "presets",
-          "variables"
+          "variables",
+          "evals"
+        ]
+      },
+      {
+        "group": "Prompts",
+        "pages": [
+          {
+            "group": "Prompt library",
+            "pages": [
+              "prompt-library",
+              "prompt-library-souls",
+              "prompt-library-examples",
+              "prompt-library-styles",
+              "prompt-library-chat-instructions",
+              "prompt-library-in-chat",
+              "prompt-library-patterns"
+            ]
+          },
+          {
+            "group": "Popular prompts",
+            "pages": [
+              "popular-prompts",
+              "popular-prompts-personas",
+              "popular-prompts-working-souls",
+              "popular-prompts-card-templates",
+              "popular-prompts-habits-and-voice",
+              "popular-prompts-steering"
+            ]
+          },
+          {
+            "group": "Current techniques",
+            "pages": [
+              "popular-prompts-structure-templates",
+              "popular-prompts-ask-first-and-check",
+              "popular-prompts-plan-and-delegate",
+              "popular-prompts-work-and-reporting",
+              "popular-prompts-action-templates",
+              "popular-prompts-grounding-and-checks",
+              "popular-prompts-personality-and-tone",
+              "popular-prompts-voice",
+              "popular-prompts-group-and-facilitation"
+            ]
+          }
         ]
       },
       {
@@ -194,9 +197,12 @@
       {
         "group": "Help",
         "pages": [
-          "personalization",
           "accessibility",
           "feedback",
+          "shapes101",
+          "core-concepts",
+          "october-2026-update",
+          "docs-for-agents",
           "faq",
           {
             "group": "Getting around",

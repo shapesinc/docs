@@ -2,7 +2,7 @@
 
 - The user-facing platform and product name is **shapesSI**: one word, lowercase "shapes", uppercase "SI". The full name is **shapes superintelligence inc**; use it where a page introduces the company or where the full name fits.
 - Never write **shapes.inc**, **shapes SI**, **Shapes** or **shapes** as the platform name, including in headings, metadata, prompts, and compact UI copy. "shapes.inc" stays only in web and email addresses, code that must run, and the name an installed app, its menus or system settings show on screen today. Change those steps when the installed app's name changes.
-- A **shape** is a group assistant that participates in a shared chat on shapesSI. Use **shapes** only as the plural of those AI participants.
+- A **shape** is an AI agent on your side that talks and works with you on shapesSI. Use **shapes** only as the plural of those agents.
 - Call each individual a **shape** (plural **shapes**), never an “AI character” or a hyphenated variant.
 - Never use “roleplay,” “role-play,” “role play,” “RP,” or translated equivalents in authored public labels, explanations, or metadata. One exception: page `keywords` may include "roleplay", "is roleplay removed" and "roleplay mode", so a reader searching those words lands on the answer (Anushk, November 24, 2026). Never in titles, descriptions or body text. Preserve features, policies, technical identifiers, literal API values, and existing URLs or compatibility anchors; a copy correction does not authorize changing behavior.
 - Change AI-facing instructions only with explicit user authorization. The approved October 4 terminology cleanup includes the documented preset and direct-instruction examples: use narrated actions and scenes while preserving sentence counts, response constraints, placeholders, and behavior. Keep unrelated system/classifier instructions and saved user content unchanged. Display built-in response-style names as **Short creative**, **Long creative**, and **Skilled creative** where applicable; retain **Creative** as the preset group name.
@@ -15,11 +15,13 @@
 
 # Product positioning
 
-- Use the current [talk.shapes.inc homepage](https://talk.shapes.inc/) language: **Do things with your friends.** **Make a chat, invite your friends, and get things done together.** shapesSI is a place to collaborate; do not invent replacement positioning.
-- Explain shapes as **group assistants**, built to help you all together, **for anything that you do with other people**. Use the homepage examples, including hangouts, family trips, study groups, and group projects.
+- Use the current homepage language: **Superintelligence for your life.** **It figures you out, then makes your life better.** Do not invent replacement positioning.
+- Speak to one person: "you" and "your", with examples from a single life (job, money, health, people, time off). Other people are a supporting ability, never the headline.
+- Say "a shape is an AI agent on your side". **Group assistant** stays only on pages about group chats.
+- Be exact about initiative. A shape watches what someone asked it to watch, runs schedules and reacts to hooks. It doesn't message out of nowhere, so never promise "before you ask".
 - **New chat** is the primary starting action. Creating or customizing a shape is optional, and is never required before starting a chat.
 - Public Featured, tag, fandom, article-acquisition, and browse/search catalogs are gone and aren't coming back. Do not recommend them. Preserve direct shape links, existing chats, and the current owned/recent picker behavior.
-- The guiding principles are earning the group's trust, participating as an equal actor with its own perspective, and proactively adding useful work. Do not equate proactivity with more messages.
+- The guiding principles are earning the person's trust, having its own perspective, and proactively adding useful work. Do not equate proactivity with more messages.
 - Personality and creative or social uses can support collaboration; entertainment, companionship, and “talk to AI with friends” are not the primary product promise.
 - Keep feature steps and troubleshooting concrete. Verify interface labels and capabilities; distinguish product direction from available behavior. Do not promise automatic app access, perfect memory, unlimited usage, or actions that depend on unconfigured skills.
 - See [documentation architecture](architecture/DOCUMENTATION.md) for the site's content structure and validation expectations.
@@ -34,7 +36,7 @@
 
 # Voice: write like frontier agent docs
 
-shapesSI docs read like the docs of a frontier agent product: Claude Code, Codex, ChatGPT agent. Shapes are agents that act for a group. Say what they do, what you'll see, and where the limits are. This section governs wording only; the terminology and positioning rules above still apply, and facts, labels, limits, routes, and anchors never change in a voice edit.
+shapesSI docs read like the docs of a frontier agent product: Claude Code, Codex, ChatGPT agent. Shapes are agents that act for a person. Say what they do, what you'll see, and where the limits are. This section governs wording only; the terminology and positioning rules above still apply, and facts, labels, limits, routes, and anchors never change in a voice edit.
 
 ## How a page is built
 
@@ -57,7 +59,7 @@ shapesSI docs read like the docs of a frontier agent product: Claude Code, Codex
 - **Limits are exact:** numbers, units, reset times, who is covered. If you don't know the number, link the page that has it.
 - **Failure is the next state, not an apology.** Say what happened, what was and wasn't done, and the next move. "The payment didn't go through. Nothing was charged. Pick another way to pay on the card."
 - **Flat and certain for steps; precise for limits.** No "might", "should be able to", "feel free". Use "can" for a capability and "may" only for permission.
-- **shapesSI is a group chat app.** Write "shapesSI is a group chat app", never "shapesSI is a group chat". A chat is one conversation inside the app.
+- **shapesSI is an app.** Write "shapesSI is an app with AI agents called shapes", never "shapesSI is a group chat". A chat is one conversation inside the app.
 - **Name each thing once and keep the name:** shape, chat, task, routine, watch, connected app, engine, credits. Bold the exact UI label.
 
 ## Words
@@ -131,7 +133,7 @@ Use the sections a page needs, in this order, with these names. Don't add an emp
 - Copy-paste templates live in the **Prompt library** (`prompt-library*.mdx`): souls, example chats and knowledge, styles and presets, chat instructions, and in-chat prompts. The two guides explain why; the library holds the templates.
 - **Popular prompts** (`popular-prompts*.mdx`) collects prompts from the broader AI community, adapted for shapesSI: `{shape}` and `{user}` as the only variables, and the terminology rules above. On these pages, never name other AI apps, labs, models, or the people and publications a prompt came from, and add no citations or footnotes: say a technique comes from the broader AI community, and keep all the information on our page (Anushk, December 6, 2026). Apps a shape connects to, such as Gmail or Slack, are still named where a feature needs them. Leave out explicit material and prompts that try to bypass a model's safety rules.
 - Keep prompt pages current. Review them against how the newest engines behave, and update the "Last reviewed" line on `popular-prompts.mdx`. Remove tricks written for older engines (capital-letter rules, forced "think step by step", expert-title openers, tipping or threats, long word-ban lists), or show one only beside what replaces it. Check every product claim on these pages (limits, labels, defaults) against the product before each review. A chat can use engines with and without **Reasoning**, so don't state what "engines" do as a blanket fact, and say where a prompt goes (**Soul**, **Response style**, **Your preset**, the chat's **Instructions**, or a message) for every template.
-- The Welcome page is a task chooser: one-sentence definition, three ways to start, requests to copy, then topics. At most six cards in a grid, each titled with what the reader wants to do.
+- The Welcome page is a task chooser: one-sentence definition, requests to copy, three ways to start, the parts of a life, who's in charge, then topics. At most six cards in a grid, each titled with what the reader wants to do.
 - Card grids use `<Columns cols={n}>`. Hub pages prefer a short list of links with reasons over cards.
 - FAQ answers open with the answer in the first sentence and end with one plain line pointing to Help Me. No closing `<Tip>`, no "Back to FAQ" link; the breadcrumb does that.
 - No "In this guide", "Overview" or "Introduction" headings, and no summary section that repeats the page.
