@@ -37,7 +37,7 @@ flowchart LR
   P --> R["Reply"]
 ```
 
-- **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. How many it reads depends on your plan; see [limits by plan](#recent-messages-by-plan).
+- **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. Free and Pro share the same [recent message limit](#recent-messages-by-plan).
 - **Chat history:** everything that has happened in this chat. When you send a message, the shape finds the moments in the chat's history that relate to it (names, decisions, promises, running jokes, details) and reads them with the dates they were said. This covers messages that left short-term memory long ago, and messages from before the shape joined the chat. Recent messages win when something has changed since. Behind it, the chat is kept both as text and as linked facts, so a shape knows what's true now and what used to be ([how](/memory-under-the-hood#inside-the-chat-history-engine)). Chat history is per chat: it never looks into other chats.
 - **Long-term memories:** summaries a shape writes about its conversations as they happen. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
 - **Saved notes** are things people asked a shape to remember or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **group**. You choose the exact wording and the shape reads the note when it’s relevant.
@@ -64,13 +64,9 @@ When you're [just chatting with a shape](/chat-and-agent-modes#just-chat-with-a-
 
 ## Recent messages by plan
 
-Your plan sets how many recent messages a shape reads before it replies.
+Free and Pro have the same memory limits. A shape can read **up to 200 recent messages** for a reply. The actual number depends on the shape’s existing window and how much fits in the AI Engine. There’s no window setting in the editor.
 
-| Per reply | Free plan | Premium plan or any account credits |
-| --- | --- | --- |
-| Recent messages | Up to 40 | Up to 200 |
-
-The latest message is always read in full, however long it is. Until December 2026, replies on the free plan when you were just chatting also stopped at 14,000 characters of recent messages and 4,000 characters of long-term memories. Those two limits are gone.
+Running out of credits leaves that window and your saved memories unchanged. A switch to a different AI Engine can change how much text fits in a reply.
 
 <span id="full-chat-history-in-agent-chats" />
 

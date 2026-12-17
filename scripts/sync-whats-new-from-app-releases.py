@@ -197,6 +197,11 @@ december_13_guides.extend([
     ("Filter the chat list", "/sidebar-organization#filter-the-list"),
 ])
 
+december_13_guides.extend([
+    ("Recent messages", "/memory#recent-messages-by-plan"),
+    ("Convert a voice draft to text", "/faq/how-do-i-use-voice-messages"),
+])
+
 # Published title anchors remain valid when release headlines are shortened.
 # Add an alias here before renaming a title that has already shipped.
 TITLE_ANCHORS = {
