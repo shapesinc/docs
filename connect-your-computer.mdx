@@ -20,7 +20,7 @@ There are four steps: [download the app](#get-the-desktop-app), open it, sign in
 
   From the start, your requests can use it in every chat that isn't public, group chats included. To pick chats one at a time, turn off **Use in all my chats**. Your request is the go-ahead, so if you only want it to look, say "Don't change anything." See [what runs and what waits for you](/use-your-computer#what-runs-and-what-waits-for-you).
 
-  In a group, other members see what it posts. They need a [separate share](#share-your-computer-with-chat-members) to use your computer themselves.
+  In a group, other members see what it posts. In a private chat where you connected your computer yourself, a shape can also [use it for someone you're working with](#when-someone-else-asks), and you can turn that off. [Share it](#share-your-computer-with-chat-members) to give a person wider access.
 </Warning>
 
 ## Before you begin
@@ -79,7 +79,7 @@ On a Mac, you can leave a permission for later. The Mac is connected as soon as 
 
 **Use in all my chats** is on when you connect. New and existing nonpublic chats use your computer and last folder for your requests. Open an earlier chat in the desktop app or send a message there to pick up the connection. Public chats and chats you disconnected stay out.
 
-- To let others request work, [share with specific people](#share-your-computer-with-chat-members).
+- To give others wider access, [share with specific people](#share-your-computer-with-chat-members).
 - To allow each chat yourself, turn off **Use in all my chats** in **Connect your computer**.
 - To check permissions, open **Settings** → **Computers**. Under **This Mac**, each permission shows **Allowed** or **Open System Settings**.
 
@@ -134,7 +134,7 @@ If your computer shows a setup code or QR code, you can approve it from the iPho
 
 If you opened the dialog from a shape's reply and the computer is online, the button reads **Allow and continue**. It allows the chat and asks the shape to resume your request, so you don't need to retype it.
 
-Allowing a chat lets your own requests there use your computer. Other members can't use it unless you [share it](#share-your-computer-with-chat-members).
+Allowing a chat lets your own requests there use your computer. In a private chat, a shape can also use it for a [routine request from someone you're working with](#when-someone-else-asks). You can turn that off.
 
 To stop, open **Connect your computer** again and select **Remove chat access**. **Remove computer** in **Settings** → **Computers** removes it from your account and stops access in every chat.
 
@@ -276,6 +276,24 @@ Use Claude Code on my computer. In Documents/api, fix the failing tests on a new
 
 [Run Codex or Claude Code](/coding-agents) covers signing in, following a task and choosing who pays. To keep agents going overnight with the lid closed, see [Keep your AI working while you're away](/run-more-ai).
 
+## When someone else asks
+
+Maya and Drew build an app together in a private chat, and Maya connected her computer there. Drew names her in his request.
+
+```text wrap
+Check which branch the app project is on, on Maya's computer.
+```
+
+You don't need to share first. The shape reads how you two talk and work together in this chat. If the request fits, it runs that one step on Maya's computer and says whose computer it used. It checks what comes back before posting it.
+
+- **It can:** find and read files for the task, run commands, make a small edit and open an app.
+- **It asks you first:** deleting, buying, sending, publishing or changing security settings.
+- **It won't:** read your messages, saved passwords or unrelated private files for someone else, use your screen, or run administrator commands.
+
+If the chat doesn't show you're in it together, the shape asks you instead. This works only in private chats, and only where you connected the computer yourself. A chat that got your computer through **Use in all my chats** needs a [share](#share-your-computer-with-chat-members).
+
+To turn it off, tell the shape “Don't use my computer for Drew.” Or open **Settings** → **Permissions** → **Shared access**, find the person and chat, select **Computer** and choose **Ask me first** or **Off**. You can [add limits](/connected-apps#review-or-change-shared-access) there too. If you revoke a share, the shape stops using that computer for other people in that chat.
+
 ## Share your computer with chat members
 
 For a website task, you can [assign work in your connected Chrome](/websites-and-purchases#assign-a-browser-task) without sharing your computer. That assignment doesn't create or renew a computer share.
@@ -290,7 +308,7 @@ Let specific members use your computer in a chat where you've allowed it. Naming
 4. Choose when access ends: **1 hour**, **24 hours**, or **Until I turn it off**.
 5. Select **Save access**. Saving replaces the computer's current shared access in that chat. If you asked a shape to prepare the share, you still need to save it yourself.
 
-Each share shows its permission, who has it, and when it expires, or **Until turned off**. Select **Revoke** to end it early. Shapes check the current permission before every action, so revoking or expiry applies to the next action; it doesn't undo work already done. Only you can share your computer, and members who leave the chat lose access.
+Each share shows its permission, who has it, and when it expires, or **Until turned off**. Select **Revoke** to end it early. Shapes check the current permission before every action, so revoking or expiry applies to the next action; it doesn't undo work already done. Only you can share your computer, and members who leave the chat lose access. While a share is active, a shape won't use the computer for members you left out.
 
 ## Work together on a connected computer
 
@@ -308,7 +326,7 @@ In the same private chat and thread, Drew asks about that result. He names Maya 
 From Maya's trip-budget.txt, how much can we spend per night if we stay three nights?
 ```
 
-The shape checks the request, the file contents and who can see the answer. It can reuse the text it read for Maya if the people in the chat are the same and the same computer is still allowed. It doesn't reopen the file, see later edits or give Drew access to other files.
+The shape checks the request, the file contents and who can see the answer. It can reuse the text it read for Maya if the people in the chat are the same and the same computer is still allowed. Reusing that text doesn't reopen the file, show later edits or give Drew access to other files. A fresh look at Maya's computer gets [its own check](#when-someone-else-asks).
 
 The shape needs a recent, complete text result in the conversation. If the result is missing or out of date, Maya can ask for a fresh read. Check the figures against the original before booking.
 
