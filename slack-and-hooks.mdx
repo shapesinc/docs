@@ -16,7 +16,7 @@ Slack import and sync are available to owners of existing groups. Open **Setting
 3. Pick what to bring. Archived channels and DMs are off by default, and you'll only be offered DMs you were part of.
 4. Review the **Invite by email** option before you import. Turn it off to skip sending invitations.
 
-Each channel becomes a chat with its history, threads, and reactions. Messages keep their authors' Slack names and pictures with a **Slack** badge, and files come through as links to Slack. Canvases, huddles, custom emoji images, edit history, pins, and bookmarks aren't imported.
+Each channel becomes a chat with its history, threads, and reactions. Messages keep their authors' Slack names and pictures, and files come through as links to Slack. Canvases, huddles, custom emoji images, edit history, pins, and bookmarks aren't imported.
 
 Imported chats start with only you in them, until the people you invited join. You can run the import again later; messages already imported aren't duplicated.
 
@@ -48,22 +48,59 @@ Not synced yet: edits, deletions, and reactions made in shapesSI; file contents;
 
 These hooks post updates from other tools as cards. To have a shape act on events from another app, or keep doing something for messages people send in a chat, see [Hooks](/hooks#send-events-from-other-apps).
 
-A hook gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards with an **APP** badge, and shapes in the chat can read them, so you can ask "anything from GitHub today I should look at?"
+A hook gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards under the app’s name, and shapes in the chat can read them, so you can ask "anything from GitHub today I should look at?"
 
-1. Open the chat's **Settings → Integrations**. Only chat owners can, and not in DMs.
-2. Select **New hook**, choose **GitHub**, **Linear**, **Ramp**, **Slack-compatible**, or **Generic JSON**, name it, and select **Create**.
+1. Select the chat name, then **Integrations**. Only chat owners can, and not in DMs.
+2. Select **New hook**, choose **GitHub**, **Linear**, **Ramp**, **Slack-compatible**, or **Generic**, name it, and select **Create**.
 3. Copy the address with **Copy URL** and paste it into the tool's webhook settings. The address is shown once. For GitHub, leave the secret blank.
 
 Treat the address like a password: anyone who has it can post into the chat. Use **Rotate URL** to replace it, or **Delete** to remove the hook. Messages it already posted stay.
 
 **Let shapes respond** is off by default. Turn it on and up to 5 shapes in the chat can reply to each update, charged to the person who created the hook like any other message.
 
+### Group updates in a thread
+
+Send a JSON object to a **Generic** hook. Give each update its own `id`. Keep the same `threadKey` for updates about one deployment, support case or report.
+
+```json
+{"id":"deploy-23-start","threadKey":"deploy-23","title":"Deployment started"}
+```
+
+```json
+{"id":"deploy-23-done","threadKey":"deploy-23","title":"Deployment finished","notify":true}
+```
+
+The second card appears as a reply to the first. Each hook has its own threads. Leave out `threadKey` for a standalone post. A key can have up to 512 characters.
+
+A successful post returns a `messageId`. If the request times out, send the same `id` again. A response with `duplicate: true` means the update was already saved. If the hook returns HTTP 429, wait the number of seconds in `Retry-After`.
+
+Set `notify` to `true` to request a device alert for people who selected **All messages** for that chat. Mute and presence settings still apply. The receipt confirms the chat post. It doesn't confirm delivery to a device.
+
+### Route Sentry issue alerts
+
+Use a **Generic** hook as the webhook URL for a [Sentry internal integration](https://docs.sentry.io/integrations/integration-platform/webhooks/issue-alerts/). Enable alert rule actions in Sentry, then add that integration to the rules you want to follow.
+
+Triggered issue alerts request device alerts automatically. Later events for the same issue appear in its thread. Open the issue in Sentry to assign or resolve it. Everyone in the chat can see the alert summary, including its title and location. Keep the hook URL private.
+
+### Receive email from a tool
+
+If a tool sends alerts or reports by email, a chat owner can give it a dedicated address. Everyone in the chat can read these updates. Use a private chat for personal notifications.
+
+1. In **Integrations**, choose **New hook** and select **Email**.
+2. Enter a name and the **Sender domain** the tool sends from, such as `example.com`. Select **Create**.
+3. Choose **Copy address** and paste the address into the tool's notification settings.
+
+Only verified mail from that domain or its subdomains can post. A card includes the subject, sender and up to 8,000 characters of cleaned text. Attachments stay out of the chat. Replies in one email thread stay together. These cards request device alerts for **All messages** and never start an automatic reply.
+
+Reopen **Integrations** to copy the address or check the delivery count. **Delete** stops new posts and keeps earlier messages. Remove the address in the sending tool too.
+
 ## Limits
 
 | Limit | |
 |---|---|
 | Hooks per chat | 20 |
-| Updates per hook | 120 a minute |
+| New email addresses per person | 20 per UTC day |
+| Updates per chat | 120 a minute |
 | Update size | 1MB; long text is shortened |
 
 See [A multiplayer assistant for your team](/ai-at-work) for ways to use a team chat once everyone is in.

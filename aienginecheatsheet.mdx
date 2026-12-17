@@ -13,11 +13,12 @@ We only offer engines at the frontier, so your shapes always run on the best AI.
 
 In a DM with a shape, or in a chat you own, change the engine the chat uses in any of these ways:
 
-- In the composer, open **+** → **Engine**. The menu item shows the current engine's name.
+- The button beside Send shows the expected engine and effort, for example **Formless 3.0 · High**. Select it to pick a favorite or search by name, even before the first message. **Free** engines don’t use credits for replies. Engines marked **Credits** can spend credits.
+- Open **+** → **AI Engine** in the composer.
 - Type `/model` in the composer.
 - Open the chat's **Settings** (select the chat's name at the top of the chat) → **Engines**.
 
-**Engines** opens **Choose an AI engine**, with two tabs:
+**Engines** opens **AI Engine**, with two tabs:
 
 - **Choose engine:** find an engine for the task (see [Find the right engine](#find-the-right-engine)), pick **shapesSI default** to clear the pick, and star the engines you use most to keep them in **Favorites**. Ask a shape to add an engine to your favorites, and it adds it without replacing the rest of your list.
 - **Engine settings:** [set reasoning effort](#set-reasoning-effort) for everyone in the chat. **Temperature**, **Top P**, the **Images** group, and **Shared chat instructions** are here too. See [Images in a chat](#images-in-a-chat) and [Custom chat instructions](/custominstructions-chats).
@@ -28,11 +29,11 @@ Shapes don't have their own AI Engine. The AI Engine belongs to the chat, not th
 
 ### Set reasoning effort
 
-In a DM with a shape or a chat you own, open **Settings** → **Engines** → **Engine settings** → **Reasoning effort**. Choose **Default** to clear your preference. Changes save immediately and apply to everyone in the chat.
+Select the engine name beside Send, then **Reasoning effort**. You can also open **Settings** → **Engines** → **Engine settings** → **Reasoning effort**. Choose **Default** to clear your preference. Changes save immediately and apply to everyone in the chat.
 
 The menu shows which levels your AI Engine supports. These can include **Minimal**, **Low**, **Medium**, **High**, **Extra high**, and **Max**. Higher effort can take longer and use more [credits](/credits).
 
-For example, to use the highest effort on **Claude Fable 5.2**, select it under **Choose engine**, then choose **Max** under **Engine settings** → **Reasoning effort**.
+For example, to use the highest effort on **Claude Fable 5.2**, search for Fable beside Send and select it. Select the engine name again, then **Reasoning effort** → **Max**. If you switch to an engine without that level, it uses its default. Your saved level remains available when you switch back.
 
 Some engines offer **On** and **Off** instead of levels. See [why a level is unavailable](/faq/why-did-an-engine-lose-its-reasoning-badge).
 
@@ -85,9 +86,9 @@ The engine picker lists the newest version of each engine, with older versions w
 - **Chatting replies.** When you're just chatting with a shape and no engine is picked for the chat, the reply uses the shapesSI default. Shapes no longer have an engine of their own.
 - **If the sender can't pay for the chat's engine**, the reply continues on Formless 3.0 instead of stopping, and isn't charged. Anyone who can pay still gets the chosen engine. **Generation details** shows the switch.
 - **Your pick carries over.** An engine you pick for a chat you own, from the Home message box, inside the chat, or by asking a shape to change it, becomes your default for new chats you start, including 1:1 chats with a shape and groups. The image engine carries over the same way. Pick **shapesSI default** to clear it. Chats that already started keep their engine.
-- **With fewer than 100 credits** and no engine picked for the chat, replies start on Formless 3.0. See [When you run out](/credits#when-you-run-out).
+- **Without a paid pick**, replies start on a free AI Engine at any balance. See [When you run out](/credits#when-you-run-out).
 
-Formless 3.0 has a daily limit across shapesSI. Past it, replies use another free engine and still don't use credits.
+Replies on Formless 3.0 don't use credits. If a reply uses another free engine instead, it doesn't use credits either.
 
 Formless 3.0 replaced Formless v2.1 in December 2026. See [What got better](/formless#what-got-better-in-december-2026).
 
@@ -95,11 +96,11 @@ For which engines are on the list and the best free pick, see [Which AI engines 
 
 ## Automatic upgrades
 
-**Auto upgrade** is on by default. In chats set to **shapesSI default**, a shape can switch from a free AI Engine to a premium one and use credits for your reply.
+Having credits or a shared chat balance no longer switches free replies to a paid engine. The old model switch has been removed, even if you turned it on earlier.
 
-To keep those replies on a free AI Engine even when you have credits, turn off **Auto upgrade** in **Settings** → **Personalization** → **Credits**.
+A paid AI Engine selected for the chat or saved for new chats can still use credits. Select **Default** in the composer to clear your pick. [Paid actions](/credits), such as generating a premium image, have separate costs.
 
-A free AI Engine you pick stays free either way. A premium AI Engine picked for the chat or saved for new chats can still use credits. [Paid actions](/credits), such as generating a premium image, have separate costs.
+**Auto-upgrade when credits run out** on the Premium page still controls whether your subscription moves to a larger monthly allowance.
 
 ## What you see on the engines page
 
@@ -167,7 +168,7 @@ Which engines are free changes over time. shapesSI keeps working to make more en
 
 ### What changed in Formless 3.0?
 
-Formless 3.0 is the latest version. It replaced Formless v2.1 in December 2026. It runs on a newer engine built for agent work: taking actions, running code and using a computer. There's nothing to switch: chats that used Formless v2.1 now use Formless 3.0, the daily limit is the same, and its replies still don't use credits. **Generation details** shows the version that was current when a reply was written: **Formless v2.1** or **Formless v2.2** on older replies, **Formless 3.0** on new ones.
+Formless 3.0 is the latest version. It replaced Formless v2.1 in December 2026. It runs on a newer engine built for agent work: taking actions, running code and using a computer. There's nothing to switch: chats that used Formless v2.1 now use Formless 3.0, and its replies still don't use credits. **Generation details** shows the version that was current when a reply was written: **Formless v2.1** or **Formless v2.2** on older replies, **Formless 3.0** on new ones.
 
 Replies can read differently, and long tasks and very long chats are harder for it. See [What to expect](/formless#what-to-expect) for how it did in our tests, what you may notice, and how to get the replies you want.
 

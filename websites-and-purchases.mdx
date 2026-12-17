@@ -52,31 +52,56 @@ The **Browser** button in the chat header shows only while the shape's browser i
 
 ## Connect your browser
 
-A shape works in your own Chrome instead of the cloud browser, in tabs signed in to your own accounts. It needs the **shapes.inc Browser** extension in Chrome on a computer. You can ask from any device, your phone included, while Chrome is open on that computer.
+A shape works in your own Chrome instead of the cloud browser, in tabs signed in to your own accounts. It needs the **shapesSI Browser** extension in Chrome on a computer. You can ask from any device, your phone included, while Chrome is open on that computer.
 
 If a shape offers **Connect your browser** in a reply, select it to open the same dialog as **+** → **Connect your browser**. Opening the dialog doesn't grant access.
 
-1. On your computer, add **shapes.inc Browser** to Chrome from the Chrome Web Store. In a chat, **+** → **Connect your browser** → **Install Chrome extension** links to it. On a phone, the same dialog has **Copy the install link**.
-2. Open the extension and select **Continue with shapes.inc**. A shapesSI page opens with your browser's name.
+1. On your computer, add **shapesSI Browser** to Chrome from the Chrome Web Store. In a chat, **+** → **Connect your browser** → **Install Chrome extension** links to it. On a phone, the same dialog has **Copy the install link**.
+2. Open the extension and select **Continue with shapesSI**. A shapesSI page opens with your browser's name.
 3. Sign in if asked, then select **Connect browser**.
 
 An account has one connected browser. Connecting another one replaces it.
 
 For most browser tasks, the shape opens task tabs in your Chrome. This includes group chats, scheduled tasks, check-ins, and follow-ups. [Shopping](#buy-something) usually starts in the cloud browser unless Chrome is already in use for that chat.
 
+### Use Chrome in several chats at once
+
+Your chats can all use your Chrome at the same time. Each chat works in its own tabs, in a tab group with the chat's name, and can't see another chat's tabs. Up to 50 chats stay connected. Past that, the one unused the longest disconnects and connects again when you next ask there.
+
+This needs version 0.4.0 or later of the extension. Chrome updates it by itself. An older version works for one chat at a time.
+
+Chrome doesn't need to be in front, and you can keep working in other tabs or apps while shapes work. If every Chrome window is closed but Chrome is still running, the shape opens one behind what you're doing. Chrome or a website can still ask you to sign in or grant permission.
+
+In its tabs, a shape fills in forms, opens menus, clicks inside document editors and maps, and follows links that open a new tab. When a page asks you to confirm something you didn't request, the shape asks you first.
+
+### Control what a chat can do in Chrome
+
 To turn Chrome off for one chat, open **+** → **Connect your browser** and switch off **Allow in this chat**. In a public chat the switch starts off; turn it on to use your browser there.
 
-With **shapes.inc Browser** 0.3.6 or later, you can keep using other Chrome tabs or another app while the shape works. It opens task tabs in the background and reads, clicks and types there. Chrome or a website can still ask you to sign in or grant permission.
-
-Open **in your Chrome** above the message box to see the page the shape is on. To include a page you already have open, wait for a task tab to open, switch to the page you want and add that tab to the chat from the Chrome extension.
+Open **+** → **Connect your browser** to see the task tabs for this chat. To include a page you already have open, wait for a task tab to open, switch to the page you want, open the Chrome extension and select **Add this tab to the chat** under that chat.
 
 You control how long the shape has access.
 
-- **Stop** in the working line or in the dialog ends the shape's control of your browser in that chat. Your next request there can use it again.
+- Select **Stop** under the task tabs to end the shape's control of Chrome in this chat. Your other chats keep working. Your next request there can use it again.
+- In the Chrome extension, each chat has its own **Stop**. **Stop all chats** ends all of them.
 - The **Allow in this chat** switch turns your browser off or back on for that chat.
 - **Remove browser** removes the browser from your account. It's under **Settings** → **Computers** → **Chrome browser**.
 
-A shape uses your browser only for work that runs as you: your messages, and the scheduled tasks and follow-ups that come from them. Other people's messages use their own browser, never yours. In a group chat, a scheduled task or follow-up of yours reads the chat like any other turn, so what other people write there can influence it. If you don't want that in a group, switch off **Allow in this chat** there. Page contents are shared with shapesSI and the AI service, and results or page excerpts posted in a shared chat are visible to everyone in it. If the dialog says the browser uses single-tab access, update the extension and reconnect it to use task tabs.
+A shape uses your Chrome for your requests, scheduled tasks and follow-ups. In a group chat, what other people write can influence those tasks and follow-ups. Other members' requests use their own browser unless you [assign them a task](#assign-a-browser-task).
+
+The app and the AI service receive page contents. Everyone in the chat can see results or page excerpts posted there. If the dialog says the browser uses single-tab access, update the extension and reconnect it to use task tabs.
+
+### Assign a browser task
+
+In a private group chat, @mention a teammate and give them a specific task, such as “@Sam, please set up the custom domain for our project site.” Sam can ask a shape to use your Chrome by naming you and the task in the same chat or thread. You both need to stay in the chat.
+
+Keep Chrome open and signed in to the site, with task tabs active and access allowed in this chat. If another chat has control and no action is running, control can move here. The shape opens one new tab and checks what it can share with the group. Sam can't see your tab list or control your account or computer.
+
+For up to 24 hours after your message, the shape checks each step against your assignment and limits. It can take necessary steps without asking you again. If Sam needs access and asks for an invite, the shape can send one to Sam's verified email with only the project permissions needed. It can't grant admin or organization-wide access.
+
+After the first successful use, open **Settings** → **Permissions** → **Shared access**. Find Sam and the chat, then select **Connected browser**. Keep **Automatic** and [set limits](/connected-apps#review-or-change-shared-access), or choose **Off** to stop access for Sam in this chat. Select **Save**.
+
+If the assignment is unclear, clarify it in the same chat or thread. **Stop** ends the shape's current control. It doesn't undo changes or cancel an invite already sent.
 
 ### Check a signed-in site from your phone
 
@@ -86,7 +111,7 @@ For example, a teammate who manages the club's bookings can check the facility's
 Use my connected Chrome to check our next court booking. Post just the court number, date and start time here. Leave the booking unchanged.
 ```
 
-Check the working line for **in your Chrome**. If Chrome is offline, [reconnect it](#the-shape-says-your-browser-is-offline). If you need a file saved on the computer or an app outside Chrome, [use the desktop app](/use-your-computer).
+On your phone, open **+** → **Connect your browser** in the chat to check which tabs the shape is using. If Chrome is offline, [reconnect it](#the-shape-says-your-browser-is-offline). If you need a file saved on the computer or an app outside Chrome, [use the desktop app](/use-your-computer).
 
 ## Buy something
 
@@ -152,7 +177,7 @@ If you name a way to pay, such as "use Shop Pay" or "pay on delivery", the shape
 
 Shapes shop and pay for the country the person asking is in. They don't assume the US, and in a group chat each person's location applies only to their own purchases.
 
-- With **Let Shapes know your approximate location** on, in **Settings → Personalization → Location**, the shape uses the country you're in when you ask. Stores and prices match it, in your currency, and the shopping service's options that can't reach you are left out. When nothing there delivers to you, the shape moves on to a store's own checkout. The shape doesn't tell the chat your city or region.
+- With **Let shapes know your approximate location** on, in **Settings → Personalization → Location**, the shape uses the country you're in when you ask. Stores and prices match it, in your currency, and the shopping service's options that can't reach you are left out. When nothing there delivers to you, the shape moves on to a store's own checkout. The shape doesn't tell the chat your city or region.
 - With it off, the shape doesn't use your network location for shopping. It uses the country of your saved address in [Saved details](/saved-details), or a country you tell it. If it knows neither, it asks where the order ships.
 
 Outside countries that write their own money with \$, a bare amount like "\$15" means US\$15, converted to your currency.
@@ -253,6 +278,10 @@ If the shapesSI page says the link has expired, open the extension and select **
 ### The shape says your browser is offline
 
 Chrome isn't open with the extension on that computer. Open Chrome there; the extension reconnects by itself. Then ask again, from any device.
+
+### The shape says your browser is working in another chat
+
+Your extension is older than 0.4.0, which works in one chat at a time. Chrome updates it by itself. To update now, open `chrome://extensions`, turn on **Developer mode** and select **Update**. Until then, ask again in the chat where you want the browser.
 
 ### You don't see the Browser button
 

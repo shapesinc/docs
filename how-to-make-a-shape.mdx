@@ -1,7 +1,7 @@
 ---
 title: "Make a shape"
 description: "Describe a shape in a few words, open its private chat, test it in the editor and choose where it uses what it learns."
-keywords: ["make a shape", "create a shape", "Review learning", "Learned", "Applies to", "shape feedback", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "SOUL.md", "IDENTITY.md", "OpenClaw", "Meta Muse", "import soul", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio", "system prompt", "post-history instructions", "first message", "greeting", "example dialogue", "world info", "model", "temperature", "max tokens", "context size", "where do I put"]
+keywords: ["make a shape", "create a shape", "What your shapes learned", "Review learning", "Learned", "Applies to", "shape feedback", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "SOUL.md", "IDENTITY.md", "OpenClaw", "Meta Muse", "import soul", "Your shapes", "shape editor", "build an AI assistant", "multiplayer assistant", "shape personality", "shape soul", "Soul", "Bio", "system prompt", "post-history instructions", "first message", "greeting", "example dialogue", "world info", "model", "temperature", "max tokens", "context size", "where do I put"]
 sidebarTitle: "Build a shape"
 ---
 
@@ -13,9 +13,9 @@ For the short walkthrough, see [How to make a shape](/faq/how-to-make-a-shape).
 
 ## Start a new shape
 
-Sign in at [shapesSI](https://shapes.inc). In **New chat**, select **New Shape**. You can also open [Create a shape](https://shapes.inc/create) or select **Settings** → **Your shapes** → **New shape**.
+Sign in at [shapesSI](https://shapes.inc). On Home, select **New shape**. You can also open [Create a shape](https://shapes.inc/create) or select **Settings** → **Your shapes** → **New shape**.
 
-Try “A tiny dragon who rates our midnight snacks.” Choose **Create and chat** to open a private chat with your shape. You can reply right there.
+Try “A friend who won’t let me text my ex.” Choose **Create and chat** to open a private chat with your shape. You can reply right there.
 
 There's currently no limit on how many shapes you can own, on any plan. You can create up to 30 shapes an hour.
 
@@ -31,7 +31,7 @@ Check **Settings** → **Your shapes** for Rue and review its **Soul**. If you [
 
 ## Import a character card
 
-To start from a character card, select **Import a character card or soul files** under **Create a shape**, or drop the file onto the page. shapesSI reads cards saved as PNG, JSON or CHARX, in versions 1 to 3 of the character card format.
+To start from a character card, select **Import a card or soul files** under **Create a shape**, or drop the file onto the page. shapesSI reads cards saved as PNG, JSON or CHARX, in versions 1 to 3 of the character card format.
 
 The card fills the form for you to review before you create the shape:
 
@@ -41,12 +41,11 @@ The card fills the form for you to review before you create the shape:
 | Card picture | The shape's picture. A card without one gets a picture made for it. |
 | Description, personality and scenario | The **Soul**, under short headings |
 | System prompt and post-history instructions | A custom **Response style** |
-| First message | **First message** |
-| Other greetings | You pick which greeting is the **First message**. The rest are kept in **Knowledge** as one entry named **Other greetings**. |
+| First message and other greetings | **Knowledge**, as one entry named **Other greetings**. Shapes don't send a first message. See [Initial messages](/initialmessages). |
 | Example messages | **Example chats**, one per exchange |
 | Lorebook entries that are turned on | **Knowledge** entries. Always-on entries stay always on, and entries with keywords come up when someone mentions one. |
 
-`{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. The card keeps its original wording. If the soul, greeting, or response style is over the limit, the form keeps the full text and asks you to shorten it before you can select **Create and chat**.
+`{{char}}` becomes `{shape}` and `{{user}}` becomes `{user}`. The card keeps its original wording. If the soul or response style is over the limit, the form keeps the full text and asks you to shorten it before you can select **Create and chat**.
 
 A note above the form lists what will be added, what changed on the way in, and what was left out (creator notes and tags). When the soul is over its limit, the note can move the scenario or the overflow into **Knowledge**. Remove the import with its **×** to start over.
 
@@ -54,11 +53,11 @@ To bring a lorebook or a card into a shape you already have, see [Import into a 
 
 ### Import an agent's soul files
 
-You can also start from an OpenClaw or Meta Muse agent. Select **Import a character card or soul files** and pick its `SOUL.md` and `IDENTITY.md` (Muse names them `Soul.md` and `Identity.md`), along with its picture if you have it, or a zip of the agent's folder.
+You can also start from an OpenClaw or Meta Muse agent. Select **Import a card or soul files** and pick its `SOUL.md` and `IDENTITY.md` (Muse names them `Soul.md` and `Identity.md`), along with its picture if you have it, or a zip of the agent's folder.
 
 - `SOUL.md` becomes the **Soul**, as written.
 - From `IDENTITY.md`, **Name** names the shape and **Avatar** becomes its picture when that file is part of the import. Its other details, like creature, vibe or emoji, go at the top of the soul under **Identity**.
-- `USER.md` and `MEMORY.md` are about you, so they go to your account and never into the shape, which everyone in its chats shares. `USER.md` becomes a new [profile](/personalization#profiles) used in this shape's chat, and `MEMORY.md` becomes your own saved memories under **Settings** → **Memories** → **Personal**. Each has a switch above the form.
+- `USER.md` and `MEMORY.md` are about you, so they go to your account and never into the shape, which everyone in its chats shares. `USER.md` becomes a new [profile](/personalization#profiles) used in this shape's chat, and `MEMORY.md` becomes your own saved memories under **Settings** → **Memories**. Each has a switch above the form.
 - `AGENTS.md` and the other workspace files aren't carried over.
 
 [Move to shapesSI from another app](/move-from-another-app) has export steps for SillyTavern, Chub, RisuAI, Agnai, OpenClaw and Meta Muse, and what to copy by hand from apps that don't export.
@@ -81,18 +80,17 @@ The picture is optional. Skip it and four are made for the shape. The first beco
 
 ## Add details (optional)
 
-**Response style** and **First message** are optional, under **Advanced**. You can change both later in the editor's **Soul** section.
+**Response style** is optional, under **Advanced**. You can change it later in the editor's **Soul** section.
 
 - **Response style** sets the length and format of replies. It starts on **Default**, where the shape answers in its own voice. Built-in styles include **Human**, **Short creative**, **Long creative**, **Intelligent**, **Balanced**, and **Unrestricted**, or write your own.
-- **First message** is the greeting the shape sends to someone new. See [Setting an initial message](/initialmessages).
 
 <span id="3-add-images-and-create" />
 
 ## Create
 
-Select **Create and chat**. Your private chat opens after the shape saves. If you wrote a **First message**, that’s the greeting you’ll see. If opening the chat takes a while, select **Open chat** to try again with the same shape.
+Select **Create and chat**. Your private chat opens after the shape saves. It stays empty until you write: shapes don't send a first message. If opening the chat takes a while, select **Open chat** to try again with the same shape.
 
-Before you create, **Start over** clears the form. If you started from **New chat**, **Back to chat** returns you to the people and shapes you picked.
+Before you create, **Start over** clears the form. If you started from **New chat** in a folder, **Back to chat** returns you to the people and shapes you picked.
 
 Your shape is ready to chat and appears in **Settings** → **Your shapes**. You pick its **AI Engine** in the chat, not on the shape; see [Where to put what you already have](#where-things-go). Creating your first shape doesn't send you an automatic helper DM. To add a banner or change the picture, open the shape in the editor.
 
@@ -108,7 +106,7 @@ I asked you to change the time. Keep the rest of the invitation in my words.
 
 The shape can compare both drafts and learn to check that only the requested parts changed. It can also test a format on a new request or check a tool’s result before claiming it sent a message. Learning never repeats an outside action or grants new permissions.
 
-To track a goal you choose, like keeping your wording when the shape edits an invitation, [create an eval](/evals). You can give feedback in the conversation with or without an eval.
+If the shape changes your wording when it edits an invitation, select **Not right** under that reply and [tell it what was off](/change-your-shape). It tests better ways to answer and keeps the best.
 
 **Learned** appears under a reply when the shape keeps a tested approach. The shape chooses where to use the approach without asking for approval.
 
@@ -126,9 +124,9 @@ Only you see your list. Other people can read replies in a shared chat, so leave
 
 ### Review what a shape learned
 
-Select **Learned** under a reply or choose **Review learning** in the chat menu. For your whole list, open **Settings** → **Memories** → **Review learning**. **Learning across chats** groups your approaches by **Account**, **Shape** and **Chat**.
+Select **Learned** under a reply to see what changed. In a chat, open **⋯** → **Manage memories** to find what a shape learned there. For the full list, open **Settings** → **Memories**. Search by shape, chat or a few words from the approach.
 
-1. Select **Edit** on an approach.
+1. Open a learned approach and select **Edit**.
 2. Update **Approach** (up to 240 characters) or change **Applies to**. Choose the original chat or thread, the shape that learned it, or all your chats.
 3. Select **Save**. The entry shows where your change applies.
 
@@ -179,7 +177,7 @@ What did you learn from your last practice run?
 
 Owners edit a shape in the shape editor. Open it either way:
 
-- **Settings** → **Your shapes**, then select the shape. **Home** → **My Shapes** opens the same list.
+- **Settings** → **Your shapes**, then select the shape. **Home** → **Your shapes** opens the same list.
 - In a chat, select the shape's name or avatar, then **Edit Shape**.
 
 Only owners can open the editor. Shapes [made for a chat](/chat-and-agent-modes#ask-for-a-shape) belong to that chat: its current owners see them in **Your shapes** and can open the full editor. Their owners are the chat's owners.
@@ -189,7 +187,7 @@ The editor has these sections:
 | Section | What you set |
 | --- | --- |
 | **Profile** | Name, **Username**, avatar, banner, and **Bio**, the public description on the shape's page (up to 1,000 characters) |
-| **Soul** | The shape's soul: one document of up to 64,000 characters that says who the shape is and how it behaves. Then **Response style**, **First message**, **Image instructions**, and **Example chats** |
+| **Soul** | The shape's soul: one document of up to 64,000 characters that says who the shape is and how it behaves. Then **Response style**, **Image instructions**, and **Example chats** |
 | **Knowledge** | Reference material for the shape's role, and when each entry is used |
 | **Memory** | The shape's saved memories |
 | **Voice Engine** | How the shape sounds. See [Give your shape a voice](/how-to-give-your-shape-a-voice) |
@@ -200,7 +198,7 @@ Settings to know:
 - **Soul** holds everything about who the shape is. `{user}` and `{shape}` are highlighted as you type, and buttons above the text insert them. See [Write a shape](/write-a-shape).
 - **Response style** (in **Soul**) sets the length and format of every reply: **Human** (short, casual texts), **Short creative**, **Long creative**, **Intelligence**, **Balanced**, **Unrestricted**, or **Custom**. Choose **Custom** to edit **Instructions**. Built-in instruction text is hidden while that style is selected; existing saved presets are preserved.
 - **Image instructions** (in **Soul**) are added to every picture the shape makes.
-- **Knowledge** entries each have a **When to use**: **Auto** (looked up when a chat needs it), **Always** (in every reply), or **When mentioned** (when a recent message says one of the words or phrases you list, in any language). Always entries share a fixed amount of room in each reply, oldest first, so keep them short. An Always entry that doesn't fit is looked up like an Auto entry for that reply. **Import lorebook** adds entries from a lorebook file or from the lorebook inside a character card, and shows what it will add before it does; see [What a lorebook becomes](/move-from-another-app#what-a-lorebook-becomes). Entries you added before this are **Auto**. **Used in recent replies**, at the bottom of **Knowledge**, shows which entries the shape's latest replies used and how, and how many passages were left out to fit.
+- **Knowledge** entries each have a **When to use**: **Auto** (looked up when a chat needs it), **Always** (in every reply), or **When mentioned** (when a recent message says one of the words or phrases you list, in any language). Always entries share a fixed amount of room in each reply, oldest first, so keep them short. An Always entry that doesn't fit is looked up like an Auto entry for that reply. **Import knowledge** adds entries from a lorebook file or from the lorebook inside a character card, and shows what it will add before it does; see [What a lorebook becomes](/move-from-another-app#what-a-lorebook-becomes). Entries you added before this are **Auto**. **Used in recent replies**, at the bottom of **Knowledge**, shows which entries the shape's latest replies used and how, and how many passages were left out to fit.
 - **Example chats** (in **Soul**) are pairs of a message and the reply you'd want. They used to be the **Training** section, and old links to **Training** open **Soul**.
 - **Bio** (in **Profile**) is the description on the shape's direct page. There are no public browse, featured, or explore pages. People find a shape by asking a shape to search, by its link, or by its @username.
 - **Username** (in **Profile**) is the shape's @username and the last part of its link. See [Change a shape's username](/faq/how-do-i-edit-my-shapes-profile#change-a-shapes-username).
@@ -222,7 +220,7 @@ A shape uses the text you saved. It checks the original page only when you choos
 
 If the page is unavailable, the saved text stays in place. If someone changed the entry while you were reading, close it and reopen it before trying again.
 
-**Refresh** appears only on supported page imports. Pages that require sign-in or redirect elsewhere can't be refreshed. For a file, use **Import lorebook** again and review the changes.
+**Refresh** appears only on supported page imports. Pages that require sign-in or redirect elsewhere can't be refreshed. For a file, use **Import knowledge** again and review the changes.
 
 <span id="where-things-go" />
 
@@ -234,7 +232,7 @@ If you wrote a prompt or set up an assistant somewhere else, the parts have a ho
 | --- | --- |
 | Personality, description, backstory, scenario | The shape's **Soul** |
 | System prompt, post-history instructions, writing rules | **Soul** → **Response style** → **Custom** → **Instructions**. Keep the lines that set length, format and how the shape writes; lines about who the shape is go in the **Soul** |
-| First message or greeting | **Soul** → **Greeting** → **First message**. On **Create a shape** it's under **Advanced** |
+| First message or greeting | Shapes don't send one. Put how your shape usually begins in its **Soul**. See [Initial messages](/initialmessages) |
 | Example dialogue | **Soul** → **Example chats** |
 | Lorebook or world info | **Knowledge**. Each entry has a **When to use**: **Always**, **When mentioned**, or **Auto** |
 | Model | The chat, not the shape: the chat's **Settings** → **Engines**. See [Where did my shape's AI Engine go?](/faq/where-did-my-shapes-ai-engine-go) |
@@ -249,7 +247,7 @@ To copy a prompt across part by part, see [Bring a soul from another app](/write
 
 Two shortcuts in the app:
 
-- **Search settings and people** understands these words. Type "system prompt", "lorebook" or "model" and it points to **Soul**, **Knowledge** or **Engines**. **Engines** opens the **Engines** page of the chat you used last, when that chat is one with a shape or one you own. In any other chat you see its settings and a note; open a chat you own and try again.
+- **Search settings** understands these words. Type "system prompt", "lorebook" or "model" and it points to **Soul**, **Knowledge** or **Engines**. **Engines** opens the **Engines** page of the chat you used last, when that chat is one with a shape or one you own. In any other chat you see its settings and a note; open a chat you own and try again.
 - In the shape editor, **Profile** → **Open Engines in your chat** opens **Engines** in your chat with that shape.
 
 [Your shapes](https://shapes.inc/settings/shapes) opens the list of shapes you can edit.

@@ -76,7 +76,7 @@ A poll result is a group preference, not a restaurant reservation. App actions u
 - **Shapes join in when they can help.** In group chats, shapes reply when they can contribute and stay out of ordinary conversation between people.
 - **Your engine pick carries over.** The AI Engine you pick in a chat you own, from the box on Home, in the chat, or by asking a shape, becomes your default for new chats you start. Pick **shapesSI default** to clear it. Existing chats keep their engine. See the [AI Engine guide](/aienginecheatsheet).
 - **You can see that work has started.** While a shape works on your request, it reacts 👍 to your message until the reply lands.
-- **Reply suggestions offer one next step.** Turn suggestions off under **Settings** → **Personalization** → **Chats & Shapes** → **Reply suggestions**.
+- **Reply suggestions offer one next step.** Turn suggestions off under **Settings** → **Personalization** → **Chats & shapes** → **Reply suggestions**.
 - **Keep the conversation going.** Select **+** → **Keep going** and the shapes take turns for 5 or 10 messages, or pick one shape to reply once. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
 - **Shape messages can be edited.** Open the message's ⋯ menu and select **Edit**, where your permissions allow it. You can also regenerate a shape's reply. See [editing a shape's reply](/faq/why-cant-i-edit-a-shapes-reply).
 - **Removing people.** The menu for a person under **Participants** shows **Remove**. See [Moderation](/moderation).
@@ -120,19 +120,19 @@ Manage **Auto is off** exceptions in **Personal memory**. For app access or webs
 
 ### See what a shape did
 
-While a shape is answering, its work shows in the chat, where the reply will land. We removed the bar above the message box that listed replies in progress because the chat already shows the work.
+While a shape works, you see its latest three updates where the reply will appear. A finished step like “Searched the web” and a note like “I’ll check the menu next” each count as one update.
 
-Each step appears as a line when it finishes, such as “Searched the web” or “Read support.apple.com,” and the step in progress shows under them with a timer. When the reply arrives, the steps fold into one line under it.
+Select **Show more** to read earlier updates. Select **Show less** to return to the latest three. New updates keep coming in either view.
 
-What the shape says along the way, such as “I'll check Best Buy next,” shows in the same list, right before the step it leads to, rather than as separate messages. The chat keeps one row for the shape's work, and its reply is the message.
+The current step and timer appear below the list. When the reply arrives, the list folds into one line under it.
 
-If you asked, your lines include the details, such as your search words or the command that ran. Everyone else in the chat sees only the kind of work, the app and the site.
+Everyone in the chat sees the shape’s notes. If you made the request, each step can include details such as the search words or the command that ran. Others see only the kind of work, the app and the site for that step.
 
 To change a detail while the shape works, [send a follow-up](/commands-and-shortcuts#send-a-follow-up-while-a-shape-works) in the same chat or thread. The shape can use it at the next step. If it has no steps left, it can answer separately. When a reply lands further down the chat, it quotes the message it answers.
 
-There's no setting to hide the steps; they fold away when the reply arrives.
-
 For a longer job, such as a deck or a list of places to compare, the shape writes its plan as a task list where the reply will land. Everyone in the chat sees the same list as it changes: the step the shape is on, the steps it finished, any it skipped and why, and who asked for it. A step someone else adds while it works shows their name. When the job is done, the list goes away and the shape's answer is the result. If the reply ends with steps left, the list stays so you can see what wasn't done.
+
+A shape can spend longer on your request when it gets new results from your connected computer, web pages, files, Google Docs or code. For example, it can compare hotel prices online with the budget in your group's trip notes. Longer replies can use more [credits](/credits-guide).
 
 A quiet step can still be running. Check what finished before asking again, especially after a message, file change or purchase. Messages addressed to someone else don't interrupt a shape's work.
 
@@ -140,7 +140,7 @@ A quiet step can still be running. Check what finished before asking again, espe
 
 When a reply is done, a line under it says what the shape did and how much, such as “Set up a watch, used GitHub, and read 1 page · 4 steps · 1m 15s.” It leads with what was done for you (calls, checkouts, emails, watches, apps, work on your computer), then the research. Select **Details** to see the same work by kind, with the sites it read. Everyone in the chat sees the same line. It names kinds of work, apps and sites, never your search words, commands, messages or results.
 
-The shape's reply is the result: check it for what was done. Step-by-step tool details, and the raw input and output behind them, aren't shown in chats; the **Working steps** switch in **More preferences** doesn't change this. Coding work and work on your own computer show the same way while they run, along with any form that needs your approval or answer. A [thread](/threads) shows its own replies' work the same way.
+Check the shape’s reply for the result. Coding work and work on your own computer show the same way while they run, along with any form that needs your approval or answer. A [thread](/threads) shows its own replies' work the same way.
 
 Substantial or iterative work can continue in a [thread](/threads) inside the same chat. Follow its replies there and bring any new requirements into that thread.
 
@@ -155,7 +155,7 @@ Before a shape sends its reply to your request, it checks the reply against what
 
 These replies take longer. The steps in the chat show the shape is still working. Just chatting works as before.
 
-A reply still working after 20 minutes ends with what the shape found and what's left. Ask again or say "keep going" to continue.
+If work stalls or the shape reaches a time or usage limit, it can reply with what it found so far.
 
 ### Websites, sign-ins, and buying
 
@@ -194,10 +194,12 @@ That last request carries the task into a new chat with the people you name. If 
 A shape also posts in another chat you're in when you ask:
 
 ```text wrap
-Tell the trip chat we booked the cabin, and send them the confirmation.
+Tell the trip chat we booked the cabin, attach the confirmation and pin your message there.
 ```
 
 The shape posts the message there under its own name, with any files you point it to, including a file from another chat you're in when you ask for that file. A clear ask is enough; you don't need to grant it permission first, and there is no setting for it. If it can't tell which chat you mean or what to say, it asks you once to confirm the message and the chat, and nothing is sent until you do.
+
+If you can [pin messages](/messageactionsmenu#pin) in that private chat, ask the shape to post and pin in one request. It can pin only the message it just sent. If the pin fails, the message stays in the chat. A chat owner can pin it there.
 
 It can also reach a person for you:
 
@@ -206,7 +208,7 @@ It can also reach a person for you:
 
 Still refused: chats you aren't in, files you didn't ask for, starting a new DM, blocked people, and public or community chats.
 
-A few things always stay with you: shapes can't post as you, change payment or sign-in security settings, or delete your account. In a group, a shape won't change your account because someone else asked. If the app refuses an action, the shape tells you why and that nothing was changed.
+A few things always stay with you: shapes can't post as you, change payment or sign-in security settings, or delete your account. In a group, a shape won't change your account because someone else asked. If the app refuses an action, the shape tells you why.
 
 Saying "Tod, leave" removes Tod from the chat (chat owners only). It never removes you unless you ask to leave.
 
@@ -247,9 +249,9 @@ In group chats, shapes stay out of ordinary conversation. Ask the shape directly
 
 ### A reply stopped partway
 
-A reply that has worked for 20 minutes ends with what the shape found so far and says what's left. Ask again or say "keep going" to continue from there.
+If the shape ran out of time, check the reply and task list for what it finished. Ask it to continue with the next unfinished step in the same chat or thread.
 
-If a reply is interrupted by an update or a brief outage on our side, it resumes on its own and posts one final reply in the same place. Actions it already finished, such as a sent message or a run of code, aren't repeated. The same applies to work you started with a **Yes** card. Give it a moment before asking again. If nothing arrives, check the result in the destination app or chat before asking again.
+After an update or a brief outage, the shape can resume on its own and post the reply in the same place. It skips actions it confirmed, such as sending a message or running code. This also applies to work you started with a **Yes** card. Give it a moment. If nothing arrives, check the destination app or chat before asking again.
 
 <span id="skip-turn-or-connect-your-computer-is-missing" />
 

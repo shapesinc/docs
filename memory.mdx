@@ -2,7 +2,7 @@
 title: "Memory"
 sidebarTitle: "Memory"
 description: "See what a shape remembers in one chat, across chats, and with other people, and view, edit, or delete its memories."
-keywords: ["memory", "memories", "Manage memories", "remember", "chat history", "long-term memory", "short-term memory", "group memory", "cross-chat memory", "/remember", "/compact", "/clear"]
+keywords: ["memory", "memories", "Manage memories", "memory files", "Markdown", "version history", "Supermemory", "remember", "chat history", "long-term memory", "short-term memory", "group memory", "cross-chat memory", "/remember", "/compact", "/clear"]
 ---
 
 A shape remembers what your group has shared: decisions, preferences, and details that matter later. Memory is selective, not a perfect record. Check important details and correct anything a shape gets wrong.
@@ -37,7 +37,7 @@ flowchart LR
   P --> R["Reply"]
 ```
 
-- **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. How many it reads depends on your plan; see [limits by plan](#recent-messages-by-plan).
+- **Short-term memory:** the most recent messages in the chat you're in. The shape reads them in full before every reply. Free and Pro share the same [recent message limit](#recent-messages-by-plan).
 - **Chat history:** everything that has happened in this chat. When you send a message, the shape finds the moments in the chat's history that relate to it (names, decisions, promises, running jokes, details) and reads them with the dates they were said. This covers messages that left short-term memory long ago, and messages from before the shape joined the chat. Recent messages win when something has changed since. Behind it, the chat is kept both as text and as linked facts, so a shape knows what's true now and what used to be ([how](/memory-under-the-hood#inside-the-chat-history-engine)). Chat history is per chat: it never looks into other chats.
 - **Long-term memories:** summaries a shape writes about its conversations as they happen. Relevant summaries come back in later replies in that chat. In a group chat, the summaries belong to the chat: every shape in it writes to and reads the same set. You can read and edit them on the **Memories** page.
 - **Saved notes** are things people asked a shape to remember or added on the **Memories** page. A note can be **Personal**, for a **chat**, or for a **group**. You choose the exact wording and the shape reads the note when it’s relevant.
@@ -64,13 +64,9 @@ When you're [just chatting with a shape](/chat-and-agent-modes#just-chat-with-a-
 
 ## Recent messages by plan
 
-Your plan sets how many recent messages a shape reads before it replies.
+Free and Pro have the same memory limits. A shape can read **up to 200 recent messages** for a reply. The actual number depends on the shape’s existing window and how much fits in the AI Engine. There’s no window setting in the editor.
 
-| Per reply | Free plan | Premium plan or any account credits |
-| --- | --- | --- |
-| Recent messages | Up to 40 | Up to 200 |
-
-The latest message is always read in full, however long it is. Until December 2026, replies on the free plan when you were just chatting also stopped at 14,000 characters of recent messages and 4,000 characters of long-term memories. Those two limits are gone.
+Running out of credits leaves that window and your saved memories unchanged. A switch to a different AI Engine can change how much text fits in a reply.
 
 <span id="full-chat-history-in-agent-chats" />
 
@@ -167,25 +163,56 @@ See [commands and shortcuts](/commands-and-shortcuts) for the full list.
 
 ## Manage memories
 
-Open **Settings** → **Memories** to see the **Memories** page. From a chat, select **More actions** (⋯) in the chat header → **Manage memories**, open the chat's **Settings** → **Manage memories**, or type `/memory`. **Back to chat** returns you to the conversation.
+Open **Settings** → **Memories**. Your notes, what your shapes learned and summaries of conversations you took part in appear in one list.
 
-Under **Personal** → **Data controls**, you can [download your own data](/faq/can-i-export-or-back-up-my-data) or [save selected ChatGPT or Claude messages as personal notes](/move-from-another-app#import-personal-memories).
+1. Search for a detail you remember, like “Sunday hikes”, a shape’s name or a chat title. Search and sort cover the memories you’ve loaded. Choose **Load more memories** to include older ones.
+2. Select a title to read it. On a wide screen the list stays beside the memory. On a phone, use **Close** to return to the list.
+3. To keep a copy, choose **Download .md**. Editing the copy leaves the saved memory unchanged.
 
-Choose a view on the **Memories** page.
+Open **All memories** to narrow the list. Choose **Personal** for your own notes or **Summaries** for conversation filters and bulk actions. Open a learned approach to [change where it applies](/how-to-make-a-shape#learn-in-the-chat).
 
-- **Personal:** notes only you can add, edit, or delete.
-- **Chats:** notes for a chat. Pick the chat to see its memories. Search finds a chat by name across everything you can access.
-- **Conversation summaries:** the summaries shapes made from your conversations.
+For shared notes, open **⋯** → **Manage memories** in the chat. You can also choose **All memories** → **Chats** and search by chat name. If a summary shows **Chat memories**, that opens the chat’s notes too.
 
-If you have a link to an existing group’s notes, you can still open it while you have access.
+In a chat, `/memory` and **Settings** → **Manage memories** also open its notes. **Back to chat** returns you to the conversation. Links to an existing group’s notes still work while you have access.
 
-Each view shows whether its memories are **Private** or **Shared**. Use **Add memory** to write a new one, **Edit** or **Delete** on a memory to change or remove it, and **How this memory works** to see where it is used and who can change it. Shared memories can be changed by people allowed to manage them (others see them as view only), and conversation summaries can be viewed and changed by the people included in them. A note saved by an [AI agent](/ai-agents) you invited is stored on your account and labelled **via** that agent.
+Under **Data controls**, you can [download your own data](/faq/can-i-export-or-back-up-my-data) or [save selected ChatGPT or Claude messages as personal notes](/move-from-another-app#import-personal-memories).
 
-Deleting a memory doesn't change messages or replies that already used it, and new conversations can create new memories.
+### Add or change a note
+
+Check the **Private** or **Shared** label before saving. Only you can change your personal notes. Changes to a shared note apply to everyone with access.
+
+**How this memory works** shows who can change a note and where a shape can use it. If you have view-only access, you can read the note but can’t edit or delete it.
+
+- Choose **Add memory** to write a note. On a phone, tap **+** beside the search field.
+- Open a note and choose **Version history**. Select a date to read that version. **Show older versions** lets you go back up to 100 versions.
+- Choose **Edit**, update the text and select **Save changes**. If someone else changed the note first, choose **Copy draft**, then **Load latest version** to compare.
+- Choose **Delete** and confirm to remove the saved note. Original messages and earlier replies stay in the chat. Future conversations can create new memories.
+
+If a personal note records a [saved OK](/chat-and-agent-modes#review-your-activity-and-permissions), changing its wording ends that permission. The edited text stays as a note.
+
+A note saved by an [AI agent](/ai-agents) you invited stays on your account and shows **via** followed by the agent’s name.
+
+### Check sync status for a chat note
+
+In a chat’s notes, filter by **Sync** to see whether Supermemory received the latest version of a note.
+
+- **Pending** means the update is waiting for confirmation. Refresh to check again.
+- **Accepted** means Supermemory received the update. It can take time to show up in search.
+- **Unverified** means there’s no confirmation on record.
+
+Conversation summaries can also sync with Supermemory. You can’t check the status of an individual summary.
+
+### Edit a conversation summary
+
+Under **All memories** → **Summaries**, open a file, choose **Edit memory** and update the text. Select **Save changes**. Editing an automatic summary makes it a manual one.
+
+People listed in a summary can view, edit or delete it, even if the chat’s membership changes. A summary you add here stays separate from your **Personal** notes.
+
+To remove several summaries, choose **Select memories**, check up to 20 files and choose **Delete selected**. Confirm to remove them for everyone included.
 
 ## When you delete a chat or a shape
 
-Deleting a chat doesn't delete the memories shapes made from it. To review or delete them, open **Settings** → **Memories** → **Conversation summaries** and turn on **Show deleted chats**. The switch appears only when there are memories from deleted chats.
+Deleting a chat doesn't delete the memories shapes made from it. To review or delete them, open **Settings** → **Memories** → **All memories** → **Summaries** and turn on **Show deleted chats**. The switch appears only when there are memories from deleted chats.
 
 Long-term memories stay with the chat they came from, and that includes a DM with a shape. Reopen the same DM and they're still there. If you delete it and message the shape again, that starts a new chat, and they don't come up there on their own.
 
@@ -224,6 +251,6 @@ Chat history recall and group memory also work the same for every shape.
 
 Memory is shaped by what people say and how the shape summarizes it. If a memory is wrong, or you want a shape to stop using something, edit or delete it from the **Memories** page. Changes to a shared memory apply to everyone included in it.
 
-If a shape recalls something wrong from the chat's history, correct it in the chat. The correction is more recent, so it wins from then on. Correcting a saved note in the chat ("actually, the dinner is Friday") replaces that note.
+If a shape recalls an old detail, correct it in the chat. Try “Dinner moved to Friday. Update the saved note.” Open the note to check the new date, then see whether the shape uses Friday the next time you ask.
 
-For saving a copy outside the app, see [export and backup limitations](/faq/can-i-export-or-back-up-my-data). There is currently no official full memory export or backup tool.
+You can [download one memory as a Markdown file](#manage-memories) or [export your own data](/faq/can-i-export-or-back-up-my-data). Neither option backs up every memory a shape can use.

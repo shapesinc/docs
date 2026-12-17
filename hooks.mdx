@@ -31,7 +31,7 @@ Whenever someone posts in another language, translate it to English.
 
 The shape sets the hook up in the same reply. It doesn't ask you to confirm first.
 
-The reply shows a **Hook on** card: the hook as a sentence starting with "When", what the shape does, a switch, and **Edit**. A reply that says the shape will keep doing something, with no card under it, hasn't set a hook. Ask again, or [add the hook yourself](#add-a-hook-yourself).
+Look for a **Hook on** card with a sentence starting with "When", what the shape does, a switch and **Edit**. If the card is missing, check **Settings** → **Hooks** before you ask again or [add the hook yourself](#add-a-hook-yourself).
 
 When a message matches a hook that asks for work, the shape does the work in its reply to that message. If nobody asked it anything, it takes a turn for that message on its own.
 
@@ -52,6 +52,35 @@ You can also ask shapes to stay quiet on matching messages across chats. In eith
 </Note>
 
 You can save up to 12 hooks across chats, including paused hooks. Edit, pause, or remove a hook from any chat with a shape. Changes apply everywhere. Existing hooks stay in their original chat unless you [replace them](#a-hook-works-in-only-one-chat).
+
+## Check a personal action
+
+Give the shape an example of what you'll say next time and one to four results to check. Saving a hook for your messages across chats doesn't retrain the AI Engine. The same app permissions and approvals apply.
+
+Ask in the chat where the shape missed the step.
+
+```text wrap
+You missed the study plan. Next time I say “study group moved” in any chat, update the time on the calendar invite and in the shared study plan. Check both changes. Ask me if the new time is missing.
+```
+
+When the card is available, only you see the checks. Open **Instructions** below them to read what the shape saved.
+
+- **New chat test** checks the example without taking action. **Matches** means the example would trigger the hook. The results under **Next time** stay **Pending**.
+- If the example doesn't match, the shape saves no changes. Clarify when the hook should run and try again.
+- If the test is unavailable, the shape can still save the hook. The example shows **Unverified**. [Try the message in Settings](#try-a-message-before-you-rely-on-a-hook) to check the wording.
+
+When you want the shape to make the changes, send a real update in a new chat.
+
+```text wrap
+Friday's study group moved to 4 pm.
+```
+
+If the reply includes a card, **This time** shows each result separately.
+
+- **Evidence found** means the app returned evidence of that change.
+- **Unverified** means the shape couldn't confirm the change. If a result is unverified or missing, check the app before asking again.
+
+Changing **When** or the instructions in **Edit** clears the old check. Ask the shape to save a new example and results with the updated hook.
 
 ## Have a shape ignore certain messages
 
