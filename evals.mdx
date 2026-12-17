@@ -1,43 +1,21 @@
 ---
-title: "Run an eval on replies"
-sidebarTitle: "Evals"
-description: "Set a goal in a chat, check the next reply and see how often a shape gets it right."
-keywords: ["Evals", "All evals", "Use as eval", "Rate this reply", "Progress", "switch AI Engines", "New eval", "Writing strategy", "Auto-apply", "Forget strategy", "pass rate", "feedback", "reply length", "writing style", "tone", "pacing", "What your shapes learned", "Review learning"]
+title: "Your saved evals"
+sidebarTitle: "Saved evals"
+description: "See, rate, change or delete the evals you already saved. To fix a reply now, use Not right."
+keywords: ["Evals", "All evals", "Evals button", "where did Evals go", "Progress", "switch AI Engines", "New eval", "Writing strategy", "Auto-apply", "Forget strategy", "pass rate", "feedback", "reply length", "writing style", "tone", "pacing", "Review learning"]
 ---
 
-A shape can use your feedback in its next reply. Set an **eval** to check how often later replies match what you asked for.
+The **Evals** button under replies is gone. To fix a reply that missed, select **Not right** and [tell the shape what was off](/change-your-shape). It writes and runs the checks for you.
 
-If a shape missed a step in another app, [check a personal action](/hooks#check-a-personal-action). For example, ask it to check both the calendar invite and the shared study plan when your group picks a new time.
+An **eval** is a private check on later replies, like “Suggest one movie under 90 minutes.” The ones you already saved keep working. You can see, rate, change and delete them here.
 
-## Create an eval
+## Open your evals
 
-Sign in and open a chat with a shape. Suppose you and your friends have 90 minutes for a movie and the shape keeps suggesting three-hour films.
-
-1. Under the shape’s latest text reply to you, select **Evals** → **New eval**.
-2. In **What should your shape do?**, enter “Suggest one movie under 90 minutes.” Select **Save**.
-3. Send another message, like “What should we watch tonight?” Under the new reply, open **Evals · Rate this reply**. Choose **Pass** for one film under 90 minutes or **Fail** if it misses the goal.
-
-On an older reply, select **⋯** → **New eval**. Either way, scoring starts with the next text reply to you after you save.
-
-- **Check** starts at **I’ll rate it**. For automatic scoring, choose a check such as **No emoji**. Open **Evals** under the new reply to see the result.
-- **Applies to** starts at **This chat** or **This thread**. You can choose one shape across chats or **All chats**.
-- Under **More options** → **What went wrong?**, you can add one line of feedback (up to 240 characters), like “We ran out of time before the ending.”
+1. Open a chat with a shape and select **⋯** at the top.
+2. Select **Manage memories** → **Evals**. It’s there if you have saved evals.
+3. Select **All evals** to see the ones for your other chats.
 
 Only you see your evals, strategies and results. Everyone in a group chat can read the replies they influence. Leave private details out of your feedback and examples.
-
-## Start with feedback
-
-You can ask for a change right in the chat. Suppose you and your friends are making a museum guessing game and the first label gives away the answer.
-
-```text wrap
-Write each museum label in two lines. Let the object speak and name itself only in the last line.
-```
-
-That feedback can change the next reply. To keep checking later replies, open **⋯** on your own message and choose **Use as eval**. This works for a single line of plain text up to 240 characters without attachments.
-
-Your message fills in the goal. Review it and **Applies to**, then choose **Save**.
-
-A [saved preference](/memory#standing-preferences) tells a shape what you usually like in private chats. An eval tracks whether future replies meet the goal you chose.
 
 ## Use Auto-apply
 
@@ -53,7 +31,7 @@ A strategy is a short, private instruction like “Start with a detail only the 
 
 Suggestions use your goal, feedback and how earlier strategies scored. The rest of the chat stays out of this step. If there’s no new strategy, scoring continues.
 
-Open **Evals** → **Progress**. When available, **Used for this reply** shows what guided the latest reply. A new strategy can appear before the shape has tried it.
+Open your evals and select **Progress**. When available, **Used for this reply** shows what guided the latest reply. A new strategy can appear before the shape has tried it.
 
 Under **Writing strategy** · **Latest AI Engine**, compare the current approach, a trial and up to two **Earlier** approaches. If the original passed 1 of 3 times and the trial passed 2 of 2, the shape keeps the new strategy.
 
@@ -66,46 +44,28 @@ A strategy applies only where you chose. It leaves your settings and memories, s
 
 ## Score a reply
 
-After you save the museum eval, ask for a label for a lost glove. A reply that meets the goal could read like this.
-
-> For three winters we held hands.<br />
-> Now I’m a glove nobody claims.
-
-Under the latest reply to you, open **Evals · Rate this reply**. Choose **Pass** for this example or **Fail** if the first line names the glove.
+Open your evals in the chat or thread where the shape last replied to you. Choose **Pass** if that reply meets your goal or **Fail** if it doesn’t.
 
 You can change your rating while the reply is still the latest one for that eval. Each reply counts once per eval.
 
-For other goals, pick something you can recognize in a reply.
-
-| What you want | Example goal |
-| --- | --- |
-| More creative ideas | Give an old party game a twist that changes how you win. |
-| A familiar voice | Keep the same dry humor even when you explain something. |
-| Shorter replies | Keep it short enough to read out loud in one breath. |
-| A way to solve a problem | Compare two approaches and show me what I’d give up with each. |
-| Help solving a puzzle | Give me one hint at a time and wait for my guess. |
-| A useful next step | If you can’t do what I ask, explain why and suggest something else I can try. |
-
-For **Word count** or **Paragraph count**, open **Evals** in the same chat or thread to see the latest reply’s actual count.
+For **Word count** or **Paragraph count**, open your evals in the same chat or thread to see the latest reply’s actual count.
 
 If you [regenerate a reply](/regeneration) to your own message, the shape can use your current evals with **Auto-apply** on. Only the original reply counts toward your score. If someone else regenerates it, your evals don’t apply to their retry.
 
 ## Read your results
 
-A result like **1 of 2 passed** counts the checks on that reply. Select **Evals** → **All evals** to review your checks across conversations, grouped by **Account**, **Shape** and **Chat**.
+A result like **1 of 2 passed** counts the checks on that reply. Select **All evals** to review your checks across conversations, grouped by **Account**, **Shape** and **Chat**.
 
 An eval for one shape includes its replies to you across chats. If you select **New eval** from **All evals**, it applies to **All chats**.
 
 - **Pass rate** includes every scored reply since you created the eval or last changed the goal, feedback or where it applies. If 3 of 4 passed and one more is **Unrated**, the pass rate is 75%.
 - Up to 12 recent results appear from oldest to newest. You can see whether the shape changed how it replied after a miss.
 
-If **Evals** is missing under a reply, for example after you regenerate it, try **⋯** at the top of the chat. Where available, choose **What your shapes learned** → **Evals**.
-
-If you don’t see **Pass** or **Fail**, check whether you chose **I’ll rate it**. Return to the chat or thread where the shape replied and open **Evals** under its latest reply to you. If you just saved the eval, send another message first.
+If you don’t see **Pass** or **Fail**, check whether you chose **I’ll rate it**. Open your evals in the chat or thread where the shape replied to you last.
 
 ## Switch AI Engines
 
-When you [switch to another AI Engine](/aienginecheatsheet#switch-engines-in-a-chat) that supports Evals, your goal stays the same. Ask for a label for a compass and check whether it waits until the last line to name itself.
+When you [switch to another AI Engine](/aienginecheatsheet#switch-engines-in-a-chat) that supports Evals, your goal stays the same.
 
 Automatic checks like **No emoji** keep running too. Your pass rate includes results from both AI Engines.
 
@@ -113,7 +73,7 @@ With **Auto-apply** on, the shape tests your current strategy again on a new AI 
 
 ## Change or delete an eval
 
-In **All evals**, you can edit the goal or apply it to all your chats. To choose a particular chat, thread or shape, open **Evals** in that conversation. Changing the goal, feedback or where it applies clears the strategy and resets the scores. Switching **Auto-apply** on or off keeps both.
+In **All evals**, you can edit the goal or apply it to all your chats. To choose a particular chat, thread or shape, open your evals in that conversation. Changing the goal, feedback or where it applies clears the strategy and resets the scores. Switching **Auto-apply** on or off keeps both.
 
 Delete an eval to stop using it. Earlier messages stay in place.
 

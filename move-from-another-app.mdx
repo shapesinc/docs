@@ -28,7 +28,7 @@ Steps inside other apps were checked in December 2026. Their menus can change.
 For example, you can bring over “I like quiet restaurants near the train station” without saving the rest of a dinner conversation.
 
 1. Get a copy of your history from ChatGPT or Claude. Keep it as a ZIP containing `conversations.json` or numbered files such as `conversations-000.json`.
-2. In shapesSI, open **Settings** → **Memories** → **Personal** → **Data controls** → **Import memories**. Choose the ZIP on your device.
+2. Open **Settings** → **Memories** → **Data controls** → **Import memories**. Choose the ZIP on your device.
 3. Search your messages and select up to 20. Nothing starts selected. Choose **Review** and read each message carefully. Leave out passwords, private details about other people and instructions you don't want a shape to follow.
 4. Choose **Save to personal memories**. Each selected message becomes a separate note. You can stop after the current note. Notes already saved stay in **Personal**.
 
@@ -96,7 +96,7 @@ A plain text file works: `Soul.txt` is read the same way as `Soul.md`.
 ## Import the file
 
 1. On shapesSI, open **Settings** → **Your shapes** → **New shape**.
-2. Select **Import a character card or soul files**, or drop the files onto the page. Pick several files at once for an agent.
+2. Select **Import a card or soul files**, or drop the files onto the page. Pick several files at once for an agent.
 3. Review the form. A note above it lists what will be added, what changed on the way in, and what isn't carried over.
 4. Select **Create and chat**.
 
@@ -159,7 +159,7 @@ Open **Settings** → **Your shapes**, then the shape.
 
 ### Add a lorebook to its Knowledge
 
-1. Open **Knowledge** and select **Import lorebook**.
+1. Open **Knowledge** and select **Import knowledge**.
 2. Pick a lorebook or world info file (JSON), or a character card (PNG, JSON, or CHARX) to take only its lorebook.
 3. Review the list. Each entry shows its **When to use** and one of **New**, **Already here**, or **Yours is kept**.
 4. Select **Import**.
@@ -182,7 +182,7 @@ The soul and response style go into the editor unsaved. Select **Save** to keep 
 | `SOUL.md` | The **Soul**, as written |
 | `IDENTITY.md` | **Name** names the shape, and **Avatar** becomes its picture when that file is part of the import. Other details, such as creature, vibe, or emoji, go at the top of the soul under **Identity**. |
 | `USER.md` | A new [profile](/personalization#profiles) for you, used in this shape's chat. Your default profile doesn't change. |
-| `MEMORY.md` | Your own saved memories, one per fact, under **Settings** → **Memories** → **Personal** |
+| `MEMORY.md` | Your own saved memories, one per fact, under **Settings** → **Memories** |
 
 `USER.md` and `MEMORY.md` are about you, so they go to your account and never into the shape, which everyone in its chats shares. Each has a switch in the note above the form. Turn one off to leave it out.
 
@@ -233,11 +233,11 @@ An agent import needs the agent itself. `USER.md` and `MEMORY.md` come along wit
 
 Bind the lorebook to the card with the globe **Character Lore** button in SillyTavern, then export again.
 
-A lorebook saved as its own file works too: create the shape, then add the file with **Import lorebook** in the shape's **Knowledge**.
+A lorebook saved as its own file works too: create the shape, then add the file with **Import knowledge** in the shape's **Knowledge**.
 
 ### "This file is a lorebook, not a character card"
 
-A lorebook has no character to make a shape from. Create the shape first, then open its **Knowledge** and select **Import lorebook**.
+A lorebook has no character to make a shape from. Create the shape first, then open its **Knowledge** and select **Import knowledge**.
 
 ### The shape replies differently than it did before
 
