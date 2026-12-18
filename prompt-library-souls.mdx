@@ -344,7 +344,9 @@ Change: `[language]`, `[city]`, and the level. Write the opening line in the lan
 
 ### Lead for your coding agents
 
-Use it when you run more than one agent and want one place to start them, follow them, and read the results. It needs your [connected computer](/connect-your-computer) with [Claude Code or Codex](/coding-agents) signed in.
+Start several coding tasks and follow the results in one chat. To have one agent review the other's work, [connect your computer](/connect-your-computer) and [sign in to both Claude Code and Codex](/coding-agents#sign-in-to-codex-or-claude-code).
+
+Give each parallel task its own folder. For one Git repository, set up a separate worktree and branch for each task. Even when the tasks edit different files, switching branches in one folder affects every session in it.
 
 Paste into **Soul**:
 
@@ -376,6 +378,8 @@ Paste at the end of **Soul**:
 ```
 
 Change: `[your name]` and which agents you use.
+
+Before you send this request, replace the single `Documents/shop` path with a worktree for each task. For example, use `Documents/shop-tests` for checkout, `Documents/shop-deps` for dependencies and `Documents/shop-docs` for the API docs.
 
 ```text wrap
 Three things in Documents/shop: fix the failing checkout test, update the dependencies, and write the missing docs for the API. Run them separately and have each one reviewed.
