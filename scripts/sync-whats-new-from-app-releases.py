@@ -245,6 +245,18 @@ EARLIER_TITLE_ANCHORS = {
 }
 
 
+# Titles used from the December 17 rewrite until the history pass later that day.
+DEC_17_TITLE_ANCHORS = {
+    "2026-11-18-computer-setup-watches": "your-inbox-watch-leaves-out-mail-that-can-wait",
+    "2026-11-15-windows-app-browser-read-only": "your-shape-can-use-your-pc-and-your-chrome",
+    "2026-11-01-call-tod-mac-app-archive": "call-tod-and-the-work-starts-while-you-talk",
+    "2026-10-30-texting": "text-tod-what-you-need",
+    "2026-10-30": "ask-what-you-decided-months-ago",
+    "2026-10-27": "hold-or-swipe-to-reply-on-your-phone",
+    "2026-10-11": "describe-the-job-and-get-a-shape-made-for-it",
+}
+
+
 # Section anchors from the published page before the December 10 reorganization.
 # The old generic headings used page-wide counters (added-2, fixed-3, ...).
 # Keep them at their release entry; new section IDs are scoped to the release.
@@ -345,19 +357,23 @@ PREVIOUS_SECTION_IDS = {
     "2026-12-13-chat-folders-start-with-what-you-need-without-a-greeting-first":
         "2026-12-13-chat-folders-shapes-wait-for-you-to-start",
     "2026-12-13-chat-folders-describe-how-you-want-the-app-to-look":
-        "2026-12-13-chat-folders-start-with-a-feeling",
-    "2026-12-13-chat-folders-preview-a-design-before-you-keep-it":
-        "2026-12-13-chat-folders-try-it-on",
-    "2026-12-13-chat-folders-ask-the-group-is-gone-from-personal-cards":
-        "2026-12-13-chat-folders-choose-together",
+        ("2026-12-13-chat-folders-start-with-a-feeling", "2026-12-13-chat-folders-preview-a-design-before-you-keep-it", "2026-12-13-chat-folders-try-it-on"),
+    "2026-12-13-chat-folders-personal-cards-are-yours-alone":
+        ("2026-12-13-chat-folders-ask-the-group-is-gone-from-personal-cards", "2026-12-13-chat-folders-choose-together"),
+    "2026-12-13-chat-folders-choose-an-ai-engine-and-reasoning-effort":
+        "2026-12-13-chat-folders-choose-how-much-your-ai-engine-thinks",
+    "2026-12-13-chat-folders-share-an-activity-with-specific-people":
+        "2026-12-13-chat-folders-choose-when-to-make-a-page-public",
+    "2026-12-13-chat-folders-find-a-prompt-to-use-again":
+        "2026-12-13-chat-folders-community-prompts",
     "2026-12-13-account-hooks-set-a-rule-once-for-every-chat":
         "2026-12-13-account-hooks-use-a-hook-across-chats",
     "2026-12-13-chat-folders-say-who-can-see-what":
         "2026-12-13-chat-folders-review-your-activity-and-permissions",
     "2026-12-13-chat-folders-get-an-answer-from-whatsapp":
         "2026-12-13-chat-folders-check-plans-on-whatsapp",
-    "2026-12-13-chat-folders-clearer-tasks-and-reminder-undo":
-        "2026-12-13-chat-folders-clearer-tasks-activity-and-reminder-undo",
+    "2026-12-13-chat-folders-follow-tasks-across-chats":
+        ("2026-12-13-chat-folders-clearer-tasks-and-reminder-undo", "2026-12-13-chat-folders-clearer-tasks-activity-and-reminder-undo"),
     "2026-12-06-tv-control-get-the-whole-job-done":
         "2026-12-06-tv-control-requests-that-reach-the-right-result",
     "2026-12-06-tv-control-close-your-laptop-and-the-work-continues":
@@ -384,6 +400,7 @@ def release_body_to_mdx(body, release_id):
     lines = []
     counts = {}
     fenced = False
+    grouped = bool(re.search(r"^#### ", body, re.M))
     for line in to_mdx(body, release_id).splitlines():
         if re.match(r"^\s*(`{3,}|~{3,})", line):
             fenced = not fenced
@@ -397,7 +414,8 @@ def release_body_to_mdx(body, release_id):
             previous = PREVIOUS_SECTION_IDS.get(section_id, ())
             for previous_id in (previous,) if isinstance(previous, str) else previous:
                 lines.append(f'<span id="{previous_id}" className="whats-new-anchor" />')
-            line = f'<h{level} id="{section_id}">{title}</h{level}>'
+            group = ' className="whats-new-group"' if grouped and level == 3 else ""
+            line = f'<h{level} id="{section_id}"{group}>{title}</h{level}>'
         lines.append(line)
     return "\n".join(lines)
 
@@ -414,20 +432,31 @@ def main():
     releases = [r for r in (parse(p) for p in sorted(source.glob("2*.md"))) if r and r["when"] <= now]
     releases.sort(key=lambda r: r["when"], reverse=True)
     blocks = []
+    date_counts = {}
+    last_month = None
     for r in releases:
         label = f"{r['when'].strftime('%B')} {r['when'].day}, {r['when'].year}"
         guides = GUIDES.get(r["id"], [])
         guide_list = "\n".join(f"- [{name}]({href})" for name, href in guides)
         tail = f'\n\n<div className="whats-new-guides">\n\n**Explore these features**\n\n{guide_list}\n\n</div>' if guides else ""
-        previous_anchors = [a for a in (TITLE_ANCHORS.get(r["id"]), EARLIER_TITLE_ANCHORS.get(r["id"])) if a and a != title_anchor(r["title"])]
+        previous_anchors = [a for a in (TITLE_ANCHORS.get(r["id"]), EARLIER_TITLE_ANCHORS.get(r["id"]), DEC_17_TITLE_ANCHORS.get(r["id"])) if a and a != title_anchor(r["title"])]
         alias = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in previous_anchors)
         alias = alias + "\n" if alias else ""
         section_aliases = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in SECTION_ANCHORS.get(r["id"], []))
+        # The date was the label until December 17, so its anchor (december-13-2026, then -2, -3) stays valid.
+        date_slug = re.sub(r"[^\w]+", "-", label.lower()).strip("-")
+        date_counts[date_slug] = date_counts.get(date_slug, 0) + 1
+        date_id = date_slug if date_counts[date_slug] == 1 else f"{date_slug}-{date_counts[date_slug]}"
+        date_alias = f'<span id="{date_id}" className="whats-new-anchor" />\n'
         description = to_mdx(r["description"], r["id"])
         summary = f'\n\n<div className="whats-new-summary">\n\n{description}\n\n</div>' if description else ""
+        month = f"{r['when'].strftime('%B')} {r['when'].year}"
+        if month != last_month:
+            blocks.append(f'<h2 id="{month.lower().replace(" ", "-")}" className="whats-new-month">{month}</h2>')
+            last_month = month
         blocks.append(
-            f'<Update label="{attr(label)}">\n\n'
-            f'<span id="{attr(r["id"])}" className="whats-new-anchor" />\n{section_aliases}\n{alias}## {r["title"]}{summary}\n\n'
+            f'<Update label="{attr(r["title"])}" description="{attr(label)}" rss={{{{ title: "{attr(r["title"])}", description: "{attr(r["description"])}" }}}}>\n\n'
+            f'<span id="{attr(r["id"])}" className="whats-new-anchor" />\n{date_alias}{section_aliases}\n{alias}{summary.lstrip()}\n\n'
             '<div className="whats-new-details">\n\n'
             f'<Accordion id="{attr(r["id"])}-details" title={{<span>Read update<span className="whats-new-release-name">: {attr(r["title"])}</span></span>}}>\n\n'
             '<div className="whats-new-body">\n\n'

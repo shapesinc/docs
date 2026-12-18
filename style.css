@@ -760,6 +760,83 @@ pre,
   margin-top: 0 !important;
 }
 
+#content-area h2.whats-new-month {
+  margin: 3rem 0 0;
+  font-size: 0.8125rem !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: hsl(var(--sx-muted)) !important;
+}
+
+#content-area h2.whats-new-month + .update-container {
+  margin-top: 0.75rem;
+}
+
+/* Each release: date, then the title as the label, then the body at full column width. */
+#content-area .update-container:has(.whats-new-summary) {
+  flex-direction: column;
+  gap: 0;
+  padding-block: 1.75rem 0.75rem;
+  border-top: 1px solid var(--sx-hair);
+}
+
+#content-area .update-container:has(.whats-new-summary) > div:first-child {
+  position: static;
+  width: 100%;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+}
+
+#content-area .update-container:has(.whats-new-summary) [data-component-part="update-label"] {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-align: left;
+  justify-content: flex-start;
+}
+
+#content-area .update-container:has(.whats-new-summary) [data-component-part="update-description"] {
+  max-width: none;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: hsl(var(--sx-muted));
+}
+
+#content-area .whats-new-summary {
+  max-width: 38rem;
+}
+
+#content-area .update-container:has(.whats-new-summary) > div:last-child {
+  padding-inline: 0;
+}
+
+/* A long release is split into parts; each part starts with a rule and a larger heading. */
+#content-area .whats-new-body h3.whats-new-group {
+  margin-top: 2.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--sx-hair);
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+#content-area .whats-new-body h3.whats-new-group + h4 {
+  margin-top: 1rem;
+}
+
+#content-area .whats-new-body h4 {
+  margin-top: 1.75rem;
+  font-size: 1rem;
+}
+
 #content-area .whats-new-release-name {
   position: absolute;
   width: 1px;
