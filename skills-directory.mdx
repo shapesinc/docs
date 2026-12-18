@@ -5,17 +5,17 @@ description: "Find a skill by task or app, see what access it needs and get a re
 keywords: ["OpenClaw skills", "skill directory", "WhatsApp", "wacli", "iMessage", "Slack", "Apple Notes", "Google Workspace", "Obsidian", "connected computer"]
 ---
 
-A shape picks a guide for the work you ask it to do. Name the app, the result you want and where to stop.
+A shape can mark up a contract, build the budget in Excel, answer a WhatsApp message, run Gemini CLI on your computer or put a show on the TV. It picks the guide for the job. Name the app and the result you want.
 
 ```text wrap
-Read the latest question in our family WhatsApp chat. Draft a reply here using the train times I gave you. Don't send it.
+Mark up the contract I attached in Word. Comment on anything that costs me money or is hard to get out of, suggest better wording, and give me the file back.
 ```
 
-Browse the [19 core guides](#files-and-writing) or the [81 guides adapted from OpenClaw](#openclaw-skills). To request a specific guide, start with **Use the … skill** and fill in the short name from the table. For example, “Use the wacli skill. Draft a reply to the latest question in our family WhatsApp chat.”
+Browse the [19 core guides](#files-and-writing) or the [81 guides adapted from OpenClaw](#openclaw-skills). To request a specific guide, start with **Use the … skill** and fill in the short name from the table. For example, “Use the wacli skill. Draft a reply to the latest question in my family WhatsApp chat.”
 
 ## Before you begin
 
-- For a file, attach it or share a link the shape can open. People in the chat can read the answer.
+- For a file, attach it or share a link the shape can open. People in the chat can read the answer. Anyone with an uploaded file's link can open it, so crop out your name, date of birth and account numbers first.
 - For an outside account, check [connected apps](/connected-apps) or [connect your browser](/websites-and-purchases#connect-your-browser). For a local app or command, [connect your computer](/connect-your-computer) and keep it online.
 - For a draft, say where to put it. A request to send can authorize the shape to send. Name the recipient and exact message.
 
@@ -23,18 +23,18 @@ Browse the [19 core guides](#files-and-writing) or the [81 guides adapted from O
 
 | Ask a shape to | Skill |
 | --- | --- |
-| Mark up a Word document and return a copy with comments. | `docx` |
-| Build a shared trip budget in Excel with formulas that update as you edit. | `xlsx` |
+| Mark up a contract or your lease in Word and return a copy with comments. | `docx` |
+| Build a project or household budget in Excel with formulas that update as you edit. | `xlsx` |
 | Turn your notes into a PowerPoint deck or restyle an existing one. | `pptx` |
-| Merge PDFs, fill a form or extract tables from scanned pages. | `pdf` |
-| Work through a proposal together, one section at a time. | `doc-coauthoring` |
-| Draft a team update, newsletter, incident report or FAQ from your notes. | `internal-comms` |
+| Fill in a PDF form, merge files or extract tables from scanned pages. | `pdf` |
+| Work through a proposal or plan with you, one section at a time. | `doc-coauthoring` |
+| Draft the weekly update, newsletter, incident report or FAQ from your notes. | `internal-comms` |
 
 ## Design and visuals
 
 | Ask a shape to | Skill |
 | --- | --- |
-| Design a web page, app screen or scoreboard your group can use. | `frontend-design` |
+| Design a web page, an app screen or a tracker you can open in the chat. | `frontend-design` |
 | Lay out a print-ready poster, menu or invitation as a PDF or PNG. | `canvas-design` |
 | Apply a consistent type and color theme to slides, documents or pages. | `theme-factory` |
 | Draw a custom animated GIF or emoji for Slack. | `slack-gif-creator` |
@@ -45,20 +45,20 @@ Browse the [19 core guides](#files-and-writing) or the [81 guides adapted from O
 
 | Ask a shape to | Skill |
 | --- | --- |
-| Compare options across sources and explain the evidence in a linked report. | `deep-research` |
-| Turn a dataset into a chart or dashboard. | `data-viz` |
+| Answer “is it worth it?” from several sources, with the evidence in a linked report. | `deep-research` |
+| Turn a bank export or any dataset into a chart or dashboard. | `data-viz` |
 | Test a web app in a browser and show the steps that reproduce a problem. | `webapp-testing` |
-| Build or review an MCP server that connects an API to tools. | `mcp-builder` |
-| Design a [shape](/how-to-make-a-shape) for your book club or improve its instructions. | `make-a-shape` |
+| Build or review an MCP server, which connects an outside service to shapes. | `mcp-builder` |
+| Design a [shape](/how-to-make-a-shape) for one job in your life or improve its instructions. | `make-a-shape` |
 | Connect an [outside agent](/ai-agents) to a chat or troubleshoot its access. | `external-agents` |
-| Open an app or pause a show on an Android TV reachable from your connected computer. | `android-tv` |
+| Put a movie on your Android TV or Google TV, pause it, change the volume or turn it off. Needs your connected Mac on the same network. | `android-tv` |
 
 ## OpenClaw skills
 
-The following guides adapt tasks from OpenClaw. You can use many of them with files, a connected app or a browser. Tasks that use an OpenClaw gateway, plugin or vault need your own working setup. A guide doesn't install software or grant access.
+The following guides adapt tasks from OpenClaw. You can use many of them with files, a connected app or a browser. Tasks that use an OpenClaw gateway, plugin or vault need your own working setup. A guide alone doesn't install software or grant access. If a tool is missing, ask the shape to install it on your [connected computer](/connect-your-computer). An install that needs administrator rights shows your computer's password prompt.
 
 ```text wrap
-Which OpenClaw skills could help us plan a weekend trip? Tell me which ones need a connection. Don't open any accounts.
+Which OpenClaw skills could help me plan a weekend trip? Tell me which ones need a connection.
 ```
 
 ### Messaging and calls
@@ -92,7 +92,9 @@ Which OpenClaw skills could help us plan a weekend trip? Tell me which ones need
 | Check who has access to a Feishu file before changing sharing. | `feishu-perm` |
 | Locate a page in a Feishu wiki you can access. | `feishu-wiki` |
 
-### Web and everyday plans
+<span id="web-and-everyday-plans" />
+
+### Web and everyday errands
 
 | Ask a shape to | Skill |
 | --- | --- |
@@ -100,7 +102,7 @@ Which OpenClaw skills could help us plan a weekend trip? Tell me which ones need
 | Check blogs or RSS feeds for new posts. | `blogwatcher` |
 | Search the web or extract a page with your configured Tavily service. | `tavily` |
 | Summarize an article, attachment or transcript the shape can read. | `summarize` |
-| Check the forecast for a place and date before picking a picnic spot. | `weather` |
+| Check the forecast for a place and time before you leave the house. | `weather` |
 | Find nearby cafes and compare opening hours. Give an area or share your location. | `goplaces` |
 | Check a Foodora delivery or prepare a repeat order in your account. Review the cart before checkout. | `ordercli` |
 
