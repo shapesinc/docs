@@ -17,7 +17,7 @@ Owners write a shape's own instructions in the shape editor: **Settings** → **
 | Set the length and format of replies | **Soul** → **Response style** |
 | Give the shape facts to draw on | **Knowledge** |
 | Show how it answers a kind of message | **Soul** → **Example chats** |
-| Set the style of every picture the shape makes | **Soul** → **Image instructions** |
+| Set the style for `/imagine` requests | **Soul** → **Image instructions** |
 | Set how every shape replies to you | **Settings** → **Personalization** → **Your preset** |
 | Tell shapes who you are | **Settings** → **Personalization** → **Profiles** → **About you** |
 | Give every shape in one chat the same goal | The chat's **Settings** → **AI settings** → **Instructions** |
@@ -29,14 +29,14 @@ These all add together and nothing overrides anything else, so contradictions be
 
 ## Write the soul
 
-The soul is one document. The shape reads it before every reply. It replaces the old **Description** and the separate **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance**, and **Conversation goals** fields, and the sample lines under **Conversation**. On an older shape, those appear as lines at the end of its soul. They are still the shape's fields: editing a line changes that field, and deleting the line clears it. Editing the rest of the soul leaves them as they are.
+The soul is one document. The shape reads it before every reply. On an older shape, the **Description**, **Traits**, **Tone**, **Story**, **Likes**, **Dislikes**, **Appearance**, and **Conversation goals** fields, and the sample lines under **Conversation**, appear as lines at the end of its soul. They are still the shape's fields: editing a line changes that field, and deleting the line clears it. Editing the rest of the soul leaves them as they are.
 
-The editor still tells you what a soul should cover. Under the soul, **Add a section** starts a line for **Traits**, **Tone**, **Age**, **Likes**, **Dislikes**, **History**, **Conversation goals**, **Appearance**, **Birthday** or **Language**, and ticks each one the soul already has. When you save, the line becomes that field, and the soul shows the lines in the order the shape reads them. Examples go in **Example chats**; see [Show the voice with examples](#show-the-voice-with-examples). **What makes a good soul** opens a short list of tips, and it is open when the soul is empty. The editor also marks `{user}` and `{shape}` where they appear, with buttons to insert them, and shows the soul's size.
+The editor tells you what a soul should cover. Under the soul, **Add a section** starts a line for **Traits**, **Tone**, **Age**, **Likes**, **Dislikes**, **History**, **Conversation goals**, **Appearance**, **Birthday** or **Language**, and ticks each one the soul already has. When you save, the line becomes that field, and the soul shows the lines in the order the shape reads them. Examples go in **Example chats**; see [Show the voice with examples](#show-the-voice-with-examples). **What makes a good soul** opens a short list of tips, and it is open when the soul is empty. The editor also marks `{user}` and `{shape}` where they appear, with buttons to insert them, and shows the soul's size.
 
-Three of those lines do what the old **Language**, **Birthday** and **Appearance** fields did:
+Three of those lines have a set job:
 
-- `language: always reply in French` makes the shape reply in that language. It works for the languages the old **Language** list had, such as French, Spanish, German, Japanese, Korean, Hindi or Arabic. Change the language on the line to change it; delete the line to go back to the language of the chat. Other wording after `language:` stays in the soul as plain text.
-- `birthday: March 5` (the month in English, then the day) works like the old **Birthday** field: on that day the shape is told it is its birthday and can mention it. On other days it is not told. To have a shape know its birthday all year, say it in a sentence of the soul as well.
+- `language: always reply in French` makes the shape reply in that language. It works for a set list of languages, such as French, Spanish, German, Japanese, Korean, Hindi or Arabic. Change the language on the line to change it; delete the line to go back to the language of the chat. Other wording after `language:` stays in the soul as plain text.
+- `birthday: March 5` (the month in English, then the day) marks the shape's birthday: on that day the shape is told it is its birthday and can mention it. On other days it is not told. To have a shape know its birthday all year, say it in a sentence of the soul as well.
 - `appearance:` and the lines under it, up to the next section line, are what the shape looks like.
 
 **Add a section** writes each of these the right way. A section line is lowercase and starts at the beginning of a line, below the rest of the soul. A line like `age: 16` that you type in the middle of the soul stays plain text. A new age, birthday or language line with more text typed right under it also stays plain text, line and all. Under an age, birthday or language line the shape already had, new text moves up into the soul when you save.
@@ -117,7 +117,7 @@ Ready-made souls in this layout, for planners, tutors, game hosts, coaches, and 
 Examples steer tone more reliably than description. There are two places for them, and the shape reads them differently.
 
 - Sample lines in the soul are included in every reply. Use two or three short lines that set the voice.
-- **Example chats**, below the soul in the same section, holds pairs: a message and the reply you'd want. It used to be the **Training** section. Each side holds 8,000 characters. When a shape's example chats are short, it reads all of them on every reply, like the soul. A long set gives each reply the pairs closest to the latest message.
+- **Example chats**, below the soul in the same section, holds pairs: a message and the reply you'd want. Each side holds 8,000 characters. When a shape's example chats are short, it reads all of them on every reply, like the soul. A long set gives each reply the pairs closest to the latest message.
 
 Shapes made with **Create a shape** keep the example chats written for them in **Example chats**. If an older shape's soul has example chats written in it, select **Move to Example chats** under **Example chats** to move them there in one step.
 
@@ -170,7 +170,7 @@ After a decision, {shape} posts a one-line recap: what was agreed, who is doing 
 
 The chat's **Settings** → **Hooks** → [**Your guidance**](/designing-social-intelligence#when-a-shape-replies-on-its-own) tells shapes when to reply without being asked. In group chats, shapes reply when they can contribute and stay out of ordinary conversation between people. [Use `@` to ask a shape directly](/multimessages#mention-several-shapes).
 
-Put what belongs to one group, such as its goal, budget, and deadline, in that chat's [instructions](/custominstructions-chats). They hold up to 128,000 characters and apply to every shape in the chat. A person's **Your preset** holds 8,000 characters, and a shape reads only the preset of the person it is replying to.
+Put what belongs to one group, such as its goal, budget, and deadline, in that chat's [instructions](/custominstructions-chats). They hold up to 128,000 characters and apply to every shape in the chat. A shape reads [**Your preset**](/personalization#your-preset) only when it replies to you.
 
 ## Use variables
 
@@ -234,7 +234,7 @@ The shape can search the web or take an action in any reply when the message ask
 - **Repeating a rule.** Saying it three times adds weight you can't control. Say it once, with its reason.
 - **Adjective piles.** "Witty, warm, sarcastic" leaves the behavior to chance. Describe what the shape does.
 - **Very long souls.** The soul holds 64,000 characters, but more text means more contradictions and less attention on each line. Cut anything that isn't changing a reply.
-- **Tuning Temperature to fix a voice.** Change the wording. **Temperature** is a chat setting now, under the chat's **Settings** → **Engines** → **Engine settings**, because the AI Engine and its settings belong to the chat.
+- **Tuning Temperature to fix a voice.** Change the wording. **Temperature** is a chat setting, under the chat's **Settings** → **Engines** → **Engine settings**, because the AI Engine and its settings belong to the chat.
 - **Bracket and list formats.** W++ (`[Juno("organized" + "dry")]`) and JSON spend space on symbols without saying how the shape behaves. Write sentences.
 - **Treating the limit as a target.** Experienced persona writers keep the always-read part under about 1,500 tokens. The editor shows the soul's size in tokens under the text.
 

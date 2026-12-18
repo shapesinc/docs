@@ -3,10 +3,10 @@
     "indexing": "navigable",
     "metatags": {
       "og:site_name": "shapesSI Docs",
-      "og:image": "/images/shapessi-docs-work-and-life-share-image.png",
-      "og:image:alt": "A chat in shapesSI: someone asks what they got done before their review, and a shape answers with the list.",
+      "og:image": "/images/shapessi-docs-personal-superintelligence-share-image.png",
+      "og:image:alt": "shapesSI Docs. Your personal superintelligence. Many loose threads gather into one ribbon in yellow, mint and pink.",
       "twitter:card": "summary_large_image",
-      "twitter:image:alt": "A chat in shapesSI: someone asks what they got done before their review, and a shape answers with the list."
+      "twitter:image:alt": "shapesSI Docs. Your personal superintelligence. Many loose threads gather into one ribbon in yellow, mint and pink."
     }
   },
   "$schema": "https://mintlify.com/docs.json",
@@ -218,7 +218,6 @@
           "feedback",
           "shapes101",
           "core-concepts",
-          "october-2026-update",
           "docs-for-agents",
           "faq",
           {
@@ -388,6 +387,11 @@
   },
   "redirects": [
     {
+      "source": "/october-2026-update",
+      "destination": "/miss-the-old-shapes#how-we-got-here",
+      "permanent": true
+    },
+    {
       "source": "/faq/why-cant-i-pick-gemma-in-an-agent-chat",
       "destination": "/faq/why-did-my-ai-engine-disappear",
       "permanent": true
@@ -489,12 +493,12 @@
     },
     {
       "source": "/giftcards",
-      "destination": "/october-2026-update#retired",
+      "destination": "/miss-the-old-shapes#retired",
       "permanent": true
     },
     {
       "source": "/purchasegiftcards",
-      "destination": "/october-2026-update#retired",
+      "destination": "/miss-the-old-shapes#retired",
       "permanent": true
     },
     {

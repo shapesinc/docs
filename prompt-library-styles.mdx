@@ -16,15 +16,15 @@ Start with **Your preset**. It works with every shape, in every chat, and you do
 | Set the length and format of one shape you own | [Response styles](#response-styles) |
 | Stop one annoying habit | [Fix common habits](#fix-common-habits) |
 | Change how a shape sounds | [Voice and tone lines](#voice-and-tone-lines) |
-| Keep every picture in one style | [Image instructions](#image-instructions) |
+| Set a style for `/imagine` | [Image instructions](#image-instructions) |
 
 ## Your preset
 
-Your preset is a set of private instructions every shape follows when it replies to you, in every chat, alongside that chat's own instructions. Open **Settings** → **Personalization** → **Your preset**, open **Preset templates**, and choose **Custom instructions**. It holds 8,000 characters. In your preset, `{user}` always means you.
+Your preset is a set of private instructions every shape follows when it replies to you, in every chat, alongside that chat's own instructions. Open **Settings** → **Personalization** → **Your preset**, open **Preset templates**, and choose **Custom instructions**. Keep your preset within [8,000 characters and 3,000 tokens](/personalization#your-preset). In your preset, `{user}` always means you.
 
 Write one directive per line, each starting with "Always", "Prefer", or "Ask before". Keep "Never" for things with no exceptions, because a shape reads it that way. When a preference changes, replace its line instead of adding a second one that disagrees with it.
 
-Preferences you state in a chat, such as "from now on, keep it short", are saved to your **Personal** notes without a preset. See [standing preferences](/memory#standing-preferences).
+A style you ask for in a chat, such as "from now on, keep it short", is saved without a preset and changes the shape you told. Say "all my shapes should keep it short" to save it for every shape. See [standing preferences](/memory#standing-preferences).
 
 ### Do it, then tell me
 
@@ -44,7 +44,9 @@ A request like "book me a haircut Thursday after 5" comes back like this:
 
 > **Sample answer:** You're booked for Thursday at 5:40 with Ana, and it's in your calendar. I picked Ana because you've seen her twice before. Nothing to pay until you're there.
 
-Paying, and bookings that cost money, still wait for you. To be asked before emails too, tell a shape "never send an email without asking me." [That rule is saved](/connected-apps#ask-before-sending) and checked each time, so it holds better than a line in your preset.
+By default, a shape asks before it pays or makes a booking that costs money. When you ask directly, a supported wallet can approve orders under [the spending limit you set in your own wallet](/websites-and-purchases#payment-options) without asking again.
+
+To be asked before emails too, tell a shape "never send an email without asking me." [That rule is saved](/connected-apps#ask-before-sending) and checked each time, so it holds better than a line in your preset.
 
 ### Busy professional
 
@@ -613,7 +615,7 @@ For a coach:
 
 ## Image instructions
 
-Image instructions are added to every picture a shape makes. Owners write them in the shape editor under **Soul** → **Image instructions**, up to 3,000 characters. Keep them to style, and say what to draw in the chat. The chat's owner picks the image engine and size in the chat's **Settings** → **Engines** → **Engine settings** → **Images**.
+Use `/imagine` and choose the shape to include its saved image instructions. If you ask for a picture in your own words, include the style in your request. Owners write them in the shape editor under **Soul** → **Image instructions**, up to 3,000 characters. Keep them to style, and say what to draw in the chat. The chat's owner picks the image engine and size in the chat's **Settings** → **Engines** → **Engine settings** → **Images**.
 
 ### Diagram or whiteboard
 
