@@ -1,43 +1,44 @@
 ---
 title: "Can I export or back up my data?"
-description: "Download your own data and save replies from shapes separately."
-sidebarTitle: "Back up your data"
-keywords: ["export", "backup", "back up", "download chat history", "save a conversation", "HTML", "export shapes", "export memories", "data controls", "ZIP"]
+description: "Download a private ZIP of your own messages, text documents, shapes and saved notes. Learn what's included and how long a request lasts."
+keywords: ["export", "backup", "back up", "download chat history", "export shapes", "export memories", "data controls", "ZIP"]
 ---
 
-You can download selected data as a ZIP. It can't restore your account or save a whole conversation.
+You can download a ZIP of selected data from your account. It can't restore your account or save a whole conversation.
 
 ## Save both sides of a chat
 
-The ZIP includes only your side of eligible chats. To keep a shape's reply, [copy the message](/messageactionsmenu#copy) and paste it into a private document. Download attachments separately from the chat.
+The ZIP includes only your side of eligible chats. To keep a shape's reply, [copy the message](/messageactionsmenu#copy) into a private document. Download attachments separately. For a summary, ask a shape in the chat to put the decisions you made together in a file you can download.
 
-Saving a long chat as HTML can miss newer messages, even if you scroll to the top. As older messages load, newer ones can leave the page. Check your saved copy before deleting anything.
+Saving a long chat as HTML can miss newer messages as older ones load. Check your saved copy before deleting anything.
 
 ## Download your data
 
 1. Open **Settings** → **Memories** → **Personal** → **Data controls**.
-2. Choose **Download your data**. Select what to include and, if you like, a **Date range**. Both dates count, in UTC.
+2. Choose **Download your data**. Select what to include and, if you like, a **Date range**. Both dates count, in UTC, which is 4 to 8 hours ahead of the mainland US.
 3. Select **Request export**, then **Download ZIP**. Keep the file somewhere private.
 
-You have ten minutes to download. You can return to **Download your data** in the same tab or choose **Cancel export**. Each download checks what you still have access to. Cancelling or deleting something later can't change a copy already on your device.
+You have ten minutes to download. You can return to **Download your data** in the same tab or choose **Cancel export**. Each download checks what you still have access to. Canceling or deleting something later can't change a copy already on your device.
 
 ## What's in the ZIP?
 
 | Selection | What you get |
 | --- | --- |
-| Messages | Text you sent in eligible private chats you own without other people |
+| Messages | The text you sent in eligible private chats you own without other people |
 | Documents | The latest version of your standalone personal text documents, each in a plain text file |
 | Shapes you own | The name, username and Soul of each shape you own by yourself |
 | Personal memories | Current personal notes you saved yourself, including messages you chose to [import from another app](/move-from-another-app#import-personal-memories) |
 
-Each selection has its own JSON file. If you chose **Messages**, open `messages.json` and look for the chat ID in the `room` field. Check counts in `manifest.json`. Dates refer to when you sent a message, created a shape or last edited a document or note.
+Each selection has its own JSON file. In `messages.json`, look for the chat ID in the `room` field. Check counts in `manifest.json`. Dates refer to when you sent a message, created a shape or last edited a document or note.
 
 Shared and hidden chats, replies from shapes, attachments, connected accounts and deleted items stay out. Some text that looks like a password or key is skipped. Check the ZIP before sharing anything from it. It can still contain private details you typed.
 
 Each request can cover up to 25,000 items per category and 16 MB total. If the request is too large, try one category or a shorter date range.
 
+To read, change or delete what shapes remember, without downloading anything, see [Memory](/memory#see-it-fix-it-delete-it).
+
 ## Third-party tools
 
 Community extensions and scripts can gain access to private chats or account details. Check their permissions carefully. shapesSI can't verify what they save or how they use it.
 
-For anything else, ask Tod in [Help Me](https://shapes.inc/help).
+For anything else, ask Tod in [Help Me](https://shapes.inc/help). Other people can read that chat, so for anything private, email [hi@shapes.inc](mailto:hi@shapes.inc).

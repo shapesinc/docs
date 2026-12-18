@@ -1,79 +1,67 @@
 ---
-title: "Tasks, reminders, and watches"
-description: "Give a shape an ongoing job or a goal to work toward, set a reminder or watch, and manage scheduled work in Settings → Tasks."
-keywords: ["jobs", "/job", "goals", "/goal", "retry", "reminders", "place reminders", "location reminders", "recurring tasks", "routines", "pause a reminder", "watches", "scheduled checks", "flight alerts", "Settings Tasks", "cancel a reminder", "multiplayer assistant", "follow-ups", "review messages", "Telegram", "WhatsApp", "Messages on Mac"]
+title: "Have a shape remind you or keep checking"
+description: "Have a shape keep checking, keep trying, or come back at the right time, and see or stop everything it's running for you."
+keywords: ["jobs", "/job", "goals", "/goal", "retry", "reminders", "place reminders", "location reminders", "recurring tasks", "routines", "pause a reminder", "watches", "scheduled checks", "flight alerts", "price alerts", "done today", "what did my shapes do", "summary of work", "watch my inbox", "subscription renewals", "Settings Tasks", "cancel a reminder", "follow-ups", "review messages", "Telegram", "WhatsApp", "Messages on Mac"]
 sidebarTitle: "Tasks and reminders"
 ---
 
-A shape handles a group plan's follow-ups in the chat where everyone is coordinating: confirm the booking on Friday, nudge everyone about RSVPs, post a weekly recap, or watch for the reply you're waiting on. **Settings** → **Tasks** brings together requests that need you, upcoming reminders, work in progress and recent results.
+A shape does the checking you do ten times a day: the inbox you keep opening, the flight that might slip, the renewal you'll forget, the doctor's page that never has a slot. Say it once. It comes back when it's time or when something changes, and you see your reminders, jobs, goals and watches in **Settings** → **Tasks**.
 
-Shapes schedule reminders and checks in [any chat](/chat-and-agent-modes); there's no mode to switch first.
-
-## Give a shape a job or a goal
-
-A shape returns to a **job** on a schedule, even after it finishes one item. For a **goal**, it tries now and can schedule more attempts until it reaches the result or hits a [limit](#limits).
-
-The shape needs its agent tools to schedule work. [Ask the shape directly](/multimessages#ask-shapes-to-work-in-order). A shape invited to reply by another shape can only answer in text.
-
-1. Open the chat or [thread](/threads) where you want updates. Everyone who can read it can see the results.
-2. Tell the shape what to do, when to report and when to stop. Use your own words or start with `/job` or `/goal` where [slash commands](/commands-and-shortcuts#slash-commands) are available.
-3. Check the reply for the next run.
-4. Open **Settings** → **Tasks**. Under **Scheduled**, check the saved time and chat.
-
-### Set up an ongoing job
-
-Ask for a report even on quiet days if you want one.
+Ask in [any chat](/chat-and-agent-modes), on every plan:
 
 ```text wrap
-Your job is to keep our study plan up to date. Every Monday at 9 a.m. Pacific, review this chat and post what we agreed to read, even if nothing changed.
+Every Monday at 9, read last week's email from customers and send me the three things they complained about most, with one example of each.
 ```
 
-If you leave out how often to work, the shape normally schedules a daily run. Check the saved time, then ask the shape to change it or [pause the job](#pause-a-routine). For a response when a message or an app event arrives, see [Hooks](/hooks).
+> **Sample result, Monday at 9:** 1. Late deliveries (11 emails). Dana in Tucson waited nine days. 2. The returns form won't load on a phone (6). 3. Two people were charged twice. I drafted both of them an apology.
 
-The person who asks for the job owns it. Each run still needs their [app access](/connected-apps) and any required approvals or [credits](/credits). Future runs stop if they lose access to the chat or delete the original request.
+This one reads your email, so [connect it](/connected-apps) first.
 
-### Set a goal with a stopping point
+## Pick the kind of help you want
 
-Give the shape a result it can check and a deadline.
+You don't need to know the name. Say what you want in your own words and the shape picks.
 
-```text wrap
-/goal Check whether the results are up on our club's website. Try again every 15 minutes until they're posted or 6 p.m. today, then tell us what you found.
-```
+| You want a shape to | Ask for |
+| --- | --- |
+| Remind you to call the vet at 6 | [A reminder](#ask-a-shape-for-a-reminder) |
+| Remind you when you get to the pharmacy | [A place reminder](#get-a-reminder-near-a-place) |
+| Tell you when the appointment opens or the price drops | [A watch](#watches-and-scheduled-checks) |
+| Tell you what needs you in your inbox and calendar | [Keep an eye out](#keep-an-eye-out) |
+| Send you the sales numbers every Monday | [A job or routine](#set-up-an-ongoing-job) |
+| Keep calling until someone picks up | [A goal](#set-a-goal-with-a-stopping-point) |
+| Do something each time a message or an app sets it off | [A hook](/hooks), a rule: when this happens, do that |
 
-If you want one attempt, say “Check once. Don't schedule a follow-up.” If the shape already reached the goal, there's no next attempt to schedule.
+If you set up only one, [have it keep an eye out](#keep-an-eye-out). If you keep asking for the same thing by hand, a shape can offer once to make it a routine.
 
-### Use a coding agent on your computer
+<span id="whats-true-of-all-of-them" />
 
-[Connect your computer](/connect-your-computer), sign in to [Codex or Claude Code](/connect-your-computer#hand-coding-work-to-codex-or-claude-code) and name the agent in the job. Keep the computer online with shapesSI running. The agent uses your own account and permissions.
+### How every task works
 
-```text wrap
-/job Every weekday at 9 a.m., have Codex on my computer check the tests in our club website project. Report failures in this thread. Don't change any files.
-```
-
-Check the [task card](/connect-your-computer#follow-a-coding-task) to see whether the agent started. If you want a different agent to take over on a later run, name it and say when to switch.
-
-For example, you can ask for Claude Code if Codex runs out of credits. The shape interprets the previous result and can miss the condition. A timeout alone doesn't mean Codex ran out of credits. Check which agent ran before asking again.
-
-Select **Cancel** in **Tasks** to end the schedule. If a coding task is already running, the computer owner can also select **Stop** on its card to interrupt it. **Stop** leaves the schedule in place.
+- **You start it.** A shape schedules work because you asked, or said yes when it offered. A shape that works out what matters and comes to you first, with nothing asked, is in early access and not out to everyone yet. Today, say it once and it's scheduled. See [Why doesn't my shape message me first?](/faq/why-doesnt-my-shape-message-me-first)
+- **The result posts in the chat where you asked,** unless you name another chat you're in. Everyone who can read that chat can read the result, so ask in a private chat when it's private. Place reminders are the exception: they stay on your device.
+- **A task runs as you.** It uses your connected apps, your permissions and your credits. A scheduled run doesn't pay or book in a connected app. It waits for you in the chat. See [What a run does without you](#what-a-run-does-without-you).
+- **Reminder messages are free.** If a reminder also calls your phone, the call uses your [calling time](/phone-calls#cost-and-limits), or credits on Premium. Other runs are replies: free on a free AI Engine, [credits](/credits) on a paid one.
+- **You can stop it any time.** Select **Cancel** in **Settings** → **Tasks**, or tell the shape to stop. Hooks have a switch in the chat's **Settings** → [**Hooks**](/hooks#see-change-or-remove-hooks).
 
 ## Ask a shape for a reminder
 
-Ask in the chat where the reminder should appear. Include what to do, when, and whether it repeats.
-
-For example:
+Say what, when, and whether it repeats:
 
 ```text wrap
-Remind this chat tomorrow at 6 p.m. Pacific time to confirm everyone's travel dates.
+Remind me tomorrow at 6 p.m. to move the car before street cleaning.
 ```
 
 ```text wrap
-Every Monday at 9 a.m. Eastern, post what's still open on our move-out checklist.
+Every weekday at 7 a.m., send me today's calendar.
 ```
 
 ```text wrap
-Every weekday at 7am, send me today's calendar.
+On the 1st of every month, go through my email for anything that renews or expires in the next 30 days. List each one, the date and the price.
 ```
 
+That last one is how you catch a renewal that's months away. A one-time reminder has to be due within 30 days. A monthly check starts within 30 days and keeps going.
+
+- **A reminder calls you by default.** One that's only for you also calls your phone when it's due, if a number is saved on your account. If you miss it, it calls again right away, then about 5, 15 and 45 minutes later. An answered call or a voicemail uses your calling time, or credits on Premium. Say "don't call, just remind me here" to get only the message. A reminder for other people doesn't call anyone. See [Phone calls](/phone-calls#schedule-a-call).
 - **Time zone:** a time without a zone uses your device's clock. A zone you name, such as "Eastern", wins. The time stays the same local time when clocks change for daylight saving.
 - **Chosen days:** "every weekday" or "Mondays and Thursdays" is one schedule, not one per day.
 - **Another chat:** a schedule can post in another chat you're in: "every Monday, post the numbers in Team."
@@ -82,6 +70,231 @@ Every weekday at 7am, send me today's calendar.
 Check the shape's reply to confirm it scheduled the reminder. A reply that only suggests a reminder hasn't scheduled anything. Once scheduled, the reminder shows up in **Settings** → **Tasks**.
 
 When a reminder goes off, the people who asked for it are notified, even if their notifications are set to mentions only. See [Notifications](/notifications#reminders).
+
+## Get a reminder near a place
+
+If **Place reminders** appears in **Settings** → **Tasks** on your iPhone, iPad or Android device, you can set a private reminder for when you get close to a place. Set “Pick up the prescription” for the pharmacy you drive past every day. Set it up on the device you'll carry. No one in a chat sees the place, the reminder or your arrival.
+
+1. Sign in and open **Settings** → **Tasks** → **Place reminders**.
+2. Add a reminder and type the message.
+3. Enter a street address and choose a search result, or enter latitude and longitude separated by a comma. Address lookup sends the search to Apple or your Android device's address service. Coordinates skip that lookup.
+4. Allow notifications and precise background location when prompted. Choose **Always** on iOS or **Allow all the time** on Android.
+5. Save the reminder and check its status in **Place reminders**.
+
+Your device checks for arrival within 200 m, including when you're already there. It sends one generic alert that hides both the place and the message. Open **Place reminders** to read it. Your device discards the place after arrival.
+
+Select a pending reminder to edit it or choose **Cancel reminder**. You can keep up to 20 active reminders and 100 total on this device. Signing out or switching accounts deletes them. They stay on your device, so shapes can't read or manage them. For a reminder a shape manages, ask in a chat for one at a set time. Your location personalization setting stays the same.
+
+### The reminder didn't go off
+
+Check notification and location permissions. Enable Background App Refresh on iOS. Android requires Google Play services. After restoring access, open the inactive reminder and save it again. Your device can delay or miss arrivals when it has a weak signal, is offline or the app is force-stopped. Reconnect to open the list and verify your account.
+
+## Watches and scheduled checks
+
+A watch checks one thing on a schedule and posts when there's news. Ask in the chat where you want to hear about it, and say when to stop:
+
+```text wrap
+Check this booking page every hour for an appointment before the 20th: [link]. Tell me the moment one opens, then stop.
+```
+
+This works when the page shows open times without signing in. For a page behind a sign-in, [connect Chrome on a computer](/websites-and-purchases#connect-your-browser), open the site from this chat once, and keep Chrome open. Scheduled checks then run there, and you can still ask from your phone. If Chrome is closed when a check runs, it uses the cloud browser, which isn't signed in.
+
+```text wrap
+Watch my email for a reply from the insurance company about my claim. Tell me what they said and stop watching.
+```
+
+```text wrap
+Watch fares from Chicago to San Juan for the first week of March. Tell me when one drops under $300.
+```
+
+A watch can read your connected Gmail or GitHub, or upcoming flights on your Google Calendar. For anything else, such as a web page, a price or a build, the shape looks with its own tools each time. See [Connected apps](/connected-apps#let-a-shape-keep-an-eye-on-gmail-or-github).
+
+- **How often:** hourly unless you ask for another pace. See [Limits](#limits).
+- **When nothing changed:** it usually stays quiet. A watch that runs often may send a brief still-watching note after about 12 quiet hours.
+- **To have it act:** ask for the action on a schedule, called a [job](#set-up-an-ongoing-job), such as "every morning, reply to any new invoice email with the payment date." Keep the message that set it up: deleting it stops the sends. A watch for one thing on your Gmail, GitHub or calendar only tells you. It doesn't reply, book or change anything. [Keep an eye out](#keep-an-eye-out) does a little more: it can save a draft reply and check you in for a flight.
+- **In a group chat:** other members can read the updates. That doesn't give them access to your inbox or accounts, and they don't need to connect anything.
+
+In **Settings** → **Tasks**, watches are marked **Watching for updates**. To confirm one was set up, check there or ask the shape.
+
+Under the reply that set up a watch, a line shows how it's going, such as “Watching · checked 9 times · nothing new yet · next 3:30 PM.” It updates after each check and says when a check found something or the watch ended. Everyone in the chat sees the same line. It shows counts and times, never what the watch reads or what it found.
+
+When a scheduled check has nothing to report yet and plans another look, the chat says "I'll follow up again at …" with the time. It says it will check again later only when another check is actually scheduled.
+
+<a id="keep-an-eye-out" />
+
+### Keep an eye out for anything that needs you
+
+You don't name what to look for. The shape reads what comes in, brings you what needs you and leaves the rest.
+
+Connect [Gmail, Google Calendar or GitHub](/connected-apps) first, then ask in a private chat with a shape:
+
+```text wrap
+Keep an eye on my inbox and calendar. Only tell me about things that need me.
+```
+
+> **Sample alert:** The landlord wants an answer on the renewal by Friday. I put a reply in your drafts saying yes to 12 months. Your dentist also moved Tuesday to 3:15, which overlaps your call with Ana.
+
+If you write software, add GitHub, the site where programmers keep code.
+
+It opens one private chat with you and posts only there. It checks all three unless you name one to skip or say "only my email". The first time you connect one of these apps, a shape offers this once.
+
+- **How often:** every few hours in the daytime, and at most 2 posts in a day.
+- **Inbox:** an alert includes only what needs you and suggests a next step you can approve by saying yes. Newsletters, automated mail, and sales outreach are left out, unless they ask you to act by a near deadline, such as an airline time change to accept today or a bank charge to confirm tonight. Minor items are folded into one message.
+- **Drafts, never sends:** it can write a Gmail reply as a draft in the thread for you to check and send yourself. If Gmail is set to **Read-only**, it can't save a draft there. Ask for the words in the chat instead.
+- **Flights:** it reads flights from your calendar and from booking emails. Check-in opens 24 hours before. If the booking email has your confirmation code, it checks you in on the airline's site and posts the boarding pass. Otherwise it offers to. In a chat that's yours alone, it can also use the airline confirmation code from a flight you paid for, so you don't have to paste it. It never pays, and it stops if the airline asks for a payment or an ID number it doesn't have. To keep check-in to yourself, tell it "don't check me in."
+- **Delays:** within about 3 hours of departure it posts delays of 15 minutes or more, cancellations, diversions, and gate or terminal changes.
+- **Quiet hours:** from 11 p.m. to 7 a.m. your time, or after 2 posts in a day, it posts only real disruption to a flight that's about to leave.
+- **What it left out:** ask "what did you hold back?" to see the mail it decided not to bring up.
+- **What to leave out:** say "never bring up LinkedIn" or "don't read my calendar". That holds for every shape until you lift it.
+- **Stop it:** tell any shape to stop keeping an eye out, and it stops for all of them. Watches you set up separately keep running until you cancel them.
+
+It doesn't send the still-watching notes other watches do.
+
+<a id="watches-end-on-their-own" />
+
+### Watches end on their own
+
+A watch or routine with a stopping point ends when the event happens, it can no longer happen, or someone in the chat says it's done or asks the shape to stop. The shape posts one line saying it stopped, and the task leaves **Settings** → **Tasks**. Once the chat shows a watch is over, it stops sending still-watching notes. You don't need to cancel it yourself, but you still can.
+
+<a id="change-what-a-task-is-for" />
+
+### Change what a task is for
+
+Tell the shape in the chat:
+
+- Say "my budget is $1,000 now" and a watch for flights under $1,500 starts looking under $1,000.
+- Say "new goal: save $400 a month, stop tracking takeout" and the Sunday money check-in reports savings from then on.
+
+The task doesn't stop. The next time it runs, the shape works toward your new goal and tells you in a few words what changed. Only the person who set it up, or someone they agreed with, can change it this way. Its days and time stay the same; to move those, ask the shape in the chat.
+
+## Give a shape a job or a goal
+
+A shape returns to a **job** on a schedule, even after it finishes one item. For a **goal**, it tries now and can schedule more attempts until it reaches the result or hits a [limit](#limits).
+
+1. Open the chat where you want updates, or a [thread](/threads), which is a side conversation under one message. Everyone who can read it can see the results.
+2. Tell the shape what to do, when to report and when to stop. Your own words are enough. `/job` and `/goal` are typed shortcuts for the same thing, where [slash commands](/commands-and-shortcuts#slash-commands) are available.
+3. Check the reply for the next run.
+4. Open **Settings** → **Tasks**. Under **Scheduled**, check the saved time and chat.
+
+[Ask the shape yourself](/multimessages#ask-shapes-to-work-in-order). A shape that another shape brought in can only answer in text, so it can't schedule anything.
+
+### Set up an ongoing job
+
+Ask for a report even on quiet days if you want one:
+
+```text wrap
+Your job is to keep my job search moving. Every weekday at 9 a.m., find new listings that fit what I told you, skip any you've already shown me, and post the best three with links. Say so if there's nothing good.
+```
+
+```text wrap
+Every Sunday at 6 p.m., go through this week's receipts in my email and tell me what I spent, what was new, and anything that looks wrong.
+```
+
+If you leave out how often to work, the shape normally schedules a daily run. Check the saved time, then ask the shape to change it or [pause the job](#pause-a-routine). For a response when a message or an app event arrives, see [Hooks](/hooks).
+
+The person who asks for the job owns it. Each run still needs their [app access](/connected-apps) and any required approvals or [credits](/credits). Future runs stop if they lose access to the chat or delete the original request.
+
+### Set a goal with a stopping point
+
+Give the shape a result it can check and a deadline:
+
+```text wrap
+/goal Check whether my exam results are posted on the course site. Try again every 15 minutes until they're up or 6 p.m. today, then tell me what you found.
+```
+
+```text wrap
+Call the pharmacy at +1 415 555 0134 and ask if my prescription is ready. If nobody picks up, try again every 30 minutes and stop at 5 p.m.
+```
+
+The shape makes the first attempt now and checks whether the goal is already met before each new one. Repeated calls count toward the [daily call limits](/phone-calls#cost-and-limits). Calls are recorded, and [telling the other person is up to you](/phone-calls#tell-people-the-call-is-recorded).
+
+If you want one attempt, say “Check once. Don't schedule a follow-up.” If the shape already reached the goal, there's no next attempt to schedule.
+
+<span id="use-a-coding-agent-on-your-computer" />
+
+### Run a coding agent on a schedule
+
+This one is for people who write software. [Connect your computer](/connect-your-computer), sign in to [Codex or Claude Code](/coding-agents#hand-coding-work-to-codex-or-claude-code) and name the agent in the job. Keep the computer online with shapesSI running. The agent uses your own account. Claude Code keeps your permission settings. Codex runs without asking.
+
+```text wrap
+/job Every weekday at 9 a.m., have Codex on my computer run the tests in my website project. Report failures in this thread. Don't commit or push anything.
+```
+
+Check the [task card](/coding-agents#follow-a-coding-task) to see whether the agent started. If you want a different agent to take over on a later run, name it and say when to switch.
+
+For example, you can ask for Claude Code if Codex runs out of credits. The shape interprets the previous result and can miss the condition. A timeout alone doesn't mean Codex ran out of credits. Check which agent ran before asking again.
+
+Select **Cancel** in **Tasks** to end the schedule. If a coding task is already running, the computer owner can also select **Stop** on its card to interrupt it. **Stop** leaves the schedule in place.
+
+## What a run does without you
+
+Most runs happen while you're asleep or busy. What you asked for when you set one up decides how far the shape goes.
+
+| A scheduled run | What happens |
+| --- | --- |
+| Searches, reads, writes and posts in the chat | Goes ahead |
+| Sends, replies, archives or deletes in a connected app | Only if your request asked for it |
+| Pays, buys, books, shares access or changes permissions in a connected app | Doesn't. It waits for you in the chat |
+| Touches an app set to [**Read-only**](/connected-apps#make-an-app-read-only) | Looks. Can't send, change or delete until you turn **Read-only** off |
+
+So "every Friday, draft my status update" writes a draft, and "every Friday, email my status update to Priya" sends it. Say "show me first" if you want to check it.
+
+Text inside an email or a web page can't add to what you asked for. If other people in a group chat refine your task, they can narrow it. They can't widen it.
+
+If a run is blocked, the shape says what's missing once. It doesn't repeat the same complaint on every run.
+
+## See and cancel your tasks
+
+Open **Settings** → **Tasks** to follow work across your chats.
+
+- **Needs you** shows what can't go on without you, in plain words: the question, the sign-in, the purchase and its price. Select it to open the chat. Opening it doesn’t approve anything.
+- **Didn't finish** shows work that failed or came back short, such as “Couldn't open the reel, it asked for a login.” A row leaves when a later try works, or after 3 days.
+- **Done today** shows what your shapes got done today, one line each: “Moved your dentist to Thursday at 3.” It skips chat, games and checks that found nothing new.
+- **Scheduled** shows each reminder or routine, its chat, its next run and how often it repeats, such as **Every day**, **Every week**, or **Every month**. A routine on chosen days shows its days and time, such as **Weekdays 7:00 AM · Next Thu, Nov 5**, and names the schedule's time zone when it differs from yours.
+- **In progress** shows work you handed to a shape in another chat, with the shape’s @username.
+- **Completed** links to earlier results. Select a row to open the exact message. Only **Order placed** is a store's own confirmation. For anything else that matters, check the result in the chat.
+
+Select the chat name on an active task to open the chat. Select **Cancel** to stop that task. See also [How do I cancel a reminder?](/faq/how-do-i-cancel-a-reminder)
+
+A repeating reminder can appear in both **Scheduled** and **Completed**. One row shows the next run and the other opens a reminder already delivered. Requests and results disappear if the message is deleted or you lose access to the chat.
+
+A shape writes each line when it finishes, from the steps that really worked. Only you see your list, and lines are deleted after 14 days. Home shows today's latest line above **Ideas**, along with anything that didn't finish or needs you.
+
+### Pause a routine
+
+A repeating schedule has **Pause** next to **Cancel**. While it's paused, the row shows **· Paused** and nothing runs. Select **Resume** to pick up at the next scheduled time; missed times aren't made up. You can also ask the shape: "pause my morning briefing." Its reminder card then reads **Reminder paused**. To pause a watch, cancel it and ask for it again when you want it back: watches have **Cancel** only.
+
+A shape can also pause a routine itself when it keeps running and nobody has written in or opened its chat for a long stretch. It posts one message with what it found last. Say "resume" to start it again, or "cancel it" to stop it for good.
+
+## Follow work happening in this chat
+
+While a shape researches, browses, or works in an app during a reply, its steps show in the chat with a timer. The result arrives in the shape's reply.
+
+A reply in progress is separate from a reminder or watch in **Settings** → **Tasks**. For [local coding work](/coding-agents#follow-a-coding-task), the computer owner can select **Stop** on the task card. Check which steps finished before you try again. See [Follow a reply](/chat-and-agent-modes#see-what-a-shape-did).
+
+## Hand off work to another chat
+
+Ask a shape to move a piece of work into its own chat, so it doesn't bury this one:
+
+```text wrap
+Start a new chat for my move. Carry over the date, the budget and the two movers I liked, and make me a packing checklist there.
+```
+
+Add people if they're part of it: "Start a new chat with Maya and Drew to plan Saturday's picnic." The shape carries the requested task into the new chat, where the people you invite can contribute and review its work. Say which task details should travel with it. An invitation or task handoff does not give the new chat access to all your other conversations or accounts.
+
+If your request also asks for a message in another chat, or for one more chat, the shape can do that from the new chat. It won't make a second copy of the chat it's already in.
+
+While the task runs, the shape can set up, change or remove a [message hook](/hooks#ask-a-shape-for-a-hook) at your request. A hook for the new chat applies only there. If you ask for a hook across chats, only your messages trigger it.
+
+Your computer must be connected to the new chat for the shape to [capture your screen or an app window](/use-your-computer#review-an-app-window-together-on-a-mac). Only you can ask the shape to post a screenshot. Everyone in the new chat can see the posted image.
+
+Work a shape is doing for you in another chat shows under **In progress** while it runs. Open that chat to check the checklist or other requested result; creating the chat is only the start. See [How chats work](/chat-and-agent-modes#ask-a-shape-to-set-up-chats) for what shapes can set up when you ask.
+
+## Use tasks in a group chat
+
+A reminder or watch in a group chat works for everyone there. The person who asked owns it, and their app access and credits are used.
+
+<span id="get-everyones-answer-before-a-trip" />
 
 ### Get everyone's answer before a trip
 
@@ -93,23 +306,15 @@ Remind this chat on Friday at 6 p.m. Pacific time to add our available travel da
 
 Check the saved reminder's time in **Tasks**. At the scheduled time, the reminder appears in the chat; people still need to supply their answers. Ask the shape to summarize the replies or make a [poll](/multiplayer-activities#vote-in-a-poll-card) for the remaining options. Scheduling the reminder does not choose a date or make a booking.
 
-## Get a reminder near a place
+### Share a watch on your inbox
 
-If **Place reminders** appears in **Settings** → **Tasks** on your iPhone, iPad or Android device, you can set a private reminder for when you get close to a place. For example, set “Return the books” for your library. Set it up on the device you'll carry. No one in a chat sees the place, the reminder or your arrival.
+If you're the one emailing the venue, the shape can watch your connected Gmail and keep the group informed:
 
-1. Sign in and open **Settings** → **Tasks** → **Place reminders**.
-2. Add a reminder and type the message.
-3. Enter a street address and choose a search result, or enter latitude and longitude separated by a comma. Address lookup sends the search to Apple or your Android device's address service. Coordinates skip that lookup.
-4. Allow notifications and precise background location when prompted. Choose **Always** on iOS or **Allow all the time** on Android.
-5. Save the reminder and check its status in **Place reminders**.
+```text wrap
+Check my email hourly for the venue's reply. Tell this chat when the venue answers, summarize the available dates and quoted price, then stop watching.
+```
 
-Your device checks for arrival within 200 m, including when you're already there. It sends one generic alert that hides both the place and the message. Open **Place reminders** to read it. Your device discards the place after arrival.
-
-Select a pending reminder to edit it or choose **Cancel reminder**. You can keep up to 20 active reminders and 100 total on this device. Signing out or switching accounts deletes them. Shapes can't read or manage these reminders. Your location personalization setting stays the same.
-
-### The reminder didn't go off
-
-Check notification and location permissions. Enable Background App Refresh on iOS. Android requires Google Play services. After restoring access, open the inactive reminder and save it again. Your device can delay or miss arrivals when it has a weak signal, is offline or the app is force-stopped. Reconnect to open the list and verify your account.
+Your friends read the update without a Gmail connection of their own and without access to your inbox. When the update arrives, tell the shape what to answer, and it sends the reply from your Gmail. The watch only reports.
 
 ## Review messages for missed requests
 
@@ -119,7 +324,7 @@ Choose the app and bring in only messages you have permission to use.
 
 | App | What to use |
 | --- | --- |
-| Telegram | In Telegram Desktop, open one private chat or private group and choose **Export chat history**. Select JSON and open the resulting `result.json`. Full account exports aren't supported. |
+| Telegram | In Telegram Desktop, open one private chat or private group and choose **Export chat history**. Select JSON and open the resulting `result.json`. Export one chat at a time: full account exports aren't supported. |
 | WhatsApp | Open the chat and choose **Export chat** → **Without media**. Extract the `.txt` file first if you get a ZIP. Use an Android or iPhone export with numeric dates. If the chat blocks exports, leave it out. |
 | Messages on Mac | Copy the text you want to review from one conversation and paste it into **Review messages**. |
 
@@ -134,112 +339,50 @@ The review uses question marks and common English phrases to suggest requests. *
 3. Choose a due time.
 4. Select **Save follow-up**. Your note, the app name and the due time appear in **Tasks** for your account only.
 
-Check **Tasks** to see what's due. A private follow-up doesn't send an alert, post in a chat or contact anyone.
+Check **Tasks** to see what's due. A private follow-up doesn't send an alert, post in a chat or contact anyone. For an alert, ask a shape for a reminder at the same time.
 
 Select **Clear review** to discard the local copy. To check newer messages, bring in a fresh export or selection. Clearing the review leaves saved follow-ups in **Tasks**. Select **Remove** on a follow-up to delete it.
 
-## See and cancel your tasks
-
-Open **Settings** → **Tasks** to follow work across your chats.
-
-- **Needs you** shows recent requests for your answer, choice, sign-in or approval. Select a request to open its card in the chat. Opening the card doesn’t approve anything.
-- **Scheduled** shows each reminder or routine, its chat, its next run and how often it repeats, such as **Every day**, **Every week**, or **Every month**. A routine on chosen days shows its days and time, such as **Weekdays 7:00 AM · Next Thu, Nov 5**, and names the schedule's time zone when it differs from yours.
-- **In progress** shows work you handed to a shape in another chat, with the shape’s @username.
-- **Completed** links to recent results. Select a row to open the exact message. A posted reply confirms the shape answered. Check the result in the chat before assuming a booking or purchase went through.
-
-Select the chat name on an active task to open the chat. Select **Cancel** to stop that task. See also [How do I cancel a reminder?](/faq/how-do-i-cancel-a-reminder)
-
-A repeating reminder can appear in both **Scheduled** and **Completed**. One row shows the next run and the other opens a reminder already delivered. Requests and results disappear if the message is deleted or you lose access to the chat.
-
-### Pause a routine
-
-A repeating schedule has **Pause** next to **Cancel**. While it's paused, the row shows **· Paused** and nothing runs. Select **Resume** to pick up at the next scheduled time; missed times aren't made up. You can also ask the shape: "pause my morning briefing." Its reminder card then reads **Reminder paused**. Watches can't be paused, only cancelled.
-
-## Follow work happening in this chat
-
-While a shape researches, browses, or works in an app during a reply, its steps show in the chat with a timer. The result arrives in the shape's reply.
-
-A reply in progress is separate from a reminder or watch in **Settings** → **Tasks**. For [local coding work](/connect-your-computer#follow-a-coding-task), the computer owner can select **Stop** on the task card. Check which steps finished before you try again. See [Follow a reply](/chat-and-agent-modes#see-what-a-shape-did).
-
-## Hand off work to another chat
-
-Ask a shape to take a task into a new chat with the right people:
-
-```text wrap
-Start a new chat with Maya and Drew to plan Saturday's picnic. Carry over our agreed date, headcount, and food budget, and help us make a packing checklist there.
-```
-
-The shape carries the requested task into the new chat, where the invited people can contribute and review its work. Say which task details should travel with it. An invitation or task handoff does not give the new chat access to all your other conversations or accounts.
-
-If your request also asks for a message in another chat, or for one more chat, the shape can do that from the new chat. It won't make a second copy of the chat it's already in.
-
-Work a shape is doing for you in another chat shows under **In progress** while it runs. Open that chat to check the checklist or other requested result; creating the chat is only the start. See [How chats work](/chat-and-agent-modes#ask-a-shape-to-set-up-chats) for what shapes can set up when you ask.
-
-## Watches and scheduled checks
-
-A watch checks something for you on a schedule and posts when there's an update. Ask for a specific check in the chat where you want its result. It can use your connected Gmail or GitHub, or upcoming flights on your Google Calendar; in a shared chat, other members can read its updates. A broader request to keep an eye out for anything that needs you uses a private chat with the shape. See [Connected apps](/connected-apps#let-a-shape-keep-an-eye-on-gmail-or-github).
-
-For example, the person handling a venue enquiry can use their connected Gmail to keep friends informed:
-
-```text wrap
-Check hourly for a reply to my venue enquiry. Tell this chat when the venue answers, summarize the available dates and quoted price, then stop watching.
-```
-
-The watch uses the creator's app access; friends do not need that Gmail connection to read the update, and reading it does not give them access to the inbox. Check that the watch was saved, then use the eventual update to decide your next step together. The watch does not send the venue a reply unless that action is separately requested and supported.
-
-<a id="keep-an-eye-out" />
-
-### Keep an eye out for anything that needs you
-
-In a private chat with a shape, ask it to keep an eye out ("watch my inbox", "keep an eye out for anything I need to deal with"). After you connect Gmail, Calendar, or GitHub, a shape offers this once. It checks all three unless you name one to skip or say "only my email".
-
-- **Inbox:** an alert includes only what needs you, and words the next step so one yes is enough. Newsletters, automated mail, and sales outreach are left out, unless they ask you to act by a near deadline, such as an airline time change to accept today or a bank charge to confirm tonight. Minor items are folded into one message.
-- **Drafts, never sends:** it can write a Gmail reply as a draft in the thread for you to check and send yourself.
-- **Flights:** it reads flights from your calendar and from booking emails, and offers check-in when it opens, 24 hours before. Within about 3 hours of departure it posts delays of 15 minutes or more, cancellations, diversions, and gate or terminal changes. In a chat that's yours alone, it can use the airline confirmation code from a flight you paid for, so check-in works without pasting it.
-- **Quiet hours:** at night, or after 2 posts in a day, it posts only real disruption.
-- **What it held:** ask "what did you hold back?" to see the mail it decided not to bring up.
-
-It says it will check again later only when another check is actually scheduled.
-
-- In **Settings** → **Tasks**, watches are marked **Watching for updates**.
-- A check that finds nothing usually finishes quietly. Frequently recurring watches may send a brief still-watching note after about 12 quiet hours. The broader private-chat watch does not send those notes.
-- Under the reply that set up a watch, a line shows how it's going, such as “Watching · checked 9 times · nothing new yet · next 3:30 PM.” It updates after each check and says when a check found something or the watch ended. Everyone in the chat sees the same line. It shows counts and times, never what the watch reads or what it found.
-- When a scheduled check has nothing to report yet and plans another look, the chat says "I'll follow up again at …" with the time.
-- To stop a watch, select **Cancel** in **Settings** → **Tasks**, or tell the shape to stop.
-
-<a id="watches-end-on-their-own" />
-
-A watch or routine with a stopping point ends when the event happens, it can no longer happen, or someone in the chat says it's done or asks the shape to stop. The shape posts one line saying it stopped, and the task leaves **Settings** → **Tasks**. Once the chat shows a watch is over, it stops sending still-watching notes. You don't need to cancel it yourself, but you still can.
-
-<a id="change-what-a-task-is-for" />
-
-If you set up a routine or watch and later change what it's for, such as a new target, metric or budget, it doesn't stop. At its next run the shape updates the task to your new goal, does that run for it, and says in a few words what changed. For example, after "new goal: $5k MRR by Jan 1, stop tracking signups", the Monday check-in reports MRR from then on. A watch for flights under $1,500 judges by $1,000 once you say "budget's now $1,000". Only the person who set it up, or someone they agreed with, can change it this way. Its days and time stay the same; to move those, ask the shape in the chat.
-
-To confirm a watch was set up, check **Settings** → **Tasks** or ask the shape.
-
 ## Archived chats pause watches and checks
 
-Watches and scheduled checks pause while their chat is archived for the person who created them. Another member archiving the same chat does not pause everyone’s tasks. Chats you haven't used in a while can also move to Archive automatically.
+If you archive a chat yourself, everything you scheduled there pauses: watches, checks, routines and reminders. Another member archiving the same chat does not pause your tasks.
 
-To resume your watches and scheduled checks, unarchive the chat: send a new message, or select **Restore** in sidebar search or in **Settings** → **Archive**. See [Archive](/archive).
+To resume, select **Unarchive** in sidebar search or in **Settings** → **Archive**. See [Archive](/archive). A pending run then resumes, so a one-time reminder that came due while the chat was archived arrives late. Missed recurring slots are skipped rather than delivered all at once.
 
-Reopening resumes a pending occurrence. Missed recurring slots are skipped rather than delivered all at once.
+A chat that moves to Archive on its own because it went quiet keeps its schedules running.
 
 <span id="timing-and-limits" />
 
 ## Limits
 
+**Schedules**
+
+- You can have up to **30** active schedules across all your chats, including jobs, goal retries and paused routines. To set up another, cancel or change one in **Settings** → **Tasks**, or ask the shape to list them.
+- A new reminder or scheduled task must start within the next **30 days**. Recurring work can continue after that first run.
+- Reminders can repeat every **5 minutes to 30 days**. Ongoing jobs, other routines the shape works on each time and checks that use general tools instead of the built-in Gmail/GitHub sources repeat no faster than every **15 minutes**. A task set up before this 15-minute limit keeps its interval when you edit it.
+- Daily, weekly, and chosen-day routines keep the same local time across daylight-saving changes.
+
+**Goals**
+
+- A goal defaults to **8 scheduled attempts** within **6 hours**. You can ask for up to **24 scheduled attempts** within **7 days**.
+- The gap between retries starts at 3 minutes, then grows to 5, 10, 15 and finally 30 minutes. You can request a fixed gap of at least **2 minutes**.
+
+**Watches**
+
+- Watches normally check hourly unless you ask for another cadence. A watch you set to run faster slows to hourly after two quiet hours, and to every two hours between 11 p.m. and 7 a.m. Daily, weekly, and monthly schedules keep their calendar cadence.
+- A watch checks at intervals. To have a shape act the moment something happens in another app, set up a rule called a [hook](/hooks#send-events-from-other-apps).
+
+**When a run can't finish**
+
+- Future runs still need the creator's chat membership, app access, and any required usage allowance or credits. A task being scheduled does not guarantee that every later run can complete.
+- If a run is blocked because today's free browser time or web searches ran out, it can try once more after the allowance renews at midnight UTC (7 p.m. Eastern in winter, 8 p.m. in summer). If that would be overnight for you, it waits until 7 a.m. your time.
+- A repeating schedule that fails 10 times in a row, over a day or more, stops. Fix what's missing and ask for it again.
+- To have a schedule from before November 5, 2026 post in another chat or call you, ask for it again. Older schedules do this less reliably.
+
+**Message reviews**
+
 - A message review accepts up to **2 MB** and **10,000** Telegram entries or lines of text at a time. If an export is too large, choose a smaller selection where the app supports it.
 - You can keep up to **100** private message follow-ups. Remove one to make room for another.
-- A new reminder or scheduled task must start within the next **30 days**. Recurring work can continue after that first run.
-- A goal defaults to **8 scheduled attempts** within **6 hours**. You can ask for up to **24 scheduled attempts** within **7 days**. The gap between retries starts at 3 minutes, then grows to 5, 10, 15 and finally 30 minutes. You can request a fixed gap of at least **2 minutes**.
-- Fixed repeat intervals can range from **5 minutes to 30 days** for reminders. Ongoing jobs, other routines the shape works on each time and checks that use general tools instead of the built-in Gmail/GitHub sources repeat no faster than every **15 minutes**. A task set up before this 15-minute limit keeps its interval when you edit it.
-- You can have up to **30** active schedules across all your chats, including jobs and goal retries. To set up another, cancel or change one in **Settings** → **Tasks**, or ask the shape to list them.
-- Watches normally check hourly unless you ask for another cadence. Faster fixed-interval checks slow down after two quiet hours; overnight they can slow further. Daily, weekly, and monthly schedules keep their calendar cadence. Watches are periodic checks, not a continuous live feed.
-- Daily, weekly, and chosen-day routines keep the same local time across daylight-saving changes.
-- Future runs still need the creator's chat membership, app access, and any required usage allowance or credits. A task being scheduled does not guarantee that every later run can complete.
-- If a run is blocked because today's free browser time or web searches ran out, it can try once more after the allowance renews at midnight UTC. If that would be overnight for you, it waits until 7 a.m. your time.
-- A schedule set up before November 5, 2026 can't post in another chat or call you. Ask for it again.
 
 ## Troubleshooting
 
@@ -255,8 +398,14 @@ The shape may not have scheduled it. Ask it to confirm the reminder, and include
 
 ### A reminder or watch stopped posting
 
-Check whether its chat is in **Settings** → **Archive**. Restore the chat to resume its watches and scheduled checks.
+Check whether its chat is in **Settings** → **Archive**. Select **Unarchive** to resume its reminders, watches and scheduled checks. Then look for **· Paused** in **Tasks**, and for a message in the chat saying the shape paused or ended it.
 
 ### Tasks won't load
 
 Select **Retry** on the Tasks page. If the problem continues, tell us in [Help](/feedback).
+
+## Related
+
+- [Hooks](/hooks): start work when a message or an app event arrives, instead of on a clock.
+- [Phone calls](/phone-calls#schedule-a-call): have a reminder call you, or schedule a call.
+- [What needs your OK](/you-are-in-charge): what a shape does on its own and what waits for you.

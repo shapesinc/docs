@@ -31,6 +31,7 @@ KEEP_OLD_NAME = re.compile("|".join((
     r"enable \*\*shapes\.inc\*\* under", r"and \*\*shapes\.inc\*\* under Screen", r"Mac app’s shapes\.inc menu",
     r"“Logging into shapes\.inc”", r"shapes\.inc Browser", r"Set up shapes\.inc", r"Move shapes\.inc to",
     r"links now use \*\*shapes\.inc\*\*", r"Open chats at shapes\.inc", r"now open at \*\*shapes\.inc\*\*", r"chats moved to shapes\.inc",
+    r"Signed out on shapes\.inc, the homepage",
 )))
 # Releases created on or before this day keep the links they were published with,
 # so re-running this script never rewrites past release notes.
@@ -41,8 +42,8 @@ PREVIOUS_APP_PATHS = ("/premium", "/agents", "/mcp")
 
 # Guides that explain each release, shown under it. Add a line when a release ships.
 GUIDES = {
-    "2026-12-13-account-hooks": [("Use a hook across chats", "/hooks#use-a-hook-across-chats"), ("Phone call costs", "/phone-calls#limits"), ("Today's allowances", "/credits#see-todays-allowances")],
-    "2026-12-13-chat-folders": [("Connected app examples", "/connected-apps#try-an-example"), ("Personal designs", "/personalization#try-a-personal-design"), ("Examples to try", "/personalization#pick-a-look-to-try"), ("Folders and pins", "/sidebar-organization"), ("Pin a widget as an app", "/multiplayer-activities#pin-a-widget-as-an-app"), ("Search your chats", "/sidebar-organization#search-your-chats"), ("Who can read a chat", "/sidebar-organization#who-can-read-a-chat"), ("Chat icons", "/sidebar-organization#chat-icons"), ("Review messages", "/tasks#review-messages-for-missed-requests"), ("Widget templates", "/multiplayer-activities#make-a-private-widget"), ("Start a chat", "/create-a-chat"), ("Reply suggestions", "/personalization#chats-shapes"), ("Make a shape", "/how-to-make-a-shape"), ("Review what a shape learned", "/how-to-make-a-shape#learn-in-the-chat"), ("Activity and permissions", "/chat-and-agent-modes#review-your-activity-and-permissions"), ("Draw a sketch", "/files-and-attachments#draw-a-sketch"), ("Keep a private page in Library", "/files-and-attachments#keep-a-private-page-in-library"), ("Refresh a Knowledge entry", "/how-to-make-a-shape#refresh-a-knowledge-entry-from-a-web-page"), ("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay"), ("Switch engines in a chat", "/aienginecheatsheet#switch-engines-in-a-chat"), ("AI engine list", "/ai-engine-list"), ("Formless: what got better and what to expect", "/formless"), ("Switch accounts on a Mac", "/connect-your-computer#switch-accounts-on-a-mac"), ("Call intro", "/phone-calls#what-the-other-side-hears"), ("Help Me", "/feedback#get-help-in-help-me")],
+    "2026-12-13-account-hooks": [("Keep your AI working while you're away", "/run-more-ai"), ("Chrome in several chats", "/websites-and-purchases#use-chrome-in-several-chats-at-once"), ("When someone else asks", "/connect-your-computer#when-someone-else-asks"), ("Use a hook across chats", "/hooks#use-a-hook-across-chats"), ("Phone call costs", "/phone-calls#limits"), ("Today's allowances", "/credits#see-todays-allowances")],
+    "2026-12-13-chat-folders": [("Change your shape by talking to it", "/change-your-shape"), ("Connected app examples", "/connected-apps#try-an-example"), ("Personal designs", "/personalization#try-a-personal-design"), ("Examples to try", "/personalization#pick-a-look-to-try"), ("Folders and pins", "/sidebar-organization"), ("Pin a widget as an app", "/multiplayer-activities#pin-a-widget-as-an-app"), ("Search your chats", "/sidebar-organization#search-your-chats"), ("Who can read a chat", "/sidebar-organization#who-can-read-a-chat"), ("Chat icons", "/sidebar-organization#chat-icons"), ("Review messages", "/tasks#review-messages-for-missed-requests"), ("Widget templates", "/multiplayer-activities#make-a-private-widget"), ("Start a chat", "/create-a-chat"), ("Reply suggestions", "/personalization#chats-shapes"), ("Make a shape", "/how-to-make-a-shape"), ("Review what a shape learned", "/how-to-make-a-shape#learn-in-the-chat"), ("Activity and permissions", "/chat-and-agent-modes#review-your-activity-and-permissions"), ("Draw a sketch", "/files-and-attachments#draw-a-sketch"), ("Refresh a Knowledge entry", "/how-to-make-a-shape#refresh-a-knowledge-entry-from-a-web-page"), ("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay"), ("Switch engines in a chat", "/aienginecheatsheet#switch-engines-in-a-chat"), ("AI engine list", "/ai-engine-list"), ("Formless: what got better and what to expect", "/formless"), ("Switch accounts on a Mac", "/connect-your-computer#switch-accounts-on-a-mac"), ("Call intro", "/phone-calls#what-the-other-side-hears"), ("Help Me", "/feedback#get-help-in-help-me"), ("Post and pin in another chat", "/chat-and-agent-modes#post-in-another-chat"), ("See what a shape did", "/chat-and-agent-modes#see-what-a-shape-did"), ("Credits behind a reply", "/credits#personal-credits-per-reply"), ("Cloud browser", "/websites-and-purchases")],
     "2026-12-06-tv-control": [("Write a shape's soul", "/write-a-shape#write-the-soul"), ("What changed in the editor", "/how-to-make-a-shape#what-changed-in-the-editor"), ("Images in a chat", "/aienginecheatsheet#images-in-a-chat"), ("Change a shape's username", "/faq/how-do-i-edit-my-shapes-profile#change-a-shapes-username"), ("Soul history", "/faq/how-do-i-edit-my-shapes-personality#can-i-undo-a-change-or-go-back-to-an-earlier-soul"), ("Control your TV", "/connect-your-computer#control-your-tv"), ("Transfer a chat for everyone", "/sidebar-organization#transfer-a-chat-for-everyone"), ("Move from another app", "/move-from-another-app"), ("Pick a new shape's picture and name", "/faq/how-to-make-a-shape"), ("Generate picture", "/faq/how-do-i-edit-my-shapes-profile"), ("Attach a file", "/files-and-attachments#attach-a-file"), ("Personal credits per reply", "/credits#personal-credits-per-reply"), ("Reply suggestions", "/personalization"), ("Chat instructions", "/custominstructions-chats#teach-a-shape-how-to-reply-in-this-chat"), ("Invite an agent", "/ai-agents#invite-an-agent"), ("Personal thread replies", "/hooks#keep-replies-in-threads"), ("Thread settings", "/threads#keep-shape-replies-in-threads"), ("Find a setting", "/personalization#find-a-setting"), ("Blocked people", "/friends#see-who-you-blocked"), ("Public shape counts", "/friends#can-i-see-which-shapes-someone-owns"), ("Mention several shapes", "/multimessages#mention-several-shapes"), ("When one shape mentions another", "/multimessages#when-one-shape-mentions-another")],
     "2026-12-02-call-followups-and-task-completion": [("Hooks", "/hooks"), ("Schedule a call", "/phone-calls#schedule-a-call"), ("Stop a reply", "/chat-and-agent-modes#see-what-a-shape-did"), ("Tasks", "/tasks"), ("Call results", "/phone-calls#no-answer-busy-or-voicemail"), ("Mac app", "/apps#mac"), ("Windows app", "/apps#windows"), ("Copy message link", "/messageactionsmenu#copy-message-link"), ("Recover a computer connection", "/connect-your-computer#the-app-is-open-but-this-chat-says-offline"), ("Reconnect an app", "/connected-apps#an-app-says-needs-reconnecting-or-needs-permission"), ("Connect for this chat", "/connected-apps#share-an-app-with-a-chat"), ("Shapes in group chats", "/chat-and-agent-modes#what-shapes-do-in-a-chat"), ("Change what a task is for", "/tasks#change-what-a-task-is-for"), ("Connect your browser", "/websites-and-purchases#connect-your-browser")],
     "2026-11-25-no-modes-desktop-alerts": [('How chats work', '/chat-and-agent-modes#chat-agent-and-auto-are-gone'), ('Preset templates', '/custominstructions-chats#add-custom-chat-instructions'), ('Your coding agent', '/connect-your-computer#hand-coding-work-to-codex-or-claude-code'), ('Desktop alerts', '/notifications#mac-and-windows-app-alerts'), ('Replies to you', '/notifications#when-a-shape-answers-you'), ('Needs-you alerts', '/notifications#when-a-shape-is-waiting-on-you'), ('Notifications', '/notifications#reconnect-notifications-after-an-update'), ('Duplicate browser alerts', '/notifications#moving-from-the-previous-web-address'), ('Android app', '/apps#android'), ('Correct options', '/multiplayer-activities#correct-options-before-anyone-answers'), ('Choose an option', '/multiplayer-activities#choose-between-options'), ("Help Me", "/feedback#get-help-in-help-me"), ("Attach a file", "/files-and-attachments#attach-a-file"), ('Hand off a task', '/connect-your-computer#hand-off-a-task-someone-gave-you'), ('Offer answers', '/chat-and-agent-modes#interactive-answers')],
@@ -63,9 +64,19 @@ GUIDES = {
 
 # Keep the AI Engine guides together as the weekly release gains other links.
 december_13_guides = GUIDES["2026-12-13-chat-folders"]
+december_13_guides.extend([("Premium", "/premium-subscriptions"), ("Sponsored recommendations", "/sponsored-recommendations")])
+december_13_guides.append(("Start without a greeting", "/initialmessages"))
+december_13_guides.append(("Phone navigation", "/navigation#sidebar-and-bottom-tabs"))
+december_13_guides.append(("Active chats", "/sidebar-organization#see-which-chats-are-active"))
+december_13_guides.append(("Share your apps with a chat", "/connected-apps#let-everyone-in-a-chat-use-your-apps"))
+december_13_guides.append(("Crop your banner", "/faq/how-do-i-edit-my-profile#crop-your-banner"))
+december_13_guides.insert(
+    december_13_guides.index(("Review what a shape learned", "/how-to-make-a-shape#learn-in-the-chat")),
+    ("Your saved evals", "/evals"),
+)
 december_13_guides.insert(
     december_13_guides.index(("Switch engines in a chat", "/aienginecheatsheet#switch-engines-in-a-chat")) + 1,
-    ("Auto upgrade", "/aienginecheatsheet#automatic-upgrades"),
+    ("Free and paid replies", "/aienginecheatsheet#automatic-upgrades"),
 )
 december_13_guides.insert(
     december_13_guides.index(("Draw a sketch", "/files-and-attachments#draw-a-sketch")) + 1,
@@ -79,7 +90,7 @@ december_13_guides.append(("Find a prompt", "/commands-and-shortcuts#find-a-prom
 december_13_guides.append(("Community prompts", "/commands-and-shortcuts#community-prompts"))
 december_13_guides.append(("Find updates in the app", "/feedback#see-whats-new"))
 december_13_guides.append(("Running out of credits", "/credits#when-you-run-out"))
-december_13_guides.append(("Task lists", "/chat-and-agent-modes#see-what-a-shape-did"))
+december_13_guides.append(("Task lists and extra time for replies", "/chat-and-agent-modes#see-what-a-shape-did"))
 december_13_guides.append(("Send a follow-up", "/commands-and-shortcuts#send-a-follow-up-while-a-shape-works"))
 december_13_guides.insert(
     december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
@@ -110,10 +121,6 @@ december_13_guides.insert(
     ("Contacts", "/friends#find-a-friend-or-contact"),
 )
 december_13_guides.insert(
-    december_13_guides.index(("Search your chats", "/sidebar-organization#search-your-chats")) + 1,
-    ("Find files in Library", "/files-and-attachments#find-a-file-in-library"),
-)
-december_13_guides.insert(
     december_13_guides.index(("Contacts", "/friends#find-a-friend-or-contact")) + 1,
     ("Hangout cards", "/friends#share-a-hangout-card"),
 )
@@ -127,19 +134,20 @@ december_13_guides.insert(
 )
 december_13_guides.append(("Rewind to here", "/messageactionsmenu#rewind-to-here"))
 december_13_guides.append(("Fork a chat", "/fork"))
+december_13_guides.append(("Group votes", "/multiplayer-activities#choose-between-options"))
 december_13_guides.insert(
     december_13_guides.index(("Checkout", "/websites-and-purchases#how-a-shape-picks-the-way-to-pay")),
     ("Connect your browser", "/websites-and-purchases#connect-your-browser"),
 )
 
 december_13_guides.insert(
-    december_13_guides.index(("Who can read a chat", "/sidebar-organization#who-can-read-a-chat")) + 1,
-    ("Website chat", "/sidebar-organization#put-a-chat-link-on-your-website"),
+    december_13_guides.index(("Start a chat", "/create-a-chat")) + 1,
+    ("Switch chats during a call", "/voicecalls#switch-chats-during-a-call"),
 )
 
 december_13_guides.insert(
     december_13_guides.index(("Start a chat", "/create-a-chat")) + 1,
-    ("Switch chats during a call", "/voicecalls#switch-chats-during-a-call"),
+    ("Invite friends", "/create-a-chat#4-add-people-or-more-shapes"),
 )
 
 coding_guide_index = december_13_guides.index(
@@ -152,6 +160,7 @@ december_13_guides[coding_guide_index:coding_guide_index] = [
 ]
 
 december_13_guides.extend([
+    ("Manage memories", "/memory#manage-memories"),
     ("Download your data", "/faq/can-i-export-or-back-up-my-data"),
     ("Import personal memories", "/move-from-another-app#import-personal-memories"),
 ])
@@ -176,6 +185,20 @@ december_13_guides[permission_guide_index:permission_guide_index + 1] = [
 december_13_guides.extend([
     ("Check a WhatsApp conversation", "/shapeskills#check-a-whatsapp-conversation"),
     ("Skill directory", "/skills-directory"),
+    ("Chat moderation settings", "/moderation#chat-wide-settings"),
+])
+december_13_guides.extend([
+    ("Use shapesSI offline", "/apps#use-shapessi-offline"),
+    ("Watches", "/tasks#keep-an-eye-out"),
+    ("Build an app", "/get-the-most-out-of-shapes-inc#build-an-app-or-a-website"),
+    ("Sign up with a code", "/make-or-recover-account"),
+    ("Assign a browser task", "/websites-and-purchases#assign-a-browser-task"),
+    ("Filter the chat list", "/sidebar-organization#filter-the-list"),
+])
+
+december_13_guides.extend([
+    ("Recent messages", "/memory#recent-messages-by-plan"),
+    ("Convert a voice draft to text", "/faq/how-do-i-use-voice-messages"),
 ])
 
 # Published title anchors remain valid when release headlines are shortened.
@@ -198,6 +221,27 @@ TITLE_ANCHORS = {
     "2026-10-18": "buy-with-link-watch-the-browser-and-let-shapes-run-the-chat",
     "2026-10-11": "polls-and-quizzes-in-chat-shared-apps-and-your-own-ai-agent",
     "2026-10-04": "a-new-shapes-inc-and-where-everything-went",
+}
+
+
+# Titles used between the December 10 reorganization and the December 17 rewrite.
+EARLIER_TITLE_ANCHORS = {
+    "2026-12-13-account-hooks": "set-a-hook-once-for-all-your-chats",
+    "2026-12-06-tv-control": "make-a-shape-your-own",
+    "2026-12-02-call-followups-and-task-completion": "give-your-shapes-instructions-that-stick",
+    "2026-11-25-no-modes-desktop-alerts": "talk-and-get-things-done-without-switching-modes",
+    "2026-11-22-coding-tasks-mac-apps-transcripts": "follow-coding-work-and-keep-using-your-mac",
+    "2026-11-18-computer-setup-watches": "connect-your-computer-and-pick-up-the-task",
+    "2026-11-15-windows-app-browser-read-only": "bring-your-pc-and-browser-into-the-chat",
+    "2026-11-08-email-texting-routines": "put-email-and-recurring-work-in-your-chat",
+    "2026-11-01-call-tod-mac-app-archive": "call-tod-and-keep-going-in-the-chat",
+    "2026-10-30-texting": "keep-the-conversation-going-in-messages",
+    "2026-10-30": "pick-up-decisions-you-made-months-ago",
+    "2026-10-27": "reply-and-react-with-a-hold-or-a-swipe",
+    "2026-10-24": "go-from-a-shortlist-to-a-confirmed-order",
+    "2026-10-18": "follow-a-purchase-from-browsing-to-approval",
+    "2026-10-11": "make-decisions-without-leaving-the-chat",
+    "2026-10-04": "start-a-chat-and-do-things-together",
 }
 
 
@@ -296,6 +340,45 @@ def to_mdx(body, release_id):
     return "\n".join(out)
 
 
+# Keep links to renamed sections next to the heading inside the update.
+PREVIOUS_SECTION_IDS = {
+    "2026-12-13-chat-folders-start-with-what-you-need-without-a-greeting-first":
+        "2026-12-13-chat-folders-shapes-wait-for-you-to-start",
+    "2026-12-13-chat-folders-describe-how-you-want-the-app-to-look":
+        "2026-12-13-chat-folders-start-with-a-feeling",
+    "2026-12-13-chat-folders-preview-a-design-before-you-keep-it":
+        "2026-12-13-chat-folders-try-it-on",
+    "2026-12-13-chat-folders-ask-the-group-is-gone-from-personal-cards":
+        "2026-12-13-chat-folders-choose-together",
+    "2026-12-13-account-hooks-set-a-rule-once-for-every-chat":
+        "2026-12-13-account-hooks-use-a-hook-across-chats",
+    "2026-12-13-chat-folders-say-who-can-see-what":
+        "2026-12-13-chat-folders-review-your-activity-and-permissions",
+    "2026-12-13-chat-folders-get-an-answer-from-whatsapp":
+        "2026-12-13-chat-folders-check-plans-on-whatsapp",
+    "2026-12-13-chat-folders-clearer-tasks-and-reminder-undo":
+        "2026-12-13-chat-folders-clearer-tasks-activity-and-reminder-undo",
+    "2026-12-06-tv-control-get-the-whole-job-done":
+        "2026-12-06-tv-control-requests-that-reach-the-right-result",
+    "2026-12-06-tv-control-close-your-laptop-and-the-work-continues":
+        "2026-12-06-tv-control-a-connected-computer-that-keeps-working",
+    "2026-12-06-tv-control-write-a-shape-s-whole-personality-in-one-place":
+        "2026-12-06-tv-control-get-the-voice-and-personality-right",
+    "2026-12-13-account-hooks-hidden-for-now":
+        ("2026-12-13-chat-folders-find-a-file-a-shape-made", "2026-12-13-chat-folders-keep-a-private-page-in-library"),
+    "2026-12-13-chat-folders-find-a-memory-in-one-list":
+        "2026-12-13-chat-folders-browse-memories-as-files",
+    "2026-12-13-chat-folders-more-time-for-research":
+        "2026-12-13-chat-folders-more-time-for-a-long-document-comparison",
+    "2026-12-13-chat-folders-check-the-next-reply-with-evals":
+        "2026-12-13-chat-folders-evals-for-personal-superintelligence",
+    "2026-10-24-buy-something-or-book-a-trip":
+        "2026-10-24-compare-options-with-your-people",
+    "2026-11-22-coding-tasks-mac-apps-transcripts-open-chats-at-shapes-inc":
+        "2026-11-22-coding-tasks-mac-apps-transcripts-open-chats-at-shapessi",
+}
+
+
 def release_body_to_mdx(body, release_id):
     """Give sections stable IDs without reusing historical page-wide anchors."""
     lines = []
@@ -310,7 +393,11 @@ def release_body_to_mdx(body, release_id):
             slug = re.sub(r"[^\w]+", "-", title.lower()).strip("-")
             counts[slug] = counts.get(slug, 0) + 1
             suffix = f"-{counts[slug]}" if counts[slug] > 1 else ""
-            line = f'<h{level} id="{release_id}-{slug}{suffix}">{title}</h{level}>'
+            section_id = f"{release_id}-{slug}{suffix}"
+            previous = PREVIOUS_SECTION_IDS.get(section_id, ())
+            for previous_id in (previous,) if isinstance(previous, str) else previous:
+                lines.append(f'<span id="{previous_id}" className="whats-new-anchor" />')
+            line = f'<h{level} id="{section_id}">{title}</h{level}>'
         lines.append(line)
     return "\n".join(lines)
 
@@ -332,8 +419,9 @@ def main():
         guides = GUIDES.get(r["id"], [])
         guide_list = "\n".join(f"- [{name}]({href})" for name, href in guides)
         tail = f'\n\n<div className="whats-new-guides">\n\n**Explore these features**\n\n{guide_list}\n\n</div>' if guides else ""
-        previous_anchor = TITLE_ANCHORS.get(r["id"])
-        alias = f'<span id="{previous_anchor}" className="whats-new-anchor" />\n\n' if previous_anchor and previous_anchor != title_anchor(r["title"]) else ""
+        previous_anchors = [a for a in (TITLE_ANCHORS.get(r["id"]), EARLIER_TITLE_ANCHORS.get(r["id"])) if a and a != title_anchor(r["title"])]
+        alias = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in previous_anchors)
+        alias = alias + "\n" if alias else ""
         section_aliases = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in SECTION_ANCHORS.get(r["id"], []))
         description = to_mdx(r["description"], r["id"])
         summary = f'\n\n<div className="whats-new-summary">\n\n{description}\n\n</div>' if description else ""

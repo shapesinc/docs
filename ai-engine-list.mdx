@@ -7,7 +7,7 @@ keywords: ["AI engine list", "all engines", "which engines", "free engines", "pr
 
 import { EngineList } from "/snippets/engine-list.jsx";
 
-This page lists every AI engine on shapesSI, live from the same catalog the engine picker uses. It changes on its own as engines are added, change price, or fail their health checks. We only offer engines at the frontier: each one is less than three months old, passes our test of real tasks, and scores at least 55% as high as the best engine. So any engine here can chat and do tasks. See [What an engine needs to stay](/faq/why-did-my-ai-engine-disappear#what-an-engine-needs-to-stay).
+See every AI engine your shapes can run on, what a reply costs and which ones are free. The list is live, from the same catalog the engine picker uses. It changes as engines are added, change price, or fail their health checks. We only offer engines at the frontier: each one is less than three months old, passes our test of real tasks, and scores at least 55% as high as the best engine. So any engine here can chat and do tasks. See [What an engine needs to stay](/faq/why-did-my-ai-engine-disappear#what-an-engine-needs-to-stay).
 
 - **Cost:** **Free** means the AI Engine itself uses no credits. For a premium AI Engine, the number estimates the credits for a typical reply.
 - **Can:** what the engine passed in shapesSI's checks. **Images** understands images, **Thinks** thinks before replying, **Actions** takes actions.
@@ -38,11 +38,11 @@ shapesSI sends every engine short test replies on a schedule. An engine that fai
 - **The provider is returning errors:** its servers fail the test reply.
 - **The provider is rate-limiting:** it's turning away requests because it's busy.
 - **Not answering in time:** the test reply doesn't finish in time.
-- **The provider stopped serving it:** the engine is no longer offered.
+- **The provider stopped serving it:** the engine is no longer offered. When it leaves the list, chats set to it move to a current engine on their own.
 - **Doesn't answer a normal chat message:** the engine is built for another job, such as pulling data out of text.
 - **Failed only some test replies:** it answers some of the time. An engine has to pass every test reply.
 
-shapesSI can't fix an engine on the provider's side. Pick another engine while it's Unstable; your chat keeps its history.
+While an engine is Unstable, pick another one for the chat; your chat keeps its history. A reply that fails on its engine is [retried on another](/aienginecheatsheet#fallback-engine) that isn't pricier. The fix has to come from the provider's side, and the label clears on its own once the engine passes.
 
 ## Related
 

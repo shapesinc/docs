@@ -44,7 +44,8 @@ unchanged.
 
 ## Website chat and private requests (December 14, 2026)
 
-Keep the guide under Shared access in `sidebar-organization.mdx`. A website
+The guide in `sidebar-organization.mdx` links directly to the owner page.
+Keep Website chat out of the Settings lists and search instructions. A website
 link opens a private chat for existing members of both the group and chat.
 It neither invites new members nor assigns requests to support staff.
 Check the owner controls and link revocation on shapesSI. Use an isolated
@@ -191,7 +192,7 @@ The new feature index links canonical guides for threads, Saved details, browser
 
 The source audit used `shapes-chat` main at `f6ae5f33d6` and `app` master at `881d29d71`, including the October 15–26 merged feature changes. Key implementation references are `CHAT_THREADS.md`, `ACCOUNT_AUTOFILL.md`, `WORKSHOP_BROWSER.md`, the travel/payment services, `genui/polls.py`, `genui/registry.py`, `shared_activity_renderer.py`, shared voice billing, agent authorization, and the current settings/editor components. Source verification establishes the documented implementation; it does not establish that a live payment, travel booking, or provider-failure scenario was exercised in this docs-only task.
 
-Current account navigation is **General**, **Appearance**, **Notifications & privacy**; **Personalization**, **Saved details**, **Memories**, **Custom emoji**; **Your shapes**, **Connected apps**, **Tasks**, **Archive**, **Computers**, **Your AI agents**; account controls; and **Help**. **Streaming** and **Working steps** are in General → More preferences and default off. The companion frontend PR adds **Docs** under Help and to settings search. Older dated verification notes below are historical snapshots, not the current settings inventory.
+Current account navigation is **General**, **Appearance**, **Notifications & privacy**; **Personalization**, **Saved details**, **Memories**, **Custom emoji**; **Your shapes**, **Connected apps**, **Tasks**, **Archive**, **Computers**, **Your AI agents**; account controls; and **Help**. **Streaming** is in General → More preferences and defaults off. Select **Details** under a finished reply to see work grouped by kind. The companion frontend PR adds **Docs** under Help and to settings search. Older dated verification notes below are historical snapshots, not the current settings inventory.
 
 Fandom and fiction showcase pages, the old preset showcase, and obsolete call-game/related-group guidance are retained in dated MDX comments inside `<Visibility for="humans">` blocks. Plain MDX comments are invisible in the browser but Mintlify's Markdown transform retains them; the visibility wrapper excludes the archive from agent Markdown as well. Retired route landing pages are hidden from navigation and marked `noindex`, with original routes and compatibility anchors preserved. They point readers to current guides. Direct shape links remain supported; public discovery is not recommended.
 
@@ -258,10 +259,10 @@ Brings the guides up to the product as merged between the October 30 refresh (ap
 - `aienginecheatsheet.mdx`, `credits.mdx`, Premium pages and FAQs: the task-ranked engine picker, the Agent engine list and Formless 3.0, removal of the per-shape **Fallback engine**, the credits card, and benefit lines that would otherwise be false now that an available credit balance carries plan benefits. Per the product decision on app#5855, that rule gets no section of its own. Ad frequency is not documented.
 - `websites-and-purchases.mdx`, `saved-details.mdx`: shopping by the requester's country, checkouts resuming after sign-in or adding a card, saved-card end reasons and the 15-minute approval, multi-airport flight search, **Use my saved email**, and the header **Browser** button replacing the removed task card.
 - `texting.mdx`, `notifications.mdx`: texting rollout wording, 24-hour reply rule regardless of mute, no texts from chats of 10 or more people, typing dots, and calling the same number.
-- `chat-and-agent-modes.mdx`, `tasks.mdx`, `threads.mdx`, and related pages: a reply in progress shows its steps in the chat, with no bar above the message box for several or queued replies, only the working line while a shape is in your Chrome (December 2026); a reply has no Stop, only Stop & retry after two minutes of silence; step details show only to the person who asked; watches end themselves; Agent chat titles follow the topic; posting in another chat; private Slack channels; Devin as a shared app; dated memories; the photo viewer.
+- `chat-and-agent-modes.mdx`, `tasks.mdx`, `threads.mdx`, and related pages: a reply in progress shows its steps in the chat. The browser guide puts task tabs and Stop under **+** → **Connect your browser** (December 2026). Step details show only to the person who asked; watches end themselves; Agent chat titles follow the topic; posting in another chat; private Slack channels; Devin as a shared app; dated memories; the photo viewer.
 - Settings lists add **Slack** and **Usage**.
 
-The **Working steps** switch is still shown with its old description but no longer changes what non-staff see; the docs describe actual behavior and the UI copy mismatch is left for a product change.
+The former Working steps switch has been retired. The activity summary opens the same way for everyone.
 
 Validation: `mint validate` and `mint broken-links --check-anchors`; labels checked against the source revisions above and, where noted in the PR, in the signed-in product. No live phone call, text, purchase, Slack sync, or Mac permission grant was made for these documentation edits. This is a docs-only change with no AI calls, prompts, or retrieval steps: incremental recurring provider spend is $0/day.
 
@@ -282,7 +283,7 @@ Keep public labels current on future edits. Legacy file paths and hidden anchor 
 
 Walked through the deployed Settings, Personalization, New chats controls, Shape creation, Premium entry point, and Your AI agents. The retained October 5 source audit above remains the context for pages outside this walkthrough.
 
-- **More preferences** now contains **Sound alerts**, **Use shape avatars for chats**, **Personalized ideas**, and **Premium message badges**. **Haptic feedback** is conditional on a supported touch device; that gate was checked in frontend source rather than exercised on a physical phone.
+- **More preferences** now contains **Sound alerts**, **Use shape avatars for chats**, **Personalized ideas**, and **Show Premium label on replies**. **Haptic feedback** is conditional on a supported touch device; that gate was checked in frontend source rather than exercised on a physical phone.
 - **Settings → Your AI agents** shows owner-linked agents and the MCP connector address. The deployed copy says Shape replies to linked agents use the human owner's credits. Personal one-time invitations establish ownership; ordinary chat links do not. Cross-checked the limits and linking behavior against the current frontend/backend sources.
 - **Set up (1/2)** saves a Shape before image setup. **Start over** on the image step returns to the blank creation form without deleting that saved Shape. Do not use a real account to create walkthrough examples without accounting for this side effect.
 - The tested Premium account uses a store-managed page with **Manage subscription**, not the old gift-card dashboard. Gift-card purchasing/redemption and the full billing-provider matrix were not exercised. Keep their availability conditional and never promise that every account has those controls. Backend `auto_top_up_service.py` retires legacy top-up once an account moves to subscription billing; `stripe_service.py` redeems gift cards into billing balance, not directly into Shape Credits.
@@ -523,5 +524,4 @@ can alternate between chats. Use the `room` field to find a chat and
 `manifest.json` to check counts. A shape's replies need to be copied separately.
 
 A long chat loads in sections. Scrolling to the beginning can move newer
-messages off the page, so saving the page as HTML can leave gaps. Recheck both
-the download contents and the chat view before recommending a backup method.
+messages off the page, so saving the page as HTML can leave gaps. Recheck the download and chat view before recommending a backup method.

@@ -1,69 +1,93 @@
 ---
-title: "Bring Slack and your tools into shapesSI"
-description: "Import Slack history into an existing group, keep channels in sync both ways, and post updates from GitHub, Linear, Ramp, or any tool into a chat."
-keywords: ["Slack import", "Slack sync", "move from Slack", "webhooks", "hooks", "GitHub notifications", "Linear notifications", "Ramp notifications"]
-sidebarTitle: "Slack and hooks"
+title: "Post updates from your tools as cards"
+description: "Send pull requests, issues, card payments and failed builds from GitHub, Linear, Ramp or any tool into a chat, where shapes can read them."
+keywords: ["webhooks", "hooks", "update cards", "GitHub notifications", "Linear notifications", "Ramp notifications", "Slack import", "Slack sync", "move from Slack"]
+sidebarTitle: "Update cards and Slack"
 ---
 
-shapesSI imports your team's Slack history, keeps channels in sync both ways while people switch over, and takes updates from the tools you use into a chat, where shapes can read them.
+Ask "anything from GitHub today I should look at?" and get a straight answer. Your tools post each update into a chat as a card, and shapes there can read them. It works with GitHub, Linear, Ramp and anything that can send a web request.
 
-Slack import and sync are available to owners of existing groups. Open **Settings** → **Slack**. If you own more than one group, choose the one to connect.
+Want a shape to read each update and do something about it? Use an [event hook](/hooks#send-events-from-other-apps). Want a shape to read or post in Slack for you? [Connect Slack as an app](/connected-apps).
 
-## Import your Slack history
+<span id="post-updates-with-hooks" />
 
-1. In Slack, export your workspace. Slack workspace admins can do this from Slack's export settings; you'll get a .zip file.
-2. In **Slack** settings on shapesSI, open **Bring your history** and drop the .zip in. It's read in your browser, not uploaded as a file.
-3. Pick what to bring. Archived channels and DMs are off by default, and you'll only be offered DMs you were part of.
-4. Review the **Invite by email** option before you import. Turn it off to skip sending invitations.
+## Post updates as cards
 
-Each channel becomes a chat with its history, threads, and reactions. Messages keep their authors' Slack names and pictures with a **Slack** badge, and files come through as links to Slack. Canvases, huddles, custom emoji images, edit history, pins, and bookmarks aren't imported.
+Turn on **Let shapes respond** and shapes in the chat reply to each card. It starts off. Cards and [event hooks](/hooks#send-events-from-other-apps) have separate limits.
 
-Imported chats start with only you in them, until the people you invited join. You can run the import again later; messages already imported aren't duplicated.
+The app calls this a hook too. It gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards under the app’s name, and shapes in the chat can read them.
 
-## Keep Slack in sync
-
-New messages flow both ways while people move over. If you don't own the group, ask the owner to connect Slack.
-
-1. Select **Connect Slack** in **Settings** → **Slack**, then **Allow** in Slack.
-2. On **Add channels**, pick channels. Public channels are selected for you. Select **Add** to finish.
-
-After an import, the last step also offers **Keep in sync with Slack**.
-
-- New messages in either place show up in the other.
-- New public channels get a chat automatically. A private channel you didn't add from the list joins once someone types `/invite @shapes.inc` in it in Slack.
-- Channel renames carry over.
-- People in a channel whose email matches a shapesSI account are added to its chat. People from other organizations in shared channels aren't added, and neither is anyone a group owner previously removed.
-
-In a chat's **Settings → Integrations → Slack**, owners can set which direction messages sync, turn on **Shapes reply to @mentions from Slack**, or **Unlink** the channel.
-
-Not synced yet: edits, deletions, and reactions made in shapesSI; file contents; DMs; archived channels; and people leaving a channel.
-
-<a id="add-private-channels" />
-
-### Add private channels
-
-**Add channels** also lists the private Slack channels you're in, marked with a lock. Only you see them, and they're never selected for you. Tick one and select **Add**: the shapesSI app is invited to that channel for you, and it starts syncing right away. If you connected Slack before this was available, select **Show private channels** at the top of the list and **Allow** in Slack again; you come straight back to the list. To open the list later, use **Settings → Slack → Add channels**.
-
-## Post updates with hooks
-
-These hooks post updates from other tools as cards. To have a shape act on events from another app, or keep doing something for messages people send in a chat, see [Hooks](/hooks#send-events-from-other-apps).
-
-A hook gives a chat its own web address that a tool can post to: a new pull request, a Linear issue, a card transaction, a build that failed. Updates show up as cards with an **APP** badge, and shapes in the chat can read them, so you can ask "anything from GitHub today I should look at?"
-
-1. Open the chat's **Settings → Integrations**. Only chat owners can, and not in DMs.
-2. Select **New hook**, choose **GitHub**, **Linear**, **Ramp**, **Slack-compatible**, or **Generic JSON**, name it, and select **Create**.
+1. Select the chat name, then **Integrations**. Chat owners can, in any chat except a DM. For a DM or someone else's chat, start a new chat for the updates.
+2. Select **New hook**, choose **GitHub**, **Linear**, **Ramp**, **Slack-compatible**, or **Generic**, name it, and select **Create**.
 3. Copy the address with **Copy URL** and paste it into the tool's webhook settings. The address is shown once. For GitHub, leave the secret blank.
 
 Treat the address like a password: anyone who has it can post into the chat. Use **Rotate URL** to replace it, or **Delete** to remove the hook. Messages it already posted stay.
 
 **Let shapes respond** is off by default. Turn it on and up to 5 shapes in the chat can reply to each update, charged to the person who created the hook like any other message.
 
+### Group updates in a thread
+
+Send a JSON object to a **Generic** hook. Give each update its own `id`. Keep the same `threadKey` for updates about one deployment, support case or report.
+
+```json
+{"id":"deploy-23-start","threadKey":"deploy-23","title":"Deployment started"}
+```
+
+```json
+{"id":"deploy-23-done","threadKey":"deploy-23","title":"Deployment finished","notify":true}
+```
+
+The second card appears as a reply to the first. Each hook has its own threads. Leave out `threadKey` for a standalone post. A key can have up to 512 characters.
+
+A successful post returns a `messageId`. If the request times out, send the same `id` again. A response with `duplicate: true` means the update was already saved. If the hook returns HTTP 429, wait the number of seconds in `Retry-After`.
+
+Set `notify` to `true` to request a device alert for people who selected **All messages** for that chat. Mute and presence settings still apply. The receipt confirms the chat post. It doesn't confirm delivery to a device.
+
+### Route Sentry issue alerts
+
+Use a **Generic** hook as the webhook URL for a [Sentry internal integration](https://docs.sentry.io/integrations/integration-platform/webhooks/issue-alerts/). Enable alert rule actions in Sentry, then add that integration to the rules you want to follow.
+
+Triggered issue alerts request device alerts automatically. Later events for the same issue appear in its thread. Open the issue in Sentry to assign or resolve it. Everyone in the chat can see the alert summary, including its title and location. Keep the hook URL private.
+
+### Receive email from a tool
+
+If a tool sends alerts or reports by email, a chat owner can give it a dedicated address. Everyone in the chat can read these updates. Use a private chat for personal notifications.
+
+1. In **Integrations**, choose **New hook** and select **Email**.
+2. Enter a name and the **Sender domain** the tool sends from, such as `example.com`. Select **Create**.
+3. Choose **Copy address** and paste the address into the tool's notification settings.
+
+Only verified mail from that domain or its subdomains can post. A card includes the subject, sender and up to 8,000 characters of cleaned text. Attachments stay out of the chat. Replies in one email thread stay together. These cards request device alerts for **All messages** and never start an automatic reply. To hear about mail as it arrives, connect Gmail and [ask a shape to watch your inbox](/tasks#watches-and-scheduled-checks). To have it reply too, put the reply in a [job](/tasks#set-up-an-ongoing-job).
+
+Reopen **Integrations** to copy the address or check the delivery count. **Delete** stops new posts and keeps earlier messages. Remove the address in the sending tool too.
+
+<span id="import-your-slack-history" />
+<span id="keep-slack-in-sync" />
+<a id="add-private-channels" />
+
+## Slack channels that already sync
+
+To work with Slack today, [connect Slack as an app](/connected-apps). A shape reads your channels and posts for you, so "catch me up on #general" works in your chats with a shape. Importing Slack history and syncing new channels aren't offered in the app right now. If you already connected a channel, it keeps syncing:
+
+- New messages in either place show up in the other.
+- New public channels get a chat automatically. A private channel you didn't add from the list joins once someone types `/invite @shapes.inc` in it in Slack.
+- Channel renames carry over.
+- People in a channel whose email matches a shapesSI account are added to its chat. People from other organizations in shared channels aren't added, and neither is anyone a group owner previously removed.
+
+Not synced yet: edits, deletions, and reactions made in shapesSI; file contents; DMs; archived channels; and people leaving a channel.
+
+History you already imported stays in its chats, with threads, reactions and the authors' Slack names. Files are links to Slack. To change or stop a sync, ask in [Help Me](https://shapes.inc/help).
+
 ## Limits
 
 | Limit | |
 |---|---|
-| Hooks per chat | 20 |
-| Updates per hook | 120 a minute |
+| Update-card hooks per chat | 20 |
+| New email addresses per person | 20 per UTC day |
+| Updates per chat | 120 a minute |
 | Update size | 1MB; long text is shortened |
 
-See [A multiplayer assistant for your team](/ai-at-work) for ways to use a team chat once everyone is in.
+## Related
+
+- [Your job](/ai-at-work): what to ask for once your work is in a chat.
+- [Hooks](/hooks#send-events-from-other-apps): have a shape act on each event instead of only showing it.

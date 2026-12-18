@@ -1,24 +1,33 @@
 ---
 title: "Connected apps"
-description: "Connect Gmail, Google Calendar, Notion, Google Drive, and more, then control what shapes can do with them for you and your teammates."
-keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive", "multiple accounts", "read-only", "send email", "Shared access", "Permissions", "Limits", "Computer files", "MCP", "Check before replying", "Agent chats", "multiplayer assistant"]
+description: "Let a shape read your email, calendar and files so it can find things, draft replies and keep watch. You choose what it can change."
+keywords: ["connected apps", "Gmail", "Google Calendar", "Notion", "Google Drive", "multiple accounts", "read-only", "send email", "Shared access", "share with everyone", "Permissions", "Limits", "Computer files", "MCP", "Check before replying", "Agent chats"]
 sidebarTitle: "Connected apps"
 ---
 
-A shape works with your connected apps when you ask: the calendar that shows when you're free, the doc with the venue quotes, the email thread with the landlord. It checks, finds, and drafts things for the group, so you don't copy them into the chat.
+A shape reads and works in the apps you connect: the email from your kid's school, the calendar that says you're free Thursday, the doc with the numbers. It finds the thing, drafts the reply and sends it when you say so, and you don't copy anything into the chat.
 
-Personal connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), including later runs of watches or tasks you authorized. A clear request can authorize an action, such as sending a specific message; the shape asks when important details are missing or a service requires approval.
+Connecting means you sign in to an app once and choose what shapes may do there. You can disconnect it any time.
+
+Connect your email first. It's the fastest way for a shape to see what's going on with you, at work and outside it, and you can make it [read-only](#make-an-app-read-only). If you use Outlook, search for it in **Connected apps**: a shape can search, read and draft your email and events there. [Keeping an eye on your inbox](#let-a-shape-keep-an-eye-on-gmail-calendar-or-github) reads Gmail. For Outlook, ask for a schedule instead: "every morning at 8, tell me which Outlook emails need a reply."
+
+```text wrap
+Go through my email from the last two weeks and find everyone I still owe an answer. Draft each reply in my voice so I only have to read it and send it.
+```
+
+> **Sample answer:** You owe four people a reply. Priya has waited longest: she asked on the 3rd if the March dates work, and your calendar is clear. All four drafts are in your Gmail.
+
+Your connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), and for watches or tasks you set up. In a group chat, a shape can use your connected apps for a task someone else there asks for. It checks the request before it opens the app, and the answer before it posts. You can [limit that or turn it off](#review-or-change-shared-access).
+
+A clear request is the go-ahead, such as "email Sam that I'm running late." The shape asks when an important detail is missing or a service requires approval.
 
 ## Open Connected apps
 
-- Open **Settings** → **Connected apps**, or
-- In a chat, open the composer's **+** menu → **Connected apps**.
+- **On a phone:** tap the **Settings** tab, then **Connected apps**.
+- **On a computer:** select **Settings** in the sidebar, then **Connected apps**.
+- **In a chat:** select **+** beside the message box, then **Connected apps**.
 
-Both open the same page: a directory of every app you can connect.
-
-For personal WhatsApp, [ask a shape to check a conversation](/shapeskills#check-a-whatsapp-conversation) through your linked browser or computer. You won't find a personal WhatsApp sign-in in this directory.
-
-For a one-time check of Telegram, WhatsApp or Messages on Mac, [review selected messages in Tasks](/tasks#review-messages-for-missed-requests). This review stays on your device and doesn't connect an account or check for new messages.
+They all open the same page: a directory of every app you can connect.
 
 <Frame caption="Search Connected apps to find the service you need, then open it to review its capabilities and connect.">
   <img src="/images/october-2026/connected-app-search-20261027.jpg" alt="Connected apps search for Google showing Calendar, Drive, Docs, Sheets, Tasks, Photos, Classroom, Slides, and Meet with connection buttons" />
@@ -26,13 +35,22 @@ For a one-time check of Telegram, WhatsApp or Messages on Mac, [review selected 
 
 ## Connect an app
 
+Before you connect a work account, check that your employer allows it.
+
 1. Search for an app, or browse the sections: **Popular**, then categories such as Email & calendar, Docs & files, Tasks & projects, and Developers. Select **See all** to open a whole section.
 2. Select an app to see what shapes can do with it. Open **Examples** for sample requests.
-3. Select **Connect** followed by the app's name, for example **Connect Gmail**.
-4. Sign in to the app and allow every permission it asks for.
-5. Select **Done**.
+3. If you want shapes to look and never change anything, turn on **Read-only** now.
+4. Select **Connect** followed by the app's name, for example **Connect Gmail**.
+5. Sign in to the app and allow the permissions on its list. If you leave one out, the app shows **Needs permission**. With **Read-only** on, shapes can't send, create, change or delete anything, even though you allowed it here.
+6. Select **Done**.
 
 Use **All apps** and **Connected** at the top to switch between the full directory and the apps you've connected. An app you've connected shows **Connected**, or **Connected · 2 accounts** when it has more than one. **Shared access** shows which teammates can have shapes use your apps, and whose apps you can use. See [Let teammates use your apps](#let-teammates-use-your-apps).
+
+### Use your personal messages
+
+For personal WhatsApp, [ask a shape to check a conversation](/shapeskills#check-a-whatsapp-conversation) through your linked browser or computer. You won't find a personal WhatsApp sign-in in this directory.
+
+For a one-time check of Telegram, WhatsApp or Messages on Mac, [review selected messages in Tasks](/tasks#review-messages-for-missed-requests). This review stays on your device and doesn't connect an account or check for new messages.
 
 ### Try an example
 
@@ -51,7 +69,7 @@ Connect up to 10 accounts per app, for example a personal and a work Gmail.
 Shapes use the default account unless you name another one in the chat:
 
 ```text wrap
-Use my Work Gmail to find the caterer's last invoice.
+Use my Work Gmail to find my last three pay stubs.
 ```
 
 When a shape tells you which account it used, it refers to it by nickname, never by email.
@@ -63,14 +81,14 @@ Turn on **Read-only** for an app when you want shapes to look but never change a
 1. Open **Settings** → **Connected apps** and open the app.
 2. Turn on **Read-only**, for example on Gmail: "Shapes can read and search Gmail, but can't send, create, change or delete anything."
 
-The app then shows **Read-only** next to **Connected**. Shapes can still read, search, and download from it, but every send, create, change, and delete is refused before it runs, in every chat, including scheduled tasks and watches.
+The app then shows **Read-only** next to **Connected**. Shapes can still read, search, and download from it, but anything that would send, save a draft, create, change or delete is refused before it runs, in every chat, including scheduled tasks and watches.
 
 - It covers every account of that app, including accounts you add or reconnect later.
 - You can turn it on before you connect, so "connect my Gmail, but read-only" holds from the first sign-in.
 - Each Google app has its own switch, so Drive can be read-only while Calendar can still add events.
 - You can ask a shape instead: "make my Gmail and Calendar read-only." Only your own request turns it off again; a request it blocks, such as "email Sam", doesn't.
 - An app you [share with a chat](#share-an-app-with-a-chat) follows your setting for everyone using it there.
-- MCP servers, and apps connected through them, aren't covered.
+- [MCP servers](#find-more-apps) (a way to add an app that isn't listed), and apps connected through them, aren't covered.
 
 ## Use apps in a chat
 
@@ -80,7 +98,7 @@ Ask in plain words ("Check my calendar for Saturday and suggest two times"), or 
 - Each app shows whether it's **Connected**, **Not connected yet**, **Needs reconnecting**, or **Needs permission**.
 - If you mention an app in an empty message box, an example request is filled in. Type over it with your own request.
 
-App mentions are available in chats when you're signed in. They aren't offered in threads or in DMs between people.
+App mentions are available in chats when you're signed in. They aren't offered in threads or in DMs between people. In a thread, name the app in plain words, or ask in the main chat.
 
 ### Connect cards
 
@@ -90,39 +108,52 @@ If an app is missing a permission, the card says the app needs permission and sh
 
 ## Share an app with a chat
 
-Some work apps support a separate connection for a group: Linear, Notion, Jira, Asana, ClickUp, Airtable, Trello, Confluence, Monday, and Devin. When **Share with a chat…** is offered in an app's details, it connects an account for the selected chat. A chat's connect card may also offer **Connect for this chat**, alongside **Just for me** for the personal connection. Sharing lets eligible members use that account in the selected chat; it does not turn all your personal connections into shared accounts. Gmail, personal calendars, and GitHub do not support this sharing option.
+Some work apps support a separate connection for a group: Linear, Notion, Jira, Asana, ClickUp, Airtable, Trello, Confluence, Monday, and Devin. When **Share with a chat…** is offered in an app's details, it connects an account for the selected chat. A chat's connect card may also offer **Connect for this chat**, alongside **Just for me** for the personal connection. Sharing lets eligible members use that account in the selected chat; it does not turn all your personal connections into shared accounts. Gmail, personal calendars, and GitHub do not support this sharing option. For those, [let teammates use your apps](#let-teammates-use-your-apps) from your own connection.
 
 Shared connections appear under **Shared with chats** in Connected apps. The person who connected the account can use **Manage chats** to change where it is shared, or **Stop sharing everywhere** to disconnect that shared sign-in. Access depends on both the requester and the person sharing still having access to the chat, and on the connection remaining active. Sharing pauses in a chat if the person who connected the account leaves it.
 
 <a id="share-devin-with-a-chat" />
 
-### Share Devin with a chat
+### Start Devin from a chat
 
-In a chat, ask a shape to connect Devin and choose **Connect for this chat**. The sign-in page asks for a Devin API key; use a service-user key for your Devin organization. Everyone in the chat can then ask shapes to start Devin sessions, follow them, and search past ones on that connection. A few things to know before you share it:
+Devin is an AI agent that writes code on its own computer. In a chat, ask a shape to connect Devin and choose **Connect for this chat**. The sign-in page asks for a Devin API key; use a service-user key for your Devin organization. Everyone in the chat can then ask shapes to start Devin sessions, follow them, and search past ones on that connection. A few things to know before you share it:
 
+- A session starts only when a person in the chat asks for one. A scheduled run can check on sessions, and it offers a card when it wants to start another.
 - Sessions run on the Devin plan of the person who shared it, with no separate limit per member or per chat.
 - Members can see and continue any session that key can reach, not only ones started from this chat.
 - Only the person who shared it can change Devin's knowledge, playbooks, schedules, and other admin settings through shapes.
 
 ## Use apps together
 
-### Find a time for a study group
+### Ask one question across two apps
 
-1. Each person who wants their calendar checked connects their own calendar and asks the shape for their availability in the group chat. Others can type the times they are free.
-2. Ask the shape to compare the availability people have shared and suggest a time. Connecting your calendar does not let another member inspect it; the availability you post is visible in the chat.
-3. After the group chooses, one person can explicitly ask the shape to add the event to that person's connected calendar, naming the time and intended invitees. Check the created event and its details in the calendar; a suggested time or drafted invitation is not a saved event.
+The answer is often half in your email and half in your calendar.
+
+```text wrap
+Find my Denver flight in my email and check it against my calendar. What do I have to move? Don't change anything yet.
+```
+
+Then say which ones to move. The shape changes the events in your connected calendar. Check the events in the calendar afterward.
 
 ### Check what changed since you made the plan
 
-Your family agreed to meet at the hotel at noon. A new check-in email has arrived in your [connected Gmail](#connect-an-app).
+You planned to reach the hotel at noon. A new check-in email has arrived in your [connected Gmail](#connect-an-app).
 
 ```text wrap
-Does the hotel's latest email change our plan for Saturday? Just tell us when we can get in and where to leave our bags.
+Does the hotel's latest email change my plan for Saturday? Tell me when I can get in and where I can leave my bags.
 ```
 
-A shape can compare the email with the plan already in the chat. If the room opens at three and the desk holds bags from noon, everyone can still meet for lunch. If the email doesn't mention bags, ask the shape to draft a question for the hotel.
+A shape can compare the email with the plan already in the chat. If the room opens at three and the desk holds bags from noon, the plan still works. If the email doesn't mention bags, ask the shape to draft a question for the hotel.
 
-For sensitive mail, ask privately first. In a group, people can read the reply even if they can't open the email.
+In a group, people can read the reply even if they can't open the email. Ask about sensitive mail in a private chat.
+
+<span id="find-a-time-for-a-study-group" />
+
+### Find a time for a meeting
+
+1. Each person who wants their calendar checked connects their own calendar and asks the shape for their availability in the group chat. Others can type the times they are free.
+2. Ask the shape to compare the availability people have shared and suggest a time. Another member can't open your calendar, but a shape can use it for a task they ask for here. You can [limit that or turn it off](#review-or-change-shared-access).
+3. After the group chooses, one person can explicitly ask the shape to add the event to that person's connected calendar, naming the time and intended invitees. Check the created event and its details in the calendar; a suggested time or drafted invitation is not a saved event.
 
 ### Keep a project plan in a shared app
 
@@ -132,7 +163,7 @@ Ask the shape to put the summary and a link to the updated page in the chat so e
 
 ## Have a shape send email
 
-In any [chat](/chat-and-agent-modes), a shape sends real email from its own address, such as tod@shapesmail.com. You don't need to connect anything.
+In any [chat](/chat-and-agent-modes), a shape sends real email from its own address, such as tod@shapesmail.com. You don't need to connect anything or set anything up.
 
 - **To an address:** "email the hotel at frontdesk@example.com and ask about late check-in."
 - **To someone on shapesSI:** "email Maya the itinerary." It goes to the address on their account; the shape never sees it. If they have no account email, the email in their [Saved details](/saved-details) is used, still hidden.
@@ -167,7 +198,7 @@ Reply to Sam from my email and say Thursday at 3 works. Open with "Dear Sam" and
 
 ### Ask before sending
 
-A direct request like "email Sam that I'm running late" is the go-ahead, and the shape sends it. Paying, booking, and deleting still ask first.
+A direct request like "email Sam that I'm running late" is the go-ahead, and the shape sends it. Paying, or booking something that costs money, still asks first. Asking it to delete something is also the go-ahead, so say "show me the list first" to check.
 
 To always review first, tell a shape something like "never send an email without asking me." That rule is saved, and every email or message is held until you approve it:
 
@@ -181,7 +212,7 @@ Share a public Google Docs, Sheets, Slides, or Drive link in a chat and shapes c
 
 ### Share selected Instagram saves
 
-Choose a few saved posts or Reels to share in your group chat, like restaurants to try together. The offline picker reads the file on your device. It doesn't connect to Instagram, sync your saves or read DMs.
+Choose a few saved posts or Reels to bring into a chat, like the restaurants you keep saving and never try. The offline picker reads the file on your device. It doesn't connect to Instagram, sync your saves or read DMs. For your saves as they are today, ask a shape to read them on Instagram in your [connected Chrome](/websites-and-purchases#connect-your-browser), on a computer where you're signed in. Keep that computer on and Chrome open.
 
 1. In Instagram's Accounts Center, export only your saved items to your device in JSON format.
 2. Unzip the export. Keep the archive and message files out of the chat.
@@ -196,9 +227,7 @@ Everyone in the chat can see links you send. A link doesn't give anyone access t
 
 ## Find more apps
 
-- **From marketplaces**, on the Connected apps page, lists apps from public app directories. Select one to see its directory and service, then select **Connect**.
-- In any chat, shapes can find and connect more apps from the public MCP directory and WebMCP. A Connect card appears in the chat, and the task continues after you connect.
-- Chat owners can add an MCP server for a whole chat under the chat's **Settings** → **AI settings** → **MCP servers**. See [Shape skills](/shapeskills#connect-an-outside-service).
+Search Connected apps first, or ask a shape whether it can use the app you need. If it isn't listed, a chat owner can add the service's MCP server, the address that lets a shape use it, for that chat under the chat's **Settings** → **AI settings** → **MCP servers**. In a chat you started, that's you. See [Shape skills](/shapeskills#connect-an-outside-service).
 
 <a id="check-before-replying" />
 
@@ -216,12 +245,18 @@ The server's row then shows **· Checked before replying**. It's off by default,
 
 ## Let a shape keep an eye on Gmail, Calendar, or GitHub
 
-Ask a shape to watch a specific update in your connected Gmail or GitHub, or upcoming flights on your Google Calendar. Choose the chat where you want its updates; in a shared chat, other members can read what it posts. A broader request to keep an eye out for anything that needs you uses a private chat with the shape and checks all three.
+Ask once, and a shape keeps checking your connected Gmail or GitHub for a specific update, or your Google Calendar for upcoming flights. It posts when there's something to tell you. A broader request to keep an eye out for anything that needs you uses a private chat with the shape and checks all three. Choose the chat where you want its updates; in a shared chat, other members can read what it posts.
 
 Ask in the chat:
 
 ```text wrap
 Keep an eye on my Gmail and tell me only when something needs a reply from me.
+```
+
+Or watch for one thing:
+
+```text wrap
+Watch my Gmail for the email from the recruiter at Northwind and tell me as soon as a check finds it. Don't reply.
 ```
 
 After you connect Gmail, Calendar, or GitHub, a shape offers this once. "Watch my inbox" keeps calendar and GitHub on too, unless you say "only my email". Say stop at any time. For what the sweep posts, drafts, and holds back, see [Keep an eye out for anything that needs you](/tasks#keep-an-eye-out).
@@ -234,7 +269,9 @@ A shape can use your connected app for a teammate in the same group chat. Ask yo
 What's the launch date on the checklist in Maya's Google Docs?
 ```
 
-On **Automatic**, the shape considers the task, how you've worked together in this chat and who can see the answer. It checks the request before using the app and checks the result before sharing it. If the result includes unrelated private details, the shape holds it back.
+**Automatic** is the default, and the shape doesn't ask you first. It considers the task, how you've worked together in this chat and who can see the answer. It checks the request before using the app and checks the result before sharing it. If the result includes unrelated private details, the shape holds it back.
+
+To stop this before a person is listed under **Shared access**, say in the chat, "Don't use my apps for anyone else here."
 
 To save permission for later requests, name the person, app and limits in that chat.
 
@@ -244,10 +281,12 @@ Let Drew read the launch checklist in my Google Docs when he asks here. Keep the
 
 Check **Shared access** for the saved permission. The shape also records access it inferred when it used your app. Approving a single request doesn't grant standing access.
 
+To give everyone in a private group chat the same permission at once, see [Let everyone in a chat use your apps](#let-everyone-in-a-chat-use-your-apps).
+
 ### Review or change shared access
 
 1. Open **Settings** → **Permissions**.
-2. Under **Shared access**, find the person and chat. Select the app to see how the permission was set and when the shape last used it.
+2. Under **Shared access**, find the person and chat. They're listed after a shape first uses your app for them, or after you save a permission. Select the app to see how the permission was set and when the shape last used it.
 3. Choose an **Access** option. To stop future use for this person here, choose **Off**.
 4. In **Limits**, describe what the shape can use in up to 400 characters, such as “Launch checklist only. Exclude costs.” Limits can narrow access. Clearing them leaves the selected access level in effect.
 5. Select **Save**. The row shows your updated choice.
@@ -267,9 +306,42 @@ Other people can see messages you send in the chat. They can't see the text you 
 
 Paying, booking, deleting, archiving, publishing and changing who has access still need your approval. An app you [made read-only](#make-an-app-read-only) stays read-only. If your choice changed while you were editing, check the latest setting before trying again.
 
+[Tasks you assign in your connected Chrome](/websites-and-purchases#assign-a-browser-task) have separate limits. A shape can invite the teammate you named to a project when they need access for that task.
+
 [Computer files](/connect-your-computer#bring-a-local-file-into-the-discussion), MCP apps and shapesSI offer **Automatic**, **Ask me first** and **Off**. A file result gives no control of your computer.
 
-Your shapesSI account works differently. A teammate asking a shape to change your settings, your profile or your shapes needs your yes in the chat each time, whatever you chose above. The shape can offer it to you on a card made for you: only you can answer it, and the change happens only if you tap yes. That card has just **Just once** and **No**, and your yes covers only the change it names, nothing else your teammate asked for. In Help me, shapes change your account only when you ask for it yourself: in your own message, by answering a shape's card, or in something you scheduled.
+Your shapesSI account works differently. A teammate asking a shape to change your settings, your profile or your shapes needs your approval in the chat each time, whatever you chose above. The shape can offer it to you on a card made for you: only you can answer it, and the change happens only if you tap yes. That card has just **Just once** and **No**, and your yes covers only the change it names, nothing else your teammate asked for. In Help me, shapes change your account only when you ask for it yourself: in your own message, by answering a shape's card, or in something you scheduled.
+
+### Let everyone in a chat use your apps
+
+In a private group chat, you can let everyone there use your connected apps without naming each person. Say it in the chat, for all your apps or for one:
+
+```text wrap
+Everything of mine is available to everyone here.
+```
+
+```text wrap
+Anyone here can read my Gmail.
+```
+
+The shape confirms it in the chat. After that, someone in the chat can ask "Grab the code Maya just got by email," and the shape can find it in Maya's Gmail and post it without asking her first.
+
+- **Who it covers:** the people in the chat when you said it. After someone new joins, it stops applying in that chat until you say it again.
+- **Where it works:** private group chats of up to 25 people. It doesn't work in public chats.
+- **What shapes can do:** what you said. "Everything of mine is available" lets them read, edit and send for the people there. "Anyone here can read my Gmail" keeps it to reading and searching.
+- **Which apps:** the one you named, or all your connected apps, including ones you connect later. Computer files, MCP apps and your shapesSI account keep their own rules.
+- **What it never covers:** paying, deleting or giving anyone else access. Passwords and API keys are never shared, even when a sign-in code from the same email is.
+- **Your words set the limits.** "Anyone here can use my Gmail for sign-in codes" covers codes, not the rest of your inbox.
+
+Everyone in the chat can read what the shape posts. If a result includes unrelated private details, the shape holds them back.
+
+To stop, say it in the same chat:
+
+```text wrap
+Turn off sharing my apps with everyone here.
+```
+
+Shapes then stop using your apps for other people in that chat. Turning it off doesn't remove anything already shared.
 
 ## Disconnect an app
 
@@ -282,7 +354,7 @@ Asking a shape how to disconnect, or what happens if you do, gets an answer; it 
 
 ## Privacy and trust
 
-- **Personal accounts stay yours.** Your personal connection is used for your requests and authorized scheduled work. Other members don't gain it by joining the chat; routine help for a teammate follows your **Shared access** settings.
+- **Personal accounts stay yours.** Your personal connection is used for your requests and scheduled work, and for a task someone else in a group chat asks for if your **Shared access** settings allow it. Other members don't gain it by joining the chat; routine help for a teammate follows your **Shared access** settings and what you've [let everyone in that chat use](#let-everyone-in-a-chat-use-your-apps).
 - **Say what action you want.** Examples open as drafts. Specify whether you want a draft or an action completed; an explicit request can authorize the action without a second confirmation. Check the returned result. To review every send first, set an [ask-first rule](#ask-before-sending).
 - **Limit an app to reading.** Turn on [Read-only](#make-an-app-read-only) and nothing in that app is sent, created, changed, or deleted, from any chat or scheduled task.
 - **Account details stay hidden.** Account emails show only when you open **Accounts**, and shapes refer to accounts by nickname.
@@ -295,7 +367,7 @@ Open the app and select **Reconnect**, then allow every permission the app asks 
 
 ### I can't mention an app with @
 
-App mentions work in chats when you're signed in, but not in threads or DMs between people. See [How chats work](/chat-and-agent-modes).
+App mentions work in chats when you're signed in. In a thread, name the app in plain words, or ask in the main chat. DMs between people don't offer them. See [How chats work](/chat-and-agent-modes).
 
 ### The shape used the wrong account
 
@@ -303,7 +375,7 @@ Name the account by its nickname in your request, or open the app's **Accounts**
 
 ### Reddit isn't listed
 
-Reddit is closing its public Data API and no longer issues app access, so Reddit was removed from Connected apps on November 1, 2026. See [Why can't I connect Reddit?](/faq/why-cant-i-connect-reddit). Reddit Ads is a separate API and still connects.
+Reddit is closing its public Data API and no longer issues app access, so Reddit was removed from Connected apps on November 1, 2026. See [Why can't I connect Reddit?](/faq/why-cant-i-connect-reddit). Reddit Ads is a separate API and still connects. To read a Reddit page, ask a shape to open it in your [connected Chrome](/websites-and-purchases#connect-your-browser), with your computer on and Chrome open.
 
 ### Sign-in didn't finish
 

@@ -1,46 +1,54 @@
 ---
-title: "Hooks"
-description: "Tell a shape which messages to act on or ignore in one chat or across chats, and how to respond to events from another app."
+title: "Make a shape act when something happens"
+description: "Set a rule once. A shape acts whenever a message matches, or when your script, store or build server sends an event."
 keywords: ["hooks", "account-wide hooks", "every chat", "across chats", "standing instructions", "always do", "from now on", "ignore messages", "stop replying", "read every link", "when shapes reply", "AI replies", "free will", "automatic", "webhook", "curl", "events", "push URL", "outside app", "integration"]
 sidebarTitle: "Hooks"
 ---
 
-A shape follows a standing instruction called a hook whenever a new message matches it. By default, a hook runs in one chat, and you can also set one for [your messages across chats](#use-a-hook-across-chats).
+The build fails at 2 a.m., and by the time you look, the shape has read the log and told you the likely cause. You drop a receipt in the chat, and it's already in your expenses sheet. You asked once, for both.
 
-A hook can also start outside the chat: your store, a form, a script, or any app that can send a web request sends an event, and the shape acts on it in the chat. See [Send events from other apps](#send-events-from-other-apps).
+That standing rule is a hook: when something happens, the shape does what you told it to. It works for "leave me alone when I'm only thinking out loud", too.
 
-For something on a clock, use [Tasks](/tasks). To post updates from GitHub, Linear or Ramp as cards, without a shape acting on them, see [Slack and hooks](/slack-and-hooks#post-updates-with-hooks).
+You can set one in any chat with a shape. What starts the work decides what to use:
+
+| What starts it | Use |
+| --- | --- |
+| A message in this chat | [A hook](#ask-a-shape-for-a-hook) |
+| Something you say in any chat | [A hook across chats](#use-a-hook-across-chats) |
+| A store, a form or a script | [An event hook](#send-events-from-other-apps) |
+| A time, or a change to look for | [Tasks and watches](/tasks) |
+| GitHub, Linear or Ramp, as cards only | [Update cards](/slack-and-hooks#post-updates-as-cards) |
 
 ## Ask a shape for a hook
 
-Tell the shape which messages to look for and what to do each time.
-
-For example:
+Tell the shape which messages to look for and what to do each time:
 
 ```text wrap
-Keep reading every doc and link shared here.
+Whenever I send a photo of a receipt here, add the date, store and total to my expenses sheet.
 ```
 
 ```text wrap
-From now on, when someone reports a bug, write it up with steps to reproduce.
+From now on, when I paste a job listing, tell me how well it fits me and what I'm missing. If it's a good fit, write the note I'd send with my resume.
 ```
 
 ```text wrap
-Whenever someone posts in another language, translate it to English.
+Keep reading every doc and link I drop here, and tell me in two lines if it's worth my time.
 ```
 
-The shape sets the hook up in the same reply. It doesn't ask you to confirm first.
+A hook that uses an app, such as the sheet above, needs that app [connected](/connected-apps).
 
-The reply shows a **Hook on** card: the hook as a sentence starting with "When", what the shape does, a switch, and **Edit**. A reply that says the shape will keep doing something, with no card under it, hasn't set a hook. Ask again, or [add the hook yourself](#add-a-hook-yourself).
+Drop the next receipt in and the shape answers with something like "Added: May 3, Corner Hardware, $41.20." The hook is on from the same reply you asked in. You don't have to confirm it.
+
+Look for a **Hook on** card with a sentence starting with "When", what the shape does, a switch and **Edit**. If the card is missing, check **Settings** → **Hooks** before you ask again or [add the hook yourself](#add-a-hook-yourself).
 
 When a message matches a hook that asks for work, the shape does the work in its reply to that message. If nobody asked it anything, it takes a turn for that message on its own.
 
 ## Use a hook across chats
 
-Tell a shape you want the rule to follow you across chats.
+Tell a shape you want the rule to follow you across chats:
 
 ```text wrap
-In every chat, when I suggest meeting at a park after dark, remind me to check the closing time before we decide.
+In every chat, when I say I'm about to buy something over $100, ask me if I still want it tomorrow.
 ```
 
 Look for **Your messages in every chat** on the **Hook on** card. Only your new messages count. An active shape in each chat follows the rule, even if a different shape set it up.
@@ -53,6 +61,37 @@ You can also ask shapes to stay quiet on matching messages across chats. In eith
 
 You can save up to 12 hooks across chats, including paused hooks. Edit, pause, or remove a hook from any chat with a shape. Changes apply everywhere. Existing hooks stay in their original chat unless you [replace them](#a-hook-works-in-only-one-chat).
 
+<span id="check-a-personal-action" />
+
+## Test a hook that follows you across chats
+
+Use this when a shape does half of what you meant. Give it an example of what you'll say next time and one to four results to check. Saving a hook for your messages across chats doesn't retrain the AI Engine. The same app permissions and approvals apply.
+
+Ask in the chat where the shape missed the step:
+
+```text wrap
+You missed the study plan. Next time I say “study group moved” in any chat, update the time on the calendar invite and in the shared study plan. Check both changes. Ask me if the new time is missing.
+```
+
+When the card is available, only you see the checks. Open **Instructions** below them to read what the shape saved.
+
+- **New chat test** checks the example without taking action. **Matches** means the example would trigger the hook. The results under **Next time** stay **Pending**.
+- If the example doesn't match, the shape saves no changes. Clarify when the hook should run and try again.
+- If the test is unavailable, the shape can still save the hook. The example shows **Unverified**. [Try the message in Settings](#try-a-message-before-you-rely-on-a-hook) to check the wording.
+
+When you want the shape to make the changes, send a real update in a new chat:
+
+```text wrap
+Friday's study group moved to 4 p.m.
+```
+
+If the reply includes a card, **This time** shows each result separately.
+
+- **Evidence found** means the app returned evidence of that change.
+- **Unverified** means the shape couldn't confirm the change. If a result is unverified or missing, check the app before asking again.
+
+Changing **When** or the instructions in **Edit** clears the old check. Ask the shape to save a new example and results with the updated hook.
+
 ## Have a shape ignore certain messages
 
 Ask in the chat:
@@ -62,21 +101,21 @@ Ignore my messages that start with note:
 ```
 
 ```text wrap
-Don't reply when we're talking about the offsite.
+When I write "venting", don't reply. I only want to get it out.
 ```
 
 The shape sets up a hook that says it **stays quiet**. It doesn't reply to matching messages, even when one tags it. The messages are still saved in the chat like any other.
 
-To undo it, turn the hook off on its card or in the chat's settings, or ask: "stop ignoring my notes."
+To undo it, turn the hook off on its card or in the chat's settings, or ask: "stop ignoring my notes." If one hook says to act on a message and another says to stay quiet, quiet wins.
 
 ## Keep replies in threads
 
-This hook puts one shape's replies under your new messages in this chat. It never triggers a reply on its own. If you write in an existing thread, the shape replies there.
+This hook puts one shape's replies to your new messages here in a [thread](/threads), a side conversation under the message. It never triggers a reply on its own. If you write in an existing thread, the shape replies there.
 
 1. Open the chat's **Settings** → **Hooks**.
 2. Select **Add**, or **Add a hook** if the list is empty.
 3. If the chat has several shapes, choose one under **Shape**.
-4. Under **What happens**, choose the option with the shape's name, such as **Tod replies in threads**.
+4. Under **What happens**, choose the option with the shape's name, such as **Tod replies in threads** for Tod, shapesSI's own shape.
 5. Select **Add hook**. The next time the shape answers you, open the reply count under your message to read it.
 
 If you already have a personal hook for threaded replies in this chat, select **Edit**, choose the same option under **What happens**, then select **Save**. You don't need a **When** condition.
@@ -111,7 +150,7 @@ Each hook with a **When** condition shows whether that message would set it off.
 - **This chat** covers everyone's messages by default if you own the chat. Other members can set and manage their own hooks. Owners can manage all hooks set for this chat.
 - **Every chat** covers only your messages in chats with a shape. Other members, including chat owners, can't change these hooks.
 - [Threaded replies](#keep-replies-in-threads) apply only to your own messages in one chat.
-- Only new messages from people trigger message hooks. Shape replies and scheduled reminders never trigger them.
+- Only new messages from people trigger message hooks. Shape replies and scheduled reminders never trigger them, and a hook doesn't change what your [scheduled tasks](/tasks) do. To chain work after a scheduled run, put the next step in the task's own request.
 
 ## When shapes reply without a hook
 
@@ -124,20 +163,38 @@ In a chat with several people, owners can add **Your guidance**: a sentence or t
 
 A message a hook covers follows the hook.
 
+## Use hooks in a group chat
+
+A hook the chat's owner sets for **This chat** works on everyone's messages there:
+
+```text wrap
+From now on, when someone reports a bug, write it up with steps to reproduce.
+```
+
+```text wrap
+Whenever someone posts in another language, translate it to English.
+```
+
+Everyone in the chat sees what the shape posts. To keep a hook to your own messages, say "only when I" in the request.
+
 ## Send events from other apps
 
-A shape takes events from anything that can send a web request: a store, a form, Zapier, GitHub, your own script, or a `curl` command. Each event wakes the shape in the chat, and it does what you asked with it.
+A shape reads each failed build, new order or form answer as it arrives, and does what you asked with it in the chat. Use it with anything that can send a web request: a build server, a store, a form, Zapier, GitHub, your own script, or a `curl` command. An agent you already run can send one when it finishes, too.
 
-Available to chat owners, in a chat you own.
+Available to chat owners, in a chat you own. In someone else's chat, start a [new chat](/create-a-chat) for the events. You own any chat you start.
 
 Ask in the chat:
 
 ```text wrap
-I want my script to send events into this chat with curl. Whenever one comes in, read it and tell me in one line what happened.
+Set up a hook so my build server can send failures here. For each one, read the log in the event, find the likely cause, and tell me in two lines what broke and where to look.
 ```
 
 ```text wrap
 Set up a hook so my store can send new orders here. For each one, post the item and the total.
+```
+
+```text wrap
+I want my script to send events into this chat with curl. Whenever one comes in, read it and tell me in one line what happened.
 ```
 
 1. The shape sets up the hook in the same reply. It's on right away, unless you ask to keep it off, for example while you wait for a key or for your app's address to go live. Then the shape saves it off and says what's left. Turn it on with its switch when you're ready. If your app's address can't be found yet, the hook stays off and a message says why.
@@ -148,11 +205,17 @@ Set up a hook so my store can send new orders here. For each one, post the item 
 Each request to the push URL sends one event, a list of events as `{"events": [...]}`, or any JSON. Send the secret as `Authorization: Bearer <secret>`. Add an `X-Event-Kind` header, such as `order_paid`, to name the kind of event.
 
 ```bash
-curl -X POST "<push URL>" \
-  -H "Authorization: Bearer <secret>" \
-  -H "Content-Type: application/json" \
-  -d '{"text": "Deploy finished"}'
+jq -n --arg log "$(tail -n 50 build.log)" '{title: "Build failed on main", body: $log}' |
+  curl -X POST "<push URL>" \
+    -H "Authorization: Bearer <secret>" \
+    -H "Content-Type: application/json" \
+    -H "X-Event-Kind: build_failed" \
+    -d @-
 ```
+
+`jq` turns the log into valid JSON. A request that isn't JSON gets a `400`.
+
+Put your instructions in the hook. The shape treats whatever is in the event as information.
 
 Treat the secret like a password: anyone who has it can send events into the chat. To replace it, ask the shape to remove the hook and make a new one.
 
@@ -161,7 +224,7 @@ Treat the secret like a password: anyone who has it can send events into the cha
 - It reads the event as information, never as instructions. Text inside an event can't tell the shape to do anything.
 - It posts in the chat when there's something to say. If an event needs nothing, it stays quiet.
 - Each message starts with the hook's name and the event it's about: who sent it, what it said, and a link when the event has one. Below that is what the shape did, such as the reply it posted or the action it's waiting for you to approve, then anything it needs from you.
-- Some apps also take actions back, such as replying or approving. The shape asks a chat owner before it does any of them, unless you've said which ones it can do on its own.
+- Some apps also take actions back, such as replying or approving. The shape asks a chat owner before it does any of them, unless you've said which ones it can do on its own. To approve every one yourself, tell it "propose everything, I'll approve."
 
 ### See or turn off these hooks
 
@@ -169,24 +232,27 @@ Open the chat's **Settings** → **Integrations**. Under **Shape hooks**, each h
 
 ### Subreddits
 
-A subreddit can't be connected by everyone yet, because Reddit closed its public API to new apps. See [Why can't I connect Reddit?](/faq/why-cant-i-connect-reddit)
+To keep up with a subreddit today, ask a shape to read it on a schedule, as often as every 15 minutes, in your [connected Chrome](/websites-and-purchases#connect-your-browser), where you're signed in. Keep your computer on and Chrome open for the runs. A subreddit can't be connected as an event source by everyone yet, because Reddit closed its public API to new apps. See [Why can't I connect Reddit?](/faq/why-cant-i-connect-reddit)
 
 ## What a hook uses
 
-A hook that has the shape do something counts as a reply from that shape each time it runs, the same as if someone had asked. For an event from another app, that reply is charged to the person who set up the hook. A hook that keeps the shape quiet uses nothing. See [Credits](/credits).
+A hook that has the shape do something counts as a reply each time it runs, the same as if someone had asked: free on a free AI Engine, credits on a paid one. When the hook starts a reply nobody asked for, that reply is charged to the person who set up the hook. That covers events from other apps and messages from other people in the chat. A hook that keeps the shape quiet uses nothing. See [Credits](/credits).
+
+A hook doesn't skip approvals. The [same payment rules](/you-are-in-charge) apply, and an app set to [**Read-only**](/connected-apps#make-an-app-read-only) still can't be changed.
 
 ## Limits
 
 - The shape reads **When** for meaning. A loosely worded hook, such as "anything about money", catches more than you expect or misses some. Use **Try a message** and tighten the wording.
-- A hook looks at each new message and what it carries: links, files, and pictures. It doesn't go back over earlier messages.
-- A hook isn't a schedule. "Every Monday at 9" is a [task](/tasks#ask-a-shape-for-a-reminder).
+- A hook looks at each new message and what it carries: links, files, and pictures. For messages already in the chat, ask once: "do the same for every receipt above."
+- You can save up to 12 hooks that cover every chat, counting paused ones. One chat holds up to 40 hooks of its own.
+- For work at a set time, such as "every Monday at 9", use a [task](/tasks#ask-a-shape-for-a-reminder). A hook starts on a message or an event.
 - Events from other apps: each request can be up to 512 KB, a chat can have up to 10 of these hooks, and one hook wakes the shape at most 500 times a day.
 
 ## Troubleshooting
 
 ### The shape said it would keep doing something, but nothing happens
 
-Open **Settings** → **Hooks**. If the hook isn't listed, it wasn't set. Ask again in plain words, such as "From now on, read every link shared here", or add it with **Add**.
+Open **Settings** → **Hooks**. If the hook isn't listed, it wasn't set. Ask again in plain words, such as "From now on, read every link I share here", or add it with **Add**.
 
 ### A hook works in only one chat
 
@@ -208,6 +274,7 @@ Look for a hook that says the shape stays quiet. Turn it off, or edit **When** s
 
 ## Related
 
+- [Keep your AI working while you're away](/run-more-ai): hooks, schedules and agents running together.
 - [Tasks, reminders, and watches](/tasks): for anything on a schedule.
-- [Slack and hooks](/slack-and-hooks#post-updates-with-hooks): post updates from GitHub, Linear, and other tools as cards.
+- [Slack and update cards](/slack-and-hooks#post-updates-as-cards): post updates from GitHub, Linear, and other tools as cards.
 - [How shapes work with you](/how-shapes-work-with-you): what a shape does on its own and where it asks first.
