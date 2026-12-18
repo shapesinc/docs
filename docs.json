@@ -301,7 +301,6 @@
               "faq/what-do-i-do-if-my-account-was-hacked",
               "faq/how-do-i-change-language",
               "faq/how-do-i-change-font-size",
-              "faq/how-do-i-turn-off-typewriter-streaming-text",
               "faq/why-are-bubble-styles-premium-but-chat-colors-free",
               "faq/how-do-i-unsubscribe-from-emails",
               "faq/can-i-export-or-back-up-my-data",
@@ -386,6 +385,11 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/faq/how-do-i-turn-off-typewriter-streaming-text",
+      "destination": "/accessibility#replies-that-appear-all-at-once",
+      "permanent": true
+    },
     {
       "source": "/october-2026-update",
       "destination": "/miss-the-old-shapes#how-we-got-here",
