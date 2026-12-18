@@ -86,6 +86,11 @@ december_13_guides.insert(
     december_13_guides.index(("Voice message playback", "/how-to-receive-voice-messages#play-a-voice-message-with-an-avatar")) + 1,
     ("Ask for a voice message", "/how-to-receive-voice-messages#ask-for-a-voice-message"),
 )
+december_13_guides.extend([
+    ("Find a setting", "/personalization#find-a-setting"),
+    ("Automatic replies", "/commands-and-shortcuts#chat-owner-commands"),
+    ("Image instructions", "/prompt-library-styles#image-instructions"),
+])
 december_13_guides.append(("Find a prompt", "/commands-and-shortcuts#find-a-prompt"))
 december_13_guides.append(("Community prompts", "/commands-and-shortcuts#community-prompts"))
 december_13_guides.append(("Find updates in the app", "/feedback#see-whats-new"))
