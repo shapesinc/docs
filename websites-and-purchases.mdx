@@ -1,18 +1,42 @@
 ---
 title: "Websites, sign-ins, purchases, and travel"
-description: "A shape browses in its cloud browser or your own Chrome, shows private sign-in cards, and helps you buy or book."
+description: "A shape uses websites for you: compares the options, fills in the forms, then buys or books once you approve the total."
 sidebarTitle: "Websites and purchases"
 ---
 
-In a chat, a shape compares options on websites, fills forms, and can buy or book for you. Put the requirements in the conversation so everyone can help decide: dates, location, preferences, and budget.
+A shape opens websites and does the work there: it reads the fine print, compares the options, fills in the form, and buys or books after you approve the total. Give it your dates, your budget and the one thing you won't compromise on.
 
-Ask in the chat:
+Most people give up after a couple of tabs. A shape keeps comparing.
 
 ```text wrap
-Compare these three options for our trip. Show us the total and cancellation terms before booking.
+I need a desk chair under $250 that won't wreck my back. Compare at least eight, check the return policy on each, then order the best one and tell me why you picked it.
 ```
 
-The shape uses its cloud browser, or [your own Chrome](#connect-your-browser) if you connect it. Cloud browser time uses your shared daily computer allowance, then eligible credits; see [computer and browser usage limits](/faq/how-do-free-coding-agent-limits-work). To work in apps and files on your own machine instead, [connect your computer](/connect-your-computer).
+> **Sample answer:** I'd get the mesh one with the adjustable lower back. It's $219 with shipping, and you can send it back free for 30 days. Two cheaper ones charge $60 for returns. Approve the total on the card and I'll place the order.
+
+The shape uses a web browser that runs on our computers, called the cloud browser, so there's nothing to install. You get some free time with it each day, shared with other computer work. After that it uses credits if you have eligible ones. See what's left in **Settings** → **Usage**, and [how the daily limit works](/faq/how-do-free-coding-agent-limits-work).
+
+To use sites you're already signed in to, [connect your own Chrome](#connect-your-browser). Up to 50 chats can work in it at the same time. To work in apps and files on your own machine instead, [connect your computer](/connect-your-computer).
+
+<span id="what-waits-for-your-yes" />
+
+## What needs your approval
+
+Asking is the go-ahead for everything up to the money. The payment is yours to approve.
+
+| A shape | What happens |
+| --- | --- |
+| Searches, compares, fills a cart or a form | Goes ahead |
+| Submits a form you asked it to submit | Goes ahead. Say "stop before you submit" to check it first |
+| Signs you up for a free account the order needs | Goes ahead, which can mean accepting the site's terms for you. Say "guest checkout only" if you don't want one |
+| Books something free that you asked for, like a table | Books it |
+| Pays | Waits on a purchase card until you approve |
+| Reserves something you pay for later, such as a room paid at the hotel | Waits on a purchase card until you approve |
+| Finds the total is over your budget | Stops and tells you first |
+
+If you set a spending limit in your own wallet, orders under that limit can go through without asking you again. See [Payment options](#payment-options).
+
+Only the person paying can approve. Nobody else in a chat can do it for them.
 
 ## Sign in to a website
 
@@ -21,7 +45,7 @@ The cloud browser checks for a saved sign-in before asking you to sign in. Only 
 1. Check which website the card is signing in to.
 2. Fill in the fields on the private card. Keep passwords and codes out of chat.
 3. If the site emails you a code, the cloud browser can fill a matching code from your own [connected Gmail](/connected-apps#connect-an-app). If the code doesn't fill automatically, enter it on the private card.
-4. If the site needs direct interaction, such as a passkey, use **Browser** to view the browser and take control.
+4. If the site needs direct interaction, such as a passkey (signing in with your face, fingerprint or device PIN), use **Browser** to view the browser and take control.
 5. Check that sign-in succeeded before continuing the task.
 
 If you have an email in [Saved details](/saved-details), the cloud browser can enter it on the site without showing a card. When the same form needs a password or code, the card asks only for what's missing. If you see **Use my saved email** on a card, select it to fill your email. The site receives the address without it appearing in the chat.
@@ -40,7 +64,7 @@ When a browser task ends on the page you asked for, such as a ticket, a receipt,
 
 If a task needs a new account, a shape can sign up for you in the cloud browser. Where password generation is available, shapesSI emails the new password to your verified account email before filling it on the site. Keep it out of the chat.
 
-Check the site for confirmation. The password email can arrive even if signup fails. Ask the shape to check whether the account exists before trying again. Cancelling stops future fills and leaves any account already created and password already sent in place.
+Check the site for confirmation. The password email can arrive even if signup fails. Ask the shape to check whether the account exists before trying again. Canceling stops future fills and leaves any account already created and password already sent in place.
 
 ### Take control of the browser
 
@@ -52,27 +76,44 @@ The **Browser** button in the chat header shows only while the shape's browser i
 
 ## Connect your browser
 
-A shape works in your own Chrome instead of the cloud browser, in tabs signed in to your own accounts. It needs the **shapes.inc Browser** extension in Chrome on a computer. You can ask from any device, your phone included, while Chrome is open on that computer.
+A shape works in your own Chrome instead of the cloud browser, in tabs signed in to your own accounts. It needs the **shapesSI Browser** extension, a small add-on for Chrome, on a computer. You can ask from any device, your phone included, while Chrome is open on that computer.
 
 If a shape offers **Connect your browser** in a reply, select it to open the same dialog as **+** → **Connect your browser**. Opening the dialog doesn't grant access.
 
-1. On your computer, add **shapes.inc Browser** to Chrome from the Chrome Web Store. In a chat, **+** → **Connect your browser** → **Install Chrome extension** links to it. On a phone, the same dialog has **Copy the install link**.
-2. Open the extension and select **Continue with shapes.inc**. A shapesSI page opens with your browser's name.
+1. On your computer, add **shapesSI Browser** to Chrome from the Chrome Web Store. In a chat, **+** → **Connect your browser** → **Install Chrome extension** links to it. On a phone, the same dialog has **Copy the install link**.
+2. Open the extension and select **Continue with shapesSI**. A shapesSI page opens with your browser's name.
 3. Sign in if asked, then select **Connect browser**.
 
 An account has one connected browser. Connecting another one replaces it.
 
 For most browser tasks, the shape opens task tabs in your Chrome. This includes group chats, scheduled tasks, check-ins, and follow-ups. [Shopping](#buy-something) usually starts in the cloud browser unless Chrome is already in use for that chat.
 
+Use it for the sites that only know you on your own computer: the insurer, the benefits portal, the landlord's payment page. In your Chrome, a shape can also sign in with a password you've saved, and attach a file from the chat to a website, up to 20 MB. When a site needs an upload, ask for your Chrome: the cloud browser can't attach files.
+
+```text wrap
+Use my connected Chrome. File the dental claim on my insurer's site and attach the receipt I just sent here. Show me the confirmation when it's in.
+```
+
+### Use Chrome in several chats at once
+
+Your chats can all use your Chrome at the same time. Each chat works in its own tabs, in a tab group with the chat's name, and can't see another chat's tabs. Up to 50 chats stay connected. Past that, the one unused the longest disconnects and connects again when you next ask there.
+
+This needs version 0.4.0 or later of the extension. Chrome switches to a new version after you quit Chrome completely and open it again. On a Mac, closing the windows isn't enough. An older version works for one chat at a time.
+
+Chrome doesn't need to be in front, and you can keep working in other tabs or apps while shapes work. If every Chrome window is closed but Chrome is still running, the shape opens one behind what you're doing. Chrome or a website can still ask you to sign in or grant permission.
+
+In its tabs, a shape fills in forms, opens menus, clicks inside document editors and maps, and follows links that open a new tab. When a page asks you to confirm something you didn't request, the shape asks you first.
+
+### Control what a chat can do in Chrome
+
 To turn Chrome off for one chat, open **+** → **Connect your browser** and switch off **Allow in this chat**. In a public chat the switch starts off; turn it on to use your browser there.
 
-With **shapes.inc Browser** 0.3.6 or later, you can keep using other Chrome tabs or another app while the shape works. It opens task tabs in the background and reads, clicks and types there. Chrome or a website can still ask you to sign in or grant permission.
-
-Open **in your Chrome** above the message box to see the page the shape is on. To include a page you already have open, wait for a task tab to open, switch to the page you want and add that tab to the chat from the Chrome extension.
+Open **+** → **Connect your browser** to see the task tabs for this chat. To include a page you already have open, wait for a task tab to open, switch to the page you want, open the Chrome extension and select **Add this tab to the chat** under that chat.
 
 You control how long the shape has access.
 
-- **Stop** in the working line or in the dialog ends the shape's control of your browser in that chat. Your next request there can use it again.
+- Select **Stop** under the task tabs to end the shape's control of Chrome in this chat. Your other chats keep working. Your next request there can use it again.
+- In the Chrome extension, each chat has its own **Stop**. **Stop all chats** ends all of them.
 - The **Allow in this chat** switch turns your browser off or back on for that chat.
 - **Remove browser** removes the browser from your account. It's under **Settings** → **Computers** → **Chrome browser**.
 
@@ -86,35 +127,39 @@ In a private group chat, @mention a teammate and give them a specific task, such
 
 Keep Chrome open and signed in to the site, with task tabs active and access allowed in this chat. If another chat has control and no action is running, control can move here. The shape opens one new tab and checks what it can share with the group. Sam can't see your tab list or control your account or computer.
 
-For up to 24 hours after your message, the shape checks each step against your assignment and limits. It can take necessary steps without asking you again. If Sam needs access and asks for an invite, the shape can send one to Sam's verified email with only the project permissions needed. It can't grant admin or organization-wide access.
+For up to 24 hours after your message, the shape checks each step against your assignment and limits. It can take necessary steps without asking you again. If Sam needs access and asks for an invite, the shape can send one to Sam's verified email with only the project permissions needed. It can't grant admin or organization-wide access. Grant those yourself on the site.
 
 After the first successful use, open **Settings** → **Permissions** → **Shared access**. Find Sam and the chat, then select **Connected browser**. Keep **Automatic** and [set limits](/connected-apps#review-or-change-shared-access), or choose **Off** to stop access for Sam in this chat. Select **Save**.
 
-If the assignment is unclear, clarify it in the same chat or thread. **Stop** ends the shape's current control. It doesn't undo changes or cancel an invite already sent.
+If the assignment is unclear, clarify it in the same chat or thread. **Stop** ends the shape's current control. It doesn't undo changes or cancel an invite already sent. To reverse one, ask the shape to change it back or withdraw the invite.
 
 ### Check a signed-in site from your phone
 
-For example, a teammate who manages the club's bookings can check the facility's site on the way to practice.
+You're on the way to the gym and can't remember what you booked. The site only knows you on your computer.
 
 ```text wrap
-Use my connected Chrome to check our next court booking. Post just the court number, date and start time here. Leave the booking unchanged.
+Use my connected Chrome to check my next court booking. Tell me the court number, date and start time. Leave the booking unchanged.
 ```
 
-Check the working line for **in your Chrome**. If Chrome is offline, [reconnect it](#the-shape-says-your-browser-is-offline). If you need a file saved on the computer or an app outside Chrome, [use the desktop app](/use-your-computer).
+On your phone, open **+** → **Connect your browser** in the chat to check which tabs the shape is using. If Chrome is offline, [reconnect it](#the-shape-says-your-browser-is-offline). If you need a file saved on the computer or an app outside Chrome, [use the desktop app](/use-your-computer).
 
 ## Buy something
 
 To check prices without ordering, ask for a comparison and say "Don't buy anything." Skip **Buy for me**.
 
-For example, housemates can compare a table for their shared kitchen. Each person adds constraints such as measurements, delivery dates, and budget; the shape brings the options back into the chat.
+If you know what you want, ask for it in one message:
 
-1. Ask the shape to compare suitable items and show the details the group needs to decide.
-2. Once you have chosen, the person paying asks to buy the specific item. You don't need to say yes again in the chat.
+```text wrap
+Order me Brooks Ghost running shoes, men's 10, in any dark color. Under $120 with shipping. Show me the total first.
+```
+
+1. If you're still deciding, ask the shape to compare suitable items and show what matters to you: size, delivery date, return policy.
+2. Once you've chosen, ask it to buy the specific item. You don't need to say yes again in the chat.
 3. The shape checks out with the store or a shopping service. It uses your [Saved details](/saved-details) when available and asks privately for missing contact or delivery details. If the site needs you to sign in, use the sign-in card or the **Browser** button. Subscriptions, memberships, and rentals in your own streaming or app-store account are bought on that site.
 4. Review the store, items, and total. The purchase card doesn't always show the payment method. Check the [payment option](#payment-options) at checkout. If asked to approve, do so only if everything matches.
 5. Follow the final order status and receipt in the purchase card. Approval or a submitted checkout alone does not confirm the store placed the order.
 
-On a product card marked **Sponsored**, **Buy for me** asks the shape to buy that exact item in a thread on that message. Your usual payment permissions apply. No sponsored cards appear in that thread. The cloud browser in that thread doesn't use your daily computer allowance or credits, for up to an hour of browser time a day.
+On a product card marked **Sponsored**, **Buy for me** asks the shape to buy that exact item in a thread, the side conversation under that message. Your usual payment permissions apply. No sponsored cards appear in that thread. The cloud browser in that thread doesn't use your daily computer allowance or credits, for up to an hour of browser time a day.
 
 To buy something again, say so:
 
@@ -122,7 +167,7 @@ To buy something again, say so:
 Reorder the coffee I bought last month.
 ```
 
-The shape reads the order confirmation emails in your [connected Gmail](/connected-apps#connect-an-app) and finds your newest order that has the item. It tells you which order it is buying again, by store and date, picks the same item and variant at that store, and starts a new checkout with your usual payment permissions. This works for gifts shipped to someone else too. Amazon orders are skipped.
+The shape reads the order confirmation emails in your [connected Gmail](/connected-apps#connect-an-app) and finds your newest order that has the item. It tells you which order it is buying again, by store and date, picks the same item and variant at that store, and starts a new checkout with your usual payment permissions. This works for gifts shipped to someone else too. For Amazon, [connect your Chrome](#connect-your-browser) and name the item: "order AA batteries from Amazon."
 
 - **What it needs:** Gmail connected to your account, and the store's order confirmation in that mailbox. It reads your mailbox only, for your own request.
 - **Which order it picks:** the newest one that matches. Name a store, a date, or the item to pick another. It asks which one only when the newest matching order has two items that fit, or two matching orders were placed the same day.
@@ -139,7 +184,7 @@ For a browser checkout, the shape checks the store's total with delivery, tax, a
 
 If the price exceeds your budget, the shape tells you before asking for approval. It checks "\$60 per person before tax and tip" against the subtotal and an all-in or plain budget against the total or estimate with tax, tip, and fees. Asking for something else while an order is still waiting counts as a new request, not as an answer to that order.
 
-The person making the request is the payer. Other chat members can see the shared purchase summary and status, but cannot use the payer's private payment controls or card details.
+In a group chat, the person making the request is the payer. People can add measurements, delivery dates and a budget before that person asks for the order. Other chat members can see the shared purchase summary and status, but cannot use the payer's private payment controls or card details.
 
 If you reply to a shape while it's buying something for you, your reply counts as part of your request. You don't need to tag the shape again.
 
@@ -166,7 +211,7 @@ If you name a way to pay, such as "use Shop Pay" or "pay on delivery", the shape
 
 Shapes shop and pay for the country the person asking is in. They don't assume the US, and in a group chat each person's location applies only to their own purchases.
 
-- With **Let Shapes know your approximate location** on, in **Settings → Personalization → Location**, the shape uses the country you're in when you ask. Stores and prices match it, in your currency, and the shopping service's options that can't reach you are left out. When nothing there delivers to you, the shape moves on to a store's own checkout. The shape doesn't tell the chat your city or region.
+- With **Let shapes know your approximate location** on, in **Settings → Personalization → Location**, the shape uses the country you're in when you ask. Stores and prices match it, in your currency, and the shopping service's options that can't reach you are left out. When nothing there delivers to you, the shape moves on to a store's own checkout. The shape doesn't tell the chat your city or region.
 - With it off, the shape doesn't use your network location for shopping. It uses the country of your saved address in [Saved details](/saved-details), or a country you tell it. If it knows neither, it asks where the order ships.
 
 Outside countries that write their own money with \$, a bare amount like "\$15" means US\$15, converted to your currency.
@@ -179,7 +224,7 @@ The wallet is for the US and Canada (see below). Elsewhere, the shape uses your 
 
 Look for **Wallet** and **Saved cards** under **Settings → Connected apps → Payments**. Only available options appear there.
 
-- **Wallet** works for payers in the US and Canada at US and Canadian stores in US or Canadian dollars. Approve in your wallet app or, when offered, in chat. If your wallet connection supports spending rules and you've already authorized a limit, an eligible purchase within that limit can go through without another tap.
+- **Wallet** works for payers in the US and Canada at US and Canadian stores in US or Canadian dollars. Approve in your wallet app or, when offered, in chat. If you set a spending limit in your own wallet, orders under that limit can go through without asking you again. This needs a wallet connection that supports spending rules.
 - **Saved cards** let you pay without re-entering a card. If needed, select **Add a card**. Saving one resumes checkout. In the cloud browser, the shape submits payment at the store. When payment pauses for approval, select **Approve on your phone** on the purchase card and approve within 15 minutes. New browser checkouts show the store's total before approval. An earlier purchase card can still show an estimate.
 
 Other options depend on the store.
@@ -190,29 +235,35 @@ Other options depend on the store.
 
 If your wallet lacks an email or phone number, the shape can fill those fields from [Saved details](/saved-details) in the cloud browser. Your selected wallet address stays the same. If a field is still missing, enter it on the private **Your details for this form** card.
 
-If a total changes, check the updated amount and any renewed approval request. If status is pending or uncertain, ask the shape to check the existing purchase before starting another one. Cancelling an unfinished purchase attempt does not cancel an order the store has already placed.
+If a total changes, check the updated amount and any renewed approval request. If status is pending or uncertain, ask the shape to check the existing purchase before starting another one. Canceling an unfinished purchase attempt does not cancel an order the store has already placed. For a placed order, ask the shape to cancel it with the store, under the store's rules.
 
 ## Book travel
 
 Shapes book flights, hotels, and rental cars the same way they [buy anything else](#buy-something): on the airline's, hotel's, or rental company's own website. The same [payment permissions](#payment-options) apply.
 
-For a family trip, keep the dates, budget, and must-haves in one chat so the people travelling can compare the same options.
+```text wrap
+Find me a flight from Chicago to Denver on Friday after 5pm, back Sunday night, under $300 with a carry-on. Nonstop if it's within $60 of the cheapest. Show me the best two. Don't book yet.
+```
 
-1. One person asks the shape to search with the group's dates, destination, party size, and requirements. Other members add or correct their preferences in the chat.
-2. Review the total and the fare or cancellation rules together, then have the person paying ask the shape to book the chosen one for the named travellers.
-3. The shape opens the seller's website. If it needs the payer's account there, a private sign-in card appears. Details the booking form needs are asked for in a private form and can come from [Saved details](/saved-details). Share preferences in the conversation; use the private forms for personal details.
-4. If checkout asks for approval, the payer checks the final details and approves. Other chat members cannot approve payment on the payer's behalf.
+1. Give the dates, the destination, the budget and what you won't accept.
+2. Check the total and the fare or cancellation rules, then ask the shape to book the one you chose. It books for you unless you name someone else.
+3. The shape opens the seller's website. If it needs your account there, a private sign-in card appears. Details the booking form needs are asked for in a private form and can come from [Saved details](/saved-details). Keep preferences in the chat and personal details in the private forms.
+4. When the purchase card asks for approval, check the final details and approve.
 5. Check the confirmation from the airline, hotel, or rental company for every item. Do not treat one confirmed item as confirmation of the whole trip.
 
-Changes, cancellations, and refunds follow the seller's rules for the fare or rate you booked.
+Say "check me in when it opens" and the shape schedules it for 24 hours before departure, checks in on the airline's site and sends you the boarding pass. Confirm it's saved in **Settings** → **Tasks**.
+
+For a group trip, keep everyone's dates and must-haves in one chat so the shape works from the same list. One person asks for the booking, names the travelers, pays and approves.
+
+To change or cancel a booking, ask the shape. It works on the seller's site, and changes, cancellations, and refunds follow the seller's rules for the fare or rate you booked.
 
 ## Limits
 
-- Each chat, and each thread, works on one purchase at a time.
+- Each chat, and each thread, works on one purchase at a time. For a second order at the same time, ask in another chat or thread.
 - Payment methods are separate from Shape Credits. Credits pay for eligible AI features; they are not your shopping wallet.
 - Connecting a payment method or saving an address can resume a waiting checkout. If you don't want to proceed, leave that step unfinished.
 - Availability does not guarantee that a particular store will accept a transaction.
-- Prices and availability can change before booking. Fares aren't held: an option shown earlier is not a reservation.
+- Prices and availability can change before booking. Fares aren't held: an option shown earlier is not a reservation. Name a budget, and the shape tells you when the current total is over it. The purchase card always shows the exact total before you approve.
 
 <span id="when-something-doesnt-work" />
 
@@ -228,7 +279,7 @@ For a check in the cloud browser, [take control](#take-control-of-the-browser) a
 
 ### You've used your free browser time
 
-Your [free computer and browser allowance](/faq/how-do-free-coding-agent-limits-work) resets daily at 00:00 UTC. If you have no eligible credits left, the shape can still use your connected Chrome when it's online and allowed in the chat. If checkout already started, check the order status before trying again.
+Your [free computer and browser allowance](/faq/how-do-free-coding-agent-limits-work) resets daily at midnight UTC (7 p.m. Eastern in winter, 8 p.m. in summer). If you have no eligible credits left, the shape can still use your connected Chrome when it's online and allowed in the chat. If checkout already started, check the order status before trying again.
 
 ### A way to pay doesn't work
 
@@ -248,8 +299,7 @@ The purchase card says why, and so does the shape.
 
 - No approval came from your phone within 15 minutes, so the payment lapsed. Nothing was charged; ask the shape to try again and approve right away.
 - The payment was declined, with the reason when there is one. Nothing was charged.
-
-- The store's checkout can't take the saved card yet. Nothing was charged.
+- The store's checkout can't take the saved card yet. Nothing was charged. Ask the shape to pay another way, such as the card saved in your account at that store, in your [connected Chrome](#connect-your-browser).
 - The result couldn't be read. It may or may not have gone through, so check the store for an order before paying again.
 
 ### A purchase card says it expired
@@ -262,11 +312,15 @@ Nothing is charged. The shape says so and offers what to do next.
 
 ### Connect your browser doesn't pair
 
-If the shapesSI page says the link has expired, open the extension and select **Start again**. You need Chrome on a computer.
+If the shapesSI page says the link has expired, open the extension and select **Start again**. Pairing needs Chrome on a computer. With no computer, shapes use the cloud browser, which needs nothing installed.
 
 ### The shape says your browser is offline
 
 Chrome isn't open with the extension on that computer. Open Chrome there; the extension reconnects by itself. Then ask again, from any device.
+
+### The shape says your browser is working in another chat
+
+Your extension is older than 0.4.0, which works in one chat at a time. Quit Chrome completely and open it again. If that doesn't update it, open `chrome://extensions`, turn on **Developer mode** and select **Update**. Until then, ask again in the chat where you want the browser.
 
 ### You don't see the Browser button
 
@@ -278,4 +332,4 @@ Check the existing status and receipt before retrying. Do not treat the shape's 
 
 ### You need to change saved information
 
-Update [Saved details](/saved-details), then review the form again. Changes do not rewrite an already-submitted order or booking.
+Update [Saved details](/saved-details), then review the form again. Changes do not rewrite an already-submitted order or booking. To fix one already submitted, ask the shape to change it with the seller.
