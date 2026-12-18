@@ -117,17 +117,21 @@ You control how long the shape has access.
 - The **Allow in this chat** switch turns your browser off or back on for that chat.
 - **Remove browser** removes the browser from your account. It's under **Settings** → **Computers** → **Chrome browser**.
 
-A shape uses your Chrome for your requests, scheduled tasks and follow-ups. In a group chat, what other people write can influence those tasks and follow-ups. Other members' requests use their own browser unless you [assign them a task](#assign-a-browser-task).
+A shape uses your Chrome for your requests, scheduled tasks and follow-ups. In a group chat, what other people write can influence those tasks and follow-ups. Other members normally use their own browser. In a private group chat, you can [allow a project check or assign a task](#assign-a-browser-task).
 
 The app and the AI service receive page contents. Everyone in the chat can see results or page excerpts posted there. If the dialog says the browser uses single-tab access, update the extension and reconnect it to use task tabs.
 
 ### Assign a browser task
 
-In a private group chat, @mention a teammate and give them a specific task, such as “@Sam, please set up the custom domain for our project site.” Sam can ask a shape to use your Chrome by naming you and the task in the same chat or thread. You both need to stay in the chat.
+For a read-only check, reply to a teammate's request in a private group chat. Name the project and what they can check. For example, “You can use my Chrome to see whether the Atlas build passed.” For recurring checks, tell the group, “Everyone here can check the Atlas build in my browser.”
+
+A shape checks whether your permission still covers the request and who can see the answer. If someone joins later, repeat your permission for the new group. You can withdraw it in the chat by saying “Stop sharing my browser.” Permission to check a project doesn't cover changes or invitations.
+
+For a change, @mention a teammate in the private group chat and give them a specific task, such as “@Sam, please set up the custom domain for our project site.” Sam can ask a shape to use your Chrome by naming you and the task in the same chat or thread. You both need to stay in the chat.
 
 Keep Chrome open and signed in to the site, with task tabs active and access allowed in this chat. If another chat has control and no action is running, control can move here. The shape opens one new tab and checks what it can share with the group. Sam can't see your tab list or control your account or computer.
 
-For up to 24 hours after your message, the shape checks each step against your assignment and limits. It can take necessary steps without asking you again. If Sam needs access and asks for an invite, the shape can send one to Sam's verified email with only the project permissions needed. It can't grant admin or organization-wide access. Grant those yourself on the site.
+For up to 24 hours after a specific assignment, the shape checks each step against your assignment and limits. It can take necessary steps without asking you again. If Sam needs access and asks for an invite, the shape can send one to Sam's verified email with only the project permissions needed. It can't grant admin or organization-wide access. Grant those yourself on the site.
 
 After the first successful use, open **Settings** → **Permissions** → **Shared access**. Find Sam and the chat, then select **Connected browser**. Keep **Automatic** and [set limits](/connected-apps#review-or-change-shared-access), or choose **Off** to stop access for Sam in this chat. Select **Save**.
 
