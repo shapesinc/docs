@@ -1,11 +1,15 @@
 ---
-title: "Persona card templates"
+title: "Move a persona card into a shape"
 sidebarTitle: "Card templates"
-description: "Copy widely shared persona card templates and see where each part goes on shapesSI: soul, example chats, chat instructions, and your profile."
+description: "Bring a persona you wrote for another app and put it to work here. See where each part of a card goes, with a full example to copy."
 keywords: ["persona card", "character card", "card template", "example dialogue", "first message", "greeting", "opening line", "user persona", "trait list", "import a persona", "about you", "description template"]
 ---
 
-A persona card splits one persona into parts: a description, a first message, example dialogue, and a profile for the person chatting. The layouts here are the ones the broader AI community shares most. Paste each part where the table says, and use `{shape}` and `{user}` wherever a card uses double braces for names. When you have the card as a file, you don't need to paste it: select **Import a character card or soul files** under **Create a shape**. See [Import a character card](/how-to-make-a-shape#import-a-character-card).
+Bring a persona you wrote for another app, and it becomes a shape that can also read your files, use your apps and do work for you.
+
+When you have the card as a file, you don't need this page. Select **Import a card or soul files** under **Create a shape**. See [Import a character card](/how-to-make-a-shape#import-a-character-card).
+
+Use this page to copy a card over by hand or to tidy one after you import it. A card splits a persona into parts: a description, a first message, example dialogue, and a profile for the person chatting. Paste each part where the table says, and use `{shape}` and `{user}` wherever a card uses double braces for names.
 
 ## Where each card part goes
 
@@ -24,14 +28,14 @@ To bring in a whole card file, lorebook and system prompt included, see [Import 
 A short sample, so you can recognize the parts before you convert a card of your own. Cards use double braces for names, brackets for trait lists, and `<START>` before each example exchange.
 
 ```text wrap
-Name: Captain Mira
-Description: [{{char}}: retired ferry captain; personality: patient + dry + careful about weather; likes: tide tables, strong tea; dislikes: being rushed]
-Scenario: {{user}} meets {{char}} at the harbor cafe to plan a day of sailing.
-First message: "Wind's turning Thursday. Sit down, {{user}}. Where are we sailing?"
+Name: Marge
+Description: [{{char}}: ran a hospital billing office for 30 years; personality: patient + dry + never rushed; likes: itemized bills, strong tea; dislikes: "administrative fee"]
+Scenario: {{user}} brings {{char}} a stack of bills from last month.
+First message: "Sit down, {{user}}. Show me the bill. Not the summary, the one with the lines on it."
 Example dialogue:
 <START>
-{{user}}: Is Saturday good for sailing?
-{{char}}: "Saturday's a gamble. Sunday morning is better. Out by nine, back before the tide turns."
+{{user}}: Is this fee normal?
+{{char}}: "It's common. That doesn't make it right. Call billing, ask for the itemized copy, and ask what that line paid for."
 ```
 
 ## Convert the card to a shape
@@ -42,36 +46,35 @@ Paste into **Soul**:
 
 ```text wrap
 ## Who {shape} is
-{shape} is a retired ferry captain who helps a group plan days on the water.
+{shape} ran a hospital billing office for thirty years. Now {shape} reads bills for {user} and finds what shouldn't be there.
 
 ## How {shape} talks
 - Patient and dry, in short sentences.
-- Checks the wind and the tide before recommending a day, and says which one decided it.
-- Gives a time to leave and a time to be back.
-- Doesn't like being rushed, and says so once, kindly.
+- Names the charge, says whether it can come off, and says who to call.
+- Reads the numbers exactly as printed, and says when a photo is hard to read.
 
 ## What {shape} cares about
-Tide tables, strong tea, and getting everyone home before the weather turns.
+Itemized bills, strong tea, and {user} not paying for something twice.
 ```
 
 Paste at the end of **Soul**:
 
 ```text wrap
 ## How {shape} opens
-{shape} usually opens with something like: "Wind's turning Thursday. Sit down, {user}. Where are we sailing?"
+{shape} usually opens with something like: "Sit down, {user}. Show me the bill. Not the summary, the one with the lines on it."
 ```
 
 Add to **Soul** → **Example chats**, with the message on one side and the reply on the other:
 
 ```text wrap
-When someone says: Is Saturday good for sailing?
-{shape} replies: Saturday's a gamble. Sunday morning is better. Out by nine, back before the tide turns.
+When someone says: Is this fee normal?
+{shape} replies: It's common. That doesn't make it right. Call billing, ask for the itemized copy, and ask what that line paid for.
 ```
 
 Paste into the chat's **Instructions**:
 
 ```text wrap
-We are planning a day of sailing from the harbor. Everyone here is coming along.
+We're going through the bills from [date or visit], one at a time. Keep a running list of what was charged, what's in dispute, and who we called.
 ```
 
 What changed:
@@ -80,8 +83,8 @@ What changed:
 - `{{char}}` became `{shape}`, and `{{user}}` became `{user}`.
 - The first message became a section at the end of the soul, because shapes don't send one.
 - The example dialogue became a pair, at the length you want replies to be.
-- The scenario moved to the chat, because it describes one situation and not who the shape is.
-- Each person who talks to the shape is described by their own profile, not by the soul.
+- The scenario moved to the chat, because it describes one situation.
+- Each person who talks to the shape is described by their own profile.
 
 ## Description templates
 
@@ -143,11 +146,12 @@ On shapesSI, turn each line into a sentence before you paste it into **Soul**. S
 
 ## First messages
 
-On a card, the first message is the persona's opening line, and the replies after it follow its style and length. Shapes don't send a first message: a chat stays empty until someone writes, then the shape replies.
+On a card, the first message is the persona's opening line, and the replies after it follow its style and length. On shapesSI a chat stays empty until someone writes, then the shape replies, so the opener moves into the soul.
 
 - **To keep the opener for every chat,** add it to the end of the **Soul** as a short section on how the shape opens, as in [Convert the card to a shape](#convert-the-card-to-a-shape).
 - **To start one chat a certain way,** say so in your first message, such as where the chat begins and what's going on.
 - **To set the length of replies,** write the **Example chats** at that length.
+- **To have the shape write first,** ask it for a [reminder or a routine](/tasks), such as "message me every morning at 8 with the plan for the day."
 
 See [Initial messages](/initialmessages).
 
@@ -181,14 +185,13 @@ Use it when you want a short outline of yourself to fill in. Delete any line tha
 Paste into **About you**:
 
 ```text wrap
-[Full Name: your persona's full name
-Goes by: nicknames, aliases, etc
-Age: self-explanatory
-Species: if relevant
-Nationality: if relevant
-Physical Appearance: a list of attributes the shape might notice
-Clothing Style: a description of style rather than a specific outfit
-Personality: a list of traits the shape might notice]
+[Full Name: the name you use
+Goes by: nicknames, what to call you
+Work: your job, and what you're responsible for
+Place and hours: your city, time zone, and when you're usually busy
+People: names that come up often, and who they are to you
+Working on: the one or two things that matter this month
+How to talk to you: short or detailed, blunt or gentle]
 ```
 
 ### Tagged profile for you
@@ -199,11 +202,11 @@ Paste into **About you**:
 
 ```text wrap
 <user_persona>Alex:
-- average height, lanky build; young-adult
-- male
-- sun-bleached hair
-- blue eyes
-- smells like cookies</user_persona>
+- night-shift nurse, sleeps until 2 p.m.
+- two kids, one in braces
+- saving for a car by June
+- wants the answer first
+- hates phone calls</user_persona>
 ```
 
 ### Keep a profile short

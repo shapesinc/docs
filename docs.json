@@ -1,10 +1,12 @@
 {
   "seo": {
+    "indexing": "navigable",
     "metatags": {
-      "og:title": "shapesSI Docs — Do Things With Your Friends",
-      "og:description": "Make a chat, invite your friends, and get things done together. Learn how to use shapesSI and its group assistants.",
-      "og:image": "/images/shapessi-docs-share-image.png",
-      "og:url": "https://docs.shapes.inc"
+      "og:site_name": "shapesSI Docs",
+      "og:image": "/images/shapessi-docs-work-and-life-share-image.png",
+      "og:image:alt": "A chat in shapesSI: someone asks what they got done before their review, and a shape answers with the list.",
+      "twitter:card": "summary_large_image",
+      "twitter:image:alt": "A chat in shapesSI: someone asks what they got done before their review, and a shape answers with the list."
     }
   },
   "$schema": "https://mintlify.com/docs.json",
@@ -31,67 +33,73 @@
         "group": "Get started",
         "pages": [
           "introduction",
-          "features",
+          "first-result",
+          "on-your-side",
           "create-a-chat",
-          "how-to-talk-to-shapes",
           "ask-a-shape-for-work",
-          "shapes101",
-          "shapes-search",
-          "make-or-recover-account",
-          "apps",
-          "october-2026-update",
-          "whats-new"
-        ]
-      },
-      {
-        "group": "Concepts",
-        "pages": [
-          "what-are-shapes",
-          "how-shapes-work-with-you",
-          "ai-group-chats",
-          "core-concepts",
           "chat-and-agent-modes",
-          "docs-for-agents"
+          "what-are-shapes",
+          "apps",
+          "make-or-recover-account",
+          "whats-new",
+          "miss-the-old-shapes"
         ]
       },
       {
-        "group": "Do things together",
+        "group": "What to ask for",
         "pages": [
           "get-the-most-out-of-shapes-inc",
-          "use-your-computer",
-          "fun-and-friends",
-          "plan-and-build-together",
           "ai-at-work",
-          "multiplayer-activities",
-          "games"
+          "fun-and-friends",
+          "plan-and-build-together"
         ]
       },
       {
-        "group": "Agent actions",
+        "group": "What shapes do",
         "pages": [
-          "shapeskills",
-          "skills-directory",
           "connected-apps",
-          "websites-and-purchases",
-          "phone-calls",
           "tasks",
           "hooks",
+          "websites-and-purchases",
+          "phone-calls",
+          "connect-your-computer",
+          "use-your-computer",
+          "shapeskills",
+          "skills-directory",
+          "features"
+        ]
+      },
+      {
+        "group": "With your other AI",
+        "pages": [
+          "run-more-ai",
+          "coding-agents",
+          "ai-agents"
+        ]
+      },
+      {
+        "group": "You're the boss",
+        "pages": [
+          "you-are-in-charge",
+          "how-shapes-work-with-you",
+          "memory",
           "saved-details",
-          "connect-your-computer"
+          "personalization",
+          "notifications"
         ]
       },
       {
         "group": "Chats",
         "pages": [
+          "how-to-talk-to-shapes",
           "chats-101",
           "navigation",
           "custominstructions-chats",
           "change-your-shape",
-          "evals",
           "chat-appearance",
           "sidebar-organization",
           "archive",
-          "notifications"
+          "shapes-search"
         ]
       },
       {
@@ -108,14 +116,21 @@
         ]
       },
       {
-        "group": "People and channels",
+        "group": "Calls, texts and Slack",
         "pages": [
-          "friends",
-          "moderation",
-          "ai-agents",
           "voicecalls",
           "texting",
           "slack-and-hooks"
+        ]
+      },
+      {
+        "group": "With other people",
+        "pages": [
+          "ai-group-chats",
+          "multiplayer-activities",
+          "games",
+          "friends",
+          "moderation"
         ]
       },
       {
@@ -133,53 +148,58 @@
         ]
       },
       {
-        "group": "Prompt library",
-        "pages": [
-          "prompt-library",
-          "prompt-library-souls",
-          "prompt-library-examples",
-          "prompt-library-styles",
-          "prompt-library-chat-instructions",
-          "prompt-library-in-chat",
-          "prompt-library-patterns"
-        ]
-      },
-      {
-        "group": "Popular prompts",
-        "pages": [
-          "popular-prompts",
-          "popular-prompts-personas",
-          "popular-prompts-working-souls",
-          "popular-prompts-card-templates",
-          "popular-prompts-habits-and-voice",
-          "popular-prompts-steering"
-        ]
-      },
-      {
-        "group": "Current prompt techniques",
-        "pages": [
-          "popular-prompts-structure-templates",
-          "popular-prompts-ask-first-and-check",
-          "popular-prompts-plan-and-delegate",
-          "popular-prompts-work-and-reporting",
-          "popular-prompts-action-templates",
-          "popular-prompts-grounding-and-checks",
-          "popular-prompts-personality-and-tone",
-          "popular-prompts-voice",
-          "popular-prompts-group-and-facilitation"
-        ]
-      },
-      {
-        "group": "Engines, prompts and memory",
+        "group": "Engines and tuning",
         "pages": [
           "aienginecheatsheet",
           "formless",
           "ai-engine-list",
           "contextwindows",
-          "memory",
           "memory-under-the-hood",
           "presets",
-          "variables"
+          "variables",
+          "evals"
+        ]
+      },
+      {
+        "group": "Prompts",
+        "pages": [
+          {
+            "group": "Prompt library",
+            "pages": [
+              "prompt-library",
+              "prompt-library-in-chat",
+              "prompt-library-styles",
+              "prompt-library-souls",
+              "prompt-library-chat-instructions",
+              "prompt-library-examples",
+              "prompt-library-patterns"
+            ]
+          },
+          {
+            "group": "Popular prompts",
+            "pages": [
+              "popular-prompts",
+              "popular-prompts-work-and-reporting",
+              "popular-prompts-plan-and-delegate",
+              "popular-prompts-action-templates",
+              "popular-prompts-working-souls",
+              "popular-prompts-ask-first-and-check",
+              "popular-prompts-personality-and-tone",
+              "popular-prompts-habits-and-voice"
+            ]
+          },
+          {
+            "group": "More prompts",
+            "pages": [
+              "popular-prompts-grounding-and-checks",
+              "popular-prompts-personas",
+              "popular-prompts-steering",
+              "popular-prompts-structure-templates",
+              "popular-prompts-voice",
+              "popular-prompts-group-and-facilitation",
+              "popular-prompts-card-templates"
+            ]
+          }
         ]
       },
       {
@@ -194,9 +214,11 @@
       {
         "group": "Help",
         "pages": [
-          "personalization",
           "accessibility",
           "feedback",
+          "shapes101",
+          "core-concepts",
+          "docs-for-agents",
           "faq",
           {
             "group": "Getting around",
@@ -365,6 +387,11 @@
   },
   "redirects": [
     {
+      "source": "/october-2026-update",
+      "destination": "/miss-the-old-shapes#how-we-got-here",
+      "permanent": true
+    },
+    {
       "source": "/faq/why-cant-i-pick-gemma-in-an-agent-chat",
       "destination": "/faq/why-did-my-ai-engine-disappear",
       "permanent": true
@@ -466,12 +493,12 @@
     },
     {
       "source": "/giftcards",
-      "destination": "/october-2026-update#retired",
+      "destination": "/miss-the-old-shapes#retired",
       "permanent": true
     },
     {
       "source": "/purchasegiftcards",
-      "destination": "/october-2026-update#retired",
+      "destination": "/miss-the-old-shapes#retired",
       "permanent": true
     },
     {
