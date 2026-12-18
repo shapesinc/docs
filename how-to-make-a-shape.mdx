@@ -1,6 +1,6 @@
 ---
 title: "Make a shape"
-description: "Preview a shape’s replies, edit how it talks and save it to start a chat."
+description: "Draft a shape with Tod, choose a picture and preview replies before you save."
 keywords: ["make a shape", "create a shape", "What your shapes learned", "Review learning", "Learned", "Applies to", "shape feedback", "import a character card", "character card", "import character card", "chara_card_v2", "chara_card_v3", "CHARX", "SillyTavern card", "lorebook", "SOUL.md", "IDENTITY.md", "OpenClaw", "Meta Muse", "import soul", "Your shapes", "shape editor", "build an AI assistant", "personal AI agent", "shape personality", "shape soul", "Soul", "Bio", "system prompt", "post-history instructions", "first message", "greeting", "example dialogue", "world info", "model", "temperature", "max tokens", "context size", "where do I put"]
 sidebarTitle: "Build a shape"
 ---
@@ -13,15 +13,12 @@ For the short walkthrough, see [How to make a shape](/faq/how-to-make-a-shape).
 
 ## Start a new shape
 
-Sign in at [shapesSI](https://shapes.inc). On Home, select **New shape**. You can also open [Create a shape](https://shapes.inc/create) or select **Settings** → **Your shapes** → **New shape**.
+Sign in at [shapesSI](https://shapes.inc). [Ask Tod in a new chat](#ask-for-a-shape-in-a-chat) or select **New shape** on Home. You can also open [Create a shape](https://shapes.inc/create) from **Settings** → **Your shapes** → **New shape**.
 
-1. Describe what you want. Try “An editor who makes my work emails shorter and keeps every deadline.”
-2. Select **Draft my shape**. Tod drafts a name and personality and shows a sample reply. Edit the name or personality directly in the draft.
-3. Choose a tone or select **Custom** to write your own. Open **Full prompt** to edit **Personality** and **Response style**. On desktop, you can also ask Tod to change the draft.
-4. Select **Refresh preview** to see how your edits sound.
-5. Select **Save & chat**. A private chat opens with your shape. You send the first message. The sample stays out of the chat and the shape’s instructions.
-
-To add a picture, select the camera button on the draft. You can also ask for a web picture in your description. If Tod can’t find one, upload your own with the camera button. On desktop, you can ask Tod to replace the picture without changing how the shape talks.
+1. In **New shape**, describe the job. Try “An editor who makes my work emails shorter and keeps every deadline.”
+2. Select **Draft my shape**. Tod shows a card with the name, a short description and any picture you chose.
+3. Send changes below the card. Your messages stay above it as Tod updates the same draft.
+4. [Review and save the draft](#review-and-save-the-draft) when it looks right.
 
 To write the shape yourself, select **Create manually** on the first screen. The form keeps the description you typed. You can also [open the form directly](https://shapes.inc/create?manual=1) to [import a card or soul files](#import-a-character-card).
 
@@ -29,13 +26,31 @@ There's currently no limit on how many shapes you can own, on any plan. You can 
 
 ### Ask for a shape in a chat
 
-You can also ask for a shape in **New chat**. For example, send this message to create a shape you can use in other chats.
+Select **New chat** and send Tod a request in a private chat with no other people.
 
 ```text wrap
-Make a shape named Rue for my account to use in other chats. Leave it out of this chat. Rue checks my household bills, includes fees in the total, asks me before paying and only reports a bill paid when there's a receipt. Only create the shape today.
+Make me a shape called Rue for my work emails. Shorten each email, keep every deadline and flag anything that needs a decision.
 ```
 
-Check **Settings** → **Your shapes** for Rue and review its **Soul**. If you [ask for a shape that belongs to the chat](/chat-and-agent-modes#ask-for-a-shape), the chat's owners manage it together.
+Tod shows a draft card. Send a follow-up like “Make Rue warmer and keep the subject line.” The card updates below your messages. You can keep revising until you select **Save & chat**.
+
+To [make a shape for everyone in a chat](/chat-and-agent-modes#ask-for-a-shape), ask for one that belongs to that chat. The chat’s owners manage it together.
+
+### Choose a picture
+
+- **Find a picture.** Ask for a web picture in your first message or a later edit. Name the subject and its source, such as the title of a book. To change only the picture, try “Replace the avatar with a red panda.” If the search fails, Tod keeps the previous picture. Try a more specific request or upload your own.
+- **Generate a picture.** In a private chat with Tod, ask “Generate an avatar of a blue fountain pen on cream paper.” Tod puts the new image on the draft. If you ask for a web picture only, Tod won’t generate one when the search fails.
+- **Use your own.** Select **Edit**, then the camera button. In a chat with Tod, choose a PNG or JPEG. Select **Done** to apply it.
+
+### Review and save the draft
+
+Your draft with Tod is private. Saving makes the shape [discoverable in search](/faq/how-do-i-make-a-shape-private) by default. Anyone with its link or @username can chat with it even if you turn off search. Leave private details out of the shape.
+
+1. Select **Edit** on the card. Check the name, picture and **Personality**.
+2. Choose a tone or select **Custom** to write your own. Open **Full prompt** to edit the **Response style**.
+3. Select **Refresh preview** to try a sample reply. The sample stays out of the shape’s instructions and your new chat.
+4. Select **Done** to apply your edits to the draft. **Cancel edit** discards changes to the fields and picture since you opened **Edit**.
+5. Select **Save & chat** to confirm creation. A private chat opens with the new shape. You send the first message.
 
 ## Import a character card
 
