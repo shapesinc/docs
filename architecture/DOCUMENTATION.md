@@ -410,7 +410,7 @@ The release list in `whats-new.mdx` is generated, word for word, from the app's 
 ## Layout pass, October page, and retired content (November 17, 2026)
 
 - Every page follows the layout rules in `AGENTS.md`: sentence-case titles, one-sentence descriptions of 160 characters or fewer, a shared feature-page skeleton, copyable example requests, and a Welcome page built as a task chooser.
-- `october-2026-update.mdx` is the single page for the October 2026 transition. `whats-new.mdx` keeps a short "Where everything moved" section because the generated release notes link to that anchor.
+- `miss-the-old-shapes.mdx` is the single page for the October 2026 transition and anything from before the current framing. `whats-new.mdx` keeps a short "Where everything moved" section because the generated release notes link to that anchor.
 - `ask-a-shape-for-work.mdx` and `write-a-shape.mdx` replace `prompt101.mdx`, `shortguide.mdx`, and the community `promptingguides.mdx`.
 - Deleted with redirects: the retired money pages (`rewards`, `giftcards`, `purchasegiftcards`, `auto-top-up`, `how-to-purchase-credits-for-a-chat`, `premium`), `learninghub`, `groups`, `fandomchat`, `vanityurl`, `development`, two already-redirected FAQ files, and `articles/`. The dated `<Visibility for="humans">` archives and 92 unreferenced images are gone. Earlier sections of this file that describe keeping archives in source are historical.
 - `/ai-engines` now redirects to `/aienginecheatsheet`; the app links to that route.
