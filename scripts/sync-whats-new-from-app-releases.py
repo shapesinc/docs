@@ -68,6 +68,7 @@ december_13_guides.extend([("Premium", "/premium-subscriptions"), ("Sponsored re
 december_13_guides.append(("Start without a greeting", "/initialmessages"))
 december_13_guides.append(("Phone navigation", "/navigation#sidebar-and-bottom-tabs"))
 december_13_guides.append(("Active chats", "/sidebar-organization#see-which-chats-are-active"))
+december_13_guides.append(("Browse connected apps", "/connected-apps#open-connected-apps"))
 december_13_guides.append(("Share your apps with a chat", "/connected-apps#let-everyone-in-a-chat-use-your-apps"))
 december_13_guides.append(("Crop your banner", "/faq/how-do-i-edit-my-profile#crop-your-banner"))
 december_13_guides.insert(
