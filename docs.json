@@ -3,10 +3,10 @@
     "indexing": "navigable",
     "metatags": {
       "og:site_name": "shapesSI Docs",
-      "og:image": "/images/shapessi-docs-proactive-superintelligence-share-image.png",
-      "og:image:alt": "shapesSI Docs. Your proactive superintelligence. Many loose threads gather into one ribbon in yellow, mint and pink.",
+      "og:image": "/images/shapessi-docs-personal-superintelligence-share-image.png",
+      "og:image:alt": "shapesSI Docs. Your personal superintelligence. Many loose threads gather into one ribbon in yellow, mint and pink.",
       "twitter:card": "summary_large_image",
-      "twitter:image:alt": "shapesSI Docs. Your proactive superintelligence. Many loose threads gather into one ribbon in yellow, mint and pink."
+      "twitter:image:alt": "shapesSI Docs. Your personal superintelligence. Many loose threads gather into one ribbon in yellow, mint and pink."
     }
   },
   "$schema": "https://mintlify.com/docs.json",

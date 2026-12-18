@@ -86,7 +86,7 @@ Every navigation entry must exist on disk; `mint validate` and `mint broken-link
 Short version of [AGENTS.md](AGENTS.md) and [architecture/DOCUMENTATION.md](architecture/DOCUMENTATION.md); those files win.
 
 - The product is **shapesSI**, one word: lowercase "shapes", uppercase "SI". The full name is **shapes superintelligence inc**. Never write shapes.inc except in an address or the name an installed app shows. An individual AI is a **shape**; **shapes** is only the plural of those participants. The conversation is a **chat** or **group chat**.
-- Positioning comes from the talk.shapes.inc homepage: "Do things with your friends." Shapes are group assistants for anything you do with other people. **New chat** is the primary action; making a shape is optional.
+- Use **Your personal superintelligence.** as the headline across the homepage, docs and share images. Lead with proactive help, such as a shape watching a flight and telling you when the price drops. **New chat** is the primary action; making a shape is optional.
 - Use the labels readers see in the deployed product. Do not infer labels from source identifiers, old screenshots, or database fields. If you cannot verify a control, describe the task without naming it.
 - Describe what people can actually do today, with the access and usage limits that apply. Do not promise automatic app access, perfect memory, unlimited usage, or features that depend on unconfigured skills. Prices and allowances are written in credits.
 - Public discovery pages (Featured, Top Shapes, tags, browse) are gone and aren't coming back; do not recommend them. Shape search stays: people find a shape by asking a shape to search, by its link, or by its @username. Keep direct shape links and existing chats.

@@ -147,9 +147,9 @@ unchanged. Keep Reddit community promotions out of authored documentation.
 
 ## Product model
 
-Use the [talk.shapes.inc homepage](https://talk.shapes.inc/) as the source for positioning: “Do things with your friends” and “make a chat, invite your friends, and get things done together.” shapesSI is a place to collaborate. Shapes are “group assistants,” built to “help you all together,” for “anything that you do with other people.” Reuse this language rather than inventing a new slogan. Manual shape creation is optional.
+Use **Your personal superintelligence.** on the [homepage](https://talk.shapes.inc/), the Welcome page and the docs share image. In prose, use **your personal superintelligence**.
 
-Three principles organize the product explanation: earn the group's trust, participate as an equal actor, and proactively add value. These are design principles, not guarantees that every Shape has complete context or can act in connected services without configuration.
+Lead with proactive help. Show what a shape can do after one request, such as watching a flight and telling you when the price drops. Keep early access wording for a shape coming to you first without a request. Explain what needs a connection or permission. Creating a shape is optional.
 
 ## Content structure
 
