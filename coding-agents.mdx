@@ -41,7 +41,7 @@ Start three separate coding tasks on my computer. Claude Code: fix the failing t
 ```
 
 - Say "new session" for new work, or a shape may continue the last one.
-- Give each task its own folder or branch. Two agents in one folder can overwrite each other.
+- For parallel edits to the same Git repository, ask for a separate worktree and branch for each task. Each worktree has its own folder. Switching branches in one folder affects both agents.
 - One session takes one message at a time. While it's busy, start another session.
 
 ### Have one agent check another
