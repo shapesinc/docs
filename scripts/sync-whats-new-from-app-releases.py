@@ -203,6 +203,7 @@ december_13_guides.extend([
 
 december_13_guides.extend([
     ("Recent messages", "/memory#recent-messages-by-plan"),
+    ("Reply alerts", "/notifications#when-a-shape-answers-you"),
     ("Convert a voice draft to text", "/faq/how-do-i-use-voice-messages"),
 ])
 
