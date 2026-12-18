@@ -5,34 +5,45 @@ description: "Switch a chat's AI engine, pick an engine for the task, and read t
 keywords: ["AI engines", "Formless", "Formless 3.0", "Formless v3", "Formless v2.2", "Formless v2.1", "switch engine", "Best for", "Quick picks", "Agent engines", "reasoning effort", "Fable 5.2", "Max reasoning", "engine catalog", "premium engines", "free engines", "fallback engine", "Upgrade to unlock", "retired engine", "engine disappeared", "latest engines", "own API key", "slow replies", "Formless v2.1 changed", "what happened to Formless v2.1", "replies feel different", "shape acts differently"]
 ---
 
-An AI engine writes a shape's replies. The [AI engine list](/ai-engine-list) shows every engine live: what a reply costs, what it can do, and why an engine is Unstable. [shapes.inc/engines](https://shapes.inc/engines) has each engine's page and reviews. The list changes often, so use those pages for both.
+You can leave the AI engine on its default and never think about it. The engine is the AI that writes your shape's replies. Switch when a task is hard, a reply is slow or you want it free.
 
-We only offer engines at the frontier, so your shapes always run on the best AI. Each one is less than three months old, passes our test of real tasks, and scores at least 55% as high as the best engine. Chats set to an engine that leaves move to a current one on their own. See [why engines leave](#why-did-an-engine-disappear-from-the-list).
+To find out which is best for your own work, have a shape test them on real requests:
+
+```text wrap
+Try three engines on the kind of requests I usually send. Use five of my past requests, send the same ones to each engine, and tell me which did better on each and why.
+```
+
+You get a comparison with links to the test chats. Each test reply [is charged like your own message](/shapeskills#try-shapes-and-compare-engines) on that engine.
+
+The [AI engine list](/ai-engine-list) shows every engine live: what a reply costs, what it can do, and why an engine is Unstable. [shapes.inc/engines](https://shapes.inc/engines) has each engine's page and reviews. The list changes often, so use those pages for both.
+
+We only offer recent engines that pass our tests, so you don't have to keep track of new ones. Each one is less than three months old, passes our test of real tasks, and scores at least 55% as high as the best engine. Chats set to an engine that leaves move to a current one on their own. See [why engines leave](#why-did-an-engine-disappear-from-the-list).
 
 ## Switch engines in a chat
 
 In a DM with a shape, or in a chat you own, change the engine the chat uses in any of these ways:
 
-- In the composer, open **+** → **Engine**. The menu item shows the current engine's name.
-- Type `/model` in the composer.
+- The button beside Send shows the expected engine and effort, for example **Formless 3.0 · High**. Select it to pick a favorite or search by name, even before your first message. **Free** engines don’t use credits for replies. Engines marked **Credits** can spend credits.
+- Select **+** beside the message box, then **AI Engine**.
+- Type `/model` in the message box.
 - Open the chat's **Settings** (select the chat's name at the top of the chat) → **Engines**.
 
-**Engines** opens **Choose an AI engine**, with two tabs:
+**Engines** opens **AI Engine**, with two tabs:
 
 - **Choose engine:** find an engine for the task (see [Find the right engine](#find-the-right-engine)), pick **shapesSI default** to clear the pick, and star the engines you use most to keep them in **Favorites**. Ask a shape to add an engine to your favorites, and it adds it without replacing the rest of your list.
-- **Engine settings:** [set reasoning effort](#set-reasoning-effort) for everyone in the chat. **Temperature**, **Top P**, the **Images** group, and **Shared chat instructions** are here too. See [Images in a chat](#images-in-a-chat) and [Custom chat instructions](/custominstructions-chats).
+- **Engine settings:** [set reasoning effort](#set-reasoning-effort) for everyone in the chat. **Temperature**, **Top P**, the **Images** group, and **Shared chat instructions** are here too. Top P starts at 0.01. Reset it to use the default. Claude always uses the default. See [Images in a chat](#images-in-a-chat) and [Custom chat instructions](/custominstructions-chats).
 
 The free engine built by shapesSI is **Formless 3.0**. See [Formless](/formless) for what it does well and what to expect.
 
-Shapes don't have their own AI Engine. The AI Engine belongs to the chat, not the shape. The shape editor has no **AI Engine** section, and a shape's old engine, **Reasoning effort**, and **Show internal monologue** settings are gone. Pick the engine in the chat; new chats start on the engine you picked last, or the shapesSI default if you haven't picked one.
+Pick the engine in the chat. In a group, the chat's owner picks. The AI Engine belongs to the chat, so every shape there replies on it and everyone can see which one is writing. New chats start on the engine you picked last, or the shapesSI default if you haven't picked one. To keep a shape on one engine, give it a chat of its own and pick the engine there. **Reasoning effort** is in the chat's **Engine settings**, and the shape editor has no **AI Engine** section.
 
 ### Set reasoning effort
 
-In a DM with a shape or a chat you own, open **Settings** → **Engines** → **Engine settings** → **Reasoning effort**. Choose **Default** to clear your preference. Changes save immediately and apply to everyone in the chat.
+Select the engine name beside Send, then **Reasoning effort**. You can also open **Settings** → **Engines** → **Engine settings** → **Reasoning effort**. Choose **Default** to clear your preference. Changes save immediately and apply to everyone in the chat.
 
 The menu shows which levels your AI Engine supports. These can include **Minimal**, **Low**, **Medium**, **High**, **Extra high**, and **Max**. Higher effort can take longer and use more [credits](/credits).
 
-For example, to use the highest effort on **Claude Fable 5.2**, select it under **Choose engine**, then choose **Max** under **Engine settings** → **Reasoning effort**.
+For example, to use the highest effort on **Claude Fable 5.2**, search for Fable beside Send and select it. Select the engine name again, then **Reasoning effort** → **Max**. If you switch to an engine without that level, it uses its default. Your saved level remains available when you switch back.
 
 Some engines offer **On** and **Off** instead of levels. See [why a level is unavailable](/faq/why-did-an-engine-lose-its-reasoning-badge).
 
@@ -46,13 +57,13 @@ The **Images** group in **Engine settings** sets how shapes make images in that 
 - **Image size:** **Square**, **Square HD**, **Portrait 4:3**, **Portrait 16:9**, **Landscape 4:3**, **Landscape 16:9**, or the default.
 - **Always use this size:** on, every image in the chat uses the size you picked.
 
-A shape's **Image instructions** stay on the shape, in the shape editor's **Soul** section. They are added to every picture that shape makes.
+A shape's **Image instructions** stay on the shape, in the shape editor's **Soul** section. Use `/imagine` and choose that shape to include them. For a picture requested in ordinary chat, describe the style in your message.
 
 <span id="fallback-engine" />
 
-Shapes no longer have their own **Fallback engine** setting. When the engine can't reply because its provider fails, the reply is retried on another engine, never a pricier one than the reply started on: a reply that started on a free engine is retried on a free engine, and one that started on a premium engine is retried on a premium engine that isn't pricier, or on a free engine. Free engines don't use credits, and **Generation details** shows why the engine switched. A premium engine for the chat that can't be paid for switches to Formless 3.0 instead; see [Engines in chats](#engines-in-agent-chats).
+A reply that fails on its engine is retried on another one, so there is no **Fallback engine** to set. When the engine can't reply because its provider fails, the reply is retried on another engine, never a pricier one than the reply started on: a reply that started on a free engine is retried on a free engine, and one that started on a premium engine is retried on a premium engine that isn't pricier, or on a free engine. Free engines don't use credits, and **Generation details** shows why the engine switched. A premium engine for the chat that can't be paid for switches to Formless 3.0 instead; see [Engines in chats](#engines-in-agent-chats).
 
-The current chat interface no longer displays the old thinking panel. **Reasoning effort** changes generation effort; it does not make thinking text visible. See [Where did the thinking panel go?](/faq/where-did-the-thinking-panel-go)
+To see how a shape got to an answer, ask it to walk you through its reasoning, and watch the working line in the chat while it works. The chat doesn't show thinking text. **Reasoning effort** changes generation effort; it does not make thinking text visible. See [Where did the thinking panel go?](/faq/where-did-the-thinking-panel-go)
 
 To see which engine wrote a reply, open the ⋯ menu on the shape's message and select **Generation details**. It shows the engine, why it was picked, how long the reply took, and the credits it used.
 
@@ -82,24 +93,24 @@ The engine picker lists the newest version of each engine, with older versions w
 
 - **Formless 3.0** is the free shapesSI engine. Pick it in the chat's **Settings** → **Engines**, and replies don't use credits, whatever your balance.
 - **If the chat's engine leaves shapesSI**, the chat moves to a current one on its own: the newest version of the same engine, then a current engine from the same company, then Formless 3.0. A free chat stays free. A premium chat can cost more or fewer credits per reply than before. See [Which engine a chat moves to](/faq/why-did-my-ai-engine-disappear#which-engine-a-chat-moves-to).
-- **Chatting replies.** When you're just chatting with a shape and no engine is picked for the chat, the reply uses the shapesSI default. Shapes no longer have an engine of their own.
+- **Chatting replies.** When you're just chatting with a shape and no engine is picked for the chat, the reply uses the shapesSI default. To put a shape on a specific engine, pick it for the chat.
 - **If the sender can't pay for the chat's engine**, the reply continues on Formless 3.0 instead of stopping, and isn't charged. Anyone who can pay still gets the chosen engine. **Generation details** shows the switch.
 - **Your pick carries over.** An engine you pick for a chat you own, from the Home message box, inside the chat, or by asking a shape to change it, becomes your default for new chats you start, including 1:1 chats with a shape and groups. The image engine carries over the same way. Pick **shapesSI default** to clear it. Chats that already started keep their engine.
-- **With fewer than 100 credits** and no engine picked for the chat, replies start on Formless 3.0. See [When you run out](/credits#when-you-run-out).
+- **Without a paid pick**, replies start on a free AI Engine at any balance. See [When you run out](/credits#when-you-run-out).
 
 Replies on Formless 3.0 don't use credits. If a reply uses another free engine instead, it doesn't use credits either.
 
-Formless 3.0 replaced Formless v2.1 in December 2026. See [What got better](/formless#what-got-better-in-december-2026).
+See [What got better](/formless#what-got-better-in-december-2026) in Formless 3.0.
 
 For which engines are on the list and the best free pick, see [Which AI engines can I use?](/faq/why-do-i-see-fewer-engines-in-agent-chats)
 
 ## Automatic upgrades
 
-**Auto upgrade** is on by default. In chats set to **shapesSI default**, a shape can switch from a free AI Engine to a premium one and use credits for your reply.
+Free replies stay free at any balance. Having credits or a shared chat balance never switches them to a paid engine. To use a paid engine, pick it for the chat. Images, browser time past the daily allowance and calls are charged separately.
 
-To keep those replies on a free AI Engine even when you have credits, turn off **Auto upgrade** in **Settings** → **Personalization** → **Credits**.
+A paid AI Engine selected for the chat or saved for new chats can still use credits. Select **Default** in the composer to clear your pick. [Paid actions](/credits), such as generating a premium image, have separate costs.
 
-A free AI Engine you pick stays free either way. A premium AI Engine picked for the chat or saved for new chats can still use credits. [Paid actions](/credits), such as generating a premium image, have separate costs.
+**Auto-upgrade when credits run out** on the Premium page still controls whether your subscription moves to a larger monthly allowance.
 
 ## What you see on the engines page
 
@@ -128,27 +139,30 @@ Each engine card shows the provider, how new the engine is, the engine name, and
 - **New:** recently added to the catalog.
 - **Unstable:** failing or temporarily unavailable. Choose another engine until it recovers. See [the Unstable label](/faq/what-does-it-mean-if-an-engine-is-labelled-unstable).
 
-## Choose for the group's task
+<span id="choose-for-the-groups-task" />
+<span id="choose-for-the-group-s-task" />
 
-Start with the work you want the assistant to do. In the chat's **Engines** page, pick that task under **Best for**, or use the live catalog's descriptions and capability badges to narrow your options, then try the same small task with your candidates.
+## Choose for the task
 
-- **Compare options or plan:** ask the shape to explain tradeoffs using everyone's constraints. Check whether it distinguishes facts, preferences, and unanswered questions.
-- **Draft or study together:** provide the group's brief or study material. Check clarity, accuracy, and how well the response follows your instructions.
+Start with what you want done. In the chat's **Engines** page, pick that task under **Best for**, or use the live catalog's descriptions and capability badges to narrow your options, then try the same small task with your candidates.
+
+- **Compare options or plan:** give it your budget, dates and dealbreakers, and ask for the tradeoffs. Check whether it separates facts from guesses and says what it still needs to know.
+- **Draft or study:** share your notes, the job post or the study guide. Check clarity, accuracy, and how well the response follows your instructions.
 - **Use external actions:** look for **Actions** support, then check that the required [skills](/shapeskills) are enabled and configured.
 - **Discuss images:** look for **Native Vision** and verify that the chat supports the image input you need.
 - **Control costs:** use the **Free** filter or review premium credit requirements. Other features, such as image generation, voice, or higher **Reasoning effort**, can have their own costs.
 
-An engine family name alone does not tell you which capabilities a particular engine supports. Availability, pricing, and behavior change, so use the current catalog, not a fixed ranking.
+An engine family name alone does not tell you which capabilities a particular engine supports. Availability, pricing, and behavior change, so use the current catalog over any fixed ranking.
 
 ## Quick picks
 
-For a first chat, start from **Quick picks** on the chat's **Engines** page, or choose a stable engine with the capabilities your task requires. Keep the instructions and example task the same when comparing engines so the group can judge the results.
+For a first chat, start from **Quick picks** on the chat's **Engines** page, or choose a stable engine with the capabilities your task requires. Keep the instructions and example task the same when comparing engines so you're judging the engine and not the question.
 
 If something goes wrong:
 
 - Check the [Unstable label](/faq/what-does-it-mean-if-an-engine-is-labelled-unstable) if an engine is failing or unavailable.
 - Review [skills setup](/shapeskills) if an expected action does not run.
-- Review [memory](/memory) and [context windows](/contextwindows) if the assistant is missing earlier information.
+- Review [memory](/memory) and [context windows](/contextwindows) if the shape is missing earlier information.
 - Check [unexpected credit usage](/faq/why-is-a-free-engine-costing-credits) before assuming every feature is free with a free text engine.
 
 ## A few naming hints
@@ -167,20 +181,20 @@ Which engines are free changes over time. shapesSI keeps working to make more en
 
 ### What changed in Formless 3.0?
 
-Formless 3.0 is the latest version. It replaced Formless v2.1 in December 2026. It runs on a newer engine built for agent work: taking actions, running code and using a computer. There's nothing to switch: chats that used Formless v2.1 now use Formless 3.0, and its replies still don't use credits. **Generation details** shows the version that was current when a reply was written: **Formless v2.1** or **Formless v2.2** on older replies, **Formless 3.0** on new ones.
+Formless 3.0 is the latest version. It runs on an engine built for agent work: taking actions, running code and using a computer. There's nothing to switch, and its replies don't use credits. **Generation details** shows the version that wrote a reply: **Formless v2.1** or **Formless v2.2** on older replies, **Formless 3.0** on new ones.
 
 Replies can read differently, and long tasks and very long chats are harder for it. See [What to expect](/formless#what-to-expect) for how it did in our tests, what you may notice, and how to get the replies you want.
 
 ### Why did an engine disappear from the list?
 
-AI moves fast, so we only offer engines at the frontier instead of keeping old or weaker ones running. An engine leaves three months after its release, or sooner if it fails our test of real tasks or scores less than 55% as high as the best engine. New engines get two weeks to get a score. **Formless 3.0** always stays and moves to newer engines as they come out. The older **Formless** (Formless v2) left in December 2026.
+AI moves fast, so we only offer engines at the frontier instead of keeping old or weaker ones running. An engine leaves three months after its release, or sooner if it fails our test of real tasks or scores less than 55% as high as the best engine. New engines get two weeks to get a score. **Formless 3.0** always stays and moves to newer engines as they come out.
 
 A chat set to an engine that left moves to a current one on its own: the newest version of the same engine, then a current engine from the same company, then **Formless 3.0**. A free chat stays free, and a premium chat can cost more or fewer credits per reply than before. **Generation details** on a reply shows which engine wrote it. See [Why did my AI engine disappear?](/faq/why-did-my-ai-engine-disappear)
 
 ### Can I use my own API key for an engine?
 
-No. Shapes run on AI Engines from the shapesSI catalog, and premium engines use credits.
+To use AI you already pay for, have a shape run Claude Code or Codex on your [connected computer](/coding-agents) with your own accounts, including a Codex sign-in that uses your API key, or bring your other AI apps [into your chats](/ai-agents). Sign in on that computer first: with neither signed in, a shape uses its built-in coding agent, which uses credits. Replies in a chat run on AI Engines from the shapesSI catalog, which has no place to add an API key, and premium engines use credits. See [Keep your AI working while you're away](/run-more-ai).
 
 ### How do I make replies faster?
 
-No setting makes an engine write faster. Higher **Reasoning effort** can take longer, so try **Low** or **Off** in the chat's **Settings** → **Engines** → **Engine settings**. To see text as it's written, turn on **Streaming** in **Settings** → **General** → **More preferences**. **Generation details** shows how long a reply took, so you can compare engines.
+Lower the effort or pick a faster engine. Higher **Reasoning effort** can take longer, so try **Low**, or **Off** where the engine offers it, in the chat's **Settings** → **Engines** → **Engine settings**. **Generation details** shows how long a reply took, so you can compare engines. No single setting makes an engine write faster.

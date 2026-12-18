@@ -1,116 +1,232 @@
 ---
-title: "Use your computer from a chat"
+title: "Use your computer from your phone"
 sidebarTitle: "Computer examples"
-description: "From your phone, find a file on your PC, make a photo sheet, check a build, or start movie night on a TV connected through your Mac."
-keywords: ["Connect PC", "Connect your computer", "Windows", "Mac", "remote access", "local files", "from my phone", "screenshots", "Claude Code", "Codex", "TV"]
+description: "A shape finds the file, sorts the receipts or fixes the slow laptop on your Mac or PC while you're out, and tells you when it's done."
+keywords: ["Connect PC", "Connect your computer", "Windows", "Mac", "remote access", "use my computer from my phone", "local files", "find a file", "free up disk space", "slow laptop", "from my phone", "screenshots", "Claude Code", "Codex", "coding agent", "TV"]
 ---
 
-A shape can use what your group has already discussed to find the right thing on your Mac or Windows PC. Ask from your phone while the computer is online.
+A shape works on your Mac or Windows PC while you're somewhere else. It finds the file, fixes the spreadsheet or clears up space, and the answer lands in your chat, where you can read it on your phone.
 
-[Connect your computer](/connect-your-computer#get-the-desktop-app) once. **Use in all my chats** starts on for your own requests in nonpublic chats, including groups. [Chats you disconnected](/connect-your-computer#allow-a-chat-to-use-it) stay disconnected.
+If you sit at a computer all day, most of your work and half your paperwork is already on it. [Connect it once](/connect-your-computer#get-the-desktop-app), then ask from any device. A connected laptop [stays online with the lid closed](/connect-your-computer#keep-a-laptop-online-with-the-lid-closed) while it has Wi-Fi, so you can shut it and leave. Keep it plugged in, and don't leave it in a closed bag.
 
-**Everyone in the chat can read the reply.** Only [people you choose](/connect-your-computer#share-your-computer-with-chat-members) can ask a shape to use your computer themselves.
+Copy a request and change the details. If you write software, skip to [Run your coding agent while you're out](#run-your-coding-agent-while-youre-out). The free AI can use your computer too. For how far a shape goes by itself, see [what runs and what waits for you](#what-runs-and-what-waits-for-you).
 
-## Find the right file away from home
+**Everyone in the chat can read the reply.** In a private chat with other people in it, a shape can also use your computer for [a routine request from someone you're working with](/connect-your-computer#when-someone-else-asks). You can turn that off.
 
-You're outside the venue with the band. Earlier in the chat, the drummer mentioned that the venue sent a revised stage plan. You downloaded it at home and forgot the filename.
+<span id="find-the-right-file-away-from-home" />
+<span id="find-the-file-you-left-at-home" />
+
+## Find a file you don't have with you
+
+You're in the meeting and the numbers are on your laptop. If it's a work computer, check that your employer allows this first.
 
 ```text wrap
-Which door do we unload at? Check the new plan on my PC.
+Find the newest version of the Q3 budget on my laptop. Tell me what changed since last month's copy, in three lines.
 ```
 
-A shape can use the venue name from the chat to find likely files, check the dates inside the PDFs and post the entrance and unloading time. You don't need to remember which one was called “final”.
+> **Sample answer, made up:** The newest is from Tuesday. Travel went up $4,000, one hire moved to January, and the total is $2,300 over last month's copy.
 
-If two plans disagree, ask for the lines side by side with the filenames. Someone at the venue can confirm which entrance is open.
+Or you're at the bank and they want your lease. It's on your laptop, in a folder you named in a hurry last spring.
 
-When the computer lacks a tool to read a file, a shape can [copy it into chat storage](/connect-your-computer#bring-a-file-from-your-computer-into-chat), even if you only asked for a summary. For a sensitive document, share just the excerpt the group needs.
+A shape attaches one file at a time, up to 20 MB. For several, ask it to zip them into one file under 20 MB. Anyone with an uploaded file's link can open it, so for something private, ask for only the part you need.
 
-## Make a proof sheet for everyone to choose from
+```text wrap
+Find my signed lease on my Mac. It's a PDF from around March. Tell me the end date and the notice period, and attach it here.
+```
 
-Your friends want to pick photos for a graduation slideshow. The full-size originals are on one laptop.
+A shape searches by what you remember, opens the likely files and checks the dates inside them, so you don't need the filename. If two versions disagree, it can show you the lines side by side.
+
+To keep a file out of the reply, say "Don't attach the file." If your computer can't read the file itself, a shape can still [copy it into chat storage](/connect-your-computer#bring-a-file-from-your-computer-into-chat) to open it there.
+
+```text wrap
+Open my W-2 from last year on my PC and tell me the number in box 1. Don't attach the file.
+```
+
+<span id="check-a-computer-before-everyone-arrives" />
+
+## Fix what's wrong with your computer
+
+You don't have to describe the problem well. A shape can look.
+
+```text wrap
+My laptop has been crawling all day. Find out what's using the memory, quit the apps I haven't used today, and tell me in plain English what you did. If an app has unsaved work, leave it open.
+```
+
+The same goes for "your disk is almost full":
+
+```text wrap
+What's taking up the most space on my Mac? List the ten biggest things with their sizes and tell me which ones are safe to lose.
+```
+
+Then say what goes:
+
+```text wrap
+Delete 2, 3 and 7. Tell me how much space I got back.
+```
+
+It can also check the [Wi-Fi, battery, settings and installed apps](/connect-your-computer#ask-about-the-computer-itself). If a fix needs administrator rights, your computer shows its own prompt with the command. Nothing runs until you [approve it there](/connect-your-computer#approve-an-administrator-command).
+
+<span id="get-through-the-folder-youve-been-avoiding" />
+
+## Sort out a messy folder
+
+It's 11 p.m., expenses are due tomorrow, and you have 40 receipts in Downloads.
+
+```text wrap
+The receipts in Downloads/Denver trip are for my expense report. Make a spreadsheet with the date, store, amount and category, and a total. List any receipt you couldn't read. Leave the originals where they are.
+```
+
+You get a [spreadsheet](/files-and-attachments#ask-a-shape-to-make-a-file) you can open on your phone. Check the total and the ones it couldn't read before you submit it.
+
+It works on any pile. Photos to sort into folders by month, invoices that all need the same filename pattern, nine drafts of one resume:
+
+```text wrap
+There are a lot of versions of my resume on my PC. Find them all, tell me which is newest, and make one new copy that adds back anything good the older ones had. Leave the originals alone.
+```
+
+<span id="you-dont-have-to-write-code" />
+
+## Get a small tool built for you
+
+You don't have to write code. Describe the small tool you wish you had. With your computer connected, the shape can build it there and open it in your browser.
+
+```text wrap
+Build me a job application tracker on my computer. I want the company, the role, the date I applied, who I talked to and what's next, with anything older than two weeks in red. Open it in my browser when it's ready.
+```
+
+With no computer connected, you get the tracker as a file in the chat. Building it on your computer uses Claude Code or Codex, two AI coding apps, if you're signed in to one. Otherwise it needs [Shape Credits](/credits).
+
+<span id="review-an-app-window-together-on-a-mac" />
+
+## Use a Mac app without touching it
+
+On a Mac, a shape [works in an app's window](/connect-your-computer#see-and-use-your-macs-screen) behind whatever you're doing. It never moves your pointer. It needs the **Keyboard and mouse** and **Screen recording** permissions, and your Mac asks for each one the first time.
+
+```text wrap
+Look in Apple Notes on my Mac for the note with the paint colors. What did I use in the hallway?
+```
+
+To see the window yourself, ask for a screenshot:
+
+```text wrap
+On my Mac, open the Q3 deck PDF in Preview and post a screenshot of page four.
+```
+
+Only you can ask for a screenshot of your computer. A schedule or someone you share it with can't. Everyone in the chat sees the image, so check what's in the window first.
+
+For a website that already knows your login, [connect Chrome](/websites-and-purchases#connect-your-browser) separately. That works from a phone while Chrome is open on your computer.
+
+<span id="start-movie-night-from-the-group-vote" />
+
+## Put something on the TV
+
+You're on the couch and can't find the remote. If your connected Mac is on the same network as an Android TV or Google TV:
+
+```text wrap
+Put The Grinch on the living room TV. Use Netflix. If it needs a rental or a new subscription, stop and tell me.
+```
+
+[Pair the TV](/connect-your-computer#control-your-tv) the first time. A shape never presses Subscribe, Rent or Buy on it. Look at the screen if the shape says it can't confirm the movie started. TV control runs from a Mac. From a Windows PC, ask the shape to open the show on the PC.
+
+<span id="take-a-bug-from-a-call-to-a-tested-change" />
+<span id="run-your-coding-agent-while-youre-out" />
+
+## Run your coding agent while you're out
+
+A shape hands the job to [Claude Code or Codex](/coding-agents#hand-coding-work-to-codex-or-claude-code) on your computer, with your account, your settings and your folders. Send it from the train:
+
+```text wrap
+Use Claude Code on my Mac. On my portfolio site, the contact form loses the message when the page reloads. Fix it on a new branch, add a test that fails without the fix, and run the tests. Show me the result.
+```
+
+A [task card](/coding-agents#follow-a-coding-task) shows what the agent is doing and how long it has run. It has no time limit, so it can work for hours. When it ends, the shape posts a short summary in the chat. Reply to send the next step to the same session:
+
+```text wrap
+Good. Now do the same for the newsletter form. Show me the test results.
+```
+
+- **For an answer only,** say so: "Find out why the page goes blank on my phone. Don't change anything."
+- **To stop it,** select **Stop** on the card.
+- **To check the work,** read past the status. **Done** can include a step you denied. Look at the test result and try the page. To publish a local change, ask for it: "push the branch and open a pull request."
+
+Local tasks use [the account you choose](/coding-agents#choose-the-folder-and-account-for-local-tasks). If the project is on GitHub and doesn't need your computer, use a [Code Project](/coding-agents#code-projects) and check the [hosted coding limits](/faq/how-do-free-coding-agent-limits-work).
+
+<span id="have-it-run-every-morning" />
+
+### Run your coding agent every morning
+
+```text wrap
+/job Every weekday at 8 a.m., have Claude Code on my Mac run the tests in my side project, fix what broke on a new branch, and tell me here what it changed.
+```
+
+The computer has to be online with shapesSI running. See [Use a coding agent on your computer](/tasks#use-a-coding-agent-on-your-computer).
+
+To run several agents at once, overnight or when a build fails, see [Keep your AI working while you're away](/run-more-ai).
+
+## What runs and what waits for you
+
+Your request is the go-ahead for the thing you asked for. The shape doesn't come back to ask, so put the stop point in the request.
+
+| On your computer | What happens |
+| --- | --- |
+| Finding, opening and reading files, checking settings | Goes ahead |
+| Editing, moving or deleting what you told it to | Goes ahead. Say "show me the list first" to see it before anything changes |
+| A command that needs administrator rights | Waits for you at the computer, in its own system prompt |
+| A Mac permission you haven't given yet | Waits for you in System Settings |
+| Claude Code's work | Follows your own Claude Code settings. If you haven't chosen a mode, it decides most steps itself, including changes outside the task's folder. When your settings call for a yes, the card shows the exact command with **Approve once** and **Deny** |
+| Buying something, or booking something that costs money | Waits on a [purchase card](/websites-and-purchases#what-waits-for-your-yes) with the total. If you set a spending limit in your own wallet, orders under that limit can go through without asking you again |
+
+The answer goes to the chat where you asked, and **everyone in that chat can read it**. Ask in a private chat when it's private. In a private chat with other people in it, a shape can run [a routine step on your computer for someone you're working with](/connect-your-computer#when-someone-else-asks), and you can turn that off. For anything more, you [share it with them](/connect-your-computer#share-your-computer-with-chat-members).
+
+**Use in all my chats** starts on for your own requests in nonpublic chats, including groups. [Chats you disconnected](/connect-your-computer#allow-a-chat-to-use-it) stay disconnected.
+
+## With other people
+
+The same computer helps when a group is waiting on something only you have.
+
+<span id="make-a-proof-sheet-for-everyone-to-choose-from" />
+
+### Let everyone pick the photos
+
+The full-size graduation photos are on your laptop.
 
 ```text wrap
 Use the photos in Pictures/Graduation on my laptop. Make a small numbered contact sheet of the first 12 in time order and post it here. Keep the originals untouched. Tell us if you skipped any.
 ```
 
-Open the sheet and [poll the group](/multiplayer-activities#vote-in-a-poll-card) on a few favorites. When everyone has picked, give the shape the winning numbers.
+[Poll the group](/multiplayer-activities#vote-in-a-poll-card) on the favorites, then give the shape the winners:
 
 ```text wrap
 Copy photos 2, 5 and 9 from that sheet into a new folder called Slideshow picks. Check that all three open and list their filenames here. Leave the originals in place.
 ```
 
-This needs commands and file access. If the computer lacks a photo tool, ask which files it could read before deciding whether to install anything. A [Read-only share](/connect-your-computer#share-your-computer-with-chat-members) covers inspection only.
+This needs commands and file access. A [Read-only share](/connect-your-computer#share-your-computer-with-chat-members) covers looking only.
 
-## Turn receipts into a split you can check
+<span id="turn-receipts-into-a-split-you-can-check" />
 
-The receipts are in a Cabin folder on your laptop. In the trip chat, two friends said they arrived Friday and a third joined on Saturday.
+### Split the trip by who was there
 
-```text wrap
-Can you work out what we each owe by night? The receipts are in Cabin on my laptop.
-```
-
-A shape can match the receipts to the dates each friend gave and [make a spreadsheet](/files-and-attachments#ask-a-shape-to-make-a-file). If each night costs $120, Friday splits two ways at $60 each and Saturday splits three ways at $40 each. The first two friends owe $100 apiece. The third owes $40.
-
-When someone corrects a date, ask for the change in the same chat.
+The receipts are in a folder on your laptop, and the chat already says who arrived when.
 
 ```text wrap
-Can you redo the split with that correction and show who owes less?
+Work out what each of us owes by night. The receipts are in Cabin on my laptop. Show the math.
 ```
 
-Open the updated file and check the shares still add up to $240. Calculating a split moves no money.
+If each night costs \$120, Friday splits two ways at \$60 each and Saturday splits three ways at \$40 each. The first two people owe \$100 apiece and the third owes \$40. If someone corrects a date, ask for the split again and check that the shares still add up to \$240. Calculating a split moves no money. To collect, ask the shape to email each person what they owe.
 
-## Check a computer before everyone arrives
+### Fix what came up on a call
 
-The group needs your laptop for a recording session. Ask for a check while there's still time to bring another drive.
-
-```text wrap
-Check the free space on my PC and the size of our last three recordings in Music/Rehearsals. At that rate, how many more sessions fit? Give us the numbers. Don't move or delete anything.
-```
-
-A shape can also [check the network, battery and installed apps](/connect-your-computer#ask-about-the-computer-itself). If the next step needs administrator access, the owner must [approve it on the computer](/connect-your-computer#approve-an-administrator-command). A friend can't do that through a share.
-
-## Review an app window together on a Mac
-
-A shape can [use a Mac app in the background](/connect-your-computer#see-and-use-your-macs-screen) with the required screen and input permissions. To show the group the result, the computer owner can ask for a screenshot directly.
-
-```text wrap
-On my Mac, open the rehearsal schedule in Preview. Show us a screenshot of just that window on page two so we can check the running order. Don't edit the file.
-```
-
-Check what's visible in the window before asking to share it. Looking at a window to do the task is separate from posting an image of it. A schedule or someone using your shared computer can't request that attachment.
-
-For a website that already knows your login, [connect Chrome](/websites-and-purchases#connect-your-browser) separately. That works from a phone while Chrome is open on your computer.
-
-## Take a bug from a call to a tested change
-
-During a [group call](/voicecalls#call-the-people-in-a-chat), someone shows that the team signup page loses a name on refresh. If a private [handoff card](/connect-your-computer#hand-off-a-task-someone-gave-you) appears, add the project folder and send it. You can also ask directly in a thread.
-
-```text wrap
-Can my local Codex reproduce the bug we just talked about on the call? Use test data. Don't edit anything yet.
-```
-
-Once a teammate confirms what the page should do, follow up on the same task.
-
-```text wrap
-Fix it in that session. Add a test that signs up, reloads and finds the same name once. Run it and post the changed files and result here. Leave the change local for review.
-```
-
-[Follow the task card](/connect-your-computer#follow-a-coding-task) for questions, progress and **Stop**. Check the test result and try the page again. **Done** can include a denied step. A local change still needs a separate request to publish it.
-
-Local tasks use [your chosen account](/connect-your-computer#choose-the-folder-and-account-for-local-tasks). If the project is on GitHub and nobody needs the laptop, use a [Code Project](/connect-your-computer#code-projects) and check [hosted coding limits](/faq/how-do-free-coding-agent-limits-work).
-
-## Start movie night from the group vote
-
-Ask for a [shortlist with a vote](/multiplayer-activities#compare-a-shortlist-together) while everyone's on the way. Once you've picked a film, the owner of a connected Mac on the same network as an Android TV or Google TV can ask for playback.
-
-```text wrap
-Play the movie we picked on the living room TV. Use Netflix. If it needs a rental or a new subscription, stop and tell us. Let us know if you can't confirm playback.
-```
-
-[Pair the TV](/connect-your-computer#control-your-tv) the first time. Check the screen if the shape can't confirm the film started. TV control needs a Mac.
+When someone on a [call](/voicecalls#call-the-people-in-a-chat) asks you for something you'd do at your computer, a private [handoff card](/coding-agents#hand-off-a-task-someone-gave-you) can appear. Read what it will send, add a note and hand it over. The result comes back in a thread.
 
 ## Pick up interrupted work
 
 - **The computer went offline.** [Reconnect the right computer](/connect-your-computer#the-app-is-open-but-this-chat-says-offline). Ask what finished before repeating a copy, command or edit.
 - **A file is missing.** Give the folder and extension, or ask for matching filenames first. If you already have the file on your phone, [attach it directly](/files-and-attachments#attach-a-file).
 - **A friend can read but can't make the change.** Run that step yourself, or review the [permission and expiry](/connect-your-computer#share-your-computer-with-chat-members) together. A typed OK doesn't change a saved share.
+
+## Related
+
+- [Connect your computer](/connect-your-computer): install the app, set permissions and fix a connection.
+- [Run Codex or Claude Code](/coding-agents): sign in, follow a task and pick who pays.
+- [Websites and purchases](/websites-and-purchases): use your signed-in Chrome, buy and book.
+- [Tasks and reminders](/tasks): run a check on a schedule.

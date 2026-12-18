@@ -1,11 +1,13 @@
 ---
 title: "Chat controls"
-description: "Manage a chat on shapesSI: invite people, add shapes, find shared decisions and files, and set how shapes contribute."
-keywords: ["chat controls", "chat settings", "multiplayer assistant", "AI settings", "invite collaborators", "pinned messages", "shared decisions"]
+description: "Set what a shape knows and does in one chat, find a file or message again, and choose how loud the chat gets."
+keywords: ["chat controls", "chat settings", "AI settings", "chat instructions", "mute a chat", "pinned messages", "find a file", "invite people"]
 sidebarTitle: "Chat controls"
 ---
 
-Chat controls invite people, keep reference material and decisions findable, and set how shapes contribute. For how group chats work, see [AI group chats](/ai-group-chats). To start one, [create a chat](/create-a-chat).
+A shape follows the instructions, engine and memories you set for each chat, so your job search can work one way and your gym plan another. Ask a shape in the chat to change a setting for you, such as “rename this chat” or “mute this chat,” or open it here. Everything on this page applies to one chat. For settings that follow you everywhere, see [Personalization](/personalization).
+
+To start a chat, see [Start a chat](/create-a-chat). For chats with other people, see [AI group chats](/ai-group-chats).
 
 ## Open the chat controls
 
@@ -14,11 +16,15 @@ Select the chat's name or picture at the top of the chat to open its **Settings*
 The top of a chat also has:
 
 - **Invite** in a group chat copies the link and opens **Invite friends**. Paste the link when you see **Link copied**, or select **Share**. Invite links look like `shapes.inc/j/…`. See [Add people or more shapes](/create-a-chat#4-add-people-or-more-shapes).
-- **More actions** (**⋯**), grouped: **New chat**, **Search messages**, and **Mentions**; [call controls](/voicecalls); **Manage memories**, **Instructions**, and **Settings** (chat owners); then, outside DMs, **Report chat** and **Leave chat**. Start calls from this menu; an active group call can also show a join or return button in the header.
+- **More actions** (**⋯**), in groups. What you see depends on the chat and your role:
+  - **New chat**, **Search messages**, **Mentions** (when the chat has two or more people), **Threads**, and **Move to folder**.
+  - [Call controls](/voicecalls). An active group call can also show a join or return button in the header.
+  - **Manage memories**, **What your shapes learned**, **Instructions**, and **Settings** (chat owners).
+  - **Rename**, **Archive**, **Report chat**, **Delete**, and **Leave chat**.
 
-Members, Invite, Share, and Delete are no longer in **More actions**. Find members under **Participants** in the chat's **Settings**, and **Invite**, **Share**, and **Delete** in the chat's **⋯** menu in the sidebar.
+Find members under **Participants** in the chat's **Settings**, and **Invite**, **Share**, and **Delete** in the chat's **⋯** menu in the sidebar.
 
-Every DM between two people includes Tod. Tod stays quiet until one of you addresses it. See [DMs between people](/chat-and-agent-modes#dms-between-people).
+Every DM between two people includes Tod, shapesSI's own shape. Tod stays quiet until one of you addresses it. See [DMs between people](/chat-and-agent-modes#dms-between-people).
 
 Use the **⋯** menu on a message to reply, edit, regenerate, fork, or check **Generation details**. See the [message actions menu](/messageactionsmenu).
 
@@ -29,18 +35,21 @@ The **Settings** panel is grouped into **Chat settings**, **Chat management**, a
 ### Chat settings
 
 <AccordionGroup>
-  <Accordion title="AI settings" description="How do I change how shapes work in this chat?" icon="robot">
+  <Accordion title="AI settings" description="How do I change how shapes work in this chat?">
     Chat owners see **AI settings**. In a DM with a shape, you can open it too.
 
-    - Write shared [chat instructions](/custominstructions-chats) with the group's goal, constraints, and decision criteria.
-    - Choose [AI replies](/designing-social-intelligence#the-main-dial-free-will) triggers that let shapes reply without being asked.
-    - Connect **MCP servers**; built-in skills are always on. See the [Skills guide](/shapeskills).
-    - Connect repositories under **Code Projects** for code tasks in this chat. See [Connect your computer](/connect-your-computer).
+    - Write [chat instructions](/custominstructions-chats) with your goal, your limits, and how you want answers. Every shape in the chat follows them.
+    - Where the section shows, set [AI replies](/designing-social-intelligence#the-main-dial-free-will). Most chats don't have it, because shapes already reply when they can help.
+    - Connect **MCP servers**, a way to add a service that isn't in the app list. Built-in skills are always on. See the [Skills guide](/shapeskills).
+    - Connect repositories under **Code Projects** for code tasks in this chat. See [Code Projects](/coding-agents#code-projects).
   </Accordion>
-  <Accordion title="Engines" description="How do I choose the AI engine for this chat?" icon="microchip">
-    Chat owners, and anyone in a DM with a shape, can open **Engines**. Pick from the engine list under **Choose engine**, including your **Favorites**, and change **Reasoning effort** under **Engine settings**. The free engine built by shapesSI is **Formless 3.0**. You can also switch engines from the composer's **+** menu.
+  <Accordion title="Hooks" description="How do I give a shape a standing instruction here?">
+    Set what a shape does every time something happens in this chat, or what it ignores. Your hooks are yours; only you see and manage them here. See [Hooks](/hooks).
   </Accordion>
-  <Accordion title="Chat Appearance" description="How do I change how my chat looks?" icon="card-heart">
+  <Accordion title="Engines" description="How do I choose the AI engine for this chat?">
+    Chat owners, and anyone in a DM with a shape, can open **Engines** to choose the AI that writes the replies. Pick from the engine list under **Choose engine**, including your **Favorites**, and change **Reasoning effort** under **Engine settings**. The free engine built by shapesSI is **Formless 3.0**. You can also switch with the engine name beside Send, or **AI Engine** in the message box's **+** menu.
+  </Accordion>
+  <Accordion title="Chat Appearance" description="How do I change how my chat looks?">
     Chat owners can change a group chat's look. In a DM, you can change it too.
 
     - Change the **Chat Title** and **Chat Description**
@@ -49,14 +58,14 @@ The **Settings** panel is grouped into **Chat settings**, **Chat management**, a
     - Use a **Custom Font (Google Fonts)**
     - [Read the in-depth guide](/chat-appearance)
   </Accordion>
-  <Accordion title="Profile & credits" description="How do I choose how I appear and whether this chat uses my credits?" icon="user">
+  <Accordion title="Profile & credits" description="How do I choose how I appear and whether this chat uses my credits?">
     - Pick which of your Profiles shapes use for you in this chat, or keep **Use my default**.
     - See that your personal preset applies here too, and edit it.
     - Turn on **Don't use my credits** so this chat doesn't spend your credits.
 
     Set your defaults in [Personalization](/personalization).
   </Accordion>
-  <Accordion title="Manage memories" description="What do shapes remember about this chat?" icon="brain">
+  <Accordion title="Manage memories" description="What do shapes remember about this chat?">
     Opens the memories for this chat. View, add, edit, and delete them there. See [Memory](/memory).
   </Accordion>
 </AccordionGroup>
@@ -64,21 +73,22 @@ The **Settings** panel is grouped into **Chat settings**, **Chat management**, a
 ### Chat management
 
 <AccordionGroup>
-  <Accordion title="Participants" description="How do I invite people, add shapes, or manage access?" icon="users">
-    Open **Participants** to see everyone in the chat.
+  <Accordion title="Participants" description="How do I invite people, add shapes, or manage access?">
+    Open **Participants** to see everyone in the chat and bring in another shape or person.
 
-    - **Invite friends** shares a link so people can join.
-    - **Add participants** adds people and shapes directly. Choose the **Shapes** or **People** tab, select who to add, and select **Add**. The Shapes tab lists shapes you own and shapes you've messaged recently.
+    - **Invite** shares a link so people can join.
+    - **Add people or shapes** adds people and shapes directly. Choose the **Shapes** or **People** tab, select who to add, and select **Add**. The Shapes tab lists shapes you own and shapes you've messaged recently.
     - **Create shape** makes a new shape for the chat.
 
     Select a person or shape for more options, such as **Send DM**. Chat owners can also make someone an owner and remove people. In a chat with just two people, you're both owners, so either of you can change its settings or remove the other; if more people join, you both stay owners. To control when shapes respond, use **AI settings** → **AI replies**.
   </Accordion>
-  <Accordion title="Notifications" description="How do I change what notifications I get from this chat?" icon="alarm-exclamation">
-    - Choose **All Messages**, **Only @mentions**, or **Nothing** for this chat.
-    - Use **Mute Notifications** for a set time, or **Until I turn it back on**.
+  <Accordion title="Notifications" description="How do I change what notifications I get from this chat?">
+    - Choose **All messages**, **Only @mentions**, or **Nothing** for this chat.
+    - Use **Mute** for a set time, or **Until I turn it back on**.
+    - To mute from the sidebar, open the chat's **…** menu and choose **Mute notifications**.
     - [Learn more about notifications](/notifications)
   </Accordion>
-  <Accordion title="Moderation" description="How do I lock the chat or set limits?" icon="do-not-enter">
+  <Accordion title="Moderation" description="How do I lock the chat or set limits?">
     Chat owners see **Moderation** in group chats. Use it to:
 
     - **Lock Chat** so new people can't join
@@ -89,44 +99,52 @@ The **Settings** panel is grouped into **Chat settings**, **Chat management**, a
 
     [Learn more about moderation](/moderation)
   </Accordion>
+  <Accordion title="Integrations" description="How do I bring in events from another service?">
+    Chat owners see **Integrations** in group chats. Connect [event hooks](/hooks#send-events-from-other-apps) so a shape acts when something happens in a service like GitHub.
+  </Accordion>
 </AccordionGroup>
 
 ### Shared content
 
 <AccordionGroup>
-  <Accordion title="Search" description="How do I find earlier messages?" icon="magnifying-glass-arrow-right">
+  <Accordion title="Search" description="How do I find earlier messages?">
     Type in **Search messages...** to search the chat's history. **More actions** → **Search messages** does the same, and **More actions** → **Mentions** finds messages that mention you.
   </Accordion>
-  <Accordion title="Pinned Messages" description="How do I see pinned messages?" icon="map-pin">
+  <Accordion title="Pinned messages" description="How do I see pinned messages?">
     - View and jump to pinned messages from the chat's **Settings**.
-    - Chat owners can pin the current plan, reference material, or confirmed decisions from a message's **⋯** menu so everyone can find them.
+    - Pin the message you keep scrolling back for, such as the door code or the final itinerary, from its **⋯** menu. Chat owners pin, and everyone in the chat sees it. As a member, ask an owner to pin it, or use **Copy message link** to keep your own way back.
   </Accordion>
-  <Accordion title="Media & Files" description="Where are the photos and files shared here?" icon="images">
+  <Accordion title="Media and files" description="Where are the photos and files shared here?">
     Browse the photos, videos, and files shared in the chat.
   </Accordion>
 </AccordionGroup>
 
 ### Leave or delete a chat
 
-At the bottom of **Settings**, **Leave Chat** removes you from a group chat. Rejoining needs an invite link. Owners can leave too, from here or the chat's **⋯** menu in the sidebar; the last owner must make someone else an owner first, or delete the chat. Chat owners also see **Delete chat**. After you delete a chat, **Undo** appears for a few seconds. To clear a chat from your list without deleting it, choose **Archive** in the chat's **⋯** menu in the sidebar instead. See [How do I delete a chat?](/faq/how-do-i-delete-a-chat) and [Archive](/archive).
+At the bottom of **Settings**, **Leave chat** removes you from a group chat. Rejoining needs an invite link. Owners can leave too, from here or the chat's **⋯** menu in the sidebar; the last owner must make someone else an owner first, or delete the chat. Chat owners also see **Delete chat**. After you delete a chat, **Undo** appears for a few seconds. To clear a chat from your list without deleting it, choose **Archive** in the chat's **⋯** menu in the sidebar instead. See [How do I delete a chat?](/faq/how-do-i-delete-a-chat) and [Archive](/archive).
 
 ### What does Unknown Chat mean?
 
-**Unknown Chat** is the label on a link to a chat that can't be loaded, usually because that chat was deleted.
+**Unknown Chat** is the label on a link to a chat that can't be loaded, usually because that chat was deleted. Ask the person who shared it for a current link, or search the sidebar for the chat by name.
 
-## Composer controls
+<span id="composer-controls" />
 
-<Accordion title="What's in the + menu?" icon="sparkles">
+## Message box controls
+
+<Accordion title="What's in the + menu?">
   The **+** beside the message box includes:
 
-  - **Add attachment** to share a file, such as a reference for the group to discuss. You can also drop a file anywhere over the chat. **Take photo** is here too: it opens the camera on phones and your webcam on a computer, with **Retake** and **Use photo**. See [Files and attachments](/files-and-attachments) for upload limits, previews, and what shapes can read.
-  - **Connected apps** to let shapes use apps like Gmail or Notion. See [Connected apps](/connected-apps).
-  - **Connect your computer**. See [Connect your computer](/connect-your-computer).
-  - **Commands** for slash commands such as `/remember` and `/new`. See [Commands and shortcuts](/commands-and-shortcuts).
+  - **Add files** to share a file, such as a lease or a photo of a receipt. You can also drop a file anywhere over the chat. **Take photo** is here too: it opens the camera on phones and your webcam on a computer, with **Retake** and **Use photo**. Anyone with an uploaded file's link can open it, so crop out private details first. See [Files and attachments](/files-and-attachments) for upload limits, previews, and what shapes can read.
   - **Draw something** to sketch on a canvas and attach it as an image, and **Search GIFs** to pick a GIF. See [Draw a sketch](/files-and-attachments#draw-a-sketch) and [Send a GIF](/files-and-attachments#send-a-gif).
   - **Insert emoji** (not on phones)
-  - **Engine** to switch the AI engine
-  - **Feedback** to tell the shapesSI team about a problem or idea. See [Feedback](/feedback).
+  - **Widgets** to start a private copy of a small app, such as **Day out**, **Study session** or **Scoreboard**. See [Make a private widget](/multiplayer-activities#make-a-private-widget).
+  - **Connected apps** to let shapes use apps like Gmail or Notion. See [Connected apps](/connected-apps).
+  - **Connect your browser** to let a shape work in your Chrome. See [Connect your browser](/websites-and-purchases#connect-your-browser).
+  - **Connect your computer**. See [Connect your computer](/connect-your-computer).
+  - **Keep going** to have the shapes take turns. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
+  - **AI Engine** to switch the engine
+
+  Some rows depend on the chat and your device. For slash commands such as `/remember` and `/new`, type **/** in the message box. See [Commands and shortcuts](/commands-and-shortcuts). To report a problem or an idea, send `/help` or open **Settings** → **Feedback**. See [Feedback](/feedback).
 
   Use the microphone button to record a voice message, preview it, then send it. See [voice messages](/how-to-receive-voice-messages) for reply settings.
 </Accordion>

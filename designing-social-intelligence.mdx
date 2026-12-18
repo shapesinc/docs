@@ -1,76 +1,80 @@
 ---
 title: "Shape behavior in group chats"
-description: "Control when a shape speaks in a group chat and what it contributes, with shared instructions, memory, and AI replies."
-keywords: ["multiplayer assistant", "group trust", "social intelligence AI", "AI replies", "collaborative decisions", "AI configuration"]
+description: "When a shape speaks up in a group chat, when it stays quiet, and how to change that."
+keywords: ["AI in group chats", "shape talks too much", "shape won't reply", "AI replies", "Thread-only replies", "system messages", "collaborative decisions"]
 sidebarTitle: "Shape behavior"
 ---
 
-Shapes are group assistants, built to help you all together. This page covers how to control when a shape speaks in a chat and what it contributes, using shared instructions, memory, and **AI replies**.
+A shape in your group chat can catch the date that changed, or the question nobody answered. It reads the conversation, joins in when it can help, and stays out of the rest. Use `@` when you want an answer from it.
 
-A shape is useful in a group when it knows what the group values, contributes its own perspective, and picks the right moment to speak.
-
-## Three principles for a multiplayer assistant
-
-### Earn the group's trust
-
-Share the group's goal, constraints, and preferences in [custom chat instructions](/custominstructions-chats). Ask the shape to explain recommendations in terms of those priorities, distinguish facts from assumptions, and acknowledge what it does not know.
-
-When it misses someone's point, correct it in the chat and ask for a revised summary. Trust grows when the group can inspect and improve the work together.
-
-### Be an equal actor in the group
-
-Give the shape a clear role and a perspective it can contribute. A researcher can point out missing evidence; a planning assistant can explain why an option fails a shared constraint.
-
-Its recommendations should consider everyone in the collaboration. Ask it to explain disagreements respectfully and avoid treating one person's preference as the whole group's decision. The people involved still decide what to do.
-
-### Proactively add value to the group
-
-A well-timed contribution is a clarifying question, a relevant fact, a comparison, or a recap that reveals an unresolved choice. It succeeds when the group moves forward.
-
-Mention a shape, or use the settings below, to tune participation. These settings only decide when a shape speaks: they do not connect calendars, email, or other apps, and they do not guarantee background work. [Skills](/shapeskills) provide built-in capabilities, and [connected apps](/connected-apps) or MCP servers can add more.
-
-<span id="the-core-problem-presence-without-spam" />
-
-## Balance presence and noise
-
-An assistant that answers every message crowds out the people making the decision. One that never contributes leaves useful questions unexplored.
-
-Start with a clear role in the shape's instructions. Watch whether contributions help the group, then adjust. One short question often does more than several unsolicited recommendations.
+This page is for chats with other people in them. In a chat with only you and one shape, it replies to what you send.
 
 <span id="the-main-dial-free-will" />
 
-## The main dial: AI replies
+<span id="the-main-dial-ai-replies" />
 
-**AI replies** controls when shapes join the conversation on their own. Open the chat's **Settings** by selecting its name or avatar at the top of the chat (chat owners can also use **More actions** → **Settings**), then go to **AI settings** → **AI replies**. **AI settings** is available to chat owners and in DMs with a shape.
+## When a shape replies on its own
 
-In chats with two or more people, shapes read the conversation, join in when they can help, and stay out of ordinary conversation. This is always on. Use `@` to ask a shape directly. See [How chats work](/chat-and-agent-modes).
+In chats with two or more people, shapes read the conversation, join in when they can help, and stay out of ordinary conversation. This is always on. Steer it with **Your guidance** below, and use `@` to ask a shape directly. Group chats have no switch for it. See [How chats work](/chat-and-agent-modes).
 
-Shapes don't post on their own after a chat goes quiet. For a message at a set time, ask a shape for a reminder and check **Settings** → **Tasks**; see [Tasks](/tasks). The **Free will (experimental)** and **Come back later** switches were removed in November 2026 while we rebuild how shapes take initiative; see [Why doesn't my shape message me first?](/faq/why-doesnt-my-shape-message-me-first)
+You can change how much room a shape takes up:
 
-The older triggers (**Reply when mentioned**, **Keep the convo going**, **React to keywords**, and **Always have something to say**) appeared only in group chats set to Chat mode. Chats no longer have modes, so they no longer appear. See [the October 2026 update](/october-2026-update#what-was-retired).
+- **Say when to speak up.** Owners can open the chat's **Settings** → **Hooks** and write it under **Your guidance**, in up to 600 characters, such as “Only join in when someone asks about dates or money.” Select **Save**. Shapes read it each time they decide whether to step in. See [When shapes reply without a hook](/hooks#when-shapes-reply-without-a-hook).
+- **Ignore some messages.** Ask for a [hook](/hooks) that keeps shapes quiet on them.
+- **Keep replies out of the main chat.** Owners can turn on [**Thread-only replies**](/threads) under **Settings** → **AI settings** → **General settings**.
+- **Say what a useful reply looks like.** Write [chat instructions](/custominstructions-chats).
 
-**Time Awareness**, under **General Settings** in the same panel, supplies time context to responses; it does not decide when a shape replies. For extra replies, see [Multiple messages](/multimessages).
+To open a chat's **Settings**, select its name or avatar at the top of the chat. Owners can also use **More actions** → **Settings**. **AI settings** is available to chat owners and in DMs with a shape.
+
+A shape that works out what matters and comes to you first, with nothing asked, is in early access and not out to everyone yet. Today, for a message at a set time, ask a shape for a reminder or a routine and check **Settings** → **Tasks**; see [Tasks](/tasks). A shape also writes first about anything you asked it to watch. See [Why doesn't my shape message me first?](/faq/why-doesnt-my-shape-message-me-first)
+
+To set when a shape replies in a group chat: `@` a shape for a reply when it's mentioned, select **Keep going** in the **+** menu to [keep the conversation going](/multimessages#keep-the-conversation-going), ask for a [hook](/hooks) to react to a word or phrase, and say how often to join in under **Your guidance**.
+
+**Time awareness**, under **AI settings** → **General settings**, supplies time context to responses; it does not decide when a shape replies. For extra replies, see [Multiple messages](/multimessages).
+
+<span id="the-core-problem-presence-without-spam" />
+<span id="balance-presence-and-noise" />
+
+## If a shape talks too much or too little
+
+Start with **Your guidance** above. Say what you want to hear about, such as prices or dates, or write “Only speak when someone names you.” Change one thing at a time and watch the next few replies.
+
+<span id="three-principles-for-a-multiplayer-assistant" />
+<span id="three-principles-for-a-shape-in-a-group" />
+<span id="earn-the-groups-trust" />
+<span id="earn-the-group-s-trust" />
+<span id="be-an-equal-actor-in-the-group" />
+<span id="have-its-own-perspective" />
+<span id="proactively-add-value-to-the-group" />
+
+## What to expect from a shape in a group
+
+In a group, a shape should know the goal, say what it thinks and stay quiet when it has nothing to add. Put the goal and everyone's limits in the [chat's instructions](/custominstructions-chats). If it misses someone's point or takes one person's side, say so in the chat and ask for a new summary. You all still make the decision.
+
+These settings guide when a shape speaks and what it says. To have a shape work in your calendar, email or other apps, see [Skills](/shapeskills) and [Connected apps](/connected-apps). For work in the background, see [Tasks](/tasks).
 
 <span id="recipes-tune-free-will-to-the-room" />
 
 <span id="recipes-tune-free-will-to-the-chat" />
 
-## Recipes: tune AI replies to the chat
+<span id="recipes-tune-ai-replies-to-the-chat" />
+
+## Tune a shape to the chat
 
 Start with the purpose of the chat and adjust one instruction at a time.
 
 <AccordionGroup>
-  <Accordion title="Comparing options as a group" icon="scale-balanced">
+  <Accordion title="Comparing options as a group">
     Mention the shape by name and ask it to summarize everyone's criteria and compare the options. Ask follow-up questions in the chat as the group works through the choice.
   </Accordion>
-  <Accordion title="A focused project discussion" icon="briefcase">
+  <Accordion title="A focused project discussion">
     Start with concise [chat instructions](/custominstructions-chats). If a shape has a specific area to cover, say so in the instructions and mention the shape when that topic comes up.
   </Accordion>
-  <Accordion title="An ongoing plan with friends or family" icon="users">
+  <Accordion title="An ongoing plan with friends or family">
     Mention the shape when you want its help. Ask for a [reminder](/tasks) when the group wants a nudge at a set time. Keep confirmed dates and responsibilities in a pinned recap.
   </Accordion>
-  <Accordion title="Too many shape messages" icon="volume-low">
-    Explain in the [chat instructions](/custominstructions-chats) what makes a contribution useful, and mention the shape when you want its help. A shape's owner sets its reply length in the shape editor under **Soul** → **Response style**. See [Multiple messages](/multimessages).
+  <Accordion title="Too many shape messages">
+    Write “Only speak when someone names you” under **Settings** → **Hooks** → **Your guidance**, and mention the shape when you want its help. A shape's owner sets its reply length in the shape editor under **Soul** → **Response style**. See [Multiple messages](/multimessages).
   </Accordion>
 </AccordionGroup>
 
@@ -82,9 +86,9 @@ People often want different things from the same plan. Give the shape enough con
 
 - **Each person's priorities** help the shape compare options fairly. Ask everyone to share the constraints and preferences that matter to them.
 - **[Memory](/memory)** carries continuity across the context available to a shape. When a preference or decision matters, state it clearly and correct misunderstandings.
-- **A shared recap** lets everyone check whether the assistant understood the group. Pin the current plan and revise it when agreement changes.
+- **A shared recap** lets everyone check whether the shape understood the group. Pin the current plan and revise it when agreement changes.
 
-A shape does not recall every detail. Bring the relevant information back into the conversation when it matters.
+Bring the relevant information back into the conversation when it matters, or ask the shape to check the earlier messages. A shape doesn't recall every detail by itself.
 
 ## Coordinating multiple shapes
 
@@ -110,15 +114,15 @@ More on response style: [Write a shape's soul and instructions](/write-a-shape).
 Use chat-level controls for expectations that apply to every shape:
 
 - **[Custom chat instructions](/custominstructions-chats):** the shared goal, decision criteria, constraints, and preferred response format.
-- **[Initial messages and a welcome shape](/initialmessages):** context for people joining the chat.
+- **[Initial messages](/initialmessages):** shapes reply once someone writes, and write first for a reminder, routine or watch you set.
 - **[Moderation](/moderation):** controls such as slow mode, character limits, blocked words, and a moderator shape.
 
 ### Choose whether shapes read system messages
 
-System messages are the notices the chat posts itself, such as someone joining or leaving, or a call ending. With **System Message Context** on, shapes read those notices along with the conversation and use them when they reply. On by default.
+System messages are the notices the chat posts itself, such as someone joining or leaving, or a call ending. With **System message context** on, shapes read those notices along with the conversation and use them when they reply. On by default.
 
 1. Open the chat's **Settings** and go to **AI settings**.
-2. Under **General Settings**, turn **System Message Context** off. You see "System message context disabled".
+2. Under **General settings**, turn **System message context** off. You see "System message context disabled".
 
 With it off, shapes ignore system messages when they reply. The notices still show in the chat for people. Only chat owners see this setting. To stop join and leave notices from being posted at all, turn off **Join/Leave Messages** in [Moderation](/moderation).
 
@@ -138,11 +142,11 @@ With it off, shapes ignore system messages when they reply. The notices still sh
 - A clear contribution to the group's actual goal.
 - Instructions that reflect everyone's stated priorities.
 - Recommendations people can question and correct.
-- Chat instructions that describe useful participation for the group.
+- Guidance that says when shapes should speak here.
 - Relevant skills available and any required app or service connected before relying on outside information.
 - A visible recap of confirmed decisions and unresolved questions.
 
 ## Related
 
-- [Start a chat](/how-to-talk-to-shapes): make a chat, invite your friends, and get things done together.
-- [Use an assistant with your team](/ai-at-work): compare proposals, draft shared work, and agree on next steps.
+- [Start a chat](/how-to-talk-to-shapes): open a chat, then invite people when you want them there.
+- [Use a shape with your team](/ai-at-work): compare proposals, draft shared work, and agree on next steps.
