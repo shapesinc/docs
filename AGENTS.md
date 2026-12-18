@@ -15,8 +15,8 @@
 
 # Product positioning
 
-- Use **Your personal superintelligence.** as the headline and **your personal superintelligence** in a sentence. Use the same wording in metadata and share images. Keep the supporting line **AI that figures you out, then makes your life better, at work and everywhere else.**
-- Proactive help is the first feature to explain. Show what a shape does after one request, then where the product is headed and where it stops.
+- Use this language: **Your personal superintelligence.** In a sentence, write "your personal superintelligence". Keep "proactive" for the feature: what a shape does after one request. **AI that figures you out, then makes your life better, at work and everywhere else.** Do not invent replacement positioning.
+- Proactive comes first. Say what a shape goes and does once it's been told, then where the product is headed, then where it stops.
 - Never leave the reader at a no. When something can't be done a certain way, was removed or has no button, the same sentence or the next one says how to get it done today: a request to copy, another route, or a shape building it. Put the way first and the limit second. Prices, limits, safety and legal boundaries stay exact.
 - Everything people did on the old shapes.inc still works. When a page mentions something that moved or was retired, say how to do it now.
 - "Life" alone reads as outside work. In a title, description, heading or link preview, name work too. Give examples from a job first, then money, health, people, time off and home. On Example requests, the job has the most requests of any part.
