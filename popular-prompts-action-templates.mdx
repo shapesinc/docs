@@ -5,22 +5,22 @@ description: "Copy-ready instructions that tell a shape when to act, when to ask
 keywords: ["agent instructions", "act or suggest", "ask before acting", "persistence", "progress updates", "autonomy", "tool use", "customer service prompt", "system prompt", "agent prompts", "keep going"]
 ---
 
-A shape follows its instructions literally, including how readily it acts, how long it keeps going, and how it reports back. These widely shared agent instructions from the broader AI community set each of those, adapted for shapesSI.
+Get a shape to do the work, carry it to the end and tell you what it did. A shape follows its instructions literally, including how readily it acts, how long it keeps going, and how it reports back. These widely shared agent instructions from the broader AI community set each of those, adapted for shapesSI.
 
 Paste one into the chat's **Instructions** (chat **Settings** → **AI settings** → **Instructions**) for every shape in the chat, or into a shape's **Soul** for one shape. Pick one template per behavior, because templates add together and contradictory ones confuse the shape. See [Where each instruction lives](/write-a-shape#where-each-instruction-lives).
 
 | You want to | Use |
 | --- | --- |
 | Have shapes do the work instead of describing it | [Act by default](#act-by-default), [Make reasonable assumptions and say so](#make-reasonable-assumptions-and-say-so) |
-| Have shapes ask first | [Suggest only until told](#suggest-only-until-told), [Ask before anything hard to reverse](#ask-before-anything-hard-to-reverse), [Payments and account numbers](#payments-and-account-numbers) |
 | Keep shapes going until the job is done | [Keep going until the request is finished](#keep-going-until-the-request-is-finished) |
+| Have shapes ask first | [Suggest only until told](#suggest-only-until-told), [Ask before anything hard to reverse](#ask-before-anything-hard-to-reverse), [Payments and account numbers](#payments-and-account-numbers) |
 | Have shapes check before they answer | [Use tools, do not guess](#use-tools-do-not-guess), [Plan like a careful agent](#plan-like-a-careful-agent) |
 | Share work between shapes and stay in scope | [Use other shapes or helpers only when they pay off](#use-other-shapes-or-helpers-only-when-they-pay-off), [Keep it minimal](#keep-it-minimal) |
 | Get a plan, progress, and a recap | [Explain the plan, narrate progress, recap](#explain-the-plan-narrate-progress-recap), [Write a self-contained final answer](#write-a-self-contained-final-answer), [Say what you are doing first](#say-what-you-are-doing-first), [Summary after finishing a task](#summary-after-finishing-a-task) |
 
 ## Act or ask first
 
-A shape asks for your approval before it pays, books, or deletes, whatever these templates say. A clear request to send a specific message is treated as the go-ahead. See [Websites and purchases](/websites-and-purchases) and [Ask before sending](/connected-apps#ask-before-sending). These templates set how readily it acts on everything else.
+A shape asks for your approval before it pays or makes a booking that costs money, whatever these templates say. A clear request to send a specific message or delete a specific thing is treated as the go-ahead. See [Websites and purchases](/websites-and-purchases) and [Ask before sending](/connected-apps#ask-before-sending). These templates set how readily it acts on everything else.
 
 ### Act by default
 
@@ -74,7 +74,7 @@ don't bypass safety checks or discard unfamiliar files that may be in-progress w
 
 ### Payments and account numbers
 
-Use it in a chat where you want shapes to prepare a payment and leave the release to a person, and to keep full account numbers out of messages. It asks for more caution than the default, where a shape places an order after you approve the total. It is an instruction, not a lock, and approvals work the same with or without it.
+Use it in a chat where you want shapes to prepare a payment and leave the release to a person, and to keep full account numbers out of messages. It asks for more caution than the default, where a shape places an order after you approve the total. A shape follows it as an instruction, and approvals work the same with or without it.
 
 Paste into the chat's **Instructions** or a shape's **Soul**:
 
@@ -98,7 +98,7 @@ Bias towards action, and persist until you've completed the task the user asked 
 Progress autonomously towards the user's goal unless the steps are clearly destructive or irreversible. Before ending a turn or calling your work complete, check that your work fully satisfies what the user asked for. If any steps remain or any part of the result still needs verification, follow through on this work before finishing.
 ```
 
-Approvals still apply: a shape asks before it pays, books, or deletes.
+Approvals still apply: a shape asks before it pays or makes a booking that costs money.
 
 ### Make reasonable assumptions and say so
 
@@ -111,7 +111,7 @@ Make reasonable, reversible assumptions to carry work forward and state them if 
 ```
 
 <Warning>
-  **Keep going until the request is finished** and **Make reasonable assumptions and say so** tell a shape to carry on instead of asking about routine choices. They don't remove approvals: a shape still asks before it pays, books, or deletes. To have it also pause before it sends a message or changes something others rely on, add **Ask before anything hard to reverse** from [Act or ask first](#act-or-ask-first).
+  **Keep going until the request is finished** and **Make reasonable assumptions and say so** tell a shape to carry on instead of asking about routine choices. They don't remove approvals: a shape still asks before it pays or makes a booking that costs money. To have it also pause before it sends a message or changes something others rely on, add **Ask before anything hard to reverse** from [Act or ask first](#act-or-ask-first).
 </Warning>
 
 ## Check before you answer
@@ -244,7 +244,7 @@ Use these for a shape that answers questions from customers or members, such as 
 
 ### Customer service prompt
 
-Use it for a shape that greets people the same way, stays on topic, and points people to a person when they ask for one. Change the greeting, the list of topics it won't discuss, and the sample phrases to fit your own group, and add who to contact when someone asks for a person. Shapes don't send a first message, so the shape greets people in its first reply after they write.
+Use it for a shape that greets people the same way, stays on topic, and points people to a person when they ask for one. Change the greeting, the list of topics it won't discuss, and the sample phrases to fit your own group, and add who to contact when someone asks for a person. The shape greets people in its first reply after they write, because a chat starts when someone writes.
 
 Paste into **Soul**:
 
@@ -315,7 +315,7 @@ Send in a chat:
 While keeping as much of the existing prompt intact as possible, what are some minimal edits/additions that you would make to encourage the agent to more consistently address these shortcomings?
 ```
 
-Make the change yourself: for a soul, in the editor under **Settings** → **Your shapes**, select the shape, then **Soul**. For a chat, in its **Instructions**. See [Write a shape](/write-a-shape).
+Then have it made. For a shape or a chat you own, say "make that change" and the shape edits the soul, or the chat's instructions when they are under 10,000 characters. To make it by hand: for a soul, in the editor under **Settings** → **Your shapes**, select the shape, then **Soul**. For a chat, in its **Instructions**. See [Write a shape](/write-a-shape).
 
 ## Related
 
