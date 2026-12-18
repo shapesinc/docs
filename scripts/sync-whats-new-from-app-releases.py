@@ -245,6 +245,18 @@ EARLIER_TITLE_ANCHORS = {
 }
 
 
+# Titles used from the December 17 rewrite until the history pass later that day.
+DEC_17_TITLE_ANCHORS = {
+    "2026-11-18-computer-setup-watches": "your-inbox-watch-leaves-out-mail-that-can-wait",
+    "2026-11-15-windows-app-browser-read-only": "your-shape-can-use-your-pc-and-your-chrome",
+    "2026-11-01-call-tod-mac-app-archive": "call-tod-and-the-work-starts-while-you-talk",
+    "2026-10-30-texting": "text-tod-what-you-need",
+    "2026-10-30": "ask-what-you-decided-months-ago",
+    "2026-10-27": "hold-or-swipe-to-reply-on-your-phone",
+    "2026-10-11": "describe-the-job-and-get-a-shape-made-for-it",
+}
+
+
 # Section anchors from the published page before the December 10 reorganization.
 # The old generic headings used page-wide counters (added-2, fixed-3, ...).
 # Keep them at their release entry; new section IDs are scoped to the release.
@@ -345,19 +357,23 @@ PREVIOUS_SECTION_IDS = {
     "2026-12-13-chat-folders-start-with-what-you-need-without-a-greeting-first":
         "2026-12-13-chat-folders-shapes-wait-for-you-to-start",
     "2026-12-13-chat-folders-describe-how-you-want-the-app-to-look":
-        "2026-12-13-chat-folders-start-with-a-feeling",
-    "2026-12-13-chat-folders-preview-a-design-before-you-keep-it":
-        "2026-12-13-chat-folders-try-it-on",
-    "2026-12-13-chat-folders-ask-the-group-is-gone-from-personal-cards":
-        "2026-12-13-chat-folders-choose-together",
+        ("2026-12-13-chat-folders-start-with-a-feeling", "2026-12-13-chat-folders-preview-a-design-before-you-keep-it", "2026-12-13-chat-folders-try-it-on"),
+    "2026-12-13-chat-folders-personal-cards-are-yours-alone":
+        ("2026-12-13-chat-folders-ask-the-group-is-gone-from-personal-cards", "2026-12-13-chat-folders-choose-together"),
+    "2026-12-13-chat-folders-choose-an-ai-engine-and-reasoning-effort":
+        "2026-12-13-chat-folders-choose-how-much-your-ai-engine-thinks",
+    "2026-12-13-chat-folders-share-an-activity-with-specific-people":
+        "2026-12-13-chat-folders-choose-when-to-make-a-page-public",
+    "2026-12-13-chat-folders-find-a-prompt-to-use-again":
+        "2026-12-13-chat-folders-community-prompts",
     "2026-12-13-account-hooks-set-a-rule-once-for-every-chat":
         "2026-12-13-account-hooks-use-a-hook-across-chats",
     "2026-12-13-chat-folders-say-who-can-see-what":
         "2026-12-13-chat-folders-review-your-activity-and-permissions",
     "2026-12-13-chat-folders-get-an-answer-from-whatsapp":
         "2026-12-13-chat-folders-check-plans-on-whatsapp",
-    "2026-12-13-chat-folders-clearer-tasks-and-reminder-undo":
-        "2026-12-13-chat-folders-clearer-tasks-activity-and-reminder-undo",
+    "2026-12-13-chat-folders-follow-tasks-across-chats":
+        ("2026-12-13-chat-folders-clearer-tasks-and-reminder-undo", "2026-12-13-chat-folders-clearer-tasks-activity-and-reminder-undo"),
     "2026-12-06-tv-control-get-the-whole-job-done":
         "2026-12-06-tv-control-requests-that-reach-the-right-result",
     "2026-12-06-tv-control-close-your-laptop-and-the-work-continues":
@@ -419,7 +435,7 @@ def main():
         guides = GUIDES.get(r["id"], [])
         guide_list = "\n".join(f"- [{name}]({href})" for name, href in guides)
         tail = f'\n\n<div className="whats-new-guides">\n\n**Explore these features**\n\n{guide_list}\n\n</div>' if guides else ""
-        previous_anchors = [a for a in (TITLE_ANCHORS.get(r["id"]), EARLIER_TITLE_ANCHORS.get(r["id"])) if a and a != title_anchor(r["title"])]
+        previous_anchors = [a for a in (TITLE_ANCHORS.get(r["id"]), EARLIER_TITLE_ANCHORS.get(r["id"]), DEC_17_TITLE_ANCHORS.get(r["id"])) if a and a != title_anchor(r["title"])]
         alias = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in previous_anchors)
         alias = alias + "\n" if alias else ""
         section_aliases = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in SECTION_ANCHORS.get(r["id"], []))
