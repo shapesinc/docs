@@ -25,6 +25,8 @@ The shape reacts 👍 to your message and keeps the reaction there until the rep
 
 - Select **Show more** to read earlier updates, or **Show less** to return to the latest three. New ones keep coming in either view.
 - The current step and a timer sit below the list. When the reply arrives, the list folds into one line under it.
+- A step on a computer or in a browser says where and what in plain words, such as “On your Mac, listing installed fonts” or “In a browser, opening example.com”.
+- While a shape works on a computer, in a browser, in code or through a coding agent, select **Watch** on the working line. A view opens beside the chat, or over it on a phone, with what the shape is doing now and every step so far. The person who asked and the chat's owners also get **Stop** there. When the work ends, it shows the reply. Closing it never stops the work.
 - For a longer job, such as a deck or a list of places to compare, the shape writes its plan as a task list. You see the step it's on, what it finished, and anything it skipped and why. When the job is done, the list goes away and the answer is the result. If steps are left, the list stays so you can see what wasn't done.
 
 You don't have to sit and watch. Open another chat, and the chat list shows **Working…** with the time so far. A blue dot means there's a reply to read.
@@ -47,13 +49,15 @@ The shape can use it at the next step. If it has no steps left, it answers separ
 
 | You want to stop | Do this |
 | --- | --- |
-| A reply in progress | Send “Stop working” in the same chat or thread |
+| A reply in progress | Select **Stop**, which replaces **Send** while a shape works on something you asked for, or send “stop” or “never mind” in the same chat or thread |
 | A [coding task on your computer](/coding-agents#follow-a-coding-task) | Select **Stop** on the task card |
 | A shape using your Chrome | Open **+** → **Connect your browser**, then select **Stop** |
 | A phone call | Select **End call** on the call card |
 | A reminder, routine or watch | Select **Cancel** in **Settings** → **Tasks** |
 
-In a group, mention the shape you asked. Only the person who asked can stop a reply this way, and messages addressed to someone else don't interrupt the work.
+**Stop** ends everything you asked for in that chat or thread. Start typing and **Send** comes back, so you can add a detail instead. If you ask for something new in the same message as “stop”, the shape drops the old work and answers that. A stop ends the work in progress and doesn't block later requests.
+
+In a group, mention the shape you asked. Only the person who asked can stop a reply, and messages addressed to someone else don't interrupt the work.
 
 A step already underway can finish. Stopping leaves finished steps in place, so check for a sent message or a changed file, then ask the shape to put back what can be put back.
 
@@ -77,7 +81,7 @@ Anyone in a chat can **Regenerate** a shape's reply, including replies that took
 
 In a chat that's only you and shapes, nobody else. In a group chat, everyone sees the shape's notes, the task list with who asked for each step, and the line under the reply.
 
-Only you see details such as the search words or the command that ran for your request, and only while it runs. Others see the kind of work, the app and the site. The line under the finished reply shows everyone those same three things. It never shows your search words, commands, messages or results.
+Only you see details such as the search words for your request, and only while it runs. For work on a computer, select a step to see the exact command and what came back; only the person who asked can open it. **Watch** never shows a picture of your own screen or your own Chrome. Only the browser shapesSI runs has a picture, and only for the person who started it. Others see the kind of work, the app and the site. The line under the finished reply shows everyone those same three things. It never shows your search words, commands, messages or results.
 
 Coding work and work on your own computer show the same way while they run, along with any form that needs your approval or answer. A [thread](/threads) shows its own replies' work the same way.
 
@@ -138,7 +142,7 @@ A shape can offer extra work you didn't ask for, such as researching a site or r
 
 - **Just once** starts the work as your request, using your access and usage allowance. It doesn't save a permission.
 - **Always** starts the work and saves your OK for that kind of work across chats.
-- **Auto** on the card starts the work and lets shapes decide when to take other actions for you. It applies to future requests across chats. To take it back, open **Settings** → **Permissions** → **Saved permissions** and choose **Revoke** next to **Auto**.
+- **Auto** on the card starts the work and lets shapes decide when to take other actions for you. It applies to future requests across chats. To take it back, open **Settings** → **Permissions** and choose **Revoke** next to **Auto** under **Your requests**.
 - **No** closes the offer.
 
 Your OK covers only work your own message or your own tap starts. It never covers someone else's message, a schedule or a shape's own check-in. Saying "you don't need to ask me before running code" saves the same OK, and "check with me first" in a message gets you asked again for that request.
@@ -157,7 +161,7 @@ To see what a shape did, open **Details** on the line under its reply. For a [pu
 
 If **Always** or **Auto** failed to save, your approval still covers that request. To check or remove a saved OK, follow these steps.
 
-1. In **Permissions**, open **Saved permissions** under **Your requests**. Check whether the OK covers **One chat** or **All chats**. For **One target**, check the note in **Personal memory** for details.
+1. In **Permissions**, find the OK under **Your requests**. Check whether the OK covers **One chat** or **All chats**. For **One target**, check the note in **Personal memory** for details.
 2. Choose **Revoke** next to the OK you want to remove.
 3. Confirm with **Revoke**. **Permission revoked** means shapesSI removed that OK from personal memory. Other saved OKs can still apply.
 
@@ -269,25 +273,27 @@ Any shape in a DM between two people acts as a guest. It stays out of greetings 
 
 <span id="chat-agent-and-auto-are-gone" />
 
-## The manual mode selector was removed
+<span id="the-manual-mode-selector-was-removed" />
 
-The old **Chat**, **Agent**, and **Auto** choices in a chat's **AI settings**, and **New chats** under **Settings** → **General**, were removed on November 23, 2026. You can still chat, and shapes can still do everything they did in Agent chats. You can ask for web search, code, connected apps, or other actions without changing a setting. Access, approvals, engine availability, and credits still apply. See [What's new](/whats-new).
+## No mode to pick
 
-If you still see the old picker, the page or app was opened before the update. Reload it. See [How do I switch between Chat and Agent?](/faq/how-do-i-switch-between-chat-and-agent)
+Every chat works the same way. You can chat, and you can ask for web search, code, connected apps, or other actions without changing a setting. Access, approvals, engine availability, and credits still apply. Looking for **Chat**, **Agent**, or **Auto**? See [What was retired](/miss-the-old-shapes#retired).
+
+If you see a mode picker, reload the page or app. See [How do I switch between Chat and Agent?](/faq/how-do-i-switch-between-chat-and-agent)
 
 <span id="why" />
 
-## Why the modes were removed
+<span id="why-the-modes-were-removed" />
 
-**Chat**, **Agent**, and **Auto** were a step on the way to what shapesSI does now: one kind of chat, where a shape can talk with you, search and take actions in any reply. Most people already used **Auto**, which went back and forth on its own, so there was little to change for them.
+## Why there is one kind of chat
+
+shapesSI has one kind of chat, where a shape can talk with you, search and take actions in any reply.
 
 Three things follow from that:
 
 - **Nothing to set before you talk.** Open a chat and say what's on your mind. There's no mode to pick first, and no finding out later that you were in the wrong one.
 - **One chat does both.** Talk with a shape, ask it to find a train or book a table, then go back to talking, without changing a setting.
 - **Shapes stay themselves.** When you're just chatting with a shape, it replies in its own voice, with your presets.
-
-The modes aren't coming back.
 
 ## Troubleshooting
 
@@ -315,7 +321,7 @@ After an update or a brief outage, the shape can resume on its own and post the 
 
 ### Skip turn is missing
 
-**Skip turn** is now **Keep going**, in the **+** menu. In group chats, only chat owners see it. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
+Use **Keep going**, in the **+** menu. In group chats, only chat owners see it. See [Keep the conversation going](/multimessages#keep-the-conversation-going).
 
 <span id="related-guides" />
 
