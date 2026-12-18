@@ -400,6 +400,7 @@ def release_body_to_mdx(body, release_id):
     lines = []
     counts = {}
     fenced = False
+    grouped = bool(re.search(r"^#### ", body, re.M))
     for line in to_mdx(body, release_id).splitlines():
         if re.match(r"^\s*(`{3,}|~{3,})", line):
             fenced = not fenced
@@ -413,7 +414,8 @@ def release_body_to_mdx(body, release_id):
             previous = PREVIOUS_SECTION_IDS.get(section_id, ())
             for previous_id in (previous,) if isinstance(previous, str) else previous:
                 lines.append(f'<span id="{previous_id}" className="whats-new-anchor" />')
-            line = f'<h{level} id="{section_id}">{title}</h{level}>'
+            group = ' className="whats-new-group"' if grouped and level == 3 else ""
+            line = f'<h{level} id="{section_id}"{group}>{title}</h{level}>'
         lines.append(line)
     return "\n".join(lines)
 
@@ -430,6 +432,8 @@ def main():
     releases = [r for r in (parse(p) for p in sorted(source.glob("2*.md"))) if r and r["when"] <= now]
     releases.sort(key=lambda r: r["when"], reverse=True)
     blocks = []
+    date_counts = {}
+    last_month = None
     for r in releases:
         label = f"{r['when'].strftime('%B')} {r['when'].day}, {r['when'].year}"
         guides = GUIDES.get(r["id"], [])
@@ -439,11 +443,20 @@ def main():
         alias = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in previous_anchors)
         alias = alias + "\n" if alias else ""
         section_aliases = "".join(f'<span id="{anchor}" className="whats-new-anchor" />\n' for anchor in SECTION_ANCHORS.get(r["id"], []))
+        # The date was the label until December 17, so its anchor (december-13-2026, then -2, -3) stays valid.
+        date_slug = re.sub(r"[^\w]+", "-", label.lower()).strip("-")
+        date_counts[date_slug] = date_counts.get(date_slug, 0) + 1
+        date_id = date_slug if date_counts[date_slug] == 1 else f"{date_slug}-{date_counts[date_slug]}"
+        date_alias = f'<span id="{date_id}" className="whats-new-anchor" />\n'
         description = to_mdx(r["description"], r["id"])
         summary = f'\n\n<div className="whats-new-summary">\n\n{description}\n\n</div>' if description else ""
+        month = f"{r['when'].strftime('%B')} {r['when'].year}"
+        if month != last_month:
+            blocks.append(f'<h2 id="{month.lower().replace(" ", "-")}" className="whats-new-month">{month}</h2>')
+            last_month = month
         blocks.append(
-            f'<Update label="{attr(label)}">\n\n'
-            f'<span id="{attr(r["id"])}" className="whats-new-anchor" />\n{section_aliases}\n{alias}## {r["title"]}{summary}\n\n'
+            f'<Update label="{attr(r["title"])}" description="{attr(label)}" rss={{{{ title: "{attr(r["title"])}", description: "{attr(r["description"])}" }}}}>\n\n'
+            f'<span id="{attr(r["id"])}" className="whats-new-anchor" />\n{date_alias}{section_aliases}\n{alias}{summary.lstrip()}\n\n'
             '<div className="whats-new-details">\n\n'
             f'<Accordion id="{attr(r["id"])}-details" title={{<span>Read update<span className="whats-new-release-name">: {attr(r["title"])}</span></span>}}>\n\n'
             '<div className="whats-new-body">\n\n'
