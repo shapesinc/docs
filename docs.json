@@ -218,7 +218,6 @@
           "feedback",
           "shapes101",
           "core-concepts",
-          "october-2026-update",
           "docs-for-agents",
           "faq",
           {
@@ -388,6 +387,11 @@
   },
   "redirects": [
     {
+      "source": "/october-2026-update",
+      "destination": "/miss-the-old-shapes#how-we-got-here",
+      "permanent": true
+    },
+    {
       "source": "/faq/why-cant-i-pick-gemma-in-an-agent-chat",
       "destination": "/faq/why-did-my-ai-engine-disappear",
       "permanent": true
@@ -489,12 +493,12 @@
     },
     {
       "source": "/giftcards",
-      "destination": "/october-2026-update#retired",
+      "destination": "/miss-the-old-shapes#retired",
       "permanent": true
     },
     {
       "source": "/purchasegiftcards",
-      "destination": "/october-2026-update#retired",
+      "destination": "/miss-the-old-shapes#retired",
       "permanent": true
     },
     {
