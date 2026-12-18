@@ -35,7 +35,7 @@ In a DM with a shape, or in a chat you own, change the engine the chat uses in a
 
 The free engine built by shapesSI is **Formless 3.0**. See [Formless](/formless) for what it does well and what to expect.
 
-Pick the engine in the chat. In a group, the chat's owner picks. The AI Engine belongs to the chat, so every shape there replies on it and everyone can see which one is writing. New chats start on the engine you picked last, or the shapesSI default if you haven't picked one. To keep a shape on one engine, give it a chat of its own and pick the engine there. A shape's old engine and **Reasoning effort** settings moved to the chat's **Engine settings**. **Show internal monologue** is gone, and the shape editor has no **AI Engine** section.
+Pick the engine in the chat. In a group, the chat's owner picks. The AI Engine belongs to the chat, so every shape there replies on it and everyone can see which one is writing. New chats start on the engine you picked last, or the shapesSI default if you haven't picked one. To keep a shape on one engine, give it a chat of its own and pick the engine there. **Reasoning effort** is in the chat's **Engine settings**, and the shape editor has no **AI Engine** section.
 
 ### Set reasoning effort
 
@@ -61,9 +61,9 @@ A shape's **Image instructions** stay on the shape, in the shape editor's **Soul
 
 <span id="fallback-engine" />
 
-A reply that fails on its engine is retried on another one, so shapes no longer have their own **Fallback engine** setting. When the engine can't reply because its provider fails, the reply is retried on another engine, never a pricier one than the reply started on: a reply that started on a free engine is retried on a free engine, and one that started on a premium engine is retried on a premium engine that isn't pricier, or on a free engine. Free engines don't use credits, and **Generation details** shows why the engine switched. A premium engine for the chat that can't be paid for switches to Formless 3.0 instead; see [Engines in chats](#engines-in-agent-chats).
+A reply that fails on its engine is retried on another one, so there is no **Fallback engine** to set. When the engine can't reply because its provider fails, the reply is retried on another engine, never a pricier one than the reply started on: a reply that started on a free engine is retried on a free engine, and one that started on a premium engine is retried on a premium engine that isn't pricier, or on a free engine. Free engines don't use credits, and **Generation details** shows why the engine switched. A premium engine for the chat that can't be paid for switches to Formless 3.0 instead; see [Engines in chats](#engines-in-agent-chats).
 
-To see how a shape got to an answer, ask it to walk you through its reasoning, and watch the working line in the chat while it works. The current chat interface no longer displays the old thinking panel. **Reasoning effort** changes generation effort; it does not make thinking text visible. See [Where did the thinking panel go?](/faq/where-did-the-thinking-panel-go)
+To see how a shape got to an answer, ask it to walk you through its reasoning, and watch the working line in the chat while it works. The chat doesn't show thinking text. **Reasoning effort** changes generation effort; it does not make thinking text visible. See [Where did the thinking panel go?](/faq/where-did-the-thinking-panel-go)
 
 To see which engine wrote a reply, open the ⋯ menu on the shape's message and select **Generation details**. It shows the engine, why it was picked, how long the reply took, and the credits it used.
 
@@ -100,13 +100,13 @@ The engine picker lists the newest version of each engine, with older versions w
 
 Replies on Formless 3.0 don't use credits. If a reply uses another free engine instead, it doesn't use credits either.
 
-Formless 3.0 replaced Formless v2.1 in December 2026. See [What got better](/formless#what-got-better-in-december-2026).
+See [What got better](/formless#what-got-better-in-december-2026) in Formless 3.0.
 
 For which engines are on the list and the best free pick, see [Which AI engines can I use?](/faq/why-do-i-see-fewer-engines-in-agent-chats)
 
 ## Automatic upgrades
 
-Free replies stay free at any balance. Having credits or a shared chat balance no longer switches them to a paid engine, and the old model switch has been removed, even if you turned it on earlier. To use a paid engine, pick it for the chat. Images, browser time past the daily allowance and calls are charged separately.
+Free replies stay free at any balance. Having credits or a shared chat balance never switches them to a paid engine. To use a paid engine, pick it for the chat. Images, browser time past the daily allowance and calls are charged separately.
 
 A paid AI Engine selected for the chat or saved for new chats can still use credits. Select **Default** in the composer to clear your pick. [Paid actions](/credits), such as generating a premium image, have separate costs.
 
@@ -181,13 +181,13 @@ Which engines are free changes over time. shapesSI keeps working to make more en
 
 ### What changed in Formless 3.0?
 
-Formless 3.0 is the latest version. It replaced Formless v2.1 in December 2026. It runs on a newer engine built for agent work: taking actions, running code and using a computer. There's nothing to switch: chats that used Formless v2.1 now use Formless 3.0, and its replies still don't use credits. **Generation details** shows the version that was current when a reply was written: **Formless v2.1** or **Formless v2.2** on older replies, **Formless 3.0** on new ones.
+Formless 3.0 is the latest version. It runs on an engine built for agent work: taking actions, running code and using a computer. There's nothing to switch, and its replies don't use credits. **Generation details** shows the version that wrote a reply: **Formless v2.1** or **Formless v2.2** on older replies, **Formless 3.0** on new ones.
 
 Replies can read differently, and long tasks and very long chats are harder for it. See [What to expect](/formless#what-to-expect) for how it did in our tests, what you may notice, and how to get the replies you want.
 
 ### Why did an engine disappear from the list?
 
-AI moves fast, so we only offer engines at the frontier instead of keeping old or weaker ones running. An engine leaves three months after its release, or sooner if it fails our test of real tasks or scores less than 55% as high as the best engine. New engines get two weeks to get a score. **Formless 3.0** always stays and moves to newer engines as they come out. The older **Formless** (Formless v2) left in December 2026.
+AI moves fast, so we only offer engines at the frontier instead of keeping old or weaker ones running. An engine leaves three months after its release, or sooner if it fails our test of real tasks or scores less than 55% as high as the best engine. New engines get two weeks to get a score. **Formless 3.0** always stays and moves to newer engines as they come out.
 
 A chat set to an engine that left moves to a current one on its own: the newest version of the same engine, then a current engine from the same company, then **Formless 3.0**. A free chat stays free, and a premium chat can cost more or fewer credits per reply than before. **Generation details** on a reply shows which engine wrote it. See [Why did my AI engine disappear?](/faq/why-did-my-ai-engine-disappear)
 
