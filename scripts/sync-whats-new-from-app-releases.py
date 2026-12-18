@@ -193,6 +193,7 @@ december_13_guides.extend([
     ("Chat moderation settings", "/moderation#chat-wide-settings"),
 ])
 december_13_guides.extend([
+    ("Mac app", "/apps#mac"),
     ("Use shapesSI offline", "/apps#use-shapessi-offline"),
     ("Watches", "/tasks#keep-an-eye-out"),
     ("Build an app", "/get-the-most-out-of-shapes-inc#build-an-app-or-a-website"),
