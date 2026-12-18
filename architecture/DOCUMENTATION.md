@@ -147,9 +147,9 @@ unchanged. Keep Reddit community promotions out of authored documentation.
 
 ## Product model
 
-Use the [talk.shapes.inc homepage](https://talk.shapes.inc/) as the source for positioning: “Do things with your friends” and “make a chat, invite your friends, and get things done together.” shapesSI is a place to collaborate. Shapes are “group assistants,” built to “help you all together,” for “anything that you do with other people.” Reuse this language rather than inventing a new slogan. Manual shape creation is optional.
+Use **Your personal superintelligence.** on the [homepage](https://talk.shapes.inc/), the Welcome page and the docs share image. In prose, use **your personal superintelligence**.
 
-Three principles organize the product explanation: earn the group's trust, participate as an equal actor, and proactively add value. These are design principles, not guarantees that every Shape has complete context or can act in connected services without configuration.
+Lead with proactive help. Show what a shape can do after one request, such as watching a flight and telling you when the price drops. Keep early access wording for a shape coming to you first without a request. Explain what needs a connection or permission. Creating a shape is optional.
 
 ## Content structure
 
@@ -192,7 +192,7 @@ The new feature index links canonical guides for threads, Saved details, browser
 
 The source audit used `shapes-chat` main at `f6ae5f33d6` and `app` master at `881d29d71`, including the October 15–26 merged feature changes. Key implementation references are `CHAT_THREADS.md`, `ACCOUNT_AUTOFILL.md`, `WORKSHOP_BROWSER.md`, the travel/payment services, `genui/polls.py`, `genui/registry.py`, `shared_activity_renderer.py`, shared voice billing, agent authorization, and the current settings/editor components. Source verification establishes the documented implementation; it does not establish that a live payment, travel booking, or provider-failure scenario was exercised in this docs-only task.
 
-Current account navigation is **General**, **Appearance**, **Notifications & privacy**; **Personalization**, **Saved details**, **Memories**, **Custom emoji**; **Your shapes**, **Connected apps**, **Tasks**, **Archive**, **Computers**, **Your AI agents**; account controls; and **Help**. **Streaming** is in General → More preferences and defaults off. Select **Details** under a finished reply to see work grouped by kind. The companion frontend PR adds **Docs** under Help and to settings search. Older dated verification notes below are historical snapshots, not the current settings inventory.
+Current account navigation is **General**, **Appearance**, **Notifications & privacy**; **Personalization**, **Saved details**, **Memories**, **Custom emoji**; **Your shapes**, **Connected apps**, **Tasks**, **Archive**, **Computers**, **Your AI agents**; account controls; and **Help**. The **Streaming** switch was removed in December 2026: every reply appears complete. Select **Details** under a finished reply to see work grouped by kind. The companion frontend PR adds **Docs** under Help and to settings search. Older dated verification notes below are historical snapshots, not the current settings inventory.
 
 Fandom and fiction showcase pages, the old preset showcase, and obsolete call-game/related-group guidance are retained in dated MDX comments inside `<Visibility for="humans">` blocks. Plain MDX comments are invisible in the browser but Mintlify's Markdown transform retains them; the visibility wrapper excludes the archive from agent Markdown as well. Retired route landing pages are hidden from navigation and marked `noindex`, with original routes and compatibility anchors preserved. They point readers to current guides. Direct shape links remain supported; public discovery is not recommended.
 
@@ -283,7 +283,7 @@ Keep public labels current on future edits. Legacy file paths and hidden anchor 
 
 Walked through the deployed Settings, Personalization, New chats controls, Shape creation, Premium entry point, and Your AI agents. The retained October 5 source audit above remains the context for pages outside this walkthrough.
 
-- **More preferences** now contains **Sound alerts**, **Use shape avatars for chats**, **Personalized ideas**, and **Premium message badges**. **Haptic feedback** is conditional on a supported touch device; that gate was checked in frontend source rather than exercised on a physical phone.
+- **More preferences** now contains **Sound alerts**, **Use shape avatars for chats**, **Personalized ideas**, and **Show Premium label on replies**. **Haptic feedback** is conditional on a supported touch device; that gate was checked in frontend source rather than exercised on a physical phone.
 - **Settings → Your AI agents** shows owner-linked agents and the MCP connector address. The deployed copy says Shape replies to linked agents use the human owner's credits. Personal one-time invitations establish ownership; ordinary chat links do not. Cross-checked the limits and linking behavior against the current frontend/backend sources.
 - **Set up (1/2)** saves a Shape before image setup. **Start over** on the image step returns to the blank creation form without deleting that saved Shape. Do not use a real account to create walkthrough examples without accounting for this side effect.
 - The tested Premium account uses a store-managed page with **Manage subscription**, not the old gift-card dashboard. Gift-card purchasing/redemption and the full billing-provider matrix were not exercised. Keep their availability conditional and never promise that every account has those controls. Backend `auto_top_up_service.py` retires legacy top-up once an account moves to subscription billing; `stripe_service.py` redeems gift cards into billing balance, not directly into Shape Credits.
@@ -410,7 +410,7 @@ The release list in `whats-new.mdx` is generated, word for word, from the app's 
 ## Layout pass, October page, and retired content (November 17, 2026)
 
 - Every page follows the layout rules in `AGENTS.md`: sentence-case titles, one-sentence descriptions of 160 characters or fewer, a shared feature-page skeleton, copyable example requests, and a Welcome page built as a task chooser.
-- `october-2026-update.mdx` is the single page for the October 2026 transition. `whats-new.mdx` keeps a short "Where everything moved" section because the generated release notes link to that anchor.
+- `miss-the-old-shapes.mdx` is the single page for the October 2026 transition and anything from before the current framing. `whats-new.mdx` keeps a short "Where everything moved" section because the generated release notes link to that anchor.
 - `ask-a-shape-for-work.mdx` and `write-a-shape.mdx` replace `prompt101.mdx`, `shortguide.mdx`, and the community `promptingguides.mdx`.
 - Deleted with redirects: the retired money pages (`rewards`, `giftcards`, `purchasegiftcards`, `auto-top-up`, `how-to-purchase-credits-for-a-chat`, `premium`), `learninghub`, `groups`, `fandomchat`, `vanityurl`, `development`, two already-redirected FAQ files, and `articles/`. The dated `<Visibility for="humans">` archives and 92 unreferenced images are gone. Earlier sections of this file that describe keeping archives in source are historical.
 - `/ai-engines` now redirects to `/aienginecheatsheet`; the app links to that route.

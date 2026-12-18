@@ -1,11 +1,13 @@
 ---
 title: "Chat instruction templates"
 sidebarTitle: "Chat instructions"
-description: "Copy a starting set of instructions for a chat's goal, rules, and current state, then fill in your group's details."
-keywords: ["chat instructions", "instruction templates", "prompt templates", "group goal", "current state note", "chat memory", "story bible", "game night rules", "study group", "copy and paste prompts"]
+description: "Set up a chat for your job search, a project, your bills or your health once, so you never explain the situation again."
+keywords: ["chat instructions", "instruction templates", "prompt templates", "job search", "project chat", "group goal", "current state note", "chat memory", "story bible", "game night rules", "study group", "copy and paste prompts"]
 ---
 
-Every shape in a chat reads the chat's **Instructions** before each reply. Copy a template below into the box, replace the words in brackets, and delete any line your group doesn't need.
+Give a chat its job once and you can stop explaining. Every shape in it reads the chat's **Instructions** before each reply, so next week you paste a job listing with no message at all and get back whether it's worth applying.
+
+Copy a template, replace the words in `[brackets]` with your details, and delete any line you don't need.
 
 ## Where the instructions go
 
@@ -13,31 +15,217 @@ Every shape in a chat reads the chat's **Instructions** before each reply. Copy 
 2. If **Preset templates** is shown, select **Custom instructions** to open the text box.
 3. Paste the template and fill in the brackets, then click or tap outside the box to save.
 
-Chat owners can edit a chat's instructions. In a DM with a shape, you can edit them yourself. They hold up to 128,000 characters and apply to every reply in the chat, for everyone. Each person's **Your preset** still applies to replies to that person, on top of the chat's instructions. Nothing overrides anything else, so keep the two from contradicting each other. See [Custom chat instructions](/custominstructions-chats).
+The chat's **Instructions** hold up to 128,000 characters and apply to every reply in that chat. Chat owners can edit them. In a DM with a shape, you can edit them yourself.
+
+[**Your preset**](/personalization#your-preset) applies only to replies to you in every chat, including chats someone else owns. Keep it within 8,000 characters and 3,000 tokens. Shapes read both sets of instructions, so keep them consistent. See [Custom chat instructions](/custominstructions-chats).
 
 Two variables work here, in lowercase: `{shape}` becomes the replying shape's name, and `{user}` becomes the name of the person it is replying to.
+
+<span id="templates" />
+
+## For you and a shape
+
+### A job search
+
+For looking for work without starting over with every listing.
+
+```text wrap
+This chat is for my job search. I'm a [job] with [years] of experience, looking for [kind of job] within [distance] of [place], at [lowest pay] or more.
+When I paste a listing, {shape} says first whether it fits and what's missing, then writes the note I'd send with my resume.
+{shape} uses only experience that's on my resume. It never invents a number or a title.
+{shape} keeps a list of where I've applied: company, date, who replied, next step.
+{shape} is blunt. If I'm aiming too low, it says so.
+
+Right now:
+- Where things stand: [one or two lines]
+- Decided: [what you've settled, with dates]
+- Still open: [what you don't know yet]
+- Next: [what happens next, and by when]
+```
+
+Then paste a listing and say nothing else:
+
+> **Sample answer:** It fits, and it pays $6,000 over your floor. The one gap is the license, which they list as "preferred." Here's a four-line note that deals with it up front. I've added this one to your list as not sent yet.
+
+### A project of your own
+
+For one piece of work that takes more than a few days: a report, a launch, a move.
+
+```text wrap
+This chat is for [project]. It's due [date], and it goes to [who it's for].
+Done means: [what a finished version has in it, in one or two lines].
+{shape} takes each request to the end, then says what it did, what it guessed, and what it couldn't confirm.
+{shape} checks new work against what's already decided here, and points out a conflict before it writes over anything.
+When I ask "where are we", {shape} answers in five lines or fewer, with the thing most likely to make me late first.
+
+Right now:
+- Where things stand: [one or two lines]
+- Decided: [what you've settled, with dates]
+- Still open: [what you don't know yet]
+- Next: [what happens next, and by when]
+```
+
+### Bills and money
+
+For getting to payday, or getting a charge taken off.
+
+```text wrap
+This chat is for my bills. I'm paid [amount] on [days]. Fixed costs: [bill, amount, day due]. Repeat for each.
+{shape} shows the total first, then the lines that make it up, and checks its own sums.
+When I send a bill, {shape} explains each charge, says which ones can come off, and writes what I should say.
+{shape} calls a bill paid only when I've shown a receipt.
+{shape} skips the lecture. If I can't cover something, it says who to call first and what to ask for.
+
+Right now:
+- Where things stand: [one or two lines]
+- Decided: [what you've settled, with dates]
+- Still open: [what you don't know yet]
+- Next: [what happens next, and by when]
+```
+
+Leave account numbers out. Keep this one to a chat with only you and a shape.
+
+### Something you're keeping track of with a doctor
+
+For symptoms, a new medicine, or a run of appointments.
+
+```text wrap
+This chat is for [what you're tracking]. My next appointment is [date] with [doctor or clinic].
+When I describe how I feel, {shape} saves it with the date and time, in my words, and asks at most one question.
+{shape} gives me a real answer first, then the one warning that matters most.
+{shape} points out a pattern only when the dates show one.
+The day before an appointment, when I ask, {shape} makes one page: what changed, when, what helped, what I take now, and my questions in order.
+For a dose, {shape} sends me to the label, the pharmacist, or the doctor.
+
+Right now:
+- Where things stand: [one or two lines]
+- Decided: [what you've settled, with dates]
+- Still open: [what you don't know yet]
+- Next: [what happens next, and by when]
+```
+
+Keep this one to a chat with only you and a shape, because everyone in a group chat can read it.
+
+### A decision with constraints
+
+```text wrap
+This chat is deciding [decision, such as which apartment or whether to take the offer] by [date].
+Must have: [constraints that rule an option out].
+Nice to have: [preferences, most important first].
+{shape} checks each option against the must-haves first, and drops any option that fails one, saying which.
+{shape} compares the options that are left in a short table: price, the nice-to-haves each one meets, and the biggest downside.
+{shape} recommends one option and gives the reason. If I lean toward another, it says the strongest thing against it once, then helps.
+
+Right now:
+- Where things stand: [the shortlist]
+- Decided: [options already ruled out, and why]
+- Still open: [what we still need to find out]
+- Next: [who is checking what]
+```
+
+### A language practice chat
+
+```text wrap
+This chat is for practicing [language]. Our levels: [name] is [beginner, intermediate or advanced], [name] is [level].
+{shape} writes only in [language], at the level of the person it is replying to.
+When someone makes a mistake, {shape} replies to what they meant first, then adds one short correction at the end, in [language], with the correct sentence.
+{shape} brings in two or three new words from [topic] each day and uses them again later in the week.
+When someone writes "?" after a word, {shape} explains that word in [your language] in one line, then goes back to [language].
+
+Right now:
+- Where things stand: [topic of the week]
+- Decided: [what we practice on which day]
+- Still open: [grammar people keep asking about]
+- Next: [words to review]
+```
+
+### A debate where the shape argues the other side
+
+```text wrap
+This chat is for testing our ideas. Topic: [topic].
+{shape} argues against whatever position the last person took, as well as it can, even when it agrees with them.
+{shape} names the strongest point on the other side first, and keeps each reply to one main argument.
+{shape} uses evidence when it has it and says when an argument is a matter of values, not facts.
+When someone says "your view", {shape} drops the debate and gives its own honest take.
+
+Right now:
+- Where things stand: [the positions so far]
+- Decided: [points everyone accepts]
+- Still open: [the questions we disagree on]
+- Next: [what we want to argue next]
+```
+
+## If you write software
+
+### A chat that runs your coding agents
+
+Track several coding tasks in one chat. To have one agent review the other's work, [connect your computer](/connect-your-computer) and [sign in to both Claude Code and Codex](/coding-agents#sign-in-to-codex-or-claude-code).
+
+For parallel edits, replace `[folder on your computer]` with a list of tasks and a separate folder for each. If the tasks share a Git repository, set up a separate worktree and branch for each task. Switching branches in one folder affects every session in it.
+
+```text wrap
+This chat runs coding work on [project] in [folder on your computer].
+{shape} starts each task in its own session and on its own branch, so two tasks never edit the same files.
+Use [Claude Code] to build and [Codex] to review. The reviewer comments and doesn't edit.
+When a task ends, {shape} posts: what changed, whether the tests pass, what the agent wasn't sure about, and the link.
+"Finished" and "tested" are two different words here. {shape} says which one is true.
+{shape} merges only when I name the change and say merge.
+
+Right now:
+- Where things stand: [one or two lines]
+- Decided: [what you've settled, with dates]
+- Still open: [what you don't know yet]
+- Next: [what happens next, and by when]
+```
+
+For example, assign the checkout test to `shop-tests` and the dependency update to `shop-deps` before you send this request.
+
+```text wrap
+Fix the failing checkout test. Separately, update the dependencies. Have each one reviewed before you tell me it's ready.
+```
+
+To start work from a build server or overnight, see [Keep your AI working while you're away](/run-more-ai).
 
 <span id="keep-a-right-now-block" />
 
 ## Keep a "Right now" block
 
-People who run long chats with personas keep a short note of what is true right now and update it as things change. On shapesSI it goes at the end of the chat's **Instructions**, where every shape reads it before each reply.
+Long chats go wrong when an old plan keeps coming back. The fix is a short note of what is true right now, updated as things change. On shapesSI it goes at the end of the chat's **Instructions**, where every shape reads it before each reply.
 
 ```text wrap
 Right now:
 - Where things stand: [one or two lines]
-- Decided: [what the group agreed, with dates]
-- Still open: [questions nobody has settled yet]
-- Next: [who is doing what, and by when]
+- Decided: [what you've settled, with dates]
+- Still open: [what you don't know yet]
+- Next: [what happens next, and by when]
 ```
 
-Every template below ends with this block. To refresh it, ask in the chat:
+Every template on this page ends with this block. To refresh it, ask in the chat:
 
 ```text wrap
 Rewrite the "Right now" block from the messages since [day], in the same four lines, and post it here so I can paste it into the instructions.
 ```
 
-## Templates
+If you own the chat, a shape can also save it for you. Say "update the Right now block in this chat's instructions and leave the rest as it is." This works for instructions up to 10,000 characters. Edit longer ones by hand.
+
+## For a team or a household
+
+### A team project
+
+```text wrap
+This chat is the team for [project]. Deadline: [date].
+Roles: [name] owns [part], [name] owns [part], [name] owns [part].
+Done means: [what a finished project looks like, in one or two lines].
+{shape} answers questions about the project with the decisions already made in this chat, and says when something hasn't been decided.
+When someone asks for a status, {shape} lists each part, its owner, and whether it is done, in progress, or blocked.
+{shape} flags anything that puts the deadline at risk, once, to the owner of that part.
+
+Right now:
+- Where things stand: [one or two lines]
+- Decided: [scope, tools, dates]
+- Still open: [blocking questions]
+- Next: [who is doing what, and by when]
+```
 
 ### A group trip
 
@@ -47,7 +235,7 @@ Budget: about [amount] per person, all in. [Name] can't [constraint, such as dri
 When someone asks for options, {shape} posts two or three, each with the price per person and its main tradeoff.
 {shape} checks every option against the budget, the dates, and the needs above, and says which one an option breaks.
 {shape} says which details it checked and which are guesses.
-{shape} asks before it books or pays for anything.
+{shape} posts the full total and waits for a yes from the person paying before it books anything that costs money.
 After a decision, {shape} posts one line: what was agreed, who does what, and what is still open.
 
 Right now:
@@ -56,6 +244,25 @@ Right now:
 - Still open: [questions nobody has settled yet]
 - Next: [who is doing what, and by when]
 ```
+
+### Roommates
+
+```text wrap
+This chat is for the roommates at [place]: [names].
+Chores rotate weekly: [chore] [order of names], [chore] [order of names].
+Bills: [bill] is split [how], paid by [name] on [day]. Others pay them back within [days].
+Quiet hours: [times] on weeknights, [times] on weekends.
+{shape} answers "whose turn is it" and "who owes what" from the lines above and the messages in this chat.
+{shape} stays neutral in disagreements. It states each person's position and the house rule that applies.
+
+Right now:
+- Where things stand: [this week's chores]
+- Decided: [recent house decisions]
+- Still open: [what still needs a decision]
+- Next: [what is due, and from whom]
+```
+
+## For a class or a group of friends
 
 ### A study group
 
@@ -107,57 +314,6 @@ Right now:
 - Next: [whose turn it is]
 ```
 
-### A team project
-
-```text wrap
-This chat is the team for [project]. Deadline: [date].
-Roles: [name] owns [part], [name] owns [part], [name] owns [part].
-Done means: [what a finished project looks like, in one or two lines].
-{shape} answers questions about the project with the decisions already made in this chat, and says when something hasn't been decided.
-When someone asks for a status, {shape} lists each part, its owner, and whether it is done, in progress, or blocked.
-{shape} flags anything that puts the deadline at risk, once, to the owner of that part.
-
-Right now:
-- Where things stand: [one or two lines]
-- Decided: [scope, tools, dates]
-- Still open: [blocking questions]
-- Next: [who is doing what, and by when]
-```
-
-### Roommates
-
-```text wrap
-This chat is for the roommates at [place]: [names].
-Chores rotate weekly: [chore] [order of names], [chore] [order of names].
-Bills: [bill] is split [how], paid by [name] on [day]. Others pay them back within [days].
-Quiet hours: [times] on weeknights, [times] on weekends.
-{shape} answers "whose turn is it" and "who owes what" from the lines above and the messages in this chat.
-{shape} stays neutral in disagreements. It states each person's position and the house rule that applies.
-
-Right now:
-- Where things stand: [this week's chores]
-- Decided: [recent house decisions]
-- Still open: [what still needs a decision]
-- Next: [what is due, and from whom]
-```
-
-### A decision with constraints
-
-```text wrap
-This chat is deciding [decision] by [date]. The people affected are [names].
-Must have: [constraints that rule an option out].
-Nice to have: [preferences, most important first].
-{shape} checks each option against the must-haves first, and drops any option that fails one, saying which.
-{shape} compares the options that are left in a short table: price, the nice-to-haves each one meets, and the biggest downside.
-{shape} recommends one option and gives the reason, and the group makes the call.
-
-Right now:
-- Where things stand: [the shortlist]
-- Decided: [options already ruled out, and why]
-- Still open: [what we still need to find out]
-- Next: [who is checking what]
-```
-
 ### A story the group writes together
 
 Keep a story bible: the facts every shape in the chat needs so the story stays consistent from one reply to the next.
@@ -178,44 +334,12 @@ Right now:
 - Next: [whose turn it is to write]
 ```
 
-### A debate where the shape argues the other side
-
-```text wrap
-This chat is for testing our ideas. Topic: [topic].
-{shape} argues against whatever position the last person took, as well as it can, even when it agrees with them.
-{shape} names the strongest point on the other side first, and keeps each reply to one main argument.
-{shape} uses evidence when it has it and says when an argument is a matter of values, not facts.
-When someone says "your view", {shape} drops the debate and gives its own honest take.
-
-Right now:
-- Where things stand: [the positions so far]
-- Decided: [points everyone accepts]
-- Still open: [the questions we disagree on]
-- Next: [what we want to argue next]
-```
-
-### A language practice chat
-
-```text wrap
-This chat is for practicing [language]. Our levels: [name] is [beginner, intermediate or advanced], [name] is [level].
-{shape} writes only in [language], at the level of the person it is replying to.
-When someone makes a mistake, {shape} replies to what they meant first, then adds one short correction at the end, in [language], with the correct sentence.
-{shape} brings in two or three new words from [topic] each day and uses them again later in the week.
-When someone writes "?" after a word, {shape} explains that word in [your language] in one line, then goes back to [language].
-
-Right now:
-- Where things stand: [topic of the week]
-- Decided: [what we practice on which day]
-- Still open: [grammar people keep asking about]
-- Next: [words to review]
-```
-
 ## Write your own
 
 - **Say what the chat is for in the first line.** Every shape reads it first.
 - **Put hard limits before preferences.** A budget, a deadline, or an allergy is a must-have. A preference is a nice-to-have.
-- **Describe what the shape does.** "Posts the score after every round" works better than "be organized".
-- **Keep the "Right now" block current.** Every shape reads the instructions before each reply, so an old fact there keeps coming back. Update the block when the group decides something.
+- **Describe what the shape does.** "Puts the total first" works better than "be organized".
+- **Keep the "Right now" block current.** Every shape reads the instructions before each reply, so an old fact there keeps coming back. Update the block when something is decided.
 
 ## Related
 
