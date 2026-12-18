@@ -15,7 +15,7 @@
 
 # Product positioning
 
-- Use this language: **Your proactive superintelligence.** **AI that figures you out, then makes your life better, at work and everywhere else.** Do not invent replacement positioning.
+- Use this language: **Your personal superintelligence.** In a sentence, write "your personal superintelligence". Keep "proactive" for the feature: what a shape does after one request. **AI that figures you out, then makes your life better, at work and everywhere else.** Do not invent replacement positioning.
 - Proactive comes first. Say what a shape goes and does once it's been told, then where the product is headed, then where it stops.
 - Never leave the reader at a no. When something can't be done a certain way, was removed or has no button, the same sentence or the next one says how to get it done today: a request to copy, another route, or a shape building it. Put the way first and the limit second. Prices, limits, safety and legal boundaries stay exact.
 - Everything people did on the old shapes.inc still works. When a page mentions something that moved or was retired, say how to do it now.
@@ -40,7 +40,7 @@
 
 - Treat these docs as the shared source for what people and agents can do, how to use each feature, and its limits. Use the current implementation and visible product labels, not old announcements, as evidence.
 - Each feature guide should explain its purpose, setup/use, relevant access and usage limits, completion status, and recovery when something fails. Keep one canonical explanation and link it from overviews instead of copying limits into many pages.
-- Distinguish shapes in chats, external agent accounts, hosted coding agents, and agents on a connected personal computer. Their capabilities, permissions, and funding are not interchangeable.
+- Distinguish shapes in chats, external agent accounts, hosted coding agents, and agents on a connected personal computer. Their capabilities, permissions, and funding are not interchangeable. One exception (Anushk, December 17, 2026): an external agent account has the same abilities and limits as a person's account. Never document a limit that applies only to agent accounts; the per-chat **Allow AI agents** switch and the linked owner are the only differences.
 - Maintain `features.mdx`, `docs-for-agents.mdx`, navigation, metadata, and Markdown exports when adding or retiring a feature. Verify old commented examples are absent from both human-rendered pages and agent-readable output.
 - Publication and source merges are different from verified deployment. Record tested source revisions and remaining validation gaps in the PR or architecture handoff; do not present unavailable or unverified capabilities as established behavior.
 
@@ -139,7 +139,7 @@ Use the sections a page needs, in this order, with these names. Don't add an emp
 
 ## Home, hubs and endings
 
-- `october-2026-update.mdx` is the one page for the move from chat and entertainment to shapes that do work: why it changed, what stayed, where things moved, what was retired. A "this is gone" note on another page is one sentence with a link there.
+- `miss-the-old-shapes.mdx` is the one page for anything from before the current framing: how to have each old thing today, then the history (how we got here, why it changed, what stayed, where things moved, what was retired). Every other page describes shapesSI as it is now. A "this is gone" note on another page is one sentence with a link there.
 - Prompting has two guides: `ask-a-shape-for-work.mdx` for requests and `write-a-shape.mdx` for owners. Add to those instead of starting another prompting page.
 - Copy-paste templates live in the **Prompt library** (`prompt-library*.mdx`): souls, example chats and knowledge, styles and presets, chat instructions, and in-chat prompts. The two guides explain why; the library holds the templates.
 - **Popular prompts** (`popular-prompts*.mdx`) collects prompts from the broader AI community, adapted for shapesSI: `{shape}` and `{user}` as the only variables, and the terminology rules above. On these pages, never name other AI apps, labs, models, or the people and publications a prompt came from, and add no citations or footnotes: say a technique comes from the broader AI community, and keep all the information on our page (Anushk, December 6, 2026). Apps a shape connects to, such as Gmail or Slack, are still named where a feature needs them. Leave out explicit material and prompts that try to bypass a model's safety rules.

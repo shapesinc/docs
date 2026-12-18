@@ -157,7 +157,9 @@ Right now:
 
 ### A chat that runs your coding agents
 
-For when several coding tasks report to one place. It needs your [connected computer](/connect-your-computer) with [Claude Code or Codex](/coding-agents) signed in.
+Track several coding tasks in one chat. To have one agent review the other's work, [connect your computer](/connect-your-computer) and [sign in to both Claude Code and Codex](/coding-agents#sign-in-to-codex-or-claude-code).
+
+For parallel edits, replace `[folder on your computer]` with a list of tasks and a separate folder for each. If the tasks share a Git repository, set up a separate worktree and branch for each task. Switching branches in one folder affects every session in it.
 
 ```text wrap
 This chat runs coding work on [project] in [folder on your computer].
@@ -174,7 +176,7 @@ Right now:
 - Next: [what happens next, and by when]
 ```
 
-Then send the work:
+For example, assign the checkout test to `shop-tests` and the dependency update to `shop-deps` before you send this request.
 
 ```text wrap
 Fix the failing checkout test. Separately, update the dependencies. Have each one reviewed before you tell me it's ready.

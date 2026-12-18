@@ -7,7 +7,9 @@ keywords: ["getting started", "first request", "what can AI do for me", "AI for 
 
 A shape is an AI that does the job: writes the document, makes the call, watches for the appointment. You don't need to learn anything first.
 
-Open [shapesSI](https://shapes.inc), sign in and start a **New chat**. Copy one of these, change the details and send it. Skip the settings for now.
+Open [**New chat**](https://shapes.inc). If you see **Coming soon**, select **Sign in** at the top right.
+
+Copy one of these, change the details and send it. Skip the settings for now.
 
 The sample answers below are made up, so you can see what comes back.
 
@@ -85,15 +87,17 @@ Those six need no other account. Files use some of the [free computer time](/cre
 
 <h3 id="watch-for-an-appointment">An appointment that's always full</h3>
 
-Paste the link to the booking page. This works when the page shows open times without signing in.
+Use a booking page that shows open times without signing in. Fill in the link and your cutoff date.
 
 ```text wrap
-Check this booking page every hour for an appointment before the 20th: [link]. Tell me the moment one opens, then stop.
+Check [booking page link] every hour until [date] for an appointment before then. If you find one, send me the date, time and booking link, then stop checking. Don't book it.
 ```
 
-> **Sample answer, two days later:** One just opened: Thursday the 18th at 9:40 a.m. Here's the link to book it.
+> **Sample answer, two days later:** I found a slot for Thursday the 18th at 9:40 a.m. Here's the link to book it.
 
-Until then, the chat stays quiet. When a slot opens, use the link or tell the shape to book it. The check only watches, so nothing is booked until you say so.
+A slot can fill between checks, especially overnight when [watches](/tasks#watches-and-scheduled-checks) can slow down. The shape can send a brief update even if it hasn't found a slot.
+
+Use the link to book or ask the shape to do it. The watch itself doesn't book anything.
 
 ## Have a shape call or write to a business
 
@@ -123,17 +127,19 @@ The email goes out when you ask. To read it first, say "show me the draft."
 
 ## Let a shape see your email and calendar
 
-To connect an app, open **Settings** → **Connected apps**, pick it and sign in. You do this once, and you choose what a shape may do. Turn on [**Read-only**](/connected-apps#make-an-app-read-only) and the shape can look but can't send, change or delete. [Disconnect](/connected-apps) any time. For a work account, check that your employer allows it.
+To connect an app, open **Settings** → **Connected apps**, pick it and sign in. You do this once, and you choose what a shape may do. Turn on [**Read-only**](/connected-apps#make-an-app-read-only) and the shape can look but can't send, create, change or delete. [Disconnect](/connected-apps) any time. For a work account, check that your employer allows it.
 
 <h3 id="put-your-shifts-in-your-calendar">The shift schedule on the break room wall</h3>
 
-Connect your calendar, then send a photo with other people's names cropped out.
+Send a photo of your schedule with other people's names cropped out.
+
+To add shifts, connect your calendar with permission to create events. **Read-only** must be off for that app. With **Read-only** on or no calendar connected, replace "Put my shifts in my calendar" with "List my shifts here."
 
 ```text wrap
-Here's my schedule for the next two weeks. Put my shifts in my calendar, and remind me at 9 the night before any shift that starts before 8. Find where I have less than ten hours between two shifts, and write the text asking my coworker to swap the worst one. Don't send it.
+Here's my schedule for the next two weeks. Put my shifts in my calendar. Remind me here at 9 p.m. the night before each shift that starts before 8 a.m. Don't call. Find any gaps under ten hours between shifts. For the shortest gap, draft a text here asking my coworker to swap shifts. Don't send it.
 ```
 
-> **Sample answer:** All nine shifts are in your calendar, and I'll remind you the night before the two early ones. Tuesday's close and Wednesday's open are only eight hours apart. Text this: "Could you take my Wednesday open? I close Tuesday night. I'll cover one of yours."
+> **Sample answer with permission to add events:** All nine shifts are in your calendar. I'll remind you here at 9 p.m. the night before the two early ones. Tuesday's close and Wednesday's open are only eight hours apart. Text this: "Could you take my Wednesday open? I close Tuesday night. I'll cover one of yours."
 
 <h3 id="find-what-you-promised">What you promised and forgot</h3>
 
@@ -155,7 +161,11 @@ Keep an eye on my inbox, only my email. Tell me about the things that need me an
 
 > **Sample answer, the next morning:** Your landlord needs a yes or no on the lease by 5 today. Everything else can wait.
 
-This is where a shape starts to feel different from a chat. You asked once, and it keeps going. Newsletters and sales emails get left out, and you hear at most twice a day unless a flight you're about to take goes wrong. See [Keep an eye out](/tasks#keep-an-eye-out) for what it tells you about and how to stop it.
+"Only my email" limits the watch to Gmail. It can still save drafts and automatically check you in using a flight confirmation code from your inbox.
+
+Turn on [**Read-only**](/connected-apps#make-an-app-read-only) for Gmail to block drafts. Say "don't check me in" to handle check-in yourself.
+
+The shape skips newsletters and sales emails unless you need to act soon. You hear at most twice a day unless a flight you're about to take goes wrong. See [Keep an eye out](/tasks#keep-an-eye-out) for what it tells you about and how to stop it.
 
 ## If an answer isn't right
 

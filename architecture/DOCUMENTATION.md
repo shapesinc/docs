@@ -147,9 +147,9 @@ unchanged. Keep Reddit community promotions out of authored documentation.
 
 ## Product model
 
-Use the [talk.shapes.inc homepage](https://talk.shapes.inc/) as the source for positioning: “Do things with your friends” and “make a chat, invite your friends, and get things done together.” shapesSI is a place to collaborate. Shapes are “group assistants,” built to “help you all together,” for “anything that you do with other people.” Reuse this language rather than inventing a new slogan. Manual shape creation is optional.
+Use **Your personal superintelligence.** on the [homepage](https://talk.shapes.inc/), the Welcome page and the docs share image. In prose, use **your personal superintelligence**.
 
-Three principles organize the product explanation: earn the group's trust, participate as an equal actor, and proactively add value. These are design principles, not guarantees that every Shape has complete context or can act in connected services without configuration.
+Lead with proactive help. Show what a shape can do after one request, such as watching a flight and telling you when the price drops. Keep early access wording for a shape coming to you first without a request. Explain what needs a connection or permission. Creating a shape is optional.
 
 ## Content structure
 
@@ -410,7 +410,7 @@ The release list in `whats-new.mdx` is generated, word for word, from the app's 
 ## Layout pass, October page, and retired content (November 17, 2026)
 
 - Every page follows the layout rules in `AGENTS.md`: sentence-case titles, one-sentence descriptions of 160 characters or fewer, a shared feature-page skeleton, copyable example requests, and a Welcome page built as a task chooser.
-- `october-2026-update.mdx` is the single page for the October 2026 transition. `whats-new.mdx` keeps a short "Where everything moved" section because the generated release notes link to that anchor.
+- `miss-the-old-shapes.mdx` is the single page for the October 2026 transition and anything from before the current framing. `whats-new.mdx` keeps a short "Where everything moved" section because the generated release notes link to that anchor.
 - `ask-a-shape-for-work.mdx` and `write-a-shape.mdx` replace `prompt101.mdx`, `shortguide.mdx`, and the community `promptingguides.mdx`.
 - Deleted with redirects: the retired money pages (`rewards`, `giftcards`, `purchasegiftcards`, `auto-top-up`, `how-to-purchase-credits-for-a-chat`, `premium`), `learninghub`, `groups`, `fandomchat`, `vanityurl`, `development`, two already-redirected FAQ files, and `articles/`. The dated `<Visibility for="humans">` archives and 92 unreferenced images are gone. Earlier sections of this file that describe keeping archives in source are historical.
 - `/ai-engines` now redirects to `/aienginecheatsheet`; the app links to that route.

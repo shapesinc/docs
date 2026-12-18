@@ -25,7 +25,7 @@ You don't need to know the name. Say what you want in your own words and the sha
 | --- | --- |
 | Remind you to call the vet at 6 | [A reminder](#ask-a-shape-for-a-reminder) |
 | Remind you when you get to the pharmacy | [A place reminder](#get-a-reminder-near-a-place) |
-| Tell you when the appointment opens or the price drops | [A watch](#watches-and-scheduled-checks) |
+| Look for an open appointment or a lower price | [A watch](#watches-and-scheduled-checks) |
 | Tell you what needs you in your inbox and calendar | [Keep an eye out](#keep-an-eye-out) |
 | Send you the sales numbers every Monday | [A job or routine](#set-up-an-ongoing-job) |
 | Keep calling until someone picks up | [A goal](#set-a-goal-with-a-stopping-point) |
@@ -91,10 +91,10 @@ Check notification and location permissions. Enable Background App Refresh on iO
 
 ## Watches and scheduled checks
 
-A watch checks one thing on a schedule and posts when there's news. Ask in the chat where you want to hear about it, and say when to stop:
+A watch checks one thing on a schedule and posts when it finds a match. An appointment can open up and get booked between checks. Ask in the chat where you want to hear about it, and say when to stop:
 
 ```text wrap
-Check this booking page every hour for an appointment before the 20th: [link]. Tell me the moment one opens, then stop.
+Check [booking page link] every hour until [date] for an appointment before then. If you find one, send me the date, time and booking link, then stop checking. Don't book it.
 ```
 
 This works when the page shows open times without signing in. For a page behind a sign-in, [connect Chrome on a computer](/websites-and-purchases#connect-your-browser), open the site from this chat once, and keep Chrome open. Scheduled checks then run there, and you can still ask from your phone. If Chrome is closed when a check runs, it uses the cloud browser, which isn't signed in.
@@ -129,19 +129,21 @@ You don't name what to look for. The shape reads what comes in, brings you what 
 Connect [Gmail, Google Calendar or GitHub](/connected-apps) first, then ask in a private chat with a shape:
 
 ```text wrap
-Keep an eye on my inbox and calendar. Only tell me about things that need me.
+Keep an eye on my inbox and upcoming flights on my calendar. Only tell me about things that need me.
 ```
 
-> **Sample alert:** The landlord wants an answer on the renewal by Friday. I put a reply in your drafts saying yes to 12 months. Your dentist also moved Tuesday to 3:15, which overlaps your call with Ana.
+> **Sample alert:** Your landlord needs an answer on the lease by 5 today. I saved a draft in Gmail asking what the new rent would be.
 
 If you write software, add GitHub, the site where programmers keep code.
 
-It opens one private chat with you and posts only there. It checks all three unless you name one to skip or say "only my email". The first time you connect one of these apps, a shape offers this once.
+The shape posts in one private chat with you. It checks whichever of the three apps you connect unless you name one to skip. On your primary Google Calendar, it looks only for upcoming flights. The first time you connect one of these apps, a shape offers this once.
+
+Say "only my email" to limit the watch to Gmail. The shape can still save drafts and automatically check you in using a flight confirmation code from your inbox. To handle check-in yourself, say "don't check me in."
 
 - **How often:** every few hours in the daytime, and at most 2 posts in a day.
 - **Inbox:** an alert includes only what needs you and suggests a next step you can approve by saying yes. Newsletters, automated mail, and sales outreach are left out, unless they ask you to act by a near deadline, such as an airline time change to accept today or a bank charge to confirm tonight. Minor items are folded into one message.
-- **Drafts, never sends:** it can write a Gmail reply as a draft in the thread for you to check and send yourself. If Gmail is set to **Read-only**, it can't save a draft there. Ask for the words in the chat instead.
-- **Flights:** it reads flights from your calendar and from booking emails. Check-in opens 24 hours before. If the booking email has your confirmation code, it checks you in on the airline's site and posts the boarding pass. Otherwise it offers to. In a chat that's yours alone, it can also use the airline confirmation code from a flight you paid for, so you don't have to paste it. It never pays, and it stops if the airline asks for a payment or an ID number it doesn't have. To keep check-in to yourself, tell it "don't check me in."
+- **Drafts, never sends:** it can write a Gmail reply as a draft in the thread for you to check and send yourself. If Gmail is set to [**Read-only**](/connected-apps#make-an-app-read-only), it can't save a draft there. Ask for the words in the chat instead.
+- **Flights:** from 24 hours until 2 hours before departure, the shape can use a confirmation code from your booking email to check you in on the airline's site and post the boarding pass. Without the code, it offers to check you in. In a chat that's yours alone, it can also use the airline confirmation code from a flight you paid for, so you don't have to paste it. It never pays. It stops if the airline requires payment, sign-in or an ID number it doesn't have.
 - **Delays:** within about 3 hours of departure it posts delays of 15 minutes or more, cancellations, diversions, and gate or terminal changes.
 - **Quiet hours:** from 11 p.m. to 7 a.m. your time, or after 2 posts in a day, it posts only real disruption to a flight that's about to leave.
 - **What it left out:** ask "what did you hold back?" to see the mail it decided not to bring up.
@@ -202,8 +204,10 @@ Give the shape a result it can check and a deadline:
 /goal Check whether my exam results are posted on the course site. Try again every 15 minutes until they're up or 6 p.m. today, then tell me what you found.
 ```
 
+Replace `[number]` with your pharmacy's phone number before sending.
+
 ```text wrap
-Call the pharmacy at +1 415 555 0134 and ask if my prescription is ready. If nobody picks up, try again every 30 minutes and stop at 5 p.m.
+Call the pharmacy at [number] and ask if my prescription is ready. If nobody picks up, try again every 30 minutes and stop at 5 p.m.
 ```
 
 The shape makes the first attempt now and checks whether the goal is already met before each new one. Repeated calls count toward the [daily call limits](/phone-calls#cost-and-limits). Calls are recorded, and [telling the other person is up to you](/phone-calls#tell-people-the-call-is-recorded).
