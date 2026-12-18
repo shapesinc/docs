@@ -7,7 +7,9 @@ sidebarTitle: "Connected apps"
 
 A shape reads and works in the apps you connect: the email from your kid's school, the calendar that says you're free Thursday, the doc with the numbers. It finds the thing, drafts the reply and sends it when you say so, and you don't copy anything into the chat.
 
-Connecting means you sign in to an app once and choose what shapes may do there. You can disconnect it any time.
+You can connect an app from your phone and put the phone away while a shape watches for something. For example, ask “Watch Gmail for the venue's reply about Saturday and let me know when it arrives.” The shape offers a **Connect Gmail** card if it needs access. Sign in, review the permissions, then return to the chat. You can disconnect any time.
+
+[Browse Connected apps](https://talk.shapes.inc/settings/connected-apps) to see which accounts you can link today. Search by app name or by the job you have in mind, such as “calendar” or “meeting notes.”
 
 Connect your email first. It's the fastest way for a shape to see what's going on with you, at work and outside it, and you can make it [read-only](#make-an-app-read-only). If you use Outlook, search for it in **Connected apps**: a shape can search, read and draft your email and events there. [Keeping an eye on your inbox](#let-a-shape-keep-an-eye-on-gmail-calendar-or-github) reads Gmail. For Outlook, ask for a schedule instead: "every morning at 8, tell me which Outlook emails need a reply."
 
@@ -20,6 +22,16 @@ Go through my email from the last two weeks and find everyone I still owe an ans
 Your connections belong to you. Shapes use them for your requests in [your chats](/chat-and-agent-modes), and for watches or tasks you set up. In a group chat, a shape can use your connected apps for a task someone else there asks for. It checks the request before it opens the app, and the answer before it posts. You can [limit that or turn it off](#review-or-change-shared-access).
 
 A clear request is the go-ahead, such as "email Sam that I'm running late." The shape asks when an important detail is missing or a service requires approval.
+
+## Which connection do I need?
+
+| What you want a shape to do | What to connect |
+| --- | --- |
+| Watch for an email, find a file in Drive, or summarize issues in GitHub | Connect that app. You can sign in on your phone and leave your computer off. |
+| Work on a website using a session already signed in to your Chrome | [Connect your browser](/websites-and-purchases#connect-your-browser) and keep Chrome open on that computer. |
+| Find a file stored only on your laptop, or run a local coding agent | [Connect your computer](/connect-your-computer) and allow the chat to use it. |
+
+If you only have your phone, start with the app that holds the information. For a file saved only on another device, you can also attach a copy you already have on your phone. When a website has no listed app and needs your signed-in desktop session, you'll need access to that computer to link it.
 
 ## Open Connected apps
 
@@ -45,6 +57,18 @@ Before you connect a work account, check that your employer allows it.
 6. Select **Done**.
 
 Use **All apps** and **Connected** at the top to switch between the full directory and the apps you've connected. An app you've connected shows **Connected**, or **Connected · 2 accounts** when it has more than one. **Shared access** shows which teammates can have shapes use your apps, and whose apps you can use. See [Let teammates use your apps](#let-teammates-use-your-apps).
+
+### Find an app by task
+
+| If you want to… | Look for | Try asking |
+| --- | --- | --- |
+| Catch up on email | Gmail or Outlook | “Find the latest email about the lease and summarize what I need to do.” |
+| Pick a time to see friends | Google Calendar or Outlook | “Which evenings am I free next week?” |
+| Find something you saved | Google Drive or Notion | “Find my trip plan and pull out the check-in details.” |
+| Catch up with a team | Slack or GitHub | “Catch me up on #launch in Slack” or “Which pull requests need my review?” |
+| Check shared expenses | Splitwise | “Who do I still owe for the trip?” |
+
+Use the name of the app and the account you want the shape to use. Each app's entry in the directory shows its capabilities.
 
 ### Use your personal messages
 
@@ -372,6 +396,10 @@ App mentions work in chats when you're signed in. In a thread, name the app in p
 ### The shape used the wrong account
 
 Name the account by its nickname in your request, or open the app's **Accounts** and choose **Make default** on the account you use most.
+
+### I can't find the app I want
+
+Open **All apps**, clear the search, and try the service's name. Check which account type the app supports. A service can offer a different product for personal and business accounts. If the app is missing, tell the shape what you're trying to do. A public webpage, a file you attach, or a site open in your linked Chrome may work for that task.
 
 ### Reddit isn't listed
 
