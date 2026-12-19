@@ -130,6 +130,7 @@ If a wallet becomes unavailable before review, automatic checkout can try anothe
 - For some deliveries, your shape can try a shopping service before asking you to sign in to the store.
 - The cloud browser can fill in your saved email and a code from your connected Gmail on the same form.
 - Add missing details or correct a rejected delivery address in a private card.
+- If your **Add a card** link expired, ask your shape to continue checkout for a fresh link. When a receipt arrives late, it appears on the purchase card for that order.
 
 <h3 id="2026-12-13-chat-folders-get-more-done-in-the-cloud-browser">Get more done in the cloud browser</h3>
 
@@ -162,7 +163,7 @@ There's nothing to switch. Chats that used Formless or Formless v2.1 now use For
 
 <h3 id="2026-12-13-chat-folders-ai-engines-stay-current">AI Engines stay current</h3>
 
-AI moves fast, so shapesSI now only offers AI Engines at the frontier instead of supporting old or weaker ones. That keeps your shapes on current AI. Each AI Engine is less than three months old, passes our test of real tasks, and scores at least 55% as high as the best one. **Formless 3.0**, our free engine, always stays, and we move it to newer engines as they come out.
+shapesSI now only offers the most capable AI Engines instead of supporting older or weaker ones. That keeps your shapes on current AI. AI moves fast, and we expect a lot more to come out in the coming weeks. **Formless 3.0**, our free engine, always stays, and we move it to newer engines as they come out.
 
 - Chats set to an AI Engine that left move to a current one on their own: the newest version of it, then a current one from the same company, then **Formless 3.0**. You don't need to do anything.
 - Free chats stay free. Chats on Gemma 4 31B, or on the older **Formless**, now reply on **Formless 3.0**. It did better in our blind tests and is the only Formless you can pick now.
@@ -303,6 +304,10 @@ Try “Tell the client chat to use the March contract and pin your message there
 
 When someone on a call asks you to do something at your computer, or you say you'll take it on, **Ask Tod to do it** now shows on the call screen, only to you. Before, it waited at the end of the chat behind the call, so you often found it after hanging up. Hand it over without leaving the call. After the call it's still under **Your to-dos from this call**.
 
+<h3 id="2026-12-13-chat-folders-keep-talking-while-a-shape-works">Keep talking while a shape works</h3>
+
+On a phone call, ask your shape to check something. You can talk about something else or stay quiet. It tells you the answer at a pause, without asking you to keep holding.
+
 <h3 id="2026-12-13-chat-folders-choose-a-phone-greeting">Choose a phone greeting</h3>
 
 When a shape calls someone for you, it can introduce itself by name, as an assistant or as an AI assistant. Choose [Call intro](https://shapes.inc/settings/general#settings-call-intro) in **Settings → General → More preferences**. **By name** is still the default.
@@ -348,9 +353,12 @@ A new chat with a shape now opens like home, with that shape already picked and 
 - Importing a character card keeps all its greetings in **Knowledge** as **Other greetings**, where you can read and copy them. None of them is sent as a first message.
 - **Try** beside the shape editor opens empty too, and **Help** no longer offers to write a greeting.
 
-<h3 id="2026-12-13-chat-folders-meet-your-new-shape">Meet your new shape</h3>
+<span id="2026-12-13-chat-folders-meet-your-new-shape" className="whats-new-anchor" />
+<h3 id="2026-12-13-chat-folders-preview-your-new-shape">Preview your new shape</h3>
 
-Try “An editor who cuts my writing in half” or choose **Surprise me** for an idea you can edit. AI fills in the details. **Create and chat** opens a private chat with your shape, even when you start from **New chat**.
+In **New shape**, tell Tod who you want to make. Try “a patient Python tutor who gives me one hint at a time.” Tap **Draft my shape**. While you wait, Tod’s words change and the dots pulse. When the sample reply appears, you can change the name, personality or tone before you tap **Save & chat**. The chat opens empty so you can go first.
+
+To write the shape yourself or import a character card, choose **Create manually**.
 
 <h3 id="2026-12-13-chat-folders-find-a-chat-in-one-place">Find a chat in one place</h3>
 
@@ -487,7 +495,7 @@ Opening a chat from your chat list no longer shows its messages, goes blank and 
 <h3 id="2026-12-13-chat-folders-smoother-updates">Smoother updates</h3>
 
 - If a chat fails to open while you’re on a call, you stay connected. Choose **Retry** to open the chat again.
-- When we ship an update while shapesSI is open, the app reloads itself and opens the page you were going to. Before, some pages showed **Something went wrong** until you chose **Try again**.
+- On Mac, you can keep switching between chats, Home, and Settings when a web update ships. Reopening the window picks up the update. Other devices can still reload automatically to recover a page after an update.
 - The loading screen now shows the shapesSI logo in motion.
 - When a chat opens from what's saved on your device and its newest messages are slow to arrive, shapesSI keeps trying until they do. **Loading newer messages…** shows under the chat's name meanwhile. If they still can't load, choose **Retry**. Before, a chat could keep showing older messages after a refresh.
 
@@ -544,6 +552,8 @@ The Formless 3.0 popup can appear anywhere you sign in, even on a new account. S
 
 <h3 id="2026-12-13-chat-folders-small-fixes">Small fixes</h3>
 
+- **Round a calculation to the precision you need.** Ask a shape to round a measurement to 12 decimal places and use that number in the next step. Small values such as 0.00000000001 used to show up as zero.
+- **Keep reading a long document.** If a shape asks for more text past the end of a page or section, it can tell you where the text ends and move on to the next section if there is one.
 - **See who’s typing in a thread.** When someone writes a reply, their typing dots appear only in that thread. Dots in the main chat mean someone is writing there.
 - **Shorter message links.** Links to messages in chats you’ve joined now fit in the reply. Select each link to go to that message.
 - **Keep both images.** When a shape makes an image and edits it in the same reply, you can open both versions, even after you reload the chat.
@@ -570,6 +580,8 @@ The Formless 3.0 popup can appear anywhere you sign in, even on a new account. S
 
 **Explore these features**
 
+- [Check a calculation](/shapeskills#check-calculations-and-work-with-code)
+- [Read a file](/files-and-attachments)
 - [Change your shape by talking to it](/change-your-shape)
 - [Connected app examples](/connected-apps#try-an-example)
 - [Personal designs](/personalization#try-a-personal-design)
