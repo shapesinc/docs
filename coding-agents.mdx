@@ -136,6 +136,8 @@ When a shape uses your own Claude Code or Codex, it replies as soon as the task 
 
 When the task ends, the card shows the result and the shape posts a short summary in the chat. A task that finishes its work shows **Done**, even if you denied a step along the way. Select **Details** to see what was denied.
 
+If a task stops before it's done, for example because your Codex or Claude Code plan ran out of usage or the agent crashed, the shape doesn't wait for you. It starts the rest on your other coding agent when that one is ready, or does the work itself, and says why in the chat. A task you stopped with **Stop** stays stopped.
+
 A task has no time limit. It keeps working until it's done or you select **Stop**, even for hours or days, while the computer is on and shapesSI is running. This needs the Mac app 1.24.50 or later, or the Windows app 1.1.12 or later. If the computer sleeps, the card says it lost touch and picks up again when the computer wakes. Quitting or updating shapesSI on a Mac stops the task. The card says so, and when you ask, the shape continues in the same session.
 
 <a id="open-a-shapes-coding-session" />
