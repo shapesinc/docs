@@ -471,17 +471,20 @@ The Windows section in `apps.mdx` distinguishes links clicked inside the app fro
 
 ## Why the engine list is short (December 15, 2026)
 
-`faq/why-did-my-ai-engine-disappear.mdx` is the canonical page for the rule and
-the reason: shapesSI only offers engines at the frontier. An engine is listed
-while it is less than three months old, passes the action test, and scores at
-least 55% of the best Artificial Analysis Intelligence Index score; new engines
-need no score for two weeks. Formless 3.0 is exempt; Formless v2 is not offered. The numbers come
-from `engine_frontier_policy.py` in the app, so change both together. Keep exact
-counts out of the guides except the dated example in
+`faq/why-did-my-ai-engine-disappear.mdx` is the canonical page for the reason:
+shapesSI only offers the most capable AI, only some engines clear the bar right
+now, and more are expected in the coming weeks. Formless 3.0 is always listed;
+Formless v2 is not offered.
+
+Don't publish the listing rule itself (December 18, 2026): no age limit, score
+bar, test name or grace period on any page. Explain availability the way a
+person would to a user: we only offer the most capable AI, these are the ones
+that clear our bar, and a lot more are coming. The rule lives in the app's code.
+Keep exact counts out of the guides except the dated example in
 `faq/why-do-i-see-fewer-engines-in-agent-chats.mdx`.
 
-There are no "engines for work" (retired December 15, 2026). The action test is part
-of being listed at all, so every engine people can pick can chat and do tasks. Don't
+There are no "engines for work" (retired December 15, 2026). Every engine on the list
+has to pass the same bar, so every engine people can pick can chat and do tasks. Don't
 bring back a "for work" or "chat only" group, label or filter.
 
 The picker shows one score for every engine and has no Ratings column or Most
