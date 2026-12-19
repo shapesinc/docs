@@ -163,7 +163,7 @@ coding_guide_index = december_13_guides.index(
     ("Switch accounts on a Mac", "/connect-your-computer#switch-accounts-on-a-mac")
 ) + 1
 december_13_guides[coding_guide_index:coding_guide_index] = [
-    ("Check your Mac’s connection", "/connect-your-computer#my-computer-shows-offline"),
+    ("Reconnect your Mac or PC", "/connect-your-computer#my-computer-shows-offline"),
     ("Codex and Claude Code online", "/connect-your-computer#use-codex-or-claude-code-online"),
     ("Cloud coding limits", "/faq/how-do-free-coding-agent-limits-work#continue-online-from-your-phone"),
 ]
