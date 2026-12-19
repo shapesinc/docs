@@ -350,6 +350,8 @@ def to_mdx(body, release_id):
 
 # Keep links to renamed sections next to the heading inside the update.
 PREVIOUS_SECTION_IDS = {
+    "2026-12-13-chat-folders-preview-your-new-shape":
+        "2026-12-13-chat-folders-meet-your-new-shape",
     "2026-12-13-chat-folders-when-credits-stop-a-task":
         "2026-12-13-chat-folders-out-of-credits-one-card-then-the-free-way",
     "2026-12-13-chat-folders-start-with-what-you-need-without-a-greeting-first":
