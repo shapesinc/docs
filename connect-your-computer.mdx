@@ -43,9 +43,20 @@ On the web, the sidebar shows a **shapesSI for Mac** or **shapesSI for Windows**
 
 ### If the desktop download fails
 
-Use [shapes.inc Bridge](https://github.com/shapesinc/bridge#standalone-install-advanced) to connect your computer from a terminal. You'll need Node.js 18 or later and permission to install software on that computer. Bridge sets up a Cloudflare Quick Tunnel for you.
+If you’re allowed to connect this computer, [shapes.inc Bridge](https://github.com/shapesinc/bridge#standalone-install-advanced) can do it without the desktop app. It runs in the background and opens a Cloudflare Quick Tunnel automatically.
 
-Follow the standalone install guide on that computer. Approve the matching code in your browser, then [choose the computer in your chat](#allow-a-chat-to-use-it). Keep the code private.
+1. On the computer you want to use, open **Terminal** on Mac or Linux, or **Command Prompt** on Windows. Paste this line and press Enter.
+
+   ```bash wrap
+   npx --yes --package=https://github.com/shapesinc/bridge/archive/refs/heads/main.tar.gz shapes-bridge install
+   ```
+
+   If the computer can’t find `npx`, or your Node.js version is older than 18, install [Node.js LTS](https://nodejs.org/). Close and reopen the terminal, then run the same line again.
+2. Sign in to the same account in the browser that opens. If nothing opens, use the link printed in the terminal. Select **Check code**. Only choose **Approve computer** if you started setup and the codes match. Keep the link and code private.
+3. When you see **Computer added**, return to the terminal. Review the system permission prompts and wait for **Connected**.
+4. Back in your chat, tell your shape the terminal says **Connected**. Select **Choose computer** under the reply, or open **+** → **Connect your computer**. Check that your computer is **Online** and [allowed in this chat](#allow-a-chat-to-use-it). If needed, select it and choose **Allow in this chat** or **Allow and continue**.
+
+If you get stuck, tell your shape which step you reached and what the error says. Leave out codes, private links and passwords.
 
 ### Install on a Mac
 

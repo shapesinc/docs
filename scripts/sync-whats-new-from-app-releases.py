@@ -71,6 +71,8 @@ december_13_guides.append(("Active chats", "/sidebar-organization#see-which-chat
 december_13_guides.append(("Browse connected apps", "/connected-apps#open-connected-apps"))
 december_13_guides.append(("Share your apps with a chat", "/connected-apps#let-everyone-in-a-chat-use-your-apps"))
 december_13_guides.append(("Crop your banner", "/faq/how-do-i-edit-my-profile#crop-your-banner"))
+december_13_guides.append(("Browser reply previews", "/notifications#when-a-shape-answers-you"))
+december_13_guides.append(("Desktop download help", "/connect-your-computer#if-the-desktop-download-fails"))
 december_13_guides.insert(
     december_13_guides.index(("Review what a shape learned", "/how-to-make-a-shape#learn-in-the-chat")),
     ("Your saved evals", "/evals"),
