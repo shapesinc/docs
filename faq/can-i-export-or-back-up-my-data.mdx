@@ -4,9 +4,17 @@ description: "Download a private ZIP of your own messages, text documents, shape
 keywords: ["export", "backup", "back up", "download chat history", "export shapes", "export memories", "data controls", "ZIP"]
 ---
 
-You can download a ZIP of selected data from your account. For a conversation with the shape's replies in it, ask a shape in that chat: "Put everything we decided about the move in a file I can download." The ZIP is a copy of your own data. It can't restore your account or recreate a whole conversation.
+You can download a ZIP of selected data from your account. It can't restore your account or save a whole conversation.
 
-1. Open **Settings** → **Memories** → **Data controls**.
+## Save both sides of a chat
+
+The ZIP includes only your side of eligible chats. To keep a shape's reply, [copy the message](/messageactionsmenu#copy) into a private document. Download attachments separately. For a summary, ask a shape in the chat to put the decisions you made together in a file you can download.
+
+Saving a long chat as HTML can miss newer messages as older ones load. Check your saved copy before deleting anything.
+
+## Download your data
+
+1. Open **Settings** → **Memories** → **Personal** → **Data controls**.
 2. Choose **Download your data**. Select what to include and, if you like, a **Date range**. Both dates count, in UTC, which is 4 to 8 hours ahead of the mainland US.
 3. Select **Request export**, then **Download ZIP**. Keep the file somewhere private.
 
@@ -16,16 +24,16 @@ You have ten minutes to download. You can return to **Download your data** in th
 
 | Selection | What you get |
 | --- | --- |
-| Messages | The text you sent in eligible private chats you own without other people, grouped by chat ID |
+| Messages | The text you sent in eligible private chats you own without other people |
 | Documents | The latest version of your standalone personal text documents, each in a plain text file |
 | Shapes you own | The name, username and Soul of each shape you own by yourself |
 | Personal memories | Current personal notes you saved yourself, including messages you chose to [import from another app](/move-from-another-app#import-personal-memories) |
 
-The ZIP includes a JSON file for each selection and a list of counts in `manifest.json`. Dates refer to when you sent a message, created a shape or last edited a document or note.
+Each selection has its own JSON file. In `messages.json`, look for the chat ID in the `room` field. Check counts in `manifest.json`. Dates refer to when you sent a message, created a shape or last edited a document or note.
 
 Shared and hidden chats, replies from shapes, attachments, connected accounts and deleted items stay out. Some text that looks like a password or key is skipped. Check the ZIP before sharing anything from it. It can still contain private details you typed.
 
-Each request can cover up to 25,000 items per category and 16 MB total. If the request is too large, try one category or a shorter date range. You can also [copy individual messages](/messageactionsmenu#copy) or download an attachment from its chat.
+Each request can cover up to 25,000 items per category and 16 MB total. If the request is too large, try one category or a shorter date range.
 
 To read, change or delete what shapes remember, without downloading anything, see [Memory](/memory#see-it-fix-it-delete-it).
 
